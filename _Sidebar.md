@@ -1,5 +1,6 @@
 * [Home](https://github.com/CICE-Consortium/Test-Results/wiki)
 * [Legend and Notes](legend)
+
 CICE-Consortium
 * [CICE by hash](cice_by_hash)
 * [CICE by version](cice_by_vers)
@@ -7,6 +8,7 @@ CICE-Consortium
 * [Icepack by hash](icepack_by_hash)
 * [Icepack by version](icepack_by_vers)
 * [Icepack by machine](icepack_by_mach)
+
 Other Forks
 * [CICE by hash](cice_by_hash_forks)
 * [CICE by version](cice_by_vers_forks)
