@@ -1,7 +1,7 @@
 # Welcome to the Test-Results wiki!
 
 ## Icepack Test Results  
-.. ### CICE-Consortium
+  ### CICE-Consortium
   - [[by hash|icepack_by_hash]]
   - [[by version|icepack_by_vers]]
   - [[by machine|icepack_by_mach]]
