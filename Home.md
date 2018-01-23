@@ -1,6 +1,6 @@
 # Welcome to the Test-Results wiki!
 ------
-## CICE-Consortium
+### CICE-Consortium
 #### Icepack Test Results  
 - [[by hash|icepack_by_hash]]
 - [[by version|icepack_by_vers]]
@@ -14,7 +14,7 @@
 
 ------
 
-## Other Forks
+### Other Forks
 #### Icepack Test Results  
 - [[by hash|icepack_by_hash_forks]]
 - [[by version|icepack_by_vers_forks]]
