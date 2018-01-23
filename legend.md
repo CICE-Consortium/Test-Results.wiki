@@ -5,7 +5,7 @@ There are two sets of tables, one shows a summary of test results, and the other
 
 The individual test results legend is as follows,
 
-- "![#00C000](https://placehold.it/15/00C000/000000?text=+)" = pass
+- ![#00C000](https://placehold.it/15/00C000/000000?text=+) = pass
 - "![#F00000](https://placehold.it/15/F00000/000000?text=+)" = fail
 - "![#FFE600](https://placehold.it/15/FFE600/000000?text=+)" = other
 - "![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+)" = unknown
