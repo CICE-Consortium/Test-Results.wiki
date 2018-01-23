@@ -16,7 +16,7 @@ The total number of tests on the individual table is reported based on the full 
 
 ------
 
-The summary tables color legends is as follows,
+The summary tables color legend is as follows,
 
 - ![#00C000](https://placehold.it/15/00C000/000000?text=+) = all tests pass
 - ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) = at least 1 test fails
