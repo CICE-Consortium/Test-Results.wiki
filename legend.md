@@ -1,7 +1,9 @@
 
-Test Results Legend
+**Test Results Legend**
 
 There are two sets of tables, one shows a summary of test results, and the other shows results from individual tests.
+
+------
 
 The individual test results legend is as follows,
 
@@ -12,6 +14,7 @@ The individual test results legend is as follows,
 
 The total number of tests on the individual table is reported based on the full test suite run on the machine
 
+------
 
 The summary tables color legends is as follows,
 
