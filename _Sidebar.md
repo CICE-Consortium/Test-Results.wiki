@@ -1,4 +1,5 @@
 * [Home](https://github.com/CICE-Consortium/Test-Results/wiki)
+* [Legend and Notes](legend)
 * [Icepack by hash](icepack_by_hash)
 * [Icepack by version](icepack_by_vers)
 * [Icepack by machine](icepack_by_mach)
