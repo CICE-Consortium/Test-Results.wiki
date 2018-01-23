@@ -1,16 +1,16 @@
 Welcome to the Test-Results wiki!
 
 Icepack Test Results
--CICE-Consortium
--- [[by hash|icepack_by_hash]]
--- [[by version|icepack_by_vers]]
--- [[by machine|icepack_by_mach]]
--- [[by branch|icepack_by_branch]]
--Other Forks
--- [[by hash|icepack_by_hash_forks]]
--- [[by version|icepack_by_vers_forks]]
--- [[by machine|icepack_by_mach_forks]]
--- [[by branch|icepack_by_branch_forks]]
+* CICE-Consortium
+- [[by hash|icepack_by_hash]]
+- [[by version|icepack_by_vers]]
+- [[by machine|icepack_by_mach]]
+- [[by branch|icepack_by_branch]]
+* Other Forks
+- [[by hash|icepack_by_hash_forks]]
+- [[by version|icepack_by_vers_forks]]
+- [[by machine|icepack_by_mach_forks]]
+- [[by branch|icepack_by_branch_forks]]
 
 CICE Test Results
 - [[by hash|cice_by_hash]]
