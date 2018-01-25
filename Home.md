@@ -1,6 +1,6 @@
 # Welcome to the Test-Results wiki!
 
-Test results are grouped by project (CICE and Icepack).  We have also split the results by repository (CICE-Consortium vs Other Forks).  There is a page for the "Legend and Notes" on the sidebar or click [[here][legend]].
+### Test results are grouped by project (CICE and Icepack).  We have also split the results by repository (CICE-Consortium vs Other Forks).  There is a page for the "Legend and Notes" on the sidebar or click [here](legend).
 ------
 ### CICE-Consortium
 #### CICE Test Results
