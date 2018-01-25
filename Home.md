@@ -1,5 +1,5 @@
 # Welcome to the Test-Results wiki!
--------
+------
 ### CICE-Consortium
 #### CICE Test Results
 - [[by hash|cice_by_hash]]
@@ -12,7 +12,7 @@
 - [[by machine|icepack_by_mach]]
 - [[by branch|icepack_by_bran]]
 
--------
+------
 
 ### Other Forks
 #### CICE Test Results
