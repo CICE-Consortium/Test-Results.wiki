@@ -1,7 +1,7 @@
 
 **Test Results Legend**
 
-There are two sets of tables, one shows a summary of test results, and the other shows results from individual tests.
+There are two sets of tables, one shows a summary of test results, and the other shows results from individual tests. 
 
 ------
 
