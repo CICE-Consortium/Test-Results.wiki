@@ -2,6 +2,7 @@
 
 | machine | hash | date/time | pass | fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ |
+| onyxcce | 56941c7426 | 2018-01-26 14:14:50 | 17 | 1 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) [18](56941c7426ed49e609dfa5261255f892eb20a027.180126141450) | 
 | onyxgnu | 56941c7426 | 2018-01-26 14:14:29 | 9 | 9 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) [18](56941c7426ed49e609dfa5261255f892eb20a027.180126141429) | 
 | onyx | 8c98bc6a7a | 2018-01-25 14:56:46 | 16 | 2 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) [18](8c98bc6a7a98129ce838df7a07b8cbda66d0b8b3.180125145646) | 
 | conrad | 8c98bc6a7a | 2018-01-23 22:45:08 | 16 | 2 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) [18](8c98bc6a7a98129ce838df7a07b8cbda66d0b8b3.180123224508) | 
