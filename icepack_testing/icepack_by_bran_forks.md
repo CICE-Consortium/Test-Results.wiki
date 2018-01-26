@@ -1,3 +1,9 @@
+**fix_restart** **https://github.com/chrisknewman/Icepack.git**:
+
+| machine | hash | date/time | pass | fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ |
+| loft | 481d2f6a09 | 2018-01-26 17:36:38 | 1 | 17 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) [18](481d2f6a093704e2932aa19e92b1b479808627e3.180126173638) |
+
 **icepack_compiler_porting** **https://github.com/mattdturner/Icepack.git**:
 
 | machine | hash | date/time | pass | fail | total |
