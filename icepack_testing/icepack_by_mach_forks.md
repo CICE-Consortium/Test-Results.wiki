@@ -1,3 +1,9 @@
+**pinto** :
+
+| version | hash | date/time | pass | fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ |
+| Icepack 0.1.1 | 12a569c278 | 2018-01-29 20:03:04 | 18 | 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) [18](12a569c27807c4f53f0644b6f9e44b5f0b4d8932.180129200304) |
+
 **loft** :
 
 | version | hash | date/time | pass | fail | total |
