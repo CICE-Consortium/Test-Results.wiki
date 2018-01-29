@@ -1,3 +1,9 @@
+**codecleanup2** **https://github.com/eclare108213/Icepack.git**:
+
+| machine | hash | date/time | pass | fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ |
+| loft | 12a569c278 | 2018-01-29 18:58:33 | 10 | 8 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) [18](12a569c27807c4f53f0644b6f9e44b5f0b4d8932.180129185833) |
+
 **fix_restart** **https://github.com/chrisknewman/Icepack.git**:
 
 | machine | hash | date/time | pass | fail | total |
