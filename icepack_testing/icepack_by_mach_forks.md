@@ -15,6 +15,7 @@
 
 | version | hash | date/time | pass | fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ |
+| Icepack 0.1.1 | a6b314dd2b | 2018-01-30 18:08:00 | 17 | 1 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) [18](a6b314dd2b7c67d596a66ad58cc1134445ce17de.180130180800) | 
 | Icepack 0.1.1 | 56941c7426 | 2018-01-26 14:58:56 | 17 | 1 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) [18](56941c7426ed49e609dfa5261255f892eb20a027.180126145856) |
 
 **conradpgi** :
