@@ -67,6 +67,7 @@
 
 | version | hash | date/time | pass | fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ |
+| Icepack 0.1.1 | a6b314dd2b | 2018-01-30 18:41:10 | 17 | 1 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) [18](a6b314dd2b7c67d596a66ad58cc1134445ce17de.180130184110) | 
 | Icepack 0.1.1 | 8c98bc6a7a | 2018-01-23 22:41:42 | 16 | 2 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) [18](8c98bc6a7a98129ce838df7a07b8cbda66d0b8b3.180123224142) | 
 | Icepack 0.1.1 | 98237c8888 | 2018-01-23 21:00:54 | 16 | 2 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) [18](98237c88882868b6be657124df6ba0be9134e367.180123210054) | 
 | Icepack 0.1.1 | 98237c8888 | 2018-01-23 20:36:05 | 16 | 2 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) [18](98237c88882868b6be657124df6ba0be9134e367.180123203605) | 
