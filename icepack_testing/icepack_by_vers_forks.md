@@ -2,6 +2,7 @@
 
 | machine | hash | date/time | pass | fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ |
+| conradcce | a6b314dd2b | 2018-01-30 18:42:06 | 18 | 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) [18](a6b314dd2b7c67d596a66ad58cc1134445ce17de.180130184206) | 
 | cheyenne | a6b314dd2b | 2018-01-30 18:41:10 | 17 | 1 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) [18](a6b314dd2b7c67d596a66ad58cc1134445ce17de.180130184110) | 
 | conrad | a6b314dd2b | 2018-01-30 18:08:00 | 17 | 1 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) [18](a6b314dd2b7c67d596a66ad58cc1134445ce17de.180130180800) | 
 | pinto | 12a569c278 | 2018-01-29 20:03:04 | 18 | 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) [18](12a569c27807c4f53f0644b6f9e44b5f0b4d8932.180129200304) | 
