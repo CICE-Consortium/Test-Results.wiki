@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | pass | fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | Icepack 0.1.1 | 2018-02-02 | 18 | 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) [18](499c6ff7c3.conrad.pgi.180202174654) | 
+| conrad | intel | Icepack 0.1.1 | 2018-02-02 | 17 | 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) [18](499c6ff7c3.conrad.intel.180202174654) | 
+| conrad | gnu | Icepack 0.1.1 | 2018-02-02 | 12 | 6 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) [18](499c6ff7c3.conrad.gnu.180202174654) | 
+| conrad | cray | Icepack 0.1.1 | 2018-02-02 | 18 | 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) [18](499c6ff7c3.conrad.cray.180202174654) | 
 | onyx | gnu | Icepack 0.1.1 | 2018-02-02 | 12 | 6 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) [18](499c6ff7c3.onyx.gnu.180202174336) | 
 | onyx | cray | Icepack 0.1.1 | 2018-02-02 | 18 | 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) [18](499c6ff7c3.onyx.cray.180202174336) | 
 | cheyenne | intel | Icepack 0.1.1 | 2018-02-02 | 17 | 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) [18](499c6ff7c3.cheyenne.intel.180202175712) | 
