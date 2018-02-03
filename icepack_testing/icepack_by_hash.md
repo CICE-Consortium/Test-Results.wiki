@@ -2,6 +2,9 @@
 
 | machine | compiler | version | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | Icepack 0.1.1 | 2018-02-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 11 | [18](90ac8343f4.onyx.intel.180203010228) | 
+| onyx | gnu | Icepack 0.1.1 | 2018-02-03 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 5 | [18](90ac8343f4.onyx.gnu.180203010228) | 
+| onyx | cray | Icepack 0.1.1 | 2018-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 11 | [18](90ac8343f4.onyx.cray.180203010228) | 
 | gordon | pgi | Icepack 0.1.1 | 2018-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 11 | [18](90ac8343f4.gordon.pgi.180203010410) | 
 | gordon | intel | Icepack 0.1.1 | 2018-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 11 | [18](90ac8343f4.gordon.intel.180203010410) | 
 | gordon | gnu | Icepack 0.1.1 | 2018-02-03 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 5 | [18](90ac8343f4.gordon.gnu.180203010410) | 
