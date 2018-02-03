@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | pass | fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | tcx90ac834 | 2018-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 11 icepack.499c6ff7c3 | [18](tcx90ac834.conrad.pgi.180203010315) | 
+| conrad | intel | tcx90ac834 | 2018-02-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 11 icepack.499c6ff7c3 | [18](tcx90ac834.conrad.intel.180203010315) | 
+| conrad | gnu | tcx90ac834 | 2018-02-03 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 5 icepack.499c6ff7c3 | [18](tcx90ac834.conrad.gnu.180203010315) | 
+| conrad | cray | tcx90ac834 | 2018-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 11 icepack.499c6ff7c3 | [18](tcx90ac834.conrad.cray.180203010315) | 
 | gordon | pgi | 90ac8343f4 | 2018-02-03 | 18 | 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) [18](90ac8343f4.gordon.pgi.180203010410) | 
 | gordon | intel | 90ac8343f4 | 2018-02-03 | 18 | 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) [18](90ac8343f4.gordon.intel.180203010410) | 
 | gordon | gnu | 90ac8343f4 | 2018-02-03 | 12 | 6 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) [18](90ac8343f4.gordon.gnu.180203010410) | 
