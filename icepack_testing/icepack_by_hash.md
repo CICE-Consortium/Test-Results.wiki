@@ -2,6 +2,9 @@
 
 | machine | compiler | version | date | pass | fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | Icepack 0.1.1 | 2018-02-03 | 17 | 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) [18](90ac8343f4.onyx.intel.180203010228) | 
+| onyx | gnu | Icepack 0.1.1 | 2018-02-03 | 12 | 6 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) [18](90ac8343f4.onyx.gnu.180203010228) | 
+| onyx | cray | Icepack 0.1.1 | 2018-02-03 | 18 | 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) [18](90ac8343f4.onyx.cray.180203010228) | 
 | cheyenne | intel | Icepack 0.1.1 | 2018-02-03 | 17 | 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) [18](90ac8343f4.cheyenne.intel.180203010122) |
 
 **499c6ff7c3ae16da09773315d32bbc0170991e14** :
