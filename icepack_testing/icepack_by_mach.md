@@ -11,6 +11,10 @@
 
 | version | hash | compiler | date | pass | fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| Icepack 0.1.1 | 90ac8343f4 | pgi | 2018-02-03 | 18 | 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) [18](90ac8343f4.conrad.pgi.180203010315) | 
+| Icepack 0.1.1 | 90ac8343f4 | intel | 2018-02-03 | 17 | 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) [18](90ac8343f4.conrad.intel.180203010315) | 
+| Icepack 0.1.1 | 90ac8343f4 | gnu | 2018-02-03 | 12 | 6 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) [18](90ac8343f4.conrad.gnu.180203010315) | 
+| Icepack 0.1.1 | 90ac8343f4 | cray | 2018-02-03 | 18 | 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) [18](90ac8343f4.conrad.cray.180203010315) | 
 | Icepack 0.1.1 | 499c6ff7c3 | pgi | 2018-02-02 | 18 | 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) [18](499c6ff7c3.conrad.pgi.180202174654) | 
 | Icepack 0.1.1 | 499c6ff7c3 | intel | 2018-02-02 | 17 | 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) [18](499c6ff7c3.conrad.intel.180202174654) | 
 | Icepack 0.1.1 | 499c6ff7c3 | gnu | 2018-02-02 | 12 | 6 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) [18](499c6ff7c3.conrad.gnu.180202174654) | 

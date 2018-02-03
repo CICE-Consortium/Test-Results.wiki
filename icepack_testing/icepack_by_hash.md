@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | pass | fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | Icepack 0.1.1 | 2018-02-03 | 18 | 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) [18](90ac8343f4.conrad.pgi.180203010315) | 
+| conrad | intel | Icepack 0.1.1 | 2018-02-03 | 17 | 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) [18](90ac8343f4.conrad.intel.180203010315) | 
+| conrad | gnu | Icepack 0.1.1 | 2018-02-03 | 12 | 6 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) [18](90ac8343f4.conrad.gnu.180203010315) | 
+| conrad | cray | Icepack 0.1.1 | 2018-02-03 | 18 | 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) [18](90ac8343f4.conrad.cray.180203010315) | 
 | onyx | intel | Icepack 0.1.1 | 2018-02-03 | 17 | 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) [18](90ac8343f4.onyx.intel.180203010228) | 
 | onyx | gnu | Icepack 0.1.1 | 2018-02-03 | 12 | 6 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) [18](90ac8343f4.onyx.gnu.180203010228) | 
 | onyx | cray | Icepack 0.1.1 | 2018-02-03 | 18 | 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) [18](90ac8343f4.onyx.cray.180203010228) | 
