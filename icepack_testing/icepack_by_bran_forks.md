@@ -1,3 +1,9 @@
+**codecleanup5** **https://github.com/eclare108213/Icepack**:
+
+| machine | compiler | hash | date | test fail | comp fail| total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| pinto | intel | 30436c16a7 | 2018-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](30436c16a7.pinto.intel.180203214537) |
+
 **master** **https://github.com/eclare108213/Icepack**:
 
 | machine | compiler | hash | date | test fail | comp fail| total |
