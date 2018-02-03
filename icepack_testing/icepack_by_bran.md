@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | 90ac8343f4 | 2018-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 11 | [18](90ac8343f4.conrad.pgi.180203010315) | 
+| conrad | intel | 90ac8343f4 | 2018-02-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 11 | [18](90ac8343f4.conrad.intel.180203010315) | 
+| conrad | gnu | 90ac8343f4 | 2018-02-03 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 5 | [18](90ac8343f4.conrad.gnu.180203010315) | 
+| conrad | cray | 90ac8343f4 | 2018-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 11 | [18](90ac8343f4.conrad.cray.180203010315) | 
 | conrad | pgi | 499c6ff7c3 | 2018-02-02 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 14 | [18](499c6ff7c3.conrad.pgi.180202174654) | 
 | conrad | intel | 499c6ff7c3 | 2018-02-02 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](499c6ff7c3.conrad.intel.180202174654) | 
 | conrad | gnu | 499c6ff7c3 | 2018-02-02 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | [18](499c6ff7c3.conrad.gnu.180202174654) | 
