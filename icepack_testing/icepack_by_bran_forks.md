@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| pinto | intel | 3e7a64a37f | 2018-02-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](3e7a64a37f.pinto.intel.180204004651) | 
 | pinto | intel | 3e7a64a37f | 2018-02-04 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 8 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](3e7a64a37f.pinto.intel.180204001119) |
 
 **codecleanup5** **https://github.com/eclare108213/Icepack**:
