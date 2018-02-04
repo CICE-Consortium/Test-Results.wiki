@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | Icepack 0.0.01 | 2018-02-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 17/1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 0 | [18](23e97584da.cheyenne.intel.180203.224750) | 
 | cheyenne | intel | Icepack 0.0.01 | 2018-02-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 0 | [18](23e97584da.cheyenne.intel.180203.224750) |
 
 **3e7a64a37fbeb7a14953efebf3896352f5798b1d** :
