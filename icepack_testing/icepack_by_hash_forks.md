@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | Icepack 0.0.01 | 2018-02-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](f51bcc5b6b.gordon.pgi.180204.201041) | 
+| gordon | intel | Icepack 0.0.01 | 2018-02-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](f51bcc5b6b.gordon.intel.180204.201041) | 
+| gordon | gnu | Icepack 0.0.01 | 2018-02-04 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 6 | [18](f51bcc5b6b.gordon.gnu.180204.201041) | 
+| gordon | cray | Icepack 0.0.01 | 2018-02-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](f51bcc5b6b.gordon.cray.180204.201041) | 
 | gordon | gnu | Icepack 0.0.01 | 2018-02-04 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 6 | [18](f51bcc5b6b.gordon.gnu.180204.194840) | 
 | cheyenne | intel | Icepack 0.0.01 | 2018-02-04 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](f51bcc5b6b.cheyenne.intel.180204.194621) |
 
