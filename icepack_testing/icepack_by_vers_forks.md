@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | gnu | f51bcc5b6b | 2018-02-04 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 6 | [18](f51bcc5b6b.gordon.gnu.180204.194840) | 
 | cheyenne | intel | f51bcc5b6b | 2018-02-04 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](f51bcc5b6b.cheyenne.intel.180204.194621) |
 
 **Icepack 0.1.1** :
