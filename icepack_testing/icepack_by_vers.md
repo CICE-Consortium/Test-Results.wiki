@@ -2,6 +2,9 @@
 
 | machine | compiler | hash | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | e22b2dd4a2 | 2018-02-05 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](e22b2dd4a2.onyx.intel.180205184450) | 
+| onyx | gnu | e22b2dd4a2 | 2018-02-05 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](e22b2dd4a2.onyx.gnu.180205184450) | 
+| onyx | cray | e22b2dd4a2 | 2018-02-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](e22b2dd4a2.onyx.cray.180205184450) | 
 | gordon | pgi | e22b2dd4a2 | 2018-02-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](e22b2dd4a2.gordon.pgi.180205181834) | 
 | gordon | intel | e22b2dd4a2 | 2018-02-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](e22b2dd4a2.gordon.intel.180205181834) | 
 | gordon | gnu | e22b2dd4a2 | 2018-02-05 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](e22b2dd4a2.gordon.gnu.180205181834) | 
