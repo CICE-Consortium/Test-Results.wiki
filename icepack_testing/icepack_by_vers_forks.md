@@ -13,6 +13,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | 24755dda59 | 2018-02-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](24755dda59.gordon.pgi.180205190559) | 
+| gordon | intel | 24755dda59 | 2018-02-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](24755dda59.gordon.intel.180205190559) | 
+| gordon | gnu | 24755dda59 | 2018-02-05 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 4 | [18](24755dda59.gordon.gnu.180205190559) | 
+| gordon | cray | 24755dda59 | 2018-02-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](24755dda59.gordon.cray.180205190559) | 
 | pinto | intel | 3e7a64a37f | 2018-02-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](3e7a64a37f.pinto.intel.180204004651) | 
 | pinto | intel | 3e7a64a37f | 2018-02-04 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 8 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](3e7a64a37f.pinto.intel.180204001119) | 
 | pinto | intel | 30436c16a7 | 2018-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](30436c16a7.pinto.intel.180203214537) | 
