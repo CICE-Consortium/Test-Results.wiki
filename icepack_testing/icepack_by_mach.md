@@ -2,6 +2,7 @@
 
 | version | hash | compiler | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| Icepack 0.1.1 | e22b2dd4a2 | intel | 2018-02-05 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](e22b2dd4a2.cheyenne.intel.180205201938) | 
 | Icepack 0.1.1 | 90ac8343f4 | intel | 2018-02-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 11 | [18](90ac8343f4.cheyenne.intel.180203010122) | 
 | Icepack 0.1.1 | 499c6ff7c3 | intel | 2018-02-02 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](499c6ff7c3.cheyenne.intel.180202175712) |
 
