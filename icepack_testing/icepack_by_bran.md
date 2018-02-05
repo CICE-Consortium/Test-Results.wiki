@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | e22b2dd4a2 | 2018-02-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](e22b2dd4a2.gordon.pgi.180205181834) | 
+| gordon | intel | e22b2dd4a2 | 2018-02-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](e22b2dd4a2.gordon.intel.180205181834) | 
+| gordon | gnu | e22b2dd4a2 | 2018-02-05 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](e22b2dd4a2.gordon.gnu.180205181834) | 
+| gordon | cray | e22b2dd4a2 | 2018-02-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](e22b2dd4a2.gordon.cray.180205181834) | 
 | cheyenne | intel | 90ac8343f4 | 2018-02-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 11 | [18](90ac8343f4.cheyenne.intel.180203010122) | 
 | cheyenne | intel | 499c6ff7c3 | 2018-02-02 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](499c6ff7c3.cheyenne.intel.180202175712) | 
 | onyx | intel | 90ac8343f4 | 2018-02-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 11 | [18](90ac8343f4.onyx.intel.180203010228) | 
