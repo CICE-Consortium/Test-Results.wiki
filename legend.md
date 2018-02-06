@@ -24,6 +24,12 @@ The summary tables color legend is as follows,
 - ![#F00000](https://placehold.it/15/F00000/000000?text=+) = more than 20% of tests fail
 - ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) = unknown
 
-The total number of tests on the summary table is reported based on individual tests in the test table
+The total number of tests on the summary table is reported based on individual tests in the test table.
+
+There are also two results columns, "test fail" and "comp fail".  
+
+Test fail indicates how many tests failed.  For smoke, that means the run did not complete.  For exact restart, that means the run did not complete or if did not pass exact restart.
+
+Comp fail is the number of comparisons (regression) tests that failed.  That is using --bcmp and is comparing current results to prior results.  There are two numbers in that column.  The first number is the number of tests that outright failed with different results.  The second number is the number of tests that could not be compared, either because the test failed or because the baselines did not exist.  If no regression testing was done, then both those numbers will always be zero and the result will be gray.
 
 -------
