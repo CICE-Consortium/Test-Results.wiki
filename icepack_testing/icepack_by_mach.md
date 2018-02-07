@@ -40,6 +40,7 @@
 
 | version | hash | compiler | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| Icepack 0.0.01 | 274266287d | intel | 2018-02-07 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](274266287d.conrad.intel.180207.163822) | 
 | Icepack 0.0.01 | 7f6db54f44 | intel | 2018-02-06 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 18 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](7f6db54f44.conrad.intel.180206.222433) | 
 | Icepack 0.0.01 | 7f6db54f44 | intel | 2018-02-06 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 18 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](7f6db54f44.conrad.intel.180206.222433) | 
 | Icepack 0.0.01 | 7f6db54f44 | intel | 2018-02-06 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 18 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](7f6db54f44.conrad.intel.180206.222433) | 
