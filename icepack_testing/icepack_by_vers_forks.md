@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| travisCI | gnu | a1a3a7fc40 | 2018-02-07 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](a1a3a7fc40.travisCI.gnu.180207.210950) | 
 | travisCI | gnu | d61130d12b | 2018-02-07 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](d61130d12b.travisCI.gnu.180207.205543) | 
 | travisCI | gnu | 1970428a23 | 2018-02-07 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](1970428a23.travisCI.gnu.180207.203507) | 
 | travisCI | gnu | 9ebe0065be | 2018-02-07 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](9ebe0065be.travisCI.gnu.180207.202259) | 

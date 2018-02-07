@@ -2,6 +2,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| Icepack 0.0.01 | a1a3a7fc40 | gnu | 2018-02-07 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](a1a3a7fc40.travisCI.gnu.180207.210950) | 
 | Icepack 0.0.01 | d61130d12b | gnu | 2018-02-07 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](d61130d12b.travisCI.gnu.180207.205543) | 
 | Icepack 0.0.01 | 1970428a23 | gnu | 2018-02-07 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](1970428a23.travisCI.gnu.180207.203507) | 
 | Icepack 0.0.01 | 9ebe0065be | gnu | 2018-02-07 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](9ebe0065be.travisCI.gnu.180207.202259) |
