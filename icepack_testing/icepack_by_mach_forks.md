@@ -1,3 +1,9 @@
+**travisCI** :
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| Icepack 0.0.01 | 9ebe0065be | gnu | 2018-02-07 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](9ebe0065be.travisCI.gnu.180207.202259) |
+
 **gordon** :
 
 | version | hash | compiler | date | test fail | comp fail | total |
