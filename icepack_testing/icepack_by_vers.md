@@ -1,3 +1,9 @@
+**Icepack 0.0.01** :
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | intel | 7f6db54f44 | 2018-02-06 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 18 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](7f6db54f44.conrad.intel.180206.222433) |
+
 **Icepack 0.1.1** :
 
 | machine | compiler | hash | date | test fail | comp fail| total |
