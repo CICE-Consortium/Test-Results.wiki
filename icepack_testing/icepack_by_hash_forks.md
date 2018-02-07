@@ -1,3 +1,12 @@
+**a039157025c23eaff91c757cff732124adf9b070** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | Icepack 0.0.01 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [18](a039157025.gordon.pgi.180206.231326) | 
+| gordon | intel | Icepack 0.0.01 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [18](a039157025.gordon.intel.180206.231326) | 
+| gordon | gnu | Icepack 0.0.01 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 7, 0 | [18](a039157025.gordon.gnu.180206.231326) | 
+| gordon | cray | Icepack 0.0.01 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](a039157025.gordon.cray.180206.231326) |
+
 **a9718648d702c0f2041ec66c8c141ada8df38f4a** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
