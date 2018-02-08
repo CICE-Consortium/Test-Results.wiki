@@ -1,3 +1,12 @@
+**CICE 6.0.0.alpha** :
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | a6d2221a7b | 2018-02-07 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 8 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 9 | [15](a6d2221a7b.gordon.pgi.180207.220553) | 
+| gordon | intel | a6d2221a7b | 2018-02-07 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 8 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 6 | [15](a6d2221a7b.gordon.intel.180207.220553) | 
+| gordon | gnu | a6d2221a7b | 2018-02-07 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 9 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 10 | [15](a6d2221a7b.gordon.gnu.180207.220553) | 
+| gordon | cray | a6d2221a7b | 2018-02-07 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 15 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 15 | [15](a6d2221a7b.gordon.cray.180207.220553) |
+
 **unknown** :
 
 | machine | compiler | hash | date | test fail | comp fail | total |
