@@ -13,6 +13,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| Icepack 0.0.01 | e05b6fb7fb | pgi | 2018-02-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](e05b6fb7fb.gordon.pgi.180208.050450) | 
+| Icepack 0.0.01 | e05b6fb7fb | intel | 2018-02-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](e05b6fb7fb.gordon.intel.180208.050450) | 
+| Icepack 0.0.01 | e05b6fb7fb | gnu | 2018-02-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 6 | [18](e05b6fb7fb.gordon.gnu.180208.050450) | 
+| Icepack 0.0.01 | e05b6fb7fb | cray | 2018-02-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](e05b6fb7fb.gordon.cray.180208.050450) | 
 | Icepack 0.0.01 | a039157025 | pgi | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [18](a039157025.gordon.pgi.180206.231326) | 
 | Icepack 0.0.01 | a039157025 | intel | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [18](a039157025.gordon.intel.180206.231326) | 
 | Icepack 0.0.01 | a039157025 | gnu | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 6 | [18](a039157025.gordon.gnu.180206.231326) | 
