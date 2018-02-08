@@ -1,3 +1,9 @@
+**9262d7e887e7b65914efe9470ee4d3b6a7dbc942** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| travisCI | gnu | Icepack 0.0.01 | 2018-02-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 16 | [16](9262d7e887.travisCI.gnu.180208.193520) |
+
 **274266287d2e190ba6e571de53a101e1679f54df** :
 
 | machine | compiler | version | date | test fail | comp fail | total |

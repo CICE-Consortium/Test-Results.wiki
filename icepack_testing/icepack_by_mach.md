@@ -1,3 +1,9 @@
+**travisCI** :
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| Icepack 0.0.01 | 9262d7e887 | gnu | 2018-02-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 16 | [16](9262d7e887.travisCI.gnu.180208.193520) |
+
 **cheyenne** :
 
 | version | hash | compiler | date | test fail | comp fail| total |
