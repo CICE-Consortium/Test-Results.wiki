@@ -26,7 +26,7 @@ The summary tables color legend is as follows,
 
 The total number of tests on the summary table is reported based on individual tests in the test table.
 
-There are also two results columns, "test fail" and "comp fail".  
+There are also two results columns, 'test fail' and 'comp fail'.  
 
 'Test fail' indicates how many tests failed.  For smoke tests, that means the run did not complete.  For exact restart, it means the run did not complete or did not pass exact restart.
 
