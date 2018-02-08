@@ -28,8 +28,10 @@ The total number of tests on the summary table is reported based on individual t
 
 There are also two results columns, "test fail" and "comp fail".  
 
-Test fail indicates how many tests failed.  For smoke, that means the run did not complete.  For exact restart, that means the run did not complete or if did not pass exact restart.
+'Test fail' indicates how many tests failed.  For smoke tests, that means the run did not complete.  For exact restart, it means the run did not complete or did not pass exact restart.
 
-Comp fail is the number of comparisons (regression) tests that failed.  That is using --bcmp and is comparing current results to prior results.  There are two numbers in that column.  The first number is the number of tests that outright failed with different results.  The second number is the number of tests that could not be compared, either because the test failed or because the baselines did not exist.  If no regression testing was done, then both those numbers will always be zero and the result will be gray.
+'Comp fail' is the number of comparison (regression) tests that failed, using --bcmp and comparing current results to prior results.  There are two numbers in that column.  The first number is the number of tests that outright failed with different results.  The second number is the number of tests that could not be compared, either because the test failed or because the baselines did not exist.  If no regression testing was done, then both of those numbers will always be zero and the result will be gray.
 
 -------
+
+TravisCI reports results to the wiki only when tests fail.  Completely passing tests are not reported.
