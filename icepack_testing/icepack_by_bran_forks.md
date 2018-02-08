@@ -85,5 +85,6 @@
 
 | machine | compiler | hash | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | 5885f88850 | 2018-02-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](5885f88850.cheyenne.intel.180208.014639) | 
 | pinto | intel | e1bd32afc2 | 2018-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0 | [18](e1bd32afc2.pinto.intel.180203211355) |
 

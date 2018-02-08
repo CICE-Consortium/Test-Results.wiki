@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | 5885f88850 | 2018-02-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](5885f88850.cheyenne.intel.180208.014639) | 
 | travisCI | gnu | 50b482459e | 2018-02-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 16 | [16](50b482459e.travisCI.gnu.180207.235443) | 
 | travisCI | gnu | a1a3a7fc40 | 2018-02-07 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](a1a3a7fc40.travisCI.gnu.180207.210950) | 
 | travisCI | gnu | d61130d12b | 2018-02-07 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](d61130d12b.travisCI.gnu.180207.205543) | 
