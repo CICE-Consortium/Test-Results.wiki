@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| pinto | intel | 01dca02aee | 2018-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](01dca02aee.pinto.intel.180211.211508) | 
 | cheyenne | intel | 2c79198fff | 2018-02-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](2c79198fff.cheyenne.intel.180209.215616) | 
 | travisCI | gnu | ac905d3239 | 2018-02-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 16 | [16](ac905d3239.travisCI.gnu.180208.185425) | 
 | gordon | pgi | e05b6fb7fb | 2018-02-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](e05b6fb7fb.gordon.pgi.180208.050450) | 

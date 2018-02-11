@@ -1,3 +1,9 @@
+**01dca02aee815aa340f0657675ea40ef23d51cd3** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| pinto | intel | Icepack 0.0.01 | 2018-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](01dca02aee.pinto.intel.180211.211508) |
+
 **2c79198fff8d234119d0e29ca8f943c4147bd8be** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
