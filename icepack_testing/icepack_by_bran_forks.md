@@ -1,3 +1,12 @@
+**upbrine** **https://github.com/apcraig/icepack**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | 79a5246925 | 2018-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 15, 0 | [18](79a5246925.conrad.pgi.180211.195705) | 
+| conrad | intel | 79a5246925 | 2018-02-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 15, 0 | [18](79a5246925.conrad.intel.180211.195705) | 
+| conrad | gnu | 79a5246925 | 2018-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 10, 6 | [18](79a5246925.conrad.gnu.180211.195705) | 
+| conrad | cray | 79a5246925 | 2018-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 15, 0 | [18](79a5246925.conrad.cray.180211.195705) |
+
 **misc2** **https://github.com/eclare108213/Icepack**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |

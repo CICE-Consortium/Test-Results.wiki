@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | 79a5246925 | 2018-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 15, 0 | [18](79a5246925.conrad.pgi.180211.195705) | 
+| conrad | intel | 79a5246925 | 2018-02-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 15, 0 | [18](79a5246925.conrad.intel.180211.195705) | 
+| conrad | gnu | 79a5246925 | 2018-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 10, 6 | [18](79a5246925.conrad.gnu.180211.195705) | 
+| conrad | cray | 79a5246925 | 2018-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 15, 0 | [18](79a5246925.conrad.cray.180211.195705) | 
 | pinto | intel | 01dca02aee | 2018-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](01dca02aee.pinto.intel.180211.211508) | 
 | cheyenne | intel | 2c79198fff | 2018-02-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](2c79198fff.cheyenne.intel.180209.215616) | 
 | travisCI | gnu | ac905d3239 | 2018-02-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 16 | [16](ac905d3239.travisCI.gnu.180208.185425) | 
