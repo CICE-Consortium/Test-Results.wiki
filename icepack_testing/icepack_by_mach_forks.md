@@ -90,6 +90,7 @@
 
 | version | hash | compiler | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| Icepack 0.0.01 | 31933a6971 | intel | 2018-02-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 16, 2 | [20](31933a6971.pinto.intel.180212.150805) | 
 | Icepack 0.0.01 | 01dca02aee | intel | 2018-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](01dca02aee.pinto.intel.180211.211508) | 
 | Icepack 0.0.01 | 01dca02aee | intel | 2018-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](01dca02aee.pinto.intel.180211.211508) | 
 | Icepack 0.1.1 | 3e7a64a37f | intel | 2018-02-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](3e7a64a37f.pinto.intel.180204004651) | 

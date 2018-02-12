@@ -1,3 +1,9 @@
+**defaultsets** **https://github.com/eclare108213/Icepack**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| pinto | intel | 31933a6971 | 2018-02-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 16, 2 | [20](31933a6971.pinto.intel.180212.150805) |
+
 **upbrine** **https://github.com/apcraig/icepack**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
