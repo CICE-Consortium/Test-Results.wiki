@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| travisCI | gnu | ec9e638e1f | 2018-02-12 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 14 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 16 | [16](ec9e638e1f.travisCI.gnu.180212.222301) | 
 | pinto | intel | 31933a6971 | 2018-02-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 16, 2 | [20](31933a6971.pinto.intel.180212.150805) | 
 | pinto | intel | 01dca02aee | 2018-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](01dca02aee.pinto.intel.180211.211508) | 
 | conrad | pgi | 79a5246925 | 2018-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 15, 0 | [18](79a5246925.conrad.pgi.180211.195705) | 
