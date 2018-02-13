@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| wolf | intel | 0fcee3aa27 | 2018-02-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](0fcee3aa27.wolf.intel.180213.014019) | 
 | cori | intel | 0fcee3aa27 | 2018-02-13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 20 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](0fcee3aa27.cori.intel.180213.010909) | 
 | cheyenne | intel | 0fcee3aa27 | 2018-02-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 16, 2 | [20](0fcee3aa27.cheyenne.intel.180213.010710) | 
 | travisCI | gnu | 022cf1007b | 2018-02-12 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 14 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 16 | [16](022cf1007b.travisCI.gnu.180212.224255) |
