@@ -1,3 +1,9 @@
+**wolf** :
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE 6.0.0.alpha | 54f0b3ba5b | intel | 2018-02-13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 3 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 15 | [15](54f0b3ba5b.wolf.intel.180213.163211) |
+
 **cheyenne** :
 
 | version | hash | compiler | date | test fail | comp fail | total |

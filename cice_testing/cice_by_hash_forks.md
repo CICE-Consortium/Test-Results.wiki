@@ -1,3 +1,9 @@
+**54f0b3ba5b6d9f3a379aed8ce1eb5864350165a5** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| wolf | intel | CICE 6.0.0.alpha | 2018-02-13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 3 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 15 | [15](54f0b3ba5b.wolf.intel.180213.163211) |
+
 **5d556b0eaa0588076e8ecf8a0d3d5ae76f020280** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
