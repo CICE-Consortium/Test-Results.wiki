@@ -1,0 +1,95 @@
+**Icepack 1.0.0** :
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| travisCI | gnu | 022cf1007b | 2018-02-12 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 14 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 16 | [16](022cf1007b.travisCI.gnu.180212.224413) |
+
+**Icepack 0.0.01** :
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| travisCI | gnu | 5aed64d042 | 2018-02-12 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 14 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 16 | [16](5aed64d042.travisCI.gnu.180212.223139) | 
+| travisCI | gnu | aa4015bbcf | 2018-02-12 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 14 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 16 | [16](aa4015bbcf.travisCI.gnu.180212.222723) | 
+| travisCI | gnu | 6a76e79e7b | 2018-02-12 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 14 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 16 | [16](6a76e79e7b.travisCI.gnu.180212.222253) | 
+| travisCI | gnu | ec9e638e1f | 2018-02-12 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 14 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 16 | [16](ec9e638e1f.travisCI.gnu.180212.222301) | 
+| pinto | intel | 31933a6971 | 2018-02-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 16, 2 | [20](31933a6971.pinto.intel.180212.150805) | 
+| pinto | intel | 01dca02aee | 2018-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](01dca02aee.pinto.intel.180211.211508) | 
+| conrad | pgi | 79a5246925 | 2018-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 15, 0 | [18](79a5246925.conrad.pgi.180211.195705) | 
+| conrad | intel | 79a5246925 | 2018-02-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 15, 0 | [18](79a5246925.conrad.intel.180211.195705) | 
+| conrad | gnu | 79a5246925 | 2018-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 10, 6 | [18](79a5246925.conrad.gnu.180211.195705) | 
+| conrad | cray | 79a5246925 | 2018-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 15, 0 | [18](79a5246925.conrad.cray.180211.195705) | 
+| pinto | intel | 01dca02aee | 2018-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](01dca02aee.pinto.intel.180211.211508) | 
+| cheyenne | intel | 2c79198fff | 2018-02-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](2c79198fff.cheyenne.intel.180209.215616) | 
+| travisCI | gnu | ac905d3239 | 2018-02-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 16 | [16](ac905d3239.travisCI.gnu.180208.185425) | 
+| gordon | pgi | e05b6fb7fb | 2018-02-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](e05b6fb7fb.gordon.pgi.180208.050450) | 
+| gordon | intel | e05b6fb7fb | 2018-02-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](e05b6fb7fb.gordon.intel.180208.050450) | 
+| gordon | gnu | e05b6fb7fb | 2018-02-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 6 | [18](e05b6fb7fb.gordon.gnu.180208.050450) | 
+| gordon | cray | e05b6fb7fb | 2018-02-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](e05b6fb7fb.gordon.cray.180208.050450) | 
+| travisCI | gnu | f798eecafa | 2018-02-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 16 | [16](f798eecafa.travisCI.gnu.180208.031255) | 
+| cheyenne | intel | f5fa863791 | 2018-02-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 14, 0 | [18](f5fa863791.cheyenne.intel.180208.020634) | 
+| cheyenne | intel | 5885f88850 | 2018-02-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](5885f88850.cheyenne.intel.180208.014639) | 
+| travisCI | gnu | 50b482459e | 2018-02-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 16 | [16](50b482459e.travisCI.gnu.180207.235443) | 
+| travisCI | gnu | a1a3a7fc40 | 2018-02-07 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](a1a3a7fc40.travisCI.gnu.180207.210950) | 
+| travisCI | gnu | d61130d12b | 2018-02-07 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](d61130d12b.travisCI.gnu.180207.205543) | 
+| travisCI | gnu | 1970428a23 | 2018-02-07 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](1970428a23.travisCI.gnu.180207.203507) | 
+| travisCI | gnu | 9ebe0065be | 2018-02-07 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 18 | [18](9ebe0065be.travisCI.gnu.180207.202259) | 
+| gordon | pgi | a039157025 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [18](a039157025.gordon.pgi.180206.231326) | 
+| gordon | intel | a039157025 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [18](a039157025.gordon.intel.180206.231326) | 
+| gordon | gnu | a039157025 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 6 | [18](a039157025.gordon.gnu.180206.231326) | 
+| gordon | cray | a039157025 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](a039157025.gordon.cray.180206.231326) | 
+| gordon | pgi | 88c0faab36 | 2018-02-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](88c0faab36.gordon.pgi.180205.200747) | 
+| gordon | intel | 88c0faab36 | 2018-02-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](88c0faab36.gordon.intel.180205.200747) | 
+| gordon | gnu | 88c0faab36 | 2018-02-05 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 6 | [18](88c0faab36.gordon.gnu.180205.200747) | 
+| gordon | cray | 88c0faab36 | 2018-02-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](88c0faab36.gordon.cray.180205.200747) | 
+| gordon | pgi | f51bcc5b6b | 2018-02-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](f51bcc5b6b.gordon.pgi.180204.201041) | 
+| gordon | intel | f51bcc5b6b | 2018-02-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](f51bcc5b6b.gordon.intel.180204.201041) | 
+| gordon | gnu | f51bcc5b6b | 2018-02-04 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 6 | [18](f51bcc5b6b.gordon.gnu.180204.201041) | 
+| gordon | cray | f51bcc5b6b | 2018-02-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](f51bcc5b6b.gordon.cray.180204.201041) | 
+| gordon | gnu | f51bcc5b6b | 2018-02-04 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 6 | [18](f51bcc5b6b.gordon.gnu.180204.194840) | 
+| cheyenne | intel | f51bcc5b6b | 2018-02-04 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](f51bcc5b6b.cheyenne.intel.180204.194621) |
+
+**Icepack 0.1.1** :
+
+| machine | compiler | hash | date | test fail | comp fail| total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](a9718648d7.gordon.pgi.180206.192707) | 
+| gordon | intel | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](a9718648d7.gordon.intel.180206.192707) | 
+| gordon | gnu | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 6 | [18](a9718648d7.gordon.gnu.180206.192707) | 
+| gordon | cray | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](a9718648d7.gordon.cray.180206.192707) | 
+| gordon | pgi | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](a9718648d7.gordon.pgi.180206.192707) | 
+| gordon | intel | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](a9718648d7.gordon.intel.180206.192707) | 
+| gordon | gnu | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 6 | [18](a9718648d7.gordon.gnu.180206.192707) | 
+| gordon | cray | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](a9718648d7.gordon.cray.180206.192707) | 
+| gordon | pgi | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](a9718648d7.gordon.pgi.180206.192707) | 
+| gordon | intel | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](a9718648d7.gordon.intel.180206.192707) | 
+| gordon | gnu | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 7, 0 | [18](a9718648d7.gordon.gnu.180206.192707) | 
+| gordon | cray | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](a9718648d7.gordon.cray.180206.192707) | 
+| gordon | pgi | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](a9718648d7.gordon.pgi.180206.192707) | 
+| gordon | intel | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](a9718648d7.gordon.intel.180206.192707) | 
+| gordon | gnu | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 7, 0 | [18](a9718648d7.gordon.gnu.180206.192707) | 
+| gordon | cray | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](a9718648d7.gordon.cray.180206.192707) | 
+| gordon | pgi | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](a9718648d7.gordon.pgi.180206.192707) | 
+| gordon | intel | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](a9718648d7.gordon.intel.180206.192707) | 
+| gordon | gnu | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 7, 0 | [18](a9718648d7.gordon.gnu.180206.192707) | 
+| gordon | cray | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](a9718648d7.gordon.cray.180206.192707) | 
+| gordon | pgi | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](a9718648d7.gordon.pgi.180206.192707) | 
+| gordon | intel | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](a9718648d7.gordon.intel.180206.192707) | 
+| gordon | gnu | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 7, 0 | [18](a9718648d7.gordon.gnu.180206.192707) | 
+| gordon | cray | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | [18](a9718648d7.gordon.cray.180206.192707) | 
+| gordon | pgi | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | [18](a9718648d7.gordon.pgi.180206192707) | 
+| gordon | intel | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | [18](a9718648d7.gordon.intel.180206192707) | 
+| gordon | gnu | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 7 | [18](a9718648d7.gordon.gnu.180206192707) | 
+| gordon | cray | a9718648d7 | 2018-02-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | [18](a9718648d7.gordon.cray.180206192707) | 
+| gordon | pgi | 24755dda59 | 2018-02-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](24755dda59.gordon.pgi.180205190559) | 
+| gordon | intel | 24755dda59 | 2018-02-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](24755dda59.gordon.intel.180205190559) | 
+| gordon | gnu | 24755dda59 | 2018-02-05 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 4 | [18](24755dda59.gordon.gnu.180205190559) | 
+| gordon | cray | 24755dda59 | 2018-02-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](24755dda59.gordon.cray.180205190559) | 
+| gordon | pgi | 24755dda59 | 2018-02-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](24755dda59.gordon.pgi.180205190559) | 
+| gordon | intel | 24755dda59 | 2018-02-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](24755dda59.gordon.intel.180205190559) | 
+| gordon | gnu | 24755dda59 | 2018-02-05 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 4 | [18](24755dda59.gordon.gnu.180205190559) | 
+| gordon | cray | 24755dda59 | 2018-02-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](24755dda59.gordon.cray.180205190559) | 
+| pinto | intel | 3e7a64a37f | 2018-02-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](3e7a64a37f.pinto.intel.180204004651) | 
+| pinto | intel | 3e7a64a37f | 2018-02-04 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 8 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](3e7a64a37f.pinto.intel.180204001119) | 
+| pinto | intel | 30436c16a7 | 2018-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](30436c16a7.pinto.intel.180203214537) | 
+| pinto | intel | e1bd32afc2 | 2018-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0 | [18](e1bd32afc2.pinto.intel.180203211355) |
+

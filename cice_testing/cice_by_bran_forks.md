@@ -1,0 +1,42 @@
+**ipv100** **https://github.com/apcraig/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| wolf | intel | 54f0b3ba5b | 2018-02-13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 3 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 15 | [15](54f0b3ba5b.wolf.intel.180213.163211) |
+
+**master** **https://github.com/apcraig/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | 5d556b0eaa | 2018-02-13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 5 | [15](5d556b0eaa.gordon.pgi.180213.004824) | 
+| gordon | intel | 5d556b0eaa | 2018-02-13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 5 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [15](5d556b0eaa.gordon.intel.180213.004824) | 
+| gordon | gnu | 5d556b0eaa | 2018-02-13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 5 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 6 | [15](5d556b0eaa.gordon.gnu.180213.004824) | 
+| gordon | cray | 5d556b0eaa | 2018-02-13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 3 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 5, 1 | [15](5d556b0eaa.gordon.cray.180213.004824) | 
+| gordon | pgi | 41158c1d10 | 2018-02-09 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 9 | [15](41158c1d10.gordon.pgi.180209.034444) | 
+| gordon | intel | 41158c1d10 | 2018-02-09 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 5 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 6 | [15](41158c1d10.gordon.intel.180209.034444) | 
+| gordon | gnu | 41158c1d10 | 2018-02-09 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 5 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 10 | [15](41158c1d10.gordon.gnu.180209.034444) | 
+| gordon | cray | 41158c1d10 | 2018-02-09 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 3 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 4, 6 | [15](41158c1d10.gordon.cray.180209.034444) |
+
+**ipup02** **https://github.com/apcraig/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | bcfbb50fc9 | 2018-02-08 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 8 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 9 | [15](bcfbb50fc9.gordon.pgi.180208.021524) | 
+| gordon | intel | bcfbb50fc9 | 2018-02-08 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 8 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 6 | [15](bcfbb50fc9.gordon.intel.180208.021524) | 
+| gordon | gnu | bcfbb50fc9 | 2018-02-08 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 9 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 10 | [15](bcfbb50fc9.gordon.gnu.180208.021524) | 
+| gordon | cray | bcfbb50fc9 | 2018-02-08 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 7 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 15 | [15](bcfbb50fc9.gordon.cray.180208.021524) | 
+| gordon | pgi | a6d2221a7b | 2018-02-07 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 8 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 9 | [15](a6d2221a7b.gordon.pgi.180207.220553) | 
+| gordon | intel | a6d2221a7b | 2018-02-07 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 8 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 6 | [15](a6d2221a7b.gordon.intel.180207.220553) | 
+| gordon | gnu | a6d2221a7b | 2018-02-07 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 9 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 10 | [15](a6d2221a7b.gordon.gnu.180207.220553) | 
+| gordon | cray | a6d2221a7b | 2018-02-07 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 15 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 15 | [15](a6d2221a7b.gordon.cray.180207.220553) |
+
+**args** **https://github.com/apcraig/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | 17f346b415 | 2018-02-06 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 5 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 5 | [15](17f346b415.cheyenne.intel.180206.042420) | 
+| gordon | pgi | 17f346b415 | 2018-02-06 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 8 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 15 | [15](17f346b415.gordon.pgi.180206.173951) | 
+| gordon | intel | 17f346b415 | 2018-02-06 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 8 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 5, 6 | [15](17f346b415.gordon.intel.180206.173951) | 
+| gordon | gnu | 17f346b415 | 2018-02-06 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 9 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 15 | [15](17f346b415.gordon.gnu.180206.173951) | 
+| gordon | cray | 17f346b415 | 2018-02-06 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 15 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 15 | [15](17f346b415.gordon.cray.180206.173951) |
+
