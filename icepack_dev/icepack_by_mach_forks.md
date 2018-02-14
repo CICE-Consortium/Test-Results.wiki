@@ -28,6 +28,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| v1.0.0.d0003 | 4b98a8e8dc | pgi | 2018-02-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [2](v1.0.0.d0003.4b98a8e8dc.gordon.pgi.180214.054638) | 
 | v1.0.0.d0003 | 4b98a8e8dc | cray | 2018-02-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [2](v1.0.0.d0003.4b98a8e8dc.gordon.cray.180214.053412) | 
 | v1.0.0.d0003 | 4b98a8e8dc | cray | 2018-02-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [2](v1.0.0.d0003.4b98a8e8dc.gordon.cray.180214.053412) | 
 | v1.0.0.d0003 | 4e23546af9 | gnu | 2018-02-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [2](v1.0.0.d0003.4e23546af9.gordon.gnu.180214.052136) | 
