@@ -5,14 +5,14 @@
 ------
 
 ## Icepack
- ### Releases
+- ### Releases
   - [[Icepack1.0.0|icepack1.0.0]]
- ### Master
+- ### Master
   - [[by hash|icepack_by_hash]]
   - [[by version|icepack_by_vers]]
   - [[by machine|icepack_by_mach]]
   - [[by branch|icepack_by_bran]]
- ### Development
+- ### Development
   - [[by hash|icepack_by_hash_forks]]
   - [[by version|icepack_by_vers_forks]]
   - [[by machine|icepack_by_mach_forks]]
