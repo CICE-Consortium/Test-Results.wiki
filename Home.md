@@ -5,13 +5,13 @@
 ------
 
 ## CICE Model Test Results
- - ### Releases
- - ### Master
+- ### Releases
+- ### Master
   - [[by hash|cice_by_hash]]
   - [[by version|cice_by_vers]]
   - [[by machine|cice_by_mach]]
   - [[by branch|cice_by_bran]]
- - ### Development
+- ### Development
   - [[by hash|cice_by_hash_forks]]
   - [[by version|cice_by_vers_forks]]
   - [[by machine|cice_by_mach_forks]]
