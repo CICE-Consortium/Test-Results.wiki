@@ -4,7 +4,7 @@
 
 ------
 
-## CICE-Consortium
+## CICE Model Test Results
  - ### Releases
  - ### Master
   - [[by hash|cice_by_hash]]
@@ -19,7 +19,7 @@
 
 ------
 
-## Icepack
+## Icepack Model Test Results
 - ### Releases
   - [[Icepack1.0.0|icepack1.0.0]]
 - ### Master
