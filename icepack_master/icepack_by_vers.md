@@ -1,3 +1,9 @@
+**v1.0.0.d0003** :
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| travisCI | gnu | c85c87f249 | 2018-04-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](v1.0.0.d0003.c85c87f249.travisCI.gnu.180403.180751) |
+
 **Icepack 1.0.0** :
 
 | machine | compiler | hash | date | test fail | comp fail | total |

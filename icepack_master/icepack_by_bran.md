@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| travisCI | gnu | c85c87f249 | 2018-04-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](v1.0.0.d0003.c85c87f249.travisCI.gnu.180403.180751) | 
 | gordon | pgi | 0fcee3aa27 | 2018-02-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6, 0 | [20](0fcee3aa27.gordon.pgi.180213.005619) | 
 | gordon | intel | 0fcee3aa27 | 2018-02-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6, 0 | [20](0fcee3aa27.gordon.intel.180213.005619) | 
 | gordon | gnu | 0fcee3aa27 | 2018-02-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3, 3 | [20](0fcee3aa27.gordon.gnu.180213.005619) | 
