@@ -35,6 +35,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| v1.0.0.d0003 | 7488b179de | gnu | 2018-04-06 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](v1.0.0.d0003.7488b179de.travisCI.gnu.180406.191217) | 
 | v1.0.0.d0003 | 7afcdd2b8e | gnu | 2018-04-06 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](v1.0.0.d0003.7afcdd2b8e.travisCI.gnu.180406.181839) | 
 | v1.0.0.d0003 | c85c87f249 | gnu | 2018-04-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](v1.0.0.d0003.c85c87f249.travisCI.gnu.180403.180751) | 
 | Icepack 1.0.0 | 022cf1007b | gnu | 2018-02-12 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 14 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 16 | [16](022cf1007b.travisCI.gnu.180212.224255) | 
