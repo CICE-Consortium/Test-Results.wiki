@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | intel | 19249a824e | 2018-04-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [9](19249a824e.conrad.intel.180413.213210) | 
 | conrad | pgi | 8a2b326880 | 2018-04-12 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 4 | [4](8a2b326880.conrad.pgi.180412.002522) | 
 | conrad | intel | 8a2b326880 | 2018-04-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 4 | [4](8a2b326880.conrad.intel.180412.002522) | 
 | conrad | gnu | 8a2b326880 | 2018-04-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 4 | [4](8a2b326880.conrad.gnu.180412.002522) | 
