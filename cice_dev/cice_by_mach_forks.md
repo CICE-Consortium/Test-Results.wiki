@@ -8,6 +8,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.dev | aa54222fb1 | intel | 2018-04-16 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [16](aa54222fb1.conrad.intel.180416.213515) | 
 | CICE_6.0.dev | aa54222fb1 | intel | 2018-04-16 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [16](aa54222fb1.conrad.intel.180416.213515) | 
 | CICE_6.0.dev | aa54222fb1 | intel | 2018-04-16 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [16](aa54222fb1.conrad.intel.180416.203025) | 
 | CICE_6.0.dev | aa54222fb1 | intel | 2018-04-16 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [17](aa54222fb1.conrad.intel.180416.203025) | 
