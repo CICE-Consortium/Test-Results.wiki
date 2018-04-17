@@ -11,6 +11,7 @@
 | CICE_6.0.dev | 3eed537e29 | intel | 2018-04-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 4 | [4](3eed537e29.conrad.intel.180417.232024) | 
 | CICE_6.0.dev | 3eed537e29 | intel | 2018-04-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 4 | [4](3eed537e29.conrad.intel.180417.232024) | 
 | CICE_6.0.dev | 3eed537e29 | intel | 2018-04-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 4 | [4](3eed537e29.conrad.intel.180417.232024) | 
+| CICE_6.0.dev | 3eed537e29 | intel | 2018-04-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 4 | [4](3eed537e29.conrad.intel.180417.232024) | 
 | CICE_6.0.dev | 3eed537e29 | intel | 2018-04-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 4 | [4](3eed537e29.conrad.intel.180417.182356) | 
 | CICE_6.0.dev | 3eed537e29 | intel | 2018-04-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 4 | [4](3eed537e29.conrad.intel.180417.182356) | 
 | CICE_6.0.dev | 3eed537e29 | intel | 2018-04-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 4 | [4](3eed537e29.conrad.intel.180417.175802) | 
