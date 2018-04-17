@@ -8,6 +8,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.dev | 3eed537e29 | intel | 2018-04-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 4 | [4](3eed537e29.conrad.intel.180417.182356) | 
 | CICE_6.0.dev | 3eed537e29 | intel | 2018-04-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 4 | [4](3eed537e29.conrad.intel.180417.175802) | 
 | CICE_6.0.dev | 3eed537e29 | intel | 2018-04-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [4](3eed537e29.conrad.intel.180417.173819) | 
 | CICE_6.0.dev | 3eed537e29 | pgi | 2018-04-16 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 14 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 28 | [45](3eed537e29.conrad.pgi.180416.230530) | 
