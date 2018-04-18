@@ -24,6 +24,16 @@ The individual test results legend is as follows,
 
 ------
 
+The columns in the summary table are
+
+- machine
+- compiler
+- version = model version
+- date = date of testing
+- test fail = number of tests that failed.  For smoke tests, that means the run did not complete.  For exact restart, it means the run did not complete or did not pass exact restart.
+- comp fail = number of regression comparisons that failed using --bcmp and comparing current results to prior results.  There are two numbers in that column.  The first number is the number of tests that outright failed with different results.  The second number is the number of tests that could not be compared, either because the test failed or because the baselines did not exist.  If no regression testing was done, then both of those numbers will always be zero and the result will be gray.
+- total = total number of tests. Clicking on this link will take you to the details page.
+
 The summary tables color legend is as follows,
 
 - ![#00C000](https://placehold.it/15/00C000/000000?text=+) = all tests pass
@@ -32,13 +42,6 @@ The summary tables color legend is as follows,
 - ![#F00000](https://placehold.it/15/F00000/000000?text=+) = more than 20% of tests fail
 - ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) = unknown
 
-The total number of tests on the summary table is reported based on individual tests in the test table.
-
-There are also two results columns, 'test fail' and 'comp fail'.  
-
-'Test fail' indicates how many tests failed.  For smoke tests, that means the run did not complete.  For exact restart, it means the run did not complete or did not pass exact restart.
-
-'Comp fail' is the number of comparison (regression) tests that failed, using --bcmp and comparing current results to prior results.  There are two numbers in that column.  The first number is the number of tests that outright failed with different results.  The second number is the number of tests that could not be compared, either because the test failed or because the baselines did not exist.  If no regression testing was done, then both of those numbers will always be zero and the result will be gray.
 
 -------
 
