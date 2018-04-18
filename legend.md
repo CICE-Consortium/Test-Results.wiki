@@ -7,13 +7,13 @@ There are two sets of tables, one shows a summary of test results, and the other
 
 The columns are
 
-- bld = build success
-- run = run success
-- test = did the specific test pass
-- regr = did a bit-for-bit regression comparison to a prior set of test results pass
-- compare = did a bit-for-bit comparison to another test pass
-- timing = timing ouput, TL=timeloop, dyn=dynamics, col=column.  Numbers in parens are comparison to prior test results
-- case = case tested
+- Bld = build success
+- Run = run success
+- Test = did the specific test pass
+- Regr = did a bit-for-bit regression comparison to a prior set of test results pass
+- Compare = did a bit-for-bit comparison to another test pass
+- Timing = timing ouput, TL=timeloop, dyn=dynamics, col=column.  Numbers in parens are comparison to prior test results
+- Case = case tested
 
 The individual test results legend is as follows,
 
