@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | intel | 3eed537e29 | 2018-04-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [4](3eed537e29.conrad.intel.180417.234735) | 
 | conrad | intel | 3eed537e29 | 2018-04-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 4 | [4](3eed537e29.conrad.intel.180417.232024) | 
 | conrad | intel | 3eed537e29 | 2018-04-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 4 | [4](3eed537e29.conrad.intel.180417.232024) | 
 | conrad | intel | 3eed537e29 | 2018-04-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 4 | [4](3eed537e29.conrad.intel.180417.232024) | 
