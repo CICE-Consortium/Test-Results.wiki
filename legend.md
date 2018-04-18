@@ -5,14 +5,22 @@ There are two sets of tables, one shows a summary of test results, and the other
 
 ------
 
+The columns are
+
+- bld = build success
+- run = run success
+- test = did the specific test pass
+- regr = did a bit-for-bit regression comparison to a prior set of test results pass
+- compare = did a bit-for-bit comparison to another test pass
+- timing = timing ouput, TL=timeloop, dyn=dynamics, col=column.  Numbers in parens are comparison to prior test results
+- case = case tested
+
 The individual test results legend is as follows,
 
 - ![#00C000](https://placehold.it/15/00C000/000000?text=+) = pass
 - ![#F00000](https://placehold.it/15/F00000/000000?text=+) = fail
 - ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) = other
 - ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) = unknown
-
-The total number of tests on the individual table is reported based on the full test suite run on the machine
 
 ------
 
