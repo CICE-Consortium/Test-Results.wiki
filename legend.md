@@ -1,26 +1,7 @@
 
 **Test Results Legend**
 
-There are two sets of tables, one shows a summary of test results, and the other shows results from individual tests.
-
-------
-
-The columns are
-
-- Bld = build success
-- Run = run success
-- Test = did the specific test pass
-- Regr = did a bit-for-bit regression comparison to a prior set of test results pass
-- Compare = did a bit-for-bit comparison to another test pass
-- Timing = timing ouput, TL=timeloop, dyn=dynamics, col=column.  Numbers in parens are comparison to prior test results
-- Case = case tested
-
-The individual test results legend is as follows,
-
-- ![#00C000](https://placehold.it/15/00C000/000000?text=+) = pass
-- ![#F00000](https://placehold.it/15/F00000/000000?text=+) = fail
-- ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) = other
-- ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) = unknown
+There are two sets of tables, one shows a summary of test results, and the other shows detailed results from individual tests.
 
 ------
 
@@ -42,6 +23,24 @@ The summary tables color legend is as follows,
 - ![#F00000](https://placehold.it/15/F00000/000000?text=+) = more than 20% of tests fail
 - ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) = unknown
 
+------
+
+The columns in the detailed results are
+
+- Bld = build success
+- Run = run success
+- Test = did the specific test pass
+- Regr = did a bit-for-bit regression comparison to a prior set of test results pass
+- Compare = did a bit-for-bit comparison to another test pass
+- Timing = timing ouput, TL=timeloop, dyn=dynamics, col=column.  Numbers in parens are comparison to prior test results
+- Case = case tested
+
+The individual test results legend is as follows,
+
+- ![#00C000](https://placehold.it/15/00C000/000000?text=+) = pass
+- ![#F00000](https://placehold.it/15/F00000/000000?text=+) = fail
+- ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) = other
+- ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) = unknown
 
 -------
 
