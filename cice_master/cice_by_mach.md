@@ -1,3 +1,12 @@
+**conrad** :
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.dev | dd265e868c | pgi | 2018-04-21 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 14 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 45 | [45](dd265e868c.conrad.pgi.180421.022129) | 
+| CICE_6.0.dev | dd265e868c | intel | 2018-04-21 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 45 | [45](dd265e868c.conrad.intel.180421.022129) | 
+| CICE_6.0.dev | dd265e868c | gnu | 2018-04-21 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 45 | [45](dd265e868c.conrad.gnu.180421.022129) | 
+| CICE_6.0.dev | dd265e868c | cray | 2018-04-21 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 45 | [45](dd265e868c.conrad.cray.180421.022129) |
+
 **pinto** :
 
 | version | hash | compiler | date | test fail | comp fail | total |
