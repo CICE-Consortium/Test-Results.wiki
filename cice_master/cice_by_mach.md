@@ -1,3 +1,9 @@
+**thunder** :
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.dev | dd265e868c | intel | 2018-04-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 45 | [45](dd265e868c.thunder.intel.180422.202241) |
+
 **conrad** :
 
 | version | hash | compiler | date | test fail | comp fail | total |
