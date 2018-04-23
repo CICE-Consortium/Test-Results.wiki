@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| travisCI | gnu | e30854fb91 | 2018-04-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](v1.0.0.d0003.e30854fb91.travisCI.gnu.180423.143720) | 
 | travisCI | gnu | 7488b179de | 2018-04-06 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](v1.0.0.d0003.7488b179de.travisCI.gnu.180406.191217) | 
 | travisCI | gnu | 7afcdd2b8e | 2018-04-06 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](v1.0.0.d0003.7afcdd2b8e.travisCI.gnu.180406.181839) | 
 | travisCI | gnu | c85c87f249 | 2018-04-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](v1.0.0.d0003.c85c87f249.travisCI.gnu.180403.180751) | 

@@ -1,3 +1,9 @@
+**e30854fb91000e716b57a5038e8cb7c1870d573a** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| travisCI | gnu | v1.0.0.d0003 | 2018-04-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](v1.0.0.d0003.e30854fb91.travisCI.gnu.180423.143720) |
+
 **7488b179de0727f0fb51ceb5900e43dd08312313** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
