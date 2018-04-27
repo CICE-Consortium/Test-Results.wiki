@@ -105,6 +105,7 @@
 | version | hash | compiler | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
 | v1.0.0.d0003 | d8381645e0 | intel | 2018-04-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](v1.0.0.d0003.d8381645e0.conrad.intel.180427.140325) | 
+| v1.0.0.d0003 | d8381645e0 | intel | 2018-04-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](v1.0.0.d0003.d8381645e0.conrad.intel.180427.140325) | 
 | Icepack 1.0.0 | 0fcee3aa27 | pgi | 2018-02-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 16, 2 | [20](0fcee3aa27.conrad.pgi.180213.005737) | 
 | Icepack 1.0.0 | 0fcee3aa27 | intel | 2018-02-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 16, 2 | [20](0fcee3aa27.conrad.intel.180213.005737) | 
 | Icepack 1.0.0 | 0fcee3aa27 | gnu | 2018-02-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 15, 3 | [20](0fcee3aa27.conrad.gnu.180213.005737) | 
