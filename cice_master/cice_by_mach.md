@@ -1,3 +1,12 @@
+**gordon** :
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.dev | dd265e868c | pgi | 2018-04-26 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 15 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 45 | [45](dd265e868c.gordon.pgi.180426.183946) | 
+| CICE_6.0.dev | dd265e868c | intel | 2018-04-26 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 20 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 44 | [45](dd265e868c.gordon.intel.180426.183946) | 
+| CICE_6.0.dev | dd265e868c | gnu | 2018-04-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 45 | [45](dd265e868c.gordon.gnu.180426.183946) | 
+| CICE_6.0.dev | dd265e868c | cray | 2018-04-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 45 | [45](dd265e868c.gordon.cray.180426.183946) |
+
 **thunder** :
 
 | version | hash | compiler | date | test fail | comp fail | total |

@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | dd265e868c | 2018-04-26 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 15 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 45 | [45](dd265e868c.gordon.pgi.180426.183946) | 
+| gordon | intel | dd265e868c | 2018-04-26 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 20 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 44 | [45](dd265e868c.gordon.intel.180426.183946) | 
+| gordon | gnu | dd265e868c | 2018-04-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 45 | [45](dd265e868c.gordon.gnu.180426.183946) | 
+| gordon | cray | dd265e868c | 2018-04-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 45 | [45](dd265e868c.gordon.cray.180426.183946) | 
 | thunder | intel | dd265e868c | 2018-04-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 45 | [45](dd265e868c.thunder.intel.180422.202241) | 
 | conrad | pgi | dd265e868c | 2018-04-21 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 14 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 45 | [45](dd265e868c.conrad.pgi.180421.022129) | 
 | conrad | intel | dd265e868c | 2018-04-21 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 45 | [45](dd265e868c.conrad.intel.180421.022129) | 
