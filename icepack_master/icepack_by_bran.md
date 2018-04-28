@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | intel | d46386fea2 | 2018-04-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](v1.0.0.d0003.d46386fea2.conrad.intel.180428.000114) | 
 | conrad | intel | d8381645e0 | 2018-04-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](v1.0.0.d0003.d8381645e0.conrad.intel.180427.140325) | 
 | conrad | intel | d8381645e0 | 2018-04-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](v1.0.0.d0003.d8381645e0.conrad.intel.180427.140325) | 
 | travisCI | gnu | e30854fb91 | 2018-04-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](v1.0.0.d0003.e30854fb91.travisCI.gnu.180423.143720) | 

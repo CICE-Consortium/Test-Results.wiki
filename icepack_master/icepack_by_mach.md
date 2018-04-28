@@ -104,6 +104,7 @@
 
 | version | hash | compiler | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| v1.0.0.d0003 | d46386fea2 | intel | 2018-04-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](v1.0.0.d0003.d46386fea2.conrad.intel.180428.000114) | 
 | v1.0.0.d0003 | d8381645e0 | intel | 2018-04-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](v1.0.0.d0003.d8381645e0.conrad.intel.180427.140325) | 
 | v1.0.0.d0003 | d8381645e0 | intel | 2018-04-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](v1.0.0.d0003.d8381645e0.conrad.intel.180427.140325) | 
 | Icepack 1.0.0 | 0fcee3aa27 | pgi | 2018-02-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 16, 2 | [20](0fcee3aa27.conrad.pgi.180213.005737) | 
