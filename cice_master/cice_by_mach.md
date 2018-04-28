@@ -15,6 +15,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.dev | 3007d8288e | intel | 2018-04-28 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [45](3007d8288e.thunder.intel.180428.040125) | 
 | CICE_6.0.dev | dd265e868c | intel | 2018-04-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 45 | [45](dd265e868c.thunder.intel.180422.202241) |
 
 **conrad** :
