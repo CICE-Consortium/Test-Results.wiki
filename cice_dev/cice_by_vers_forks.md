@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | 6065f5c7eb | 2018-05-03 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 16 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 6, 27 | [69](6065f5c7eb.conrad.pgi.180503.015802) | 
+| conrad | intel | 6065f5c7eb | 2018-05-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 27 | [69](6065f5c7eb.conrad.intel.180503.015802) | 
+| conrad | gnu | 6065f5c7eb | 2018-05-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 27 | [69](6065f5c7eb.conrad.gnu.180503.015802) | 
+| conrad | cray | 6065f5c7eb | 2018-05-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 26 | [69](6065f5c7eb.conrad.cray.180503.015802) | 
 | conrad | intel | 3eed537e29 | 2018-04-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 4 | [4](3eed537e29.conrad.intel.180418.000150) | 
 | conrad | intel | 3eed537e29 | 2018-04-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [4](3eed537e29.conrad.intel.180417.234735) | 
 | conrad | intel | 3eed537e29 | 2018-04-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 4 | [4](3eed537e29.conrad.intel.180417.232024) | 

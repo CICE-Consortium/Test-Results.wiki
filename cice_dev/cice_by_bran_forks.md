@@ -1,3 +1,12 @@
+**tests** **https://github.com/apcraig/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | 6065f5c7eb | 2018-05-03 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 16 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 6, 27 | [69](6065f5c7eb.conrad.pgi.180503.015802) | 
+| conrad | intel | 6065f5c7eb | 2018-05-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 27 | [69](6065f5c7eb.conrad.intel.180503.015802) | 
+| conrad | gnu | 6065f5c7eb | 2018-05-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 27 | [69](6065f5c7eb.conrad.gnu.180503.015802) | 
+| conrad | cray | 6065f5c7eb | 2018-05-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 26 | [69](6065f5c7eb.conrad.cray.180503.015802) |
+
 **scrA** **https://github.com/apcraig/cice**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
