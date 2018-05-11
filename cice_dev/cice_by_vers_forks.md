@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | gnu | ad50933f8f | 2018-05-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 50 | [50](ad50933f8f.conrad.gnu.180511.005219) | 
 | conrad | intel | ad50933f8f | 2018-05-10 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 27 | [56](ad50933f8f.conrad.intel.180510.162803) | 
 | conrad | gnu | ad50933f8f | 2018-05-10 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 27 | [56](ad50933f8f.conrad.gnu.180510.162803) | 
 | conrad | pgi | 6065f5c7eb | 2018-05-03 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 16 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 6, 27 | [69](6065f5c7eb.conrad.pgi.180503.015802) | 

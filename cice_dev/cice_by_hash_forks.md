@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | gnu | CICE_6.0.dev | 2018-05-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 50 | [50](ad50933f8f.conrad.gnu.180511.005219) | 
 | conrad | intel | CICE_6.0.dev | 2018-05-10 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 27 | [56](ad50933f8f.conrad.intel.180510.162803) | 
 | conrad | gnu | CICE_6.0.dev | 2018-05-10 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 27 | [56](ad50933f8f.conrad.gnu.180510.162803) |
 
