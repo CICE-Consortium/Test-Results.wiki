@@ -2,6 +2,9 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | 3c30e23f9d | 2018-05-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 50 | [50](3c30e23f9d.onyx.intel.180511.232932) | 
+| onyx | gnu | 3c30e23f9d | 2018-05-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 50 | [50](3c30e23f9d.onyx.gnu.180511.232932) | 
+| onyx | cray | 3c30e23f9d | 2018-05-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 50 | [50](3c30e23f9d.onyx.cray.180511.232932) | 
 | cheyenne | intel | 3c30e23f9d | 2018-05-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 31 | [50](3c30e23f9d.cheyenne.intel.180511.175846) | 
 | thunder | intel | 3007d8288e | 2018-05-06 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [45](3007d8288e.thunder.intel.180506.040145) | 
 | conrad | pgi | 3007d8288e | 2018-05-06 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 14 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 5, 3 | [45](3007d8288e.conrad.pgi.180506.002915) | 

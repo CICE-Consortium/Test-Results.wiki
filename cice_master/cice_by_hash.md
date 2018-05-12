@@ -2,6 +2,9 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.0.dev | 2018-05-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 50 | [50](3c30e23f9d.onyx.intel.180511.232932) | 
+| onyx | gnu | CICE_6.0.dev | 2018-05-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 50 | [50](3c30e23f9d.onyx.gnu.180511.232932) | 
+| onyx | cray | CICE_6.0.dev | 2018-05-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 50 | [50](3c30e23f9d.onyx.cray.180511.232932) | 
 | cheyenne | intel | CICE_6.0.dev | 2018-05-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 31 | [50](3c30e23f9d.cheyenne.intel.180511.175846) |
 
 **3007d8288e6300407bcad5f6f002d9a9d990d23d** :
