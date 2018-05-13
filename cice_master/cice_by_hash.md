@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | CICE_6.0.dev | 2018-05-13 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 6 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [50](3c30e23f9d.conrad.pgi.180513.000121) | 
+| conrad | intel | CICE_6.0.dev | 2018-05-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [50](3c30e23f9d.conrad.intel.180513.000121) | 
+| conrad | gnu | CICE_6.0.dev | 2018-05-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [50](3c30e23f9d.conrad.gnu.180513.000121) | 
+| conrad | cray | CICE_6.0.dev | 2018-05-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [50](3c30e23f9d.conrad.cray.180513.000121) | 
 | onyx | intel | CICE_6.0.dev | 2018-05-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 50 | [50](3c30e23f9d.onyx.intel.180511.232932) | 
 | onyx | gnu | CICE_6.0.dev | 2018-05-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 50 | [50](3c30e23f9d.onyx.gnu.180511.232932) | 
 | onyx | cray | CICE_6.0.dev | 2018-05-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 50 | [50](3c30e23f9d.onyx.cray.180511.232932) | 
