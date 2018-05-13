@@ -27,6 +27,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.dev | 3c30e23f9d | intel | 2018-05-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 31 | [50](3c30e23f9d.thunder.intel.180513.040250) | 
 | CICE_6.0.dev | 3007d8288e | intel | 2018-05-06 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [45](3007d8288e.thunder.intel.180506.040145) | 
 | CICE_6.0.dev | 3007d8288e | intel | 2018-05-04 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [45](3007d8288e.thunder.intel.180504.182046) | 
 | CICE_6.0.dev | 3007d8288e | intel | 2018-04-28 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [45](3007d8288e.thunder.intel.180428.040125) | 
