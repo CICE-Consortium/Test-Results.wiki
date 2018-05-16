@@ -1,3 +1,9 @@
+**restore** **https://github.com/eclare108213/Icepack**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| pinto | intel | 1c384b3565 | 2018-05-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.1c384b3565.pinto.intel.180516.023220) |
+
 **addcodecov** **https://github.com/eclare108213/Icepack**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
