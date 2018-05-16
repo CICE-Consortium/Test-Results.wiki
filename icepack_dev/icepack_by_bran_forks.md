@@ -1,3 +1,9 @@
+**addcodecov** **https://github.com/eclare108213/Icepack**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| pinto | intel | 7113a5d5e1 | 2018-05-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.7113a5d5e1.pinto.intel.180516.012404) |
+
 **testreport2** **https://github.com/apcraig/icepack**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |

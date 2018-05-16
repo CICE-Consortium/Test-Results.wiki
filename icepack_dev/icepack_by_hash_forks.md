@@ -1,3 +1,9 @@
+**7113a5d5e147ef64c3674ce6ec19242a5e2a1403** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| pinto | intel | v1.0.0.d0003 | 2018-05-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.7113a5d5e1.pinto.intel.180516.012404) |
+
 **4b98a8e8dcaae1e4c602b6a67fab166d22efd27d** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
