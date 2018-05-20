@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| thunder | intel | CICE_6.0.dev | 2018-05-20 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [50](514e50ee4c.thunder.intel.180520.040034) | 
 | conrad | pgi | CICE_6.0.dev | 2018-05-20 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 6 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [50](514e50ee4c.conrad.pgi.180520.000121) | 
 | conrad | intel | CICE_6.0.dev | 2018-05-20 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [50](514e50ee4c.conrad.intel.180520.000121) | 
 | conrad | gnu | CICE_6.0.dev | 2018-05-20 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [50](514e50ee4c.conrad.gnu.180520.000121) | 
