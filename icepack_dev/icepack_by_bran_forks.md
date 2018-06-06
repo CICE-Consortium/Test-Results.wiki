@@ -1,3 +1,9 @@
+**bgc** **https://github.com/eclare108213/Icepack**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| pinto | intel | 7b21edfc32 | 2018-06-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.7b21edfc32.pinto.intel.180605.235425) |
+
 **restore** **https://github.com/eclare108213/Icepack**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
