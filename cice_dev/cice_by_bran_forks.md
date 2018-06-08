@@ -1,3 +1,9 @@
+**binary** **https://github.com/eclare108213/CICE**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| pinto | intel | e203dcbf71 | 2018-06-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 31 | [31](e203dcbf71.pinto.intel.180608.172808) |
+
 **tests** **https://github.com/apcraig/cice**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
