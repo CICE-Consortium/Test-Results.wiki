@@ -1,3 +1,12 @@
+**4ed9dba5cf44ae02820d36552e530ea353cb8dfc** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | ICEPACK_v1.0.0.d0003 | 2018-06-24 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](ICEPACK_v1.0.0.d0003.4ed9dba5cf.conrad.pgi.180624.170358) | 
+| conrad | intel | ICEPACK_v1.0.0.d0003 | 2018-06-24 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](ICEPACK_v1.0.0.d0003.4ed9dba5cf.conrad.intel.180624.170358) | 
+| conrad | gnu | ICEPACK_v1.0.0.d0003 | 2018-06-24 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](ICEPACK_v1.0.0.d0003.4ed9dba5cf.conrad.gnu.180624.170358) | 
+| conrad | cray | ICEPACK_v1.0.0.d0003 | 2018-06-24 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](ICEPACK_v1.0.0.d0003.4ed9dba5cf.conrad.cray.180624.170358) |
+
 **7b21edfc326e0784bb530fce2942479545580ec0** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
