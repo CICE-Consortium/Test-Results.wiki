@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | v1.0.0.d0003 | 2018-06-22 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.4ed9dba5cf.gordon.pgi.180622.202425) | 
+| gordon | intel | v1.0.0.d0003 | 2018-06-22 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.4ed9dba5cf.gordon.intel.180622.202425) | 
+| gordon | gnu | v1.0.0.d0003 | 2018-06-22 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.4ed9dba5cf.gordon.gnu.180622.202425) | 
+| gordon | cray | v1.0.0.d0003 | 2018-06-22 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.4ed9dba5cf.gordon.cray.180622.202425) | 
 | pinto | intel | v1.0.0.d0003 | 2018-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.4ed9dba5cf.pinto.intel.180625.180641) |
 
 **89f864825f9a6982c67aeebe362b9c7cd9cc6d35** :
