@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | intel | 82b970bb45 | 2018-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](82b970bb45.conrad.intel.180625.221423) | 
 | pinto | intel | 82b970bb45 | 2018-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](ICEPACK_v1.0.0.d0003.82b970bb45.pinto.intel.180625.184502) | 
 | conrad | pgi | 4ed9dba5cf | 2018-06-24 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](ICEPACK_v1.0.0.d0003.4ed9dba5cf.conrad.pgi.180624.170358) | 
 | conrad | intel | 4ed9dba5cf | 2018-06-24 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](ICEPACK_v1.0.0.d0003.4ed9dba5cf.conrad.intel.180624.170358) | 
