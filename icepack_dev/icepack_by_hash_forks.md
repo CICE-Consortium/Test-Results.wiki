@@ -1,3 +1,9 @@
+**82b970bb45cf58fe696e12e7421bf853cd1d0275** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| pinto | intel | ICEPACK_v1.0.0.d0003 | 2018-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](ICEPACK_v1.0.0.d0003.82b970bb45.pinto.intel.180625.184502) |
+
 **4ed9dba5cf44ae02820d36552e530ea353cb8dfc** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
