@@ -2,6 +2,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| v1.0.0.d0003 | 5f745dd495 | pgi | 2018-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.5f745dd495.gordon.pgi.180625.211401) | 
+| v1.0.0.d0003 | 5f745dd495 | intel | 2018-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.5f745dd495.gordon.intel.180625.211401) | 
+| v1.0.0.d0003 | 5f745dd495 | gnu | 2018-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.5f745dd495.gordon.gnu.180625.211401) | 
+| v1.0.0.d0003 | 5f745dd495 | cray | 2018-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.5f745dd495.gordon.cray.180625.211401) | 
 | v1.0.0.d0003 | 4ed9dba5cf | pgi | 2018-06-22 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.4ed9dba5cf.gordon.pgi.180622.202425) | 
 | v1.0.0.d0003 | 4ed9dba5cf | intel | 2018-06-22 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.4ed9dba5cf.gordon.intel.180622.202425) | 
 | v1.0.0.d0003 | 4ed9dba5cf | gnu | 2018-06-22 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.4ed9dba5cf.gordon.gnu.180622.202425) | 

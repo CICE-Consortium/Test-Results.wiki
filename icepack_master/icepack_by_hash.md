@@ -1,3 +1,12 @@
+**5f745dd49517bf1bccb1a3e663c1e041de003552** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | v1.0.0.d0003 | 2018-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.5f745dd495.gordon.pgi.180625.211401) | 
+| gordon | intel | v1.0.0.d0003 | 2018-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.5f745dd495.gordon.intel.180625.211401) | 
+| gordon | gnu | v1.0.0.d0003 | 2018-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.5f745dd495.gordon.gnu.180625.211401) | 
+| gordon | cray | v1.0.0.d0003 | 2018-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.5f745dd495.gordon.cray.180625.211401) |
+
 **4ed9dba5cf44ae02820d36552e530ea353cb8dfc** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
