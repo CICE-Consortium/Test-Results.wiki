@@ -113,6 +113,7 @@
 
 | version | hash | compiler | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| v1.0.0.d0003 | 4ed9dba5cf | intel | 2018-06-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.4ed9dba5cf.conrad.intel.180626.165958) | 
 | v1.0.0.d0003 | 89f864825f | intel | 2018-05-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](v1.0.0.d0003.89f864825f.conrad.intel.180524.000522) | 
 | v1.0.0.d0003 | 1c384b3565 | intel | 2018-05-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 24 | [24](v1.0.0.d0003.1c384b3565.conrad.intel.180503.000524) | 
 | v1.0.0.d0003 | d46386fea2 | intel | 2018-05-02 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](v1.0.0.d0003.d46386fea2.conrad.intel.180502.000028) | 
