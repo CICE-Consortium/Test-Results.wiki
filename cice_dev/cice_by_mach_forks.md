@@ -1,3 +1,9 @@
+**hobart** :
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.dev | 5104e7b2df | intel | 2018-06-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 31 | [31](5104e7b2df.hobart.intel.180626.215657) |
+
 **pinto** :
 
 | version | hash | compiler | date | test fail | comp fail | total |

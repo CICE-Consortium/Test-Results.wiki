@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | intel | 5104e7b2df | 2018-06-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 31 | [31](5104e7b2df.hobart.intel.180626.215657) | 
 | pinto | intel | e203dcbf71 | 2018-06-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 31 | [31](e203dcbf71.pinto.intel.180608.172808) | 
 | conrad | pgi | 09df2f6f27 | 2018-05-11 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 6 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 35 | [50](09df2f6f27.conrad.pgi.180511.024623) | 
 | conrad | intel | 09df2f6f27 | 2018-05-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 31 | [50](09df2f6f27.conrad.intel.180511.024623) | 

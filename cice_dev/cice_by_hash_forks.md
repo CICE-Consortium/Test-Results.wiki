@@ -1,3 +1,9 @@
+**5104e7b2dfab4f0f6e9a48f6a283e865d8e8d301** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | intel | CICE_6.0.dev | 2018-06-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 31 | [31](5104e7b2df.hobart.intel.180626.215657) |
+
 **e203dcbf7146c8900e7ca3f7a918e160f56067be** :
 
 | machine | compiler | version | date | test fail | comp fail | total |

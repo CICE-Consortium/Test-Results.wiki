@@ -64,6 +64,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | intel | 5104e7b2df | 2018-06-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 31 | [31](5104e7b2df.hobart.intel.180626.215657) | 
 | gordon | pgi | 5d556b0eaa | 2018-02-13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 5 | [15](5d556b0eaa.gordon.pgi.180213.004824) | 
 | gordon | intel | 5d556b0eaa | 2018-02-13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 5 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [15](5d556b0eaa.gordon.intel.180213.004824) | 
 | gordon | gnu | 5d556b0eaa | 2018-02-13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 5 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 6 | [15](5d556b0eaa.gordon.gnu.180213.004824) | 
