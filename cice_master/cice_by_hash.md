@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | CICE_6.0.dev | 2018-06-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 31 | [31](f309506bb6.hobart.nag.180626.204024) | 
 | gordon | gnu | CICE_6.0.dev | 2018-06-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 31 | [31](f309506bb6.gordon.gnu.180626.142034) | 
 | gordon | pgi | CICE_6.0.dev | 2018-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 4 | [4](f309506bb6.gordon.pgi.180625.160457) | 
 | gordon | intel | CICE_6.0.dev | 2018-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 4 | [4](f309506bb6.gordon.intel.180625.160457) | 

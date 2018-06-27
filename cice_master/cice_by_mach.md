@@ -1,3 +1,9 @@
+**hobart** :
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.dev | f309506bb6 | nag | 2018-06-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 31 | [31](f309506bb6.hobart.nag.180626.204024) |
+
 **onyx** :
 
 | version | hash | compiler | date | test fail | comp fail | total |
