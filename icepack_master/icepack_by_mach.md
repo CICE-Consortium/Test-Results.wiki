@@ -114,6 +114,10 @@
 
 | version | hash | compiler | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_v1.0.0.d0003 | 1e5f2faf62 | pgi | 2018-06-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](1e5f2faf62.conrad.pgi.180627.041153) | 
+| ICEPACK_v1.0.0.d0003 | 1e5f2faf62 | intel | 2018-06-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](1e5f2faf62.conrad.intel.180627.041153) | 
+| ICEPACK_v1.0.0.d0003 | 1e5f2faf62 | gnu | 2018-06-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](1e5f2faf62.conrad.gnu.180627.041153) | 
+| ICEPACK_v1.0.0.d0003 | 1e5f2faf62 | cray | 2018-06-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](1e5f2faf62.conrad.cray.180627.041153) | 
 | ICEPACK_v1.0.0.d0003 | 1e5f2faf62 | pgi | 2018-06-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](1e5f2faf62.conrad.pgi.180626.205537) | 
 | ICEPACK_v1.0.0.d0003 | 1e5f2faf62 | intel | 2018-06-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](1e5f2faf62.conrad.intel.180626.205537) | 
 | ICEPACK_v1.0.0.d0003 | 1e5f2faf62 | gnu | 2018-06-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](1e5f2faf62.conrad.gnu.180626.205537) | 
