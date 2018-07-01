@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| thunder | intel | f747621007 | 2018-07-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](f747621007.thunder.intel.180701.040859) | 
 | conrad | pgi | 1e5f2faf62 | 2018-06-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](1e5f2faf62.conrad.pgi.180627.041153) | 
 | conrad | intel | 1e5f2faf62 | 2018-06-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](1e5f2faf62.conrad.intel.180627.041153) | 
 | conrad | gnu | 1e5f2faf62 | 2018-06-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](1e5f2faf62.conrad.gnu.180627.041153) | 
