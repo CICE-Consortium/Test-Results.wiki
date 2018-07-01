@@ -1,3 +1,9 @@
+**360c4742223eebc65410489f3fc4b2d09f336a37** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| thunder | intel | CICE_6.0.dev | 2018-07-01 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [50](360c474222.thunder.intel.180701.040907) |
+
 **f309506bb6ae92eb205d358576b311f48013ebe9** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
