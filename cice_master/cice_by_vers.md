@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| thunder | intel | 8b44ba1050 | 2018-07-15 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [50](8b44ba1050.thunder.intel.180715.040355) | 
 | gordon | pgi | 360c474222 | 2018-07-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 31 | [31](360c474222.gordon.pgi.180709.155415) | 
 | gordon | intel | 360c474222 | 2018-07-09 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 5 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 31 | [31](360c474222.gordon.intel.180709.155415) | 
 | gordon | gnu | 360c474222 | 2018-07-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 31 | [31](360c474222.gordon.gnu.180709.155415) | 
