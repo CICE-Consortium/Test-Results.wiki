@@ -1,3 +1,12 @@
+**cicetestC** **https://github.com/apcraig/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | 8b44ba1050 | 2018-08-02 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 6 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [50](8b44ba1050.conrad.pgi.180802.011142) | 
+| conrad | intel | 8b44ba1050 | 2018-08-02 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [50](8b44ba1050.conrad.intel.180802.011142) | 
+| conrad | gnu | 8b44ba1050 | 2018-08-02 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [50](8b44ba1050.conrad.gnu.180802.011142) | 
+| conrad | cray | 8b44ba1050 | 2018-08-02 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [50](8b44ba1050.conrad.cray.180802.011142) |
+
 **binary** **https://github.com/eclare108213/CICE**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
