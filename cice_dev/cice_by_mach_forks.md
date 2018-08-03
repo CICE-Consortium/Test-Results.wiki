@@ -15,6 +15,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.dev | b5fe395ecd | intel | 2018-08-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 3 | [31](b5fe395ecd.conrad.intel.180803.181058) | 
 | CICE_6.0.dev | 8b44ba1050 | pgi | 2018-08-02 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 6 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [50](8b44ba1050.conrad.pgi.180802.011142) | 
 | CICE_6.0.dev | 8b44ba1050 | intel | 2018-08-02 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [50](8b44ba1050.conrad.intel.180802.011142) | 
 | CICE_6.0.dev | 8b44ba1050 | gnu | 2018-08-02 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [50](8b44ba1050.conrad.gnu.180802.011142) | 

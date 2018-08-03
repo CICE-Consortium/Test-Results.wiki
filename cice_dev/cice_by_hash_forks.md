@@ -1,3 +1,9 @@
+**b5fe395ecd9ba9aa41935978180a311e106fa822** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | intel | CICE_6.0.dev | 2018-08-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 3 | [31](b5fe395ecd.conrad.intel.180803.181058) |
+
 **8b44ba1050ae663685435c0840f5263c284e13fd** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
