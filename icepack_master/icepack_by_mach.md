@@ -73,6 +73,7 @@
 
 | version | hash | compiler | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_v1.0.0.d0003 | 34224289af | intel | 2018-08-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 2 | [26](34224289af.cheyenne.intel.180803.184252) | 
 | ICEPACK_v1.0.0.d0003 | fd52cb110a | intel | 2018-08-02 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](fd52cb110a.cheyenne.intel.180802.234709) | 
 | Icepack 1.0.0 | 0fcee3aa27 | intel | 2018-02-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 16, 2 | [20](0fcee3aa27.cheyenne.intel.180213.010710) | 
 | Icepack 0.1.1 | e22b2dd4a2 | intel | 2018-02-05 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | [18](e22b2dd4a2.cheyenne.intel.180205201938) | 
