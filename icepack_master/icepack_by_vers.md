@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | 34224289af | 2018-08-05 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 26 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](34224289af.cheyenne.intel.180805.045006) | 
 | thunder | intel | 34224289af | 2018-08-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 13 | [26](34224289af.thunder.intel.180805.040502) | 
 | cheyenne | intel | 34224289af | 2018-08-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 2 | [26](34224289af.cheyenne.intel.180803.184252) | 
 | gordon | pgi | fd52cb110a | 2018-08-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](fd52cb110a.gordon.pgi.180803.002642) | 
