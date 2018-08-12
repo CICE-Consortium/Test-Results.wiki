@@ -1,3 +1,9 @@
+**96bb00c121e1fed8ef8aa0d8b4a9cf5985a19619** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | CICE_6.0.dev | 2018-08-12 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [51](96bb00c121.cheyenne.intel.180812.025008) |
+
 **0b910c8478eb957a9b251c14a314ee21f34fd64f** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
