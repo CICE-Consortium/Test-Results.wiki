@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | 34224289af | 2018-08-15 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](34224289af.hobart.nag.180815.232143) | 
 | conrad | pgi | 34224289af | 2018-08-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](34224289af.conrad.pgi.180812.000538) | 
 | conrad | intel | 34224289af | 2018-08-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](34224289af.conrad.intel.180812.000538) | 
 | conrad | gnu | 34224289af | 2018-08-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](34224289af.conrad.gnu.180812.000538) | 
