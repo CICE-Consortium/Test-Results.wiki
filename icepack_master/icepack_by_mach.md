@@ -2,6 +2,8 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_v1.0.0.d0003 | 34224289af | nag | 2018-08-16 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [26](34224289af.hobart.nag.180816.162505) | 
+| ICEPACK_v1.0.0.d0003 | 34224289af | intel | 2018-08-16 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 12 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 16 | [26](34224289af.hobart.intel.180816.162505) | 
 | ICEPACK_v1.0.0.d0003 | 34224289af | nag | 2018-08-15 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](34224289af.hobart.nag.180815.232143) |
 
 **gordon** :
