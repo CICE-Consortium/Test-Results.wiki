@@ -1,3 +1,12 @@
+**dev01** **https://github.com/apcraig/icepack**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | 76695a39a2 | 2018-08-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](76695a39a2.conrad.pgi.180817.183754) | 
+| conrad | intel | 76695a39a2 | 2018-08-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](76695a39a2.conrad.intel.180817.183754) | 
+| conrad | gnu | 76695a39a2 | 2018-08-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](76695a39a2.conrad.gnu.180817.183754) | 
+| conrad | cray | 76695a39a2 | 2018-08-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](76695a39a2.conrad.cray.180817.183754) |
+
 **scriptsB** **https://github.com/apcraig/icepack**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
