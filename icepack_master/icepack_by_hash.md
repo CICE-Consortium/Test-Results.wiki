@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | ICEPACK_v1.0.0.d0003 | 2018-08-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](34224289af.cheyenne.intel.180819.045005) | 
 | conrad | pgi | ICEPACK_v1.0.0.d0003 | 2018-08-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](34224289af.conrad.pgi.180819.000121) | 
 | conrad | intel | ICEPACK_v1.0.0.d0003 | 2018-08-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](34224289af.conrad.intel.180819.000121) | 
 | conrad | gnu | ICEPACK_v1.0.0.d0003 | 2018-08-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](34224289af.conrad.gnu.180819.000121) | 
