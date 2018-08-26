@@ -89,6 +89,7 @@
 
 | version | hash | compiler | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_v1.0.0.d0003 | dd40b549b8 | intel | 2018-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](dd40b549b8.cheyenne.intel.180826.045005) | 
 | ICEPACK_v1.0.0.d0003 | 34224289af | intel | 2018-08-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](34224289af.cheyenne.intel.180819.045005) | 
 | ICEPACK_v1.0.0.d0003 | 34224289af | intel | 2018-08-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](34224289af.cheyenne.intel.180812.045017) | 
 | ICEPACK_v1.0.0.d0003 | 34224289af | intel | 2018-08-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](34224289af.cheyenne.intel.180806.202008) | 
