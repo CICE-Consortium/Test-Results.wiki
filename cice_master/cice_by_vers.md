@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | ab22e48640 | 2018-08-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 52 | [52](ab22e48640.cheyenne.intel.180826.025008) | 
 | thunder | intel | ab22e48640 | 2018-08-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 5 | [52](ab22e48640.thunder.intel.180823.191356) | 
 | hobart | nag | f831affe68 | 2018-08-19 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [52](f831affe68.hobart.nag.180819.060016) | 
 | hobart | intel | f831affe68 | 2018-08-19 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 41 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 41 | [41](f831affe68.hobart.intel.180819.060016) | 
