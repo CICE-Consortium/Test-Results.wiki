@@ -1,3 +1,12 @@
+**0566f6eae0a7c4fa2a8b7227b1ebca4eb94a4530** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | ICEPACK_v1.0.0.d0003 | 2018-08-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](0566f6eae0.gordon.pgi.180827.233926) | 
+| gordon | intel | ICEPACK_v1.0.0.d0003 | 2018-08-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](0566f6eae0.gordon.intel.180827.233926) | 
+| gordon | gnu | ICEPACK_v1.0.0.d0003 | 2018-08-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](0566f6eae0.gordon.gnu.180827.233926) | 
+| gordon | cray | ICEPACK_v1.0.0.d0003 | 2018-08-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](0566f6eae0.gordon.cray.180827.233926) |
+
 **dd40b549b82e0c1937f44403dfd2212c5f640baf** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
