@@ -1,11 +1,3 @@
-**7f654e52382fd0960e8ee1dc69fbc06fbb99e7e0** :
-
-| machine | compiler | version | date | test fail | comp fail | total |
-| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
-| conrad | pgi | CICE_6.0.dev | 2018-08-31 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 7 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [52](7f654e5238.conrad.pgi.180831.183443) | 
-| conrad | intel | CICE_6.0.dev | 2018-08-31 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [52](7f654e5238.conrad.intel.180831.183443) | 
-| conrad | gnu | CICE_6.0.dev | 2018-08-31 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [52](7f654e5238.conrad.gnu.180831.183443) | 
-| conrad | cray | CICE_6.0.dev | 2018-08-31 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [52](7f654e5238.conrad.cray.180831.183443) |
 
 **52b1febc63b127607c219cec5083110ca0353467** :
 
@@ -27,6 +19,15 @@
 | conrad | gnu | CICE_6.0.dev | 2018-09-02 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [52](52b1febc63.conrad.gnu.180902.011324) | 
 | conrad | cray | CICE_6.0.dev | 2018-09-02 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [52](52b1febc63.conrad.cray.180902.011324) | 
 | cheyenne | intel | CICE_6.0.dev | 2018-09-02 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [52](52b1febc63.cheyenne.intel.180902.025010) |
+
+**7f654e52382fd0960e8ee1dc69fbc06fbb99e7e0** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | CICE_6.0.dev | 2018-08-31 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 7 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [52](7f654e5238.conrad.pgi.180831.183443) | 
+| conrad | intel | CICE_6.0.dev | 2018-08-31 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [52](7f654e5238.conrad.intel.180831.183443) | 
+| conrad | gnu | CICE_6.0.dev | 2018-08-31 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [52](7f654e5238.conrad.gnu.180831.183443) | 
+| conrad | cray | CICE_6.0.dev | 2018-08-31 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [52](7f654e5238.conrad.cray.180831.183443) |
 
 **ab22e48640be8a2bebc16dd973471378634b665e** :
 
