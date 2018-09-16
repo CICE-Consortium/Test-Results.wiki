@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | d4d68f1172 | 2018-09-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [26](d4d68f1172.conrad.pgi.180916.001604) | 
+| conrad | intel | d4d68f1172 | 2018-09-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [26](d4d68f1172.conrad.intel.180916.001604) | 
+| conrad | gnu | d4d68f1172 | 2018-09-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [26](d4d68f1172.conrad.gnu.180916.001604) | 
+| conrad | cray | d4d68f1172 | 2018-09-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [26](d4d68f1172.conrad.cray.180916.001604) | 
 | thunder | intel | 87eb863b96 | 2018-09-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 16 | [26](87eb863b96.thunder.intel.180909.041903) | 
 | gordon | pgi | 87eb863b96 | 2018-09-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](87eb863b96.gordon.pgi.180909.013924) | 
 | gordon | intel | 87eb863b96 | 2018-09-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [26](87eb863b96.gordon.intel.180909.013924) | 
