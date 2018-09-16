@@ -32,7 +32,7 @@ The columns in the detailed results are
 - Test = did the specific test pass
 - Regr = did a bit-for-bit regression comparison to a prior set of test results pass
 - Compare = did a bit-for-bit comparison to another test pass
-- Timing = timing ouput, TL=timeloop, dyn=dynamics, col=column.  Numbers in parens are comparison to prior test results
+- Timing = timing ouput, TL=timeloop, dyn=dynamics, col=column.  Numbers in parens are comparison to prior test results (green is less than 20% degradation, yellow is less than 50%, red is more than 50%).
 - Case = case tested
 
 The individual test results legend is as follows,
