@@ -1,3 +1,12 @@
+**45b3bfb1f3f847763fb1ca2f83861f301a7e2b95** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | CICE_6.0.dev | 2018-09-15 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 7 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 37, 1 | [52](45b3bfb1f3.conrad.pgi.180915.180751) | 
+| conrad | intel | CICE_6.0.dev | 2018-09-15 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [52](45b3bfb1f3.conrad.intel.180915.180751) | 
+| conrad | gnu | CICE_6.0.dev | 2018-09-15 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [52](45b3bfb1f3.conrad.gnu.180915.180751) | 
+| conrad | cray | CICE_6.0.dev | 2018-09-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 16, 0 | [52](45b3bfb1f3.conrad.cray.180915.180751) |
+
 **360823291861f0e752fc17ec9d2dd487d46b2927** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
