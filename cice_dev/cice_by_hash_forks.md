@@ -1,3 +1,9 @@
+**9a08fd81c07b2bb8303667961bf871da7ae17d47** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | CICE_6.0.dev | 2018-09-20 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [52](9a08fd81c0.conrad.pgi.180920.172551) |
+
 **465cd86aea792fb1d8c781f4098bd769d68c5782** :
 
 | machine | compiler | version | date | test fail | comp fail | total |

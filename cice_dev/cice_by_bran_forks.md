@@ -1,3 +1,9 @@
+**pgiopt** **https://github.com/apcraig/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | 9a08fd81c0 | 2018-09-20 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [52](9a08fd81c0.conrad.pgi.180920.172551) |
+
 **AllocDyn** **https://github.com/mhrib/cice**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
