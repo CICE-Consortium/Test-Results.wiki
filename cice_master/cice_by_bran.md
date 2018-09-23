@@ -2,6 +2,8 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | bbec5d1e16 | 2018-09-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 52 | [52](bbec5d1e16.hobart.nag.180923.060015) | 
+| hobart | intel | bbec5d1e16 | 2018-09-23 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 48 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 52 | [52](bbec5d1e16.hobart.intel.180923.060015) | 
 | gordon | pgi | bbec5d1e16 | 2018-09-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 43, 0 | [52](bbec5d1e16.gordon.pgi.180923.002521) | 
 | gordon | intel | bbec5d1e16 | 2018-09-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [52](bbec5d1e16.gordon.intel.180923.002521) | 
 | gordon | gnu | bbec5d1e16 | 2018-09-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [52](bbec5d1e16.gordon.gnu.180923.002521) | 
