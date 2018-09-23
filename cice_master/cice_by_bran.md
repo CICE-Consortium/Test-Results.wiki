@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | bbec5d1e16 | 2018-09-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [52](bbec5d1e16.conrad.pgi.180923.000121) | 
+| conrad | intel | bbec5d1e16 | 2018-09-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [52](bbec5d1e16.conrad.intel.180923.000121) | 
+| conrad | gnu | bbec5d1e16 | 2018-09-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [52](bbec5d1e16.conrad.gnu.180923.000121) | 
+| conrad | cray | bbec5d1e16 | 2018-09-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [52](bbec5d1e16.conrad.cray.180923.000121) | 
 | cheyenne | intel | bbec5d1e16 | 2018-09-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [52](bbec5d1e16.cheyenne.intel.180923.025026) | 
 | conrad | pgi | bbec5d1e16 | 2018-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 43, 0 | [52](bbec5d1e16.conrad.pgi.180922.183249) | 
 | conrad | intel | bbec5d1e16 | 2018-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [52](bbec5d1e16.conrad.intel.180922.183249) | 
