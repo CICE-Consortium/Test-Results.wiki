@@ -1,3 +1,10 @@
+**8492af9acd294368fb8ee749480165aa58b03ef1** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | intel | CICE_6.0.dev | 2018-09-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](8492af9acd.conrad.intel.180928.224122) | 
+| conrad | cray | CICE_6.0.dev | 2018-09-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](8492af9acd.conrad.cray.180928.224122) |
+
 **061ab97244fc903f1e6f04d129c4cea8cbb981a1** :
 
 | machine | compiler | version | date | test fail | comp fail | total |

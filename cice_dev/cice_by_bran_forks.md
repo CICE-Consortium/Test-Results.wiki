@@ -1,3 +1,10 @@
+**cicetestE** **https://github.com/apcraig/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | intel | 8492af9acd | 2018-09-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](8492af9acd.conrad.intel.180928.224122) | 
+| conrad | cray | 8492af9acd | 2018-09-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](8492af9acd.conrad.cray.180928.224122) |
+
 **AllocDyn4** **https://github.com/mhrib/cice**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
