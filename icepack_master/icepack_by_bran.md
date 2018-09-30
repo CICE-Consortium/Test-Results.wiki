@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | 2fc1efd8d3 | 2018-09-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 20, 0 | [26](2fc1efd8d3.gordon.pgi.180930.055119) | 
+| gordon | intel | 2fc1efd8d3 | 2018-09-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 20, 0 | [26](2fc1efd8d3.gordon.intel.180930.055119) | 
+| gordon | gnu | 2fc1efd8d3 | 2018-09-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 20, 0 | [26](2fc1efd8d3.gordon.gnu.180930.055119) | 
+| gordon | cray | 2fc1efd8d3 | 2018-09-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 20, 0 | [26](2fc1efd8d3.gordon.cray.180930.055119) | 
 | cheyenne | intel | 2fc1efd8d3 | 2018-09-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 20, 0 | [26](2fc1efd8d3.cheyenne.intel.180930.045007) | 
 | conrad | pgi | 2fc1efd8d3 | 2018-09-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 20, 0 | [26](2fc1efd8d3.conrad.pgi.180930.001450) | 
 | conrad | intel | 2fc1efd8d3 | 2018-09-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 20, 0 | [26](2fc1efd8d3.conrad.intel.180930.001450) | 
