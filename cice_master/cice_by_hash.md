@@ -2,6 +2,8 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | CICE_6.0.dev | 2018-09-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 3 | [52](8492af9acd.hobart.nag.180930.163704) | 
+| hobart | intel | CICE_6.0.dev | 2018-09-30 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 48 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 48 | [52](8492af9acd.hobart.intel.180930.163704) | 
 | gordon | pgi | CICE_6.0.dev | 2018-09-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [52](8492af9acd.gordon.pgi.180930.080550) | 
 | gordon | intel | CICE_6.0.dev | 2018-09-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [52](8492af9acd.gordon.intel.180930.080550) | 
 | gordon | gnu | CICE_6.0.dev | 2018-09-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [52](8492af9acd.gordon.gnu.180930.080550) | 
