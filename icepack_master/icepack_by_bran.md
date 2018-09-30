@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| thunder | intel | 2fc1efd8d3 | 2018-09-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 18, 2 | [26](2fc1efd8d3.thunder.intel.180930.164924) | 
 | hobart | nag | 2fc1efd8d3 | 2018-09-30 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 9 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 12, 9 | [26](2fc1efd8d3.hobart.nag.180930.163700) | 
 | hobart | intel | 2fc1efd8d3 | 2018-09-30 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 26 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](2fc1efd8d3.hobart.intel.180930.163700) | 
 | gordon | pgi | 2fc1efd8d3 | 2018-09-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 20, 0 | [26](2fc1efd8d3.gordon.pgi.180930.055119) | 
