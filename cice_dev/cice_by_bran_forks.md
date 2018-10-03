@@ -1,3 +1,12 @@
+**cicetestE** **https://github.com/apcraig/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | 627b105502 | 2018-10-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [52](627b105502.conrad.pgi.181003.172537) | 
+| conrad | intel | 627b105502 | 2018-10-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [52](627b105502.conrad.intel.181003.172537) | 
+| conrad | gnu | 627b105502 | 2018-10-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [52](627b105502.conrad.gnu.181003.172537) | 
+| conrad | cray | 627b105502 | 2018-10-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 6, 1 | [52](627b105502.conrad.cray.181003.172537) |
+
 **AllocDyn4** **https://github.com/mhrib/cice**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
