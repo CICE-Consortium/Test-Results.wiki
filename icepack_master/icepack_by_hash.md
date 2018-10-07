@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| thunder | intel | ICEPACK_v1.0.0.d0003 | 2018-10-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 7, 17 | [26](0b4ee4e33f.thunder.intel.181007.040311) | 
 | conrad | pgi | ICEPACK_v1.0.0.d0003 | 2018-10-07 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 26 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](0b4ee4e33f.conrad.pgi.181007.002534) | 
 | conrad | intel | ICEPACK_v1.0.0.d0003 | 2018-10-07 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 26 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](0b4ee4e33f.conrad.intel.181007.002534) | 
 | conrad | gnu | ICEPACK_v1.0.0.d0003 | 2018-10-07 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 26 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](0b4ee4e33f.conrad.gnu.181007.002534) | 
