@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | CICE_6.0.dev | 2018-10-07 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 41 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 41 | [41](df1b09d635.gordon.pgi.181007.154745) | 
+| gordon | intel | CICE_6.0.dev | 2018-10-07 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 41 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 41 | [41](df1b09d635.gordon.intel.181007.154745) | 
+| gordon | gnu | CICE_6.0.dev | 2018-10-07 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 41 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 41 | [41](df1b09d635.gordon.gnu.181007.154745) | 
+| gordon | cray | CICE_6.0.dev | 2018-10-07 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 41 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 41 | [41](df1b09d635.gordon.cray.181007.154745) | 
 | conrad | pgi | CICE_6.0.dev | 2018-10-07 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 41 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 41 | [41](df1b09d635.conrad.pgi.181007.032904) | 
 | conrad | intel | CICE_6.0.dev | 2018-10-07 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 41 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 41 | [41](df1b09d635.conrad.intel.181007.032904) | 
 | conrad | gnu | CICE_6.0.dev | 2018-10-07 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 41 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 41 | [41](df1b09d635.conrad.gnu.181007.032904) | 
