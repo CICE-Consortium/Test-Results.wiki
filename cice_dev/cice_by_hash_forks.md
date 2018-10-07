@@ -1,3 +1,9 @@
+**c33a7a28a349de3015251b5c652952d2bdc0a45f** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | CICE_6.0.dev | 2018-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [32](c33a7a28a3.cheyenne.intel.181006.234552) |
+
 **627b1055027984a402e92c5138a96c65e026dfb3** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
