@@ -2,6 +2,8 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | df1b09d635 | 2018-10-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [52](df1b09d635.hobart.nag.181008.173252) | 
+| hobart | intel | df1b09d635 | 2018-10-08 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 48 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 48 | [52](df1b09d635.hobart.intel.181008.173252) | 
 | conrad | pgi | df1b09d635 | 2018-10-08 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 41 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 41 | [41](df1b09d635.conrad.pgi.181008.164545) | 
 | conrad | intel | df1b09d635 | 2018-10-08 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 41 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 41 | [41](df1b09d635.conrad.intel.181008.164545) | 
 | conrad | gnu | df1b09d635 | 2018-10-08 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 41 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 41 | [41](df1b09d635.conrad.gnu.181008.164545) | 

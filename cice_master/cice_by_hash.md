@@ -2,6 +2,8 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | CICE_6.0.dev | 2018-10-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [52](df1b09d635.hobart.nag.181008.173252) | 
+| hobart | intel | CICE_6.0.dev | 2018-10-08 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 48 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 48 | [52](df1b09d635.hobart.intel.181008.173252) | 
 | thunder | intel | CICE_6.0.dev | 2018-10-07 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [52](df1b09d635.thunder.intel.181007.040314) | 
 | cheyenne | intel | CICE_6.0.dev | 2018-10-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [52](df1b09d635.cheyenne.intel.181007.025007) |
 

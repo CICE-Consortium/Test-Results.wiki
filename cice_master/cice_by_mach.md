@@ -2,6 +2,8 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.dev | df1b09d635 | nag | 2018-10-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [52](df1b09d635.hobart.nag.181008.173252) | 
+| CICE_6.0.dev | df1b09d635 | intel | 2018-10-08 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 48 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 48 | [52](df1b09d635.hobart.intel.181008.173252) | 
 | CICE_6.0.dev | 8492af9acd | nag | 2018-09-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 3 | [52](8492af9acd.hobart.nag.180930.163704) | 
 | CICE_6.0.dev | 8492af9acd | intel | 2018-09-30 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 48 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 48 | [52](8492af9acd.hobart.intel.180930.163704) | 
 | CICE_6.0.dev | bbec5d1e16 | nag | 2018-09-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 52 | [52](bbec5d1e16.hobart.nag.180923.060015) | 
