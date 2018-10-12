@@ -1,3 +1,9 @@
+**issue164** **https://github.com/mattdturner/CICE.git**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | intel | 2c9322570e | 2018-10-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 32 | [32](2c9322570e.conrad.intel.181012.190300) |
+
 **vectors** **https://github.com/duvivier/CICE.git**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
