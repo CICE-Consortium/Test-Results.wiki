@@ -90,6 +90,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_v1.0.0.d0003 | 0b4ee4e33f | intel | 2018-10-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 12, 12 | [26](0b4ee4e33f.thunder.intel.181014.040356) | 
 | ICEPACK_v1.0.0.d0003 | 0b4ee4e33f | intel | 2018-10-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 7, 17 | [26](0b4ee4e33f.thunder.intel.181007.040311) | 
 | ICEPACK_v1.0.0.d0003 | 2fc1efd8d3 | intel | 2018-09-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 18, 2 | [26](2fc1efd8d3.thunder.intel.180930.164924) | 
 | ICEPACK_v1.0.0.d0003 | 87eb863b96 | intel | 2018-09-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 16 | [26](87eb863b96.thunder.intel.180909.041903) | 
