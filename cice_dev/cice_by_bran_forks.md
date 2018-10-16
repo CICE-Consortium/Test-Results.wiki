@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | 34c5284600 | 2018-10-16 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [33](34c5284600.cheyenne.intel.181016.104600) | 
 | cheyenne | intel | 8512623310 | 2018-10-15 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [33](8512623310.cheyenne.intel.181015.231518) |
 
 **issue164** **https://github.com/mattdturner/CICE.git**:
