@@ -1,3 +1,9 @@
+**njeffery_debugZbgc3D** **https://github.com/njeffery/CICE**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| pinto | intel | abd1d6613c | 2018-10-17 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 33 | [33](abd1d6613c.pinto.intel.181017.180843) |
+
 **nml_settings** **https://github.com/duvivier/CICE.git**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
