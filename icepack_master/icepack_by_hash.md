@@ -2,6 +2,8 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | ICEPACK_v1.0.0.d0003 | 2018-10-18 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 15 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 7, 16 | [26](0b4ee4e33f.hobart.nag.181018.181947) | 
+| hobart | intel | ICEPACK_v1.0.0.d0003 | 2018-10-18 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 26 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](0b4ee4e33f.hobart.intel.181018.181947) | 
 | thunder | intel | ICEPACK_v1.0.0.d0003 | 2018-10-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 12, 12 | [26](0b4ee4e33f.thunder.intel.181014.040356) | 
 | cheyenne | intel | ICEPACK_v1.0.0.d0003 | 2018-10-14 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](0b4ee4e33f.cheyenne.intel.181014.045006) | 
 | gordon | pgi | ICEPACK_v1.0.0.d0003 | 2018-10-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](0b4ee4e33f.gordon.pgi.181014.001411) | 
