@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | fe8c815289 | 2018-10-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 3 | [53](fe8c815289.hobart.nag.181018.222613) | 
 | hobart | nag | fe8c815289 | 2018-10-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 6 | [53](fe8c815289.hobart.nag.181018.212930) | 
 | hobart | nag | fe8c815289 | 2018-10-18 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 8 | [53](fe8c815289.hobart.nag.181018.212930) | 
 | pinto | intel | abd1d6613c | 2018-10-17 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 33 | [33](abd1d6613c.pinto.intel.181017.180843) | 
