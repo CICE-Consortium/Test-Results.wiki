@@ -1,3 +1,9 @@
+**cicetestF** **https://github.com/apcraig/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | fe8c815289 | 2018-10-18 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 8 | [53](fe8c815289.hobart.nag.181018.212930) |
+
 **njeffery_debugZbgc3D** **https://github.com/njeffery/CICE**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
