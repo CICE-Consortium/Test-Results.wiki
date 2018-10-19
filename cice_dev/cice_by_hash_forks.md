@@ -1,3 +1,9 @@
+**06041dd4864888cf5a0d634a86384c5dcc753187** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | intel | CICE_6.0.dev | 2018-10-19 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 53 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 12, 41 | [53](06041dd486.conrad.intel.181019.155637) |
+
 **cb49f0b10e0bc52acd41f50164d1580f853669ed** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
