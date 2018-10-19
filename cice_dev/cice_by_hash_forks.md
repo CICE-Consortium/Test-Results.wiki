@@ -1,3 +1,9 @@
+**47507fb1c21d81d5807dc70b0a2fde99247a9205** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | CICE_6.0.dev | 2018-10-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 5 | [53](47507fb1c2.hobart.nag.181019.180822) |
+
 **06041dd4864888cf5a0d634a86384c5dcc753187** :
 
 | machine | compiler | version | date | test fail | comp fail | total |

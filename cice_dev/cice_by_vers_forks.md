@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | 47507fb1c2 | 2018-10-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 5 | [53](47507fb1c2.hobart.nag.181019.180822) | 
 | conrad | intel | 06041dd486 | 2018-10-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 3 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 3 | [53](06041dd486.conrad.intel.181019.164233) | 
 | conrad | intel | 06041dd486 | 2018-10-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 3 | [53](06041dd486.conrad.intel.181019.164233) | 
 | conrad | intel | 06041dd486 | 2018-10-19 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 53 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 12, 41 | [53](06041dd486.conrad.intel.181019.155637) | 
