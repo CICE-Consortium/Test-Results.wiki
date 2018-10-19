@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | intel | 06041dd486 | 2018-10-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 3 | [53](06041dd486.conrad.intel.181019.164233) | 
 | conrad | intel | 06041dd486 | 2018-10-19 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 53 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 12, 41 | [53](06041dd486.conrad.intel.181019.155637) | 
 | conrad | pgi | cb49f0b10e | 2018-10-19 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 1 | [53](cb49f0b10e.conrad.pgi.181019.022542) | 
 | conrad | intel | cb49f0b10e | 2018-10-19 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 3 | [53](cb49f0b10e.conrad.intel.181019.022542) | 
