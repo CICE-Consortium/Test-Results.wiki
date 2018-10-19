@@ -21,6 +21,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.dev | 06041dd486 | intel | 2018-10-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 3 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 3 | [53](06041dd486.conrad.intel.181019.164233) | 
 | CICE_6.0.dev | 06041dd486 | intel | 2018-10-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 3 | [53](06041dd486.conrad.intel.181019.164233) | 
 | CICE_6.0.dev | 06041dd486 | intel | 2018-10-19 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 53 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 12, 41 | [53](06041dd486.conrad.intel.181019.155637) | 
 | CICE_6.0.dev | cb49f0b10e | pgi | 2018-10-19 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 1 | [53](cb49f0b10e.conrad.pgi.181019.022542) | 
