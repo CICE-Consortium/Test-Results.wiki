@@ -22,6 +22,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.dev | 47507fb1c2 | intel | 2018-10-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 4 | [53](47507fb1c2.conrad.intel.181019.212510) | 
 | CICE_6.0.dev | 47507fb1c2 | pgi | 2018-10-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 2 | [53](47507fb1c2.conrad.pgi.181019.175411) | 
 | CICE_6.0.dev | 47507fb1c2 | intel | 2018-10-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 2 | [53](47507fb1c2.conrad.intel.181019.175411) | 
 | CICE_6.0.dev | 47507fb1c2 | gnu | 2018-10-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 3 | [53](47507fb1c2.conrad.gnu.181019.175411) | 
