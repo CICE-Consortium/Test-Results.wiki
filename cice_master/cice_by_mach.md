@@ -2,6 +2,8 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.dev | 4671a1cb60 | nag | 2018-10-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 6 | [53](4671a1cb60.hobart.nag.181021.001711) | 
+| CICE_6.0.dev | 4671a1cb60 | intel | 2018-10-21 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 49, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 49 | [53](4671a1cb60.hobart.intel.181021.001711) | 
 | CICE_6.0.dev | b06322edd4 | nag | 2018-10-18 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 5 | [53](b06322edd4.hobart.nag.181018.181951) | 
 | CICE_6.0.dev | b06322edd4 | intel | 2018-10-18 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 49 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 49 | [53](b06322edd4.hobart.intel.181018.181951) | 
 | CICE_6.0.dev | b06322edd4 | nag | 2018-10-18 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 33 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 34 | [53](b06322edd4.hobart.nag.181018.181951) | 
