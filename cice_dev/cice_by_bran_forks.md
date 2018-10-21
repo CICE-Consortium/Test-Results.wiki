@@ -108,6 +108,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| pinto | intel | 2689ed4109 | 2018-10-21 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 34 | [34](2689ed4109.pinto.intel.181021.130806) | 
 | conrad | intel | e3bea899c1 | 2018-10-12 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 33 | [33](e3bea899c1.conrad.intel.181012.155905) | 
 | conrad | intel | b5fe395ecd | 2018-08-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 3 | [31](b5fe395ecd.conrad.intel.180803.181058) |
 
