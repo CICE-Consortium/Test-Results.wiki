@@ -27,6 +27,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| pinto | intel | acbd01a5c7 | 2018-10-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 39 | [39](acbd01a5c7.pinto.intel.181023.195142) | 
 | conrad | pgi | acbd01a5c7 | 2018-10-23 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 5 | [5](acbd01a5c7.conrad.pgi.181023.173329) | 
 | conrad | intel | acbd01a5c7 | 2018-10-23 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 5 | [5](acbd01a5c7.conrad.intel.181023.173329) | 
 | conrad | gnu | acbd01a5c7 | 2018-10-23 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 5 | [5](acbd01a5c7.conrad.gnu.181023.173329) | 
