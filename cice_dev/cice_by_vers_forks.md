@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | acbd01a5c7 | 2018-10-23 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 5 | [5](acbd01a5c7.conrad.pgi.181023.173329) | 
+| conrad | intel | acbd01a5c7 | 2018-10-23 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 5 | [5](acbd01a5c7.conrad.intel.181023.173329) | 
+| conrad | gnu | acbd01a5c7 | 2018-10-23 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 5 | [5](acbd01a5c7.conrad.gnu.181023.173329) | 
+| conrad | cray | acbd01a5c7 | 2018-10-23 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 5 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 5 | [5](acbd01a5c7.conrad.cray.181023.173329) | 
 | conrad | pgi | 4626b06224 | 2018-10-21 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 6, 5 | [54](4626b06224.conrad.pgi.181021.235012) | 
 | conrad | intel | 4626b06224 | 2018-10-21 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 6, 5 | [54](4626b06224.conrad.intel.181021.235012) | 
 | conrad | gnu | 4626b06224 | 2018-10-21 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 6, 6 | [54](4626b06224.conrad.gnu.181021.235012) | 
