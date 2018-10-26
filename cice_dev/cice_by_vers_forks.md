@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | 9f47dacbd0 | 2018-10-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 7 | [59](9f47dacbd0.conrad.pgi.181026.054211) | 
+| conrad | intel | 9f47dacbd0 | 2018-10-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 5 | [59](9f47dacbd0.conrad.intel.181026.054211) | 
+| conrad | gnu | 9f47dacbd0 | 2018-10-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 5 | [59](9f47dacbd0.conrad.gnu.181026.054211) | 
+| conrad | cray | 9f47dacbd0 | 2018-10-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 7 | [59](9f47dacbd0.conrad.cray.181026.054211) | 
 | pinto | intel | 9f47dacbd0 | 2018-10-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 39 | [39](9f47dacbd0.pinto.intel.181026.131608) | 
 | pinto | intel | acbd01a5c7 | 2018-10-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 39 | [39](acbd01a5c7.pinto.intel.181023.195142) | 
 | conrad | pgi | acbd01a5c7 | 2018-10-23 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 5 | [5](acbd01a5c7.conrad.pgi.181023.173329) | 
