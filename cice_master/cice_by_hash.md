@@ -1,3 +1,10 @@
+**436035b52db570520caa5bdf80fd71364d5b0f9c** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | CICE_6.0.dev | 2018-11-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 43, 13 | [59](436035b52d.hobart.nag.181103.165640) | 
+| hobart | intel | CICE_6.0.dev | 2018-11-03 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 54, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 55 | [59](436035b52d.hobart.intel.181103.165640) |
+
 **e6b9fee8db55f308d6d72de0ae71389c3fd7cda2** :
 
 | machine | compiler | version | date | test fail | comp fail | total |

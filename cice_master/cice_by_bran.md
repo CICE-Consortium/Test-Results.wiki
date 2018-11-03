@@ -2,6 +2,8 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | 436035b52d | 2018-11-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 43, 13 | [59](436035b52d.hobart.nag.181103.165640) | 
+| hobart | intel | 436035b52d | 2018-11-03 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 54, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 55 | [59](436035b52d.hobart.intel.181103.165640) | 
 | gordon | pgi | e6b9fee8db | 2018-11-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 53 | [53](e6b9fee8db.gordon.pgi.181101.131351) | 
 | gordon | intel | e6b9fee8db | 2018-11-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 53 | [53](e6b9fee8db.gordon.intel.181101.131351) | 
 | gordon | gnu | e6b9fee8db | 2018-11-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 53 | [53](e6b9fee8db.gordon.gnu.181101.131351) | 
