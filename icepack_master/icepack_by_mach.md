@@ -2,6 +2,8 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_v1.0.0.d0003 | 0b4ee4e33f | nag | 2018-11-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](0b4ee4e33f.hobart.nag.181104.060011) | 
+| ICEPACK_v1.0.0.d0003 | 0b4ee4e33f | intel | 2018-11-04 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 8 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 14 | [26](0b4ee4e33f.hobart.intel.181104.060011) | 
 | ICEPACK_v1.0.0.d0003 | 0b4ee4e33f | nag | 2018-11-03 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 12 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 12 | [26](0b4ee4e33f.hobart.nag.181103.165636) | 
 | ICEPACK_v1.0.0.d0003 | 0b4ee4e33f | intel | 2018-11-03 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 26 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](0b4ee4e33f.hobart.intel.181103.165636) | 
 | ICEPACK_v1.0.0.d0003 | 0b4ee4e33f | nag | 2018-10-29 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 12 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 13 | [26](0b4ee4e33f.hobart.nag.181029.153634) | 
