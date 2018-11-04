@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | 436035b52d | 2018-11-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 53, 0 | [59](436035b52d.conrad.pgi.181104.035145) | 
+| conrad | intel | 436035b52d | 2018-11-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 53, 0 | [59](436035b52d.conrad.intel.181104.035145) | 
+| conrad | gnu | 436035b52d | 2018-11-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 53, 0 | [59](436035b52d.conrad.gnu.181104.035145) | 
+| conrad | cray | 436035b52d | 2018-11-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 53, 0 | [59](436035b52d.conrad.cray.181104.035145) | 
 | thunder | intel | 436035b52d | 2018-11-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 53, 0 | [59](436035b52d.thunder.intel.181104.040259) | 
 | cheyenne | intel | 436035b52d | 2018-11-04 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 51, 2 | [59](436035b52d.cheyenne.intel.181104.025008) | 
 | gordon | pgi | 436035b52d | 2018-11-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 53, 0 | [59](436035b52d.gordon.pgi.181104.010950) | 
