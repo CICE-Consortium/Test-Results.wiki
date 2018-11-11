@@ -1,3 +1,12 @@
+**5d22a61ada14c8d0ec9c50c615df80b4a036ad53** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | ICEPACK_v1.0.0.d0003 | 2018-11-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5d22a61ada.conrad.pgi.181111.000138) | 
+| conrad | intel | ICEPACK_v1.0.0.d0003 | 2018-11-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5d22a61ada.conrad.intel.181111.000138) | 
+| conrad | gnu | ICEPACK_v1.0.0.d0003 | 2018-11-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5d22a61ada.conrad.gnu.181111.000138) | 
+| conrad | cray | ICEPACK_v1.0.0.d0003 | 2018-11-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5d22a61ada.conrad.cray.181111.000138) |
+
 **d72be72a60021a7d47947d44be7cdacc6230ee86** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
