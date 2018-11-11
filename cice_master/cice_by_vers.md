@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| thunder | intel | b32cfa6bc2 | 2018-11-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [59](b32cfa6bc2.thunder.intel.181111.054813) | 
 | hobart | nag | b32cfa6bc2 | 2018-11-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 43, 13 | [59](b32cfa6bc2.hobart.nag.181111.070016) | 
 | hobart | intel | b32cfa6bc2 | 2018-11-11 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 54, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 55 | [59](b32cfa6bc2.hobart.intel.181111.070016) | 
 | conrad | pgi | b32cfa6bc2 | 2018-11-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [59](b32cfa6bc2.conrad.pgi.181111.011242) | 
