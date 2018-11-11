@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | CICE_6.0.dev | 2018-11-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [59](b32cfa6bc2.conrad.pgi.181111.011242) | 
+| conrad | intel | CICE_6.0.dev | 2018-11-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [59](b32cfa6bc2.conrad.intel.181111.011242) | 
+| conrad | gnu | CICE_6.0.dev | 2018-11-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [59](b32cfa6bc2.conrad.gnu.181111.011242) | 
+| conrad | cray | CICE_6.0.dev | 2018-11-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [59](b32cfa6bc2.conrad.cray.181111.011242) | 
 | cheyenne | intel | CICE_6.0.dev | 2018-11-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 2 | [59](b32cfa6bc2.cheyenne.intel.181111.035012) |
 
 **060d0f0abbd62f39d23c285313668bbc855ea396** :
