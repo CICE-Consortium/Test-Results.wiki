@@ -25,6 +25,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.dev | 770bd8f231 | pgi | 2018-11-16 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 8 | [67](770bd8f231.conrad.pgi.181116.015023) | 
+| CICE_6.0.dev | 770bd8f231 | intel | 2018-11-16 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 8 | [67](770bd8f231.conrad.intel.181116.015023) | 
+| CICE_6.0.dev | 770bd8f231 | gnu | 2018-11-16 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 8 | [67](770bd8f231.conrad.gnu.181116.015023) | 
+| CICE_6.0.dev | 770bd8f231 | cray | 2018-11-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 8 | [67](770bd8f231.conrad.cray.181116.015023) | 
 | CICE_6.0.dev | a5364f0e82 | pgi | 2018-11-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [59](a5364f0e82.conrad.pgi.181101.161455) | 
 | CICE_6.0.dev | a5364f0e82 | intel | 2018-11-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [59](a5364f0e82.conrad.intel.181101.161455) | 
 | CICE_6.0.dev | a5364f0e82 | gnu | 2018-11-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [59](a5364f0e82.conrad.gnu.181101.161455) | 

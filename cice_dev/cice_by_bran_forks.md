@@ -1,3 +1,12 @@
+**tracer_init** **https://github.com/eclare108213/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | 770bd8f231 | 2018-11-16 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 8 | [67](770bd8f231.conrad.pgi.181116.015023) | 
+| conrad | intel | 770bd8f231 | 2018-11-16 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 8 | [67](770bd8f231.conrad.intel.181116.015023) | 
+| conrad | gnu | 770bd8f231 | 2018-11-16 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 8 | [67](770bd8f231.conrad.gnu.181116.015023) | 
+| conrad | cray | 770bd8f231 | 2018-11-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 8 | [67](770bd8f231.conrad.cray.181116.015023) |
+
 **bathy** **https://github.com/dabail10/cice**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
