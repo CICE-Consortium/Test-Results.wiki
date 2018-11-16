@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | ef15baf9d4 | 2018-11-16 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 9 | [67](ef15baf9d4.conrad.pgi.181116.192905) | 
+| conrad | intel | ef15baf9d4 | 2018-11-16 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 9 | [67](ef15baf9d4.conrad.intel.181116.192905) | 
+| conrad | gnu | ef15baf9d4 | 2018-11-16 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 9 | [67](ef15baf9d4.conrad.gnu.181116.192905) | 
+| conrad | cray | ef15baf9d4 | 2018-11-16 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 9 | [67](ef15baf9d4.conrad.cray.181116.192905) | 
 | onyx | intel | b32cfa6bc2 | 2018-11-12 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [59](b32cfa6bc2.onyx.intel.181112.172819) | 
 | onyx | gnu | b32cfa6bc2 | 2018-11-12 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [59](b32cfa6bc2.onyx.gnu.181112.172819) | 
 | onyx | cray | b32cfa6bc2 | 2018-11-12 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [59](b32cfa6bc2.onyx.cray.181112.172819) | 
