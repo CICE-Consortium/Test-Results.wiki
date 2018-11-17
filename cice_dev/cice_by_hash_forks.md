@@ -1,3 +1,9 @@
+**e04a72d86de0faabcd671a3592b47fb71ea5ce6d** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| pinto | intel | CICE_6.0.dev | 2018-11-17 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 2 | [47](e04a72d86d.pinto.intel.181117.073607) |
+
 **770bd8f231412957a172f1cbe08fbb9b2f19c37a** :
 
 | machine | compiler | version | date | test fail | comp fail | total |

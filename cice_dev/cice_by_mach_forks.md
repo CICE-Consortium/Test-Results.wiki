@@ -13,6 +13,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.dev | e04a72d86d | intel | 2018-11-17 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 2 | [47](e04a72d86d.pinto.intel.181117.073607) | 
 | CICE_6.0.dev | 9f47dacbd0 | intel | 2018-10-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 39 | [39](9f47dacbd0.pinto.intel.181026.131608) | 
 | CICE_6.0.dev | acbd01a5c7 | intel | 2018-10-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 39 | [39](acbd01a5c7.pinto.intel.181023.195142) | 
 | CICE_6.0.dev | 2689ed4109 | intel | 2018-10-21 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 34 | [34](2689ed4109.pinto.intel.181021.130806) | 

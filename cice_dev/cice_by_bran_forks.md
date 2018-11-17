@@ -1,3 +1,9 @@
+**cleanup1** **https://github.com/eclare108213/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| pinto | intel | e04a72d86d | 2018-11-17 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 2 | [47](e04a72d86d.pinto.intel.181117.073607) |
+
 **tracer_init** **https://github.com/eclare108213/cice**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
