@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | ICEPACK_v1.0.0.d0003 | 2018-11-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5d22a61ada.conrad.pgi.181118.000552) | 
+| conrad | intel | ICEPACK_v1.0.0.d0003 | 2018-11-18 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5d22a61ada.conrad.intel.181118.000552) | 
+| conrad | gnu | ICEPACK_v1.0.0.d0003 | 2018-11-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5d22a61ada.conrad.gnu.181118.000552) | 
+| conrad | cray | ICEPACK_v1.0.0.d0003 | 2018-11-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5d22a61ada.conrad.cray.181118.000552) | 
 | thunder | intel | ICEPACK_v1.0.0.d0003 | 2018-11-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5d22a61ada.thunder.intel.181111.060320) | 
 | hobart | nag | ICEPACK_v1.0.0.d0003 | 2018-11-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5d22a61ada.hobart.nag.181111.070012) | 
 | hobart | intel | ICEPACK_v1.0.0.d0003 | 2018-11-11 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 14 | [26](5d22a61ada.hobart.intel.181111.070012) | 
