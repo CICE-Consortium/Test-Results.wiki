@@ -1,3 +1,9 @@
+**cleanup2** **https://github.com/eclare108213/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| pinto | intel | 2946264a6f | 2018-11-18 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 2 | [47](2946264a6f.pinto.intel.181118.022143) |
+
 **cleanup1** **https://github.com/eclare108213/cice**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
