@@ -122,6 +122,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_v1.0.0.d0003 | 5d22a61ada | intel | 2018-11-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6, 18 | [26](5d22a61ada.thunder.intel.181118.050456) | 
 | ICEPACK_v1.0.0.d0003 | 5d22a61ada | intel | 2018-11-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5d22a61ada.thunder.intel.181111.060320) | 
 | ICEPACK_v1.0.0.d0003 | 0b4ee4e33f | intel | 2018-10-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](0b4ee4e33f.thunder.intel.181028.041355) | 
 | ICEPACK_v1.0.0.d0003 | 0b4ee4e33f | intel | 2018-10-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](0b4ee4e33f.thunder.intel.181021.040032) | 
