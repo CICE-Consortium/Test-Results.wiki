@@ -43,6 +43,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.dev | 2946264a6f | pgi | 2018-11-18 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 8 | [67](2946264a6f.gordon.pgi.181118.000244) | 
+| CICE_6.0.dev | 2946264a6f | intel | 2018-11-18 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 8 | [67](2946264a6f.gordon.intel.181118.000244) | 
+| CICE_6.0.dev | 2946264a6f | gnu | 2018-11-18 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 8 | [67](2946264a6f.gordon.gnu.181118.000244) | 
+| CICE_6.0.dev | 2946264a6f | cray | 2018-11-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 8 | [67](2946264a6f.gordon.cray.181118.000244) | 
 | CICE_6.0.dev | b32cfa6bc2 | pgi | 2018-11-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [59](b32cfa6bc2.gordon.pgi.181111.051415) | 
 | CICE_6.0.dev | b32cfa6bc2 | intel | 2018-11-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [59](b32cfa6bc2.gordon.intel.181111.051415) | 
 | CICE_6.0.dev | b32cfa6bc2 | gnu | 2018-11-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [59](b32cfa6bc2.gordon.gnu.181111.051415) | 
