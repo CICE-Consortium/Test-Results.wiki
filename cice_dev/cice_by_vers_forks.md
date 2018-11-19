@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| pinto | intel | a770e5b771 | 2018-11-19 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 2 | [47](a770e5b771.pinto.intel.181119.014537) | 
 | pinto | intel | 2946264a6f | 2018-11-18 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 2 | [47](2946264a6f.pinto.intel.181118.022143) | 
 | pinto | intel | e04a72d86d | 2018-11-17 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 2 | [47](e04a72d86d.pinto.intel.181117.073607) | 
 | conrad | pgi | 770bd8f231 | 2018-11-16 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 8 | [67](770bd8f231.conrad.pgi.181116.015023) | 
