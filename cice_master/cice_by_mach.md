@@ -36,6 +36,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.0 | a1cc9a54b0 | intel | 2018-11-21 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 56, 10 | [67](a1cc9a54b0.onyx.intel.181121.165055) | 
+| CICE_6.0.0 | a1cc9a54b0 | gnu | 2018-11-21 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 8, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 49, 17 | [67](a1cc9a54b0.onyx.gnu.181121.165055) | 
+| CICE_6.0.0 | a1cc9a54b0 | cray | 2018-11-21 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 53, 13 | [67](a1cc9a54b0.onyx.cray.181121.165055) | 
 | CICE_6.0.dev | b32cfa6bc2 | intel | 2018-11-12 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [59](b32cfa6bc2.onyx.intel.181112.172819) | 
 | CICE_6.0.dev | b32cfa6bc2 | gnu | 2018-11-12 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [59](b32cfa6bc2.onyx.gnu.181112.172819) | 
 | CICE_6.0.dev | b32cfa6bc2 | cray | 2018-11-12 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [59](b32cfa6bc2.onyx.cray.181112.172819) | 
