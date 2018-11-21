@@ -1,3 +1,10 @@
+**ICEPACK_v1.1.0** :
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | c88604761c | 2018-11-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](c88604761c.hobart.nag.181121.060148) | 
+| hobart | intel | c88604761c | 2018-11-21 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 25 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 25 | [26](c88604761c.hobart.intel.181121.060148) |
+
 **ICEPACK_v1.0.0.d0003** :
 
 | machine | compiler | hash | date | test fail | comp fail | total |
