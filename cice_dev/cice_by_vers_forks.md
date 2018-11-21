@@ -1,3 +1,12 @@
+**CICE_6.0.0** :
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | 0f6f079eab | 2018-11-20 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 63, 0 | [67](0f6f079eab.conrad.pgi.181120.232756) | 
+| conrad | intel | 0f6f079eab | 2018-11-20 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 63, 1 | [67](0f6f079eab.conrad.intel.181120.232756) | 
+| conrad | gnu | 0f6f079eab | 2018-11-20 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 56, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 56 | [56](0f6f079eab.conrad.gnu.181120.232756) | 
+| conrad | cray | 0f6f079eab | 2018-11-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 63, 0 | [67](0f6f079eab.conrad.cray.181120.232756) |
+
 **CICE_6.0.dev** :
 
 | machine | compiler | hash | date | test fail | comp fail | total |
