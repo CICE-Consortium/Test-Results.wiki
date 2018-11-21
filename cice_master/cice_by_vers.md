@@ -1,3 +1,9 @@
+**CICE_6.0.0** :
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | a1cc9a54b0 | 2018-11-21 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 63, 1 | [67](a1cc9a54b0.cheyenne.intel.181121.062806) |
+
 **CICE_6.0.dev** :
 
 | machine | compiler | hash | date | test fail | comp fail | total |
