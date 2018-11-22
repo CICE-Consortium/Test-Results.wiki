@@ -2,6 +2,8 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | 0681335837 | 2018-11-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 66 | [67](0681335837.hobart.nag.181122.000125) | 
+| hobart | intel | 0681335837 | 2018-11-22 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 58, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 67 | [67](0681335837.hobart.intel.181122.000125) | 
 | onyx | intel | 0681335837 | 2018-11-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 60, 3 | [67](0681335837.onyx.intel.181122.002136) | 
 | onyx | gnu | 0681335837 | 2018-11-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 54, 9 | [67](0681335837.onyx.gnu.181122.002136) | 
 | onyx | cray | 0681335837 | 2018-11-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 60, 3 | [67](0681335837.onyx.cray.181122.002136) | 
