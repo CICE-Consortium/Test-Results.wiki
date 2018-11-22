@@ -2,6 +2,9 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | 0681335837 | 2018-11-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 60, 3 | [67](0681335837.onyx.intel.181122.002136) | 
+| onyx | gnu | 0681335837 | 2018-11-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 54, 9 | [67](0681335837.onyx.gnu.181122.002136) | 
+| onyx | cray | 0681335837 | 2018-11-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 60, 3 | [67](0681335837.onyx.cray.181122.002136) | 
 | thunder | intel | 0681335837 | 2018-11-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 63, 0 | [67](0681335837.thunder.intel.181122.002012) | 
 | cheyenne | intel | 0681335837 | 2018-11-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 63, 0 | [67](0681335837.cheyenne.intel.181122.000126) | 
 | onyx | intel | a1cc9a54b0 | 2018-11-21 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 56, 10 | [67](a1cc9a54b0.onyx.intel.181121.165055) | 
