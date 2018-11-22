@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| thunder | intel | 0681335837 | 2018-11-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 63, 0 | [67](0681335837.thunder.intel.181122.002012) | 
 | cheyenne | intel | 0681335837 | 2018-11-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 63, 0 | [67](0681335837.cheyenne.intel.181122.000126) | 
 | onyx | intel | a1cc9a54b0 | 2018-11-21 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 56, 10 | [67](a1cc9a54b0.onyx.intel.181121.165055) | 
 | onyx | gnu | a1cc9a54b0 | 2018-11-21 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 8, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 49, 17 | [67](a1cc9a54b0.onyx.gnu.181121.165055) | 
