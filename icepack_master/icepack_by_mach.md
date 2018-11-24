@@ -2,6 +2,8 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_v1.1.0 | 45df1ab41d | nag | 2018-11-24 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 11 | [26](45df1ab41d.hobart.nag.181124.221355) | 
+| ICEPACK_v1.1.0 | 45df1ab41d | intel | 2018-11-24 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 26 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](45df1ab41d.hobart.intel.181124.221355) | 
 | ICEPACK_v1.1.0 | c88604761c | nag | 2018-11-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](c88604761c.hobart.nag.181121.060148) | 
 | ICEPACK_v1.1.0 | c88604761c | intel | 2018-11-21 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 25 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 25 | [26](c88604761c.hobart.intel.181121.060148) | 
 | ICEPACK_v1.0.0.d0003 | 5d22a61ada | nag | 2018-11-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5d22a61ada.hobart.nag.181119.025620) | 
