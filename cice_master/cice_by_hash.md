@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | CICE_6.0.0 | 2018-11-25 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [67](0681335837.conrad.pgi.181125.001108) | 
+| conrad | intel | CICE_6.0.0 | 2018-11-25 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [67](0681335837.conrad.intel.181125.001108) | 
+| conrad | gnu | CICE_6.0.0 | 2018-11-25 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [67](0681335837.conrad.gnu.181125.001108) | 
+| conrad | cray | CICE_6.0.0 | 2018-11-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [67](0681335837.conrad.cray.181125.001108) | 
 | hobart | nag | CICE_6.0.0 | 2018-11-24 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [67](0681335837.hobart.nag.181124.221359) | 
 | hobart | intel | CICE_6.0.0 | 2018-11-24 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 58, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 58 | [67](0681335837.hobart.intel.181124.221359) | 
 | onyx | intel | CICE_6.0.0 | 2018-11-24 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 2 | [67](0681335837.onyx.intel.181124.221616) | 
