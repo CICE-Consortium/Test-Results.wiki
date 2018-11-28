@@ -1,3 +1,12 @@
+**eaphh1** **https://github.com/apcraig/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | 319ad6802a | 2018-11-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 1 | [67](319ad6802a.conrad.pgi.181128.035030) | 
+| conrad | intel | 319ad6802a | 2018-11-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 1 | [67](319ad6802a.conrad.intel.181128.035030) | 
+| conrad | gnu | 319ad6802a | 2018-11-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 1 | [67](319ad6802a.conrad.gnu.181128.035030) | 
+| conrad | cray | 319ad6802a | 2018-11-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | [67](319ad6802a.conrad.cray.181128.035030) |
+
 **rasmB** **https://github.com/apcraig/cice**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
