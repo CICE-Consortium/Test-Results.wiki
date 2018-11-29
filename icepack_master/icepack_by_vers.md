@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | 4ca015faea | 2018-11-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](4ca015faea.conrad.pgi.181129.195309) | 
+| conrad | intel | 4ca015faea | 2018-11-29 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](4ca015faea.conrad.intel.181129.195309) | 
+| conrad | gnu | 4ca015faea | 2018-11-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](4ca015faea.conrad.gnu.181129.195309) | 
+| conrad | cray | 4ca015faea | 2018-11-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](4ca015faea.conrad.cray.181129.195309) | 
 | thunder | intel | 4ca015faea | 2018-11-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](4ca015faea.thunder.intel.181129.201118) | 
 | hobart | nag | 4ca015faea | 2018-11-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](4ca015faea.hobart.nag.181129.195455) | 
 | hobart | intel | 4ca015faea | 2018-11-29 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 24 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 24 | [26](4ca015faea.hobart.intel.181129.195455) | 
