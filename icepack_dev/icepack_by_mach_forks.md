@@ -1,3 +1,9 @@
+**badger** :
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_v1.1.0 | 9391a752f7 | intel | 2018-11-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](9391a752f7.badger.intel.181129.203223) |
+
 **hobart** :
 
 | version | hash | compiler | date | test fail | comp fail | total |
