@@ -2,6 +2,8 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | 2f79cb3140 | 2018-11-29 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 57, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 57 | [57](2f79cb3140.hobart.nag.181129.195459) | 
+| hobart | intel | 2f79cb3140 | 2018-11-29 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 59, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 59 | [68](2f79cb3140.hobart.intel.181129.195459) | 
 | thunder | intel | 2f79cb3140 | 2018-11-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 2 | [68](2f79cb3140.thunder.intel.181129.201125) | 
 | cheyenne | intel | 2f79cb3140 | 2018-11-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 2 | [68](2f79cb3140.cheyenne.intel.181129.195347) | 
 | thunder | intel | 0681335837 | 2018-11-25 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [67](0681335837.thunder.intel.181125.051010) | 
