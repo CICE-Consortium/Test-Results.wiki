@@ -2,6 +2,8 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | ICEPACK_v1.1.0 | 2018-11-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](4ca015faea.hobart.nag.181129.195455) | 
+| hobart | intel | ICEPACK_v1.1.0 | 2018-11-29 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 24 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 24 | [26](4ca015faea.hobart.intel.181129.195455) | 
 | cheyenne | intel | ICEPACK_v1.1.0 | 2018-11-29 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](4ca015faea.cheyenne.intel.181129.195400) |
 
 **45df1ab41d50c30b16516ef131d1381f38a8e298** :
