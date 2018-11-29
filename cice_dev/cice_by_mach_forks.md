@@ -1,3 +1,9 @@
+**badger** :
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.0 | 591ea07e5e | intel | 2018-11-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 48 | [48](591ea07e5e.badger.intel.181129.173415) |
+
 **hobart** :
 
 | version | hash | compiler | date | test fail | comp fail | total |

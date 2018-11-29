@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| badger | intel | 591ea07e5e | 2018-11-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 48 | [48](591ea07e5e.badger.intel.181129.173415) | 
 | conrad | pgi | c3478b3c6f | 2018-11-29 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | [68](c3478b3c6f.conrad.pgi.181129.044848) | 
 | conrad | intel | c3478b3c6f | 2018-11-29 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | [68](c3478b3c6f.conrad.intel.181129.044848) | 
 | conrad | gnu | c3478b3c6f | 2018-11-29 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | [68](c3478b3c6f.conrad.gnu.181129.044848) | 

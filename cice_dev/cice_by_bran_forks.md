@@ -1,3 +1,9 @@
+**cleanup3** **https://github.com/eclare108213/CICE**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| badger | intel | 591ea07e5e | 2018-11-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 48 | [48](591ea07e5e.badger.intel.181129.173415) |
+
 **advection_test** **https://github.com/phil-blain/cice**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
