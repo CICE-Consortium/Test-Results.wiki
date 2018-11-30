@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| badger | intel | 5871333f9d | 2018-11-30 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 5, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 48 | [48](5871333f9d.badger.intel.181130.163444) | 
 | gordon | pgi | 5871333f9d | 2018-11-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](5871333f9d.gordon.pgi.181130.030703) | 
 | gordon | intel | 5871333f9d | 2018-11-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](5871333f9d.gordon.intel.181130.030703) | 
 | gordon | gnu | 5871333f9d | 2018-11-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](5871333f9d.gordon.gnu.181130.030703) | 
