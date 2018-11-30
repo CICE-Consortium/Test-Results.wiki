@@ -1,3 +1,12 @@
+**cda18aa2b2506c6a41844b67f17ba74aba7135ca** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | CICE_6.0.0 | 2018-11-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 67 | [67](cda18aa2b2.gordon.pgi.181129.172756) | 
+| gordon | intel | CICE_6.0.0 | 2018-11-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 67 | [67](cda18aa2b2.gordon.intel.181129.172756) | 
+| gordon | gnu | CICE_6.0.0 | 2018-11-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 67 | [67](cda18aa2b2.gordon.gnu.181129.172756) | 
+| gordon | cray | CICE_6.0.0 | 2018-11-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 67 | [67](cda18aa2b2.gordon.cray.181129.172756) |
+
 **5871333f9deefc36a1fd1e321e6278e2abc9b52c** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
