@@ -2,6 +2,8 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | 5871333f9d | 2018-11-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 63 | [68](5871333f9d.hobart.nag.181130.173906) | 
+| hobart | intel | 5871333f9d | 2018-11-30 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 59, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 68 | [68](5871333f9d.hobart.intel.181130.173906) | 
 | badger | intel | 5871333f9d | 2018-11-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 48 | [48](5871333f9d.badger.intel.181130.163444) | 
 | badger | intel | 5871333f9d | 2018-11-30 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 5, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 48 | [48](5871333f9d.badger.intel.181130.163444) | 
 | gordon | pgi | 5871333f9d | 2018-11-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](5871333f9d.gordon.pgi.181130.030703) | 
