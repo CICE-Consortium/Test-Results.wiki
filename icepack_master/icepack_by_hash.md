@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| thunder | intel | ICEPACK_v1.1.0 | 2018-11-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](64a4505f3b.thunder.intel.181130.031120) | 
 | cheyenne | intel | ICEPACK_v1.1.0 | 2018-11-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](64a4505f3b.cheyenne.intel.181130.030932) |
 
 **4ca015faeaa5402b8cd343cba96d3c5deaf6f577** :
