@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| thunder | intel | CICE_6.0.0 | 2018-11-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](5871333f9d.thunder.intel.181130.031123) | 
 | cheyenne | intel | CICE_6.0.0 | 2018-11-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](5871333f9d.cheyenne.intel.181130.030916) |
 
 **2f79cb314051ece262b7497dd197831559d66ee7** :
