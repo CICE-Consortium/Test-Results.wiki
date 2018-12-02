@@ -2,6 +2,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.0 | 5871333f9d | intel | 2018-11-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 48 | [48](5871333f9d.badger.intel.181130.163444) | 
 | CICE_6.0.0 | 5871333f9d | intel | 2018-11-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 48 | [48](5871333f9d.badger.intel.181130.163444) | 
 | CICE_6.0.0 | 5871333f9d | intel | 2018-11-30 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 5, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 48 | [48](5871333f9d.badger.intel.181130.163444) |
 
