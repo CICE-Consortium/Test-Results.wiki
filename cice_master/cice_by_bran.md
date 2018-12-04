@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| thunder | intel | ab6804246f | 2018-12-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](ab6804246f.thunder.intel.181203.233138) | 
 | gordon | pgi | ab6804246f | 2018-12-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](ab6804246f.gordon.pgi.181203.232728) | 
 | gordon | intel | ab6804246f | 2018-12-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](ab6804246f.gordon.intel.181203.232728) | 
 | gordon | gnu | ab6804246f | 2018-12-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](ab6804246f.gordon.gnu.181203.232728) | 
