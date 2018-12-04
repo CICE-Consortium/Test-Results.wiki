@@ -12,6 +12,7 @@ CICE:
 * [Dev by branch](cice_by_bran_forks)
 
 Icepack:
+* [Icepack1.1.0](icepack1.1.0)
 * [Icepack1.0.0](icepack1.0.0)
 * [Master by hash](icepack_by_hash)
 * [Master by version](icepack_by_vers)
