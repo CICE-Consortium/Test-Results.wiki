@@ -1,4 +1,0 @@
-- [[by hash|icepack1.0_by_hash]]
-- [[by version|icepack1.0_by_vers]]
-- [[by machine|icepack1.0_by_mach]]
-- [[by branch|icepack1.0_by_bran]]
