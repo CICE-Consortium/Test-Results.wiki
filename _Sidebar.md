@@ -2,6 +2,7 @@
 * [Legend and Notes](legend)
 
 CICE:
+* [CICE6.0.0](CICE6.0.0)
 * [Master by hash](cice_by_hash)
 * [Master by version](cice_by_vers)
 * [Master by machine](cice_by_mach)
@@ -12,8 +13,8 @@ CICE:
 * [Dev by branch](cice_by_bran_forks)
 
 Icepack:
-* [Icepack1.1.0](icepack1.1.0)
-* [Icepack1.0.0](icepack1.0.0)
+* [Icepack1.1.0](Icepack1.1.0)
+* [Icepack1.0.0](Icepack1.0.0)
 * [Master by hash](icepack_by_hash)
 * [Master by version](icepack_by_vers)
 * [Master by machine](icepack_by_mach)
