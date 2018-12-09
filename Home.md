@@ -6,6 +6,7 @@
 
 ## CICE Model Test Results
 - ### Releases
+  - [[CICE6.0.0|CICE6.0.0]]
 - ### Master
   - [[by hash|cice_by_hash]]
   - [[by version|cice_by_vers]]
@@ -21,6 +22,7 @@
 
 ## Icepack Model Test Results
 - ### Releases
+  - [[Icepack1.1.0|icepack1.1.0]]
   - [[Icepack1.0.0|icepack1.0.0]]
 - ### Master
   - [[by hash|icepack_by_hash]]
