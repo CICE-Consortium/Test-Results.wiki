@@ -10,6 +10,8 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.0 | ab6804246f | nag | 2018-12-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [68](ab6804246f.hobart.nag.181209.205803) | 
+| CICE_6.0.0 | ab6804246f | intel | 2018-12-09 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 59, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 59 | [68](ab6804246f.hobart.intel.181209.205803) | 
 | CICE_6.0.0 | ab6804246f | nag | 2018-12-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 68 | [68](ab6804246f.hobart.nag.181203.231903) | 
 | CICE_6.0.0 | ab6804246f | nag | 2018-12-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 53, 14 | [68](ab6804246f.hobart.nag.181203.231903) | 
 | CICE_6.0.0 | ab6804246f | intel | 2018-12-03 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 59, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 63 | [68](ab6804246f.hobart.intel.181203.231903) | 
