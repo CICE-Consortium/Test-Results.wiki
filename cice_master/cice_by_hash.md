@@ -2,6 +2,9 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.0.0 | 2018-12-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 2 | [68](ab6804246f.onyx.intel.181212.192149) | 
+| onyx | gnu | CICE_6.0.0 | 2018-12-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 2 | [68](ab6804246f.onyx.gnu.181212.192149) | 
+| onyx | cray | CICE_6.0.0 | 2018-12-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 1 | [68](ab6804246f.onyx.cray.181212.192149) | 
 | hobart | nag | CICE_6.0.0 | 2018-12-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [68](ab6804246f.hobart.nag.181209.205803) | 
 | hobart | intel | CICE_6.0.0 | 2018-12-09 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 59, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 59 | [68](ab6804246f.hobart.intel.181209.205803) | 
 | thunder | intel | CICE_6.0.0 | 2018-12-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](ab6804246f.thunder.intel.181209.050147) | 
