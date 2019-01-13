@@ -189,6 +189,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_v1.1.0 | edf5fbf7c2 | intel | 2019-01-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](edf5fbf7c2.thunder.intel.190113.050041) | 
 | ICEPACK_v1.1.0 | edf5fbf7c2 | intel | 2019-01-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](edf5fbf7c2.thunder.intel.190106.050406) | 
 | ICEPACK_v1.1.0 | edf5fbf7c2 | intel | 2018-12-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](edf5fbf7c2.thunder.intel.181230.050021) | 
 | ICEPACK_v1.1.0 | edf5fbf7c2 | intel | 2018-12-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](edf5fbf7c2.thunder.intel.181223.050215) | 
