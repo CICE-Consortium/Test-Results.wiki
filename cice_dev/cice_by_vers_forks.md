@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | aff46951a7 | 2019-01-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [68](aff46951a7.gaffney.intel.190117.014559) | 
 | koehr | intel | aff46951a7 | 2019-01-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 68 | [68](aff46951a7.koehr.intel.190117.004716) | 
 | gordon | pgi | 3dd936cc51 | 2019-01-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](3dd936cc51.gordon.pgi.190116.225425) | 
 | gordon | intel | 3dd936cc51 | 2019-01-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](3dd936cc51.gordon.intel.190116.225425) | 

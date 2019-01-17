@@ -1,3 +1,9 @@
+**gaffney** :
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.0 | aff46951a7 | intel | 2019-01-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [68](aff46951a7.gaffney.intel.190117.014559) |
+
 **koehr** :
 
 | version | hash | compiler | date | test fail | comp fail | total |
