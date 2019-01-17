@@ -1,3 +1,9 @@
+**koehr** :
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.0 | aff46951a7 | intel | 2019-01-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 68 | [68](aff46951a7.koehr.intel.190117.004716) |
+
 **badger** :
 
 | version | hash | compiler | date | test fail | comp fail | total |
