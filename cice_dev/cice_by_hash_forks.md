@@ -1,3 +1,12 @@
+**3dd936cc51fe97d545cb8f490c85878b39cb386a** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | CICE_6.0.0 | 2019-01-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](3dd936cc51.gordon.pgi.190116.225425) | 
+| gordon | intel | CICE_6.0.0 | 2019-01-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](3dd936cc51.gordon.intel.190116.225425) | 
+| gordon | gnu | CICE_6.0.0 | 2019-01-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](3dd936cc51.gordon.gnu.190116.225425) | 
+| gordon | cray | CICE_6.0.0 | 2019-01-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](3dd936cc51.gordon.cray.190116.225425) |
+
 **591ea07e5e2897afa153491528cf3bac14d5bb06** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
