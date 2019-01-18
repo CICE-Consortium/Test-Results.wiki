@@ -2,6 +2,9 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | pgi | 6815399e15 | 2019-01-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](6815399e15.gaffney.pgi.190117.233341) | 
+| gaffney | intel | 6815399e15 | 2019-01-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](6815399e15.gaffney.intel.190117.233341) | 
+| gaffney | gnu | 6815399e15 | 2019-01-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](6815399e15.gaffney.gnu.190117.233341) | 
 | koehr | pgi | 2c4a5a9d92 | 2019-01-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](2c4a5a9d92.koehr.pgi.190117.230943) | 
 | koehr | intel | 2c4a5a9d92 | 2019-01-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](2c4a5a9d92.koehr.intel.190117.230943) | 
 | koehr | gnu | 2c4a5a9d92 | 2019-01-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](2c4a5a9d92.koehr.gnu.190117.230943) | 
