@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | CICE_6.0.0 | 2019-01-19 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 57, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 57 | [57](f05d2aae36.gaffney.intel.190119.025938) | 
 | koehr | intel | CICE_6.0.0 | 2019-01-19 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 57, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 57 | [57](f05d2aae36.koehr.intel.190119.025724) |
 
 **ab6804246f2573ffd6a4920c8072e6c4dd5f3331** :
