@@ -10,6 +10,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.0 | f05d2aae36 | intel | 2019-01-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](f05d2aae36.koehr.intel.190120.000013) | 
 | CICE_6.0.0 | f05d2aae36 | intel | 2019-01-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 68 | [68](f05d2aae36.koehr.intel.190119.031543) | 
 | CICE_6.0.0 | f05d2aae36 | intel | 2019-01-19 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 57, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 57 | [57](f05d2aae36.koehr.intel.190119.025724) |
 
