@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | f05d2aae36 | 2019-01-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](f05d2aae36.conrad.pgi.190120.000104) | 
+| conrad | intel | f05d2aae36 | 2019-01-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](f05d2aae36.conrad.intel.190120.000104) | 
+| conrad | gnu | f05d2aae36 | 2019-01-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](f05d2aae36.conrad.gnu.190120.000104) | 
+| conrad | cray | f05d2aae36 | 2019-01-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](f05d2aae36.conrad.cray.190120.000104) | 
 | koehr | intel | f05d2aae36 | 2019-01-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](f05d2aae36.koehr.intel.190120.000013) | 
 | gaffney | intel | f05d2aae36 | 2019-01-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](f05d2aae36.gaffney.intel.190120.000017) | 
 | gaffney | intel | f05d2aae36 | 2019-01-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 68 | [68](f05d2aae36.gaffney.intel.190119.031930) | 
