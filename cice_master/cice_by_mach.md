@@ -567,6 +567,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.0 | f05d2aae36 | intel | 2019-01-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](f05d2aae36.cheyenne.intel.190127.035009) | 
 | CICE_6.0.0 | f05d2aae36 | intel | 2019-01-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](f05d2aae36.cheyenne.intel.190120.035008) | 
 | CICE_6.0.0 | ab6804246f | intel | 2019-01-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](ab6804246f.cheyenne.intel.190113.035008) | 
 | CICE_6.0.0 | ab6804246f | intel | 2019-01-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](ab6804246f.cheyenne.intel.190106.035007) | 
