@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | CICE_6.0.0 | 2019-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 0 | [68](d2cfd6dd94.conrad.pgi.190203.000116) | 
+| conrad | intel | CICE_6.0.0 | 2019-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 0 | [68](d2cfd6dd94.conrad.intel.190203.000116) | 
+| conrad | gnu | CICE_6.0.0 | 2019-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 0 | [68](d2cfd6dd94.conrad.gnu.190203.000116) | 
+| conrad | cray | CICE_6.0.0 | 2019-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](d2cfd6dd94.conrad.cray.190203.000116) | 
 | gaffney | intel | CICE_6.0.0 | 2019-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 0 | [68](d2cfd6dd94.gaffney.intel.190203.010018) | 
 | koehr | intel | CICE_6.0.0 | 2019-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 0 | [68](d2cfd6dd94.koehr.intel.190203.000014) |
 
