@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| thunder | intel | d2cfd6dd94 | 2019-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 0 | [68](d2cfd6dd94.thunder.intel.190203.050318) | 
 | cheyenne | intel | d2cfd6dd94 | 2019-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 0 | [68](d2cfd6dd94.cheyenne.intel.190203.035008) | 
 | gordon | pgi | d2cfd6dd94 | 2019-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 0 | [68](d2cfd6dd94.gordon.pgi.190203.000053) | 
 | gordon | intel | d2cfd6dd94 | 2019-02-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 1 | [68](d2cfd6dd94.gordon.intel.190203.000053) | 
