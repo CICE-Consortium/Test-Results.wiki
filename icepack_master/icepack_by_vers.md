@@ -2,6 +2,8 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | 6a6b998d31 | 2019-02-13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 12 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](6a6b998d31.hobart.nag.190213.192120) | 
+| hobart | intel | 6a6b998d31 | 2019-02-13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 26 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](6a6b998d31.hobart.intel.190213.192120) | 
 | cheyenne | intel | 6a6b998d31 | 2019-02-10 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](6a6b998d31.cheyenne.intel.190210.055005) | 
 | gordon | pgi | 6a6b998d31 | 2019-02-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](6a6b998d31.gordon.pgi.190210.002707) | 
 | gordon | intel | 6a6b998d31 | 2019-02-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](6a6b998d31.gordon.intel.190210.002707) | 
