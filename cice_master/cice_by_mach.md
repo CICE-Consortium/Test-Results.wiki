@@ -300,6 +300,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.0 | 6fa1cbb336 | intel | 2019-02-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](6fa1cbb336.thunder.intel.190217.050133) | 
 | CICE_6.0.0 | 6fa1cbb336 | intel | 2019-02-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](6fa1cbb336.thunder.intel.190210.050556) | 
 | CICE_6.0.0 | d2cfd6dd94 | intel | 2019-02-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 0 | [68](d2cfd6dd94.thunder.intel.190203.050318) | 
 | CICE_6.0.0 | f05d2aae36 | intel | 2019-01-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](f05d2aae36.thunder.intel.190127.051705) | 
