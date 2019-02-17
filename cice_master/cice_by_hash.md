@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | intel | CICE_6.0.0 | 2019-02-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](6fa1cbb336.koehr.intel.190217.000012) | 
 | hobart | nag | CICE_6.0.0 | 2019-02-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 68 | [68](6fa1cbb336.hobart.nag.190213.192123) | 
 | hobart | intel | CICE_6.0.0 | 2019-02-13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 59, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 68 | [68](6fa1cbb336.hobart.intel.190213.192123) | 
 | gordon | pgi | CICE_6.0.0 | 2019-02-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](6fa1cbb336.gordon.pgi.190210.003444) | 
