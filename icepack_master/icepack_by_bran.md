@@ -2,6 +2,9 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | pgi | 6a6b998d31 | 2019-02-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](6a6b998d31.koehr.pgi.190217.000005) | 
+| koehr | intel | 6a6b998d31 | 2019-02-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](6a6b998d31.koehr.intel.190217.000005) | 
+| koehr | gnu | 6a6b998d31 | 2019-02-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](6a6b998d31.koehr.gnu.190217.000005) | 
 | hobart | nag | 6a6b998d31 | 2019-02-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](6a6b998d31.hobart.nag.190213.192120) | 
 | hobart | intel | 6a6b998d31 | 2019-02-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](6a6b998d31.hobart.intel.190213.192120) | 
 | hobart | nag | 6a6b998d31 | 2019-02-13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 12 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](6a6b998d31.hobart.nag.190213.192120) | 
