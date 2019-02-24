@@ -2,6 +2,9 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | pgi | a838da5a04 | 2019-02-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a838da5a04.gaffney.pgi.190224.020021) | 
+| gaffney | intel | a838da5a04 | 2019-02-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a838da5a04.gaffney.intel.190224.020021) | 
+| gaffney | gnu | a838da5a04 | 2019-02-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a838da5a04.gaffney.gnu.190224.020021) | 
 | conrad | pgi | a838da5a04 | 2019-02-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a838da5a04.conrad.pgi.190224.000030) | 
 | conrad | intel | a838da5a04 | 2019-02-24 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a838da5a04.conrad.intel.190224.000030) | 
 | conrad | gnu | a838da5a04 | 2019-02-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a838da5a04.conrad.gnu.190224.000030) | 
