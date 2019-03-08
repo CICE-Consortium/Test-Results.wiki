@@ -198,6 +198,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | a838da5a04 | 2019-03-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a838da5a04.cheyenne.intel.190308.033438) | 
 | hobart | intel | dd40b549b8 | 2018-08-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](dd40b549b8.hobart.intel.180820.150139) | 
 | cheyenne | intel | f5fa863791 | 2018-02-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 14, 0 | [18](f5fa863791.cheyenne.intel.180208.020634) | 
 | cheyenne | intel | 5885f88850 | 2018-02-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [18](5885f88850.cheyenne.intel.180208.014639) | 
