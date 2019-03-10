@@ -2,10 +2,6 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
-| gordon | pgi | ICEPACK_v1.1.0 | 2019-03-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](69d1f48cdd.gordon.pgi.190310.031821) | 
-| gordon | intel | ICEPACK_v1.1.0 | 2019-03-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](69d1f48cdd.gordon.intel.190310.031821) | 
-| gordon | gnu | ICEPACK_v1.1.0 | 2019-03-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](69d1f48cdd.gordon.gnu.190310.031821) | 
-| gordon | cray | ICEPACK_v1.1.0 | 2019-03-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](69d1f48cdd.gordon.cray.190310.031821) | 
 | cheyenne | intel | ICEPACK_v1.1.0 | 2019-03-10 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](69d1f48cdd.cheyenne.intel.190310.055006) | 
 | gordon | pgi | ICEPACK_v1.1.0 | 2019-03-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](69d1f48cdd.gordon.pgi.190310.031821) | 
 | gordon | intel | ICEPACK_v1.1.0 | 2019-03-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](69d1f48cdd.gordon.intel.190310.031821) | 
