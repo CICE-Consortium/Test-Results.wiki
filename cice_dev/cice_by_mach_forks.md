@@ -213,6 +213,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.0 | dc6b4e3076 | pgi | 2019-03-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](dc6b4e3076.gordon.pgi.190311.153228) | 
+| CICE_6.0.0 | dc6b4e3076 | intel | 2019-03-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](dc6b4e3076.gordon.intel.190311.153228) | 
+| CICE_6.0.0 | dc6b4e3076 | gnu | 2019-03-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 1 | [68](dc6b4e3076.gordon.gnu.190311.153228) | 
+| CICE_6.0.0 | dc6b4e3076 | cray | 2019-03-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](dc6b4e3076.gordon.cray.190311.153228) | 
 | CICE_6.0.0 | a580face22 | pgi | 2019-03-10 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 17, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 11, 6 | [68](a580face22.gordon.pgi.190310.200530) | 
 | CICE_6.0.0 | a580face22 | intel | 2019-03-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](a580face22.gordon.intel.190310.200530) | 
 | CICE_6.0.0 | a580face22 | gnu | 2019-03-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](a580face22.gordon.gnu.190310.200530) | 
