@@ -121,6 +121,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_v1.1.0 | ac6195df8f | pgi | 2019-03-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](ac6195df8f.gordon.pgi.190317.020049) | 
+| ICEPACK_v1.1.0 | ac6195df8f | intel | 2019-03-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](ac6195df8f.gordon.intel.190317.020049) | 
+| ICEPACK_v1.1.0 | ac6195df8f | gnu | 2019-03-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](ac6195df8f.gordon.gnu.190317.020049) | 
+| ICEPACK_v1.1.0 | ac6195df8f | cray | 2019-03-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](ac6195df8f.gordon.cray.190317.020049) | 
 | ICEPACK_v1.1.0 | 69d1f48cdd | pgi | 2019-03-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](69d1f48cdd.gordon.pgi.190310.031821) | 
 | ICEPACK_v1.1.0 | 69d1f48cdd | intel | 2019-03-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](69d1f48cdd.gordon.intel.190310.031821) | 
 | ICEPACK_v1.1.0 | 69d1f48cdd | gnu | 2019-03-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](69d1f48cdd.gordon.gnu.190310.031821) | 
