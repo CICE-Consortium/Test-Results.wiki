@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | b195dd96b9 | 2019-03-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [75](b195dd96b9.cheyenne.intel.190318.221620) | 
 | conrad | pgi | b195dd96b9 | 2019-03-18 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 21 | [75](b195dd96b9.conrad.pgi.190318.183425) | 
 | conrad | intel | b195dd96b9 | 2019-03-18 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 9 | [75](b195dd96b9.conrad.intel.190318.183425) | 
 | conrad | gnu | b195dd96b9 | 2019-03-18 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 25 | [75](b195dd96b9.conrad.gnu.190318.183425) | 
