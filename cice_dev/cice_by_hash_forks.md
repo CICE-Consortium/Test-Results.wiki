@@ -1,3 +1,9 @@
+**a7f501387306ae23c3cfa1a3987bc279e515d6b4** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| badger | intel | CICE_6.0.0 | 2019-03-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 5 | [5](a7f5013873.badger.intel.190319.223140) |
+
 **236a3f153040af59aa83234722729432bcff511f** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
