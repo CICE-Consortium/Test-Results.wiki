@@ -10,6 +10,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.0 | feead2543b | intel | 2019-03-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](feead2543b.gaffney.intel.190320.181051) | 
 | CICE_6.0.0 | 236a3f1530 | intel | 2019-03-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [75](236a3f1530.gaffney.intel.190318.232136) | 
 | CICE_6.0.0 | 236a3f1530 | intel | 2019-03-18 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 20 | [75](236a3f1530.gaffney.intel.190318.232136) | 
 | CICE_6.0.0 | b195dd96b9 | intel | 2019-03-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [75](b195dd96b9.gaffney.intel.190318.184327) | 
