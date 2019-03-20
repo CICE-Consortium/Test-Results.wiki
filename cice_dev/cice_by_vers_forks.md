@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | feead2543b | 2019-03-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](feead2543b.cheyenne.intel.190320.181426) | 
 | gaffney | intel | feead2543b | 2019-03-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](feead2543b.gaffney.intel.190320.181051) | 
 | badger | intel | 67ed032801 | 2019-03-20 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 75 | [75](67ed032801.badger.intel.190320.003702) | 
 | badger | intel | a7f5013873 | 2019-03-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 5 | [5](a7f5013873.badger.intel.190319.223140) | 
