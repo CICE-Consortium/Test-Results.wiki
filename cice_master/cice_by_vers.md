@@ -2,6 +2,9 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | 6f1321fbb8 | 2019-03-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 15 | [68](6f1321fbb8.onyx.intel.190326.172645) | 
+| onyx | gnu | 6f1321fbb8 | 2019-03-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](6f1321fbb8.onyx.gnu.190326.172645) | 
+| onyx | cray | 6f1321fbb8 | 2019-03-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](6f1321fbb8.onyx.cray.190326.172645) | 
 | koehr | intel | 6f1321fbb8 | 2019-03-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](6f1321fbb8.koehr.intel.190326.173513) | 
 | gordon | pgi | 6f1321fbb8 | 2019-03-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](6f1321fbb8.gordon.pgi.190324.020731) | 
 | gordon | intel | 6f1321fbb8 | 2019-03-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](6f1321fbb8.gordon.intel.190324.020731) | 
