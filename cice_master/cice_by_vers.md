@@ -2,6 +2,9 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | d417b97b0f | 2019-03-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [75](d417b97b0f.onyx.intel.190327.221733) | 
+| onyx | gnu | d417b97b0f | 2019-03-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [75](d417b97b0f.onyx.gnu.190327.221733) | 
+| onyx | cray | d417b97b0f | 2019-03-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [75](d417b97b0f.onyx.cray.190327.221733) | 
 | cheyenne | intel | d417b97b0f | 2019-03-27 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 13, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 30 | [75](d417b97b0f.cheyenne.intel.190327.222556) | 
 | koehr | intel | d417b97b0f | 2019-03-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [75](d417b97b0f.koehr.intel.190327.223240) | 
 | gaffney | intel | d417b97b0f | 2019-03-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [75](d417b97b0f.gaffney.intel.190327.223015) | 
