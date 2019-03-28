@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | edd2841182 | 2019-03-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](edd2841182.conrad.pgi.190328.170226) | 
+| conrad | intel | edd2841182 | 2019-03-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](edd2841182.conrad.intel.190328.170226) | 
+| conrad | gnu | edd2841182 | 2019-03-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](edd2841182.conrad.gnu.190328.170226) | 
+| conrad | cray | edd2841182 | 2019-03-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](edd2841182.conrad.cray.190328.170226) | 
 | hobart | nag | edd2841182 | 2019-03-28 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 21 | [75](edd2841182.hobart.nag.190328.155558) | 
 | hobart | intel | edd2841182 | 2019-03-28 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 67, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 18, 49 | [75](edd2841182.hobart.intel.190328.155558) | 
 | cheyenne | intel | edd2841182 | 2019-03-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [75](edd2841182.cheyenne.intel.190328.155549) | 
