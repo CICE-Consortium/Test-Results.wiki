@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | CICE_6.0.0 | 2019-04-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](edd2841182.conrad.pgi.190407.000140) | 
+| conrad | intel | CICE_6.0.0 | 2019-04-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [75](edd2841182.conrad.intel.190407.000140) | 
+| conrad | gnu | CICE_6.0.0 | 2019-04-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](edd2841182.conrad.gnu.190407.000140) | 
+| conrad | cray | CICE_6.0.0 | 2019-04-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](edd2841182.conrad.cray.190407.000140) | 
 | gaffney | intel | CICE_6.0.0 | 2019-04-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](edd2841182.gaffney.intel.190407.020050) | 
 | hobart | nag | CICE_6.0.0 | 2019-04-01 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [75](edd2841182.hobart.nag.190401.192243) | 
 | hobart | intel | CICE_6.0.0 | 2019-04-01 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 67, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 18, 49 | [75](edd2841182.hobart.intel.190401.192243) | 
