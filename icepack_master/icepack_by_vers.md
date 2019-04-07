@@ -2,6 +2,9 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | pgi | ac6195df8f | 2019-04-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](ac6195df8f.gaffney.pgi.190407.020041) | 
+| gaffney | intel | ac6195df8f | 2019-04-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](ac6195df8f.gaffney.intel.190407.020041) | 
+| gaffney | gnu | ac6195df8f | 2019-04-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](ac6195df8f.gaffney.gnu.190407.020041) | 
 | hobart | nag | ac6195df8f | 2019-04-01 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 26 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](ac6195df8f.hobart.nag.190401.212636) | 
 | hobart | intel | ac6195df8f | 2019-04-01 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 9 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 11 | [26](ac6195df8f.hobart.intel.190401.212636) | 
 | cheyenne | intel | ac6195df8f | 2019-03-31 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](ac6195df8f.cheyenne.intel.190331.045007) | 
