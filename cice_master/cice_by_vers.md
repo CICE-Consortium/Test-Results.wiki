@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | edd2841182 | 2019-04-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](edd2841182.conrad.pgi.190421.024245) | 
+| conrad | intel | edd2841182 | 2019-04-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [75](edd2841182.conrad.intel.190421.024245) | 
+| conrad | gnu | edd2841182 | 2019-04-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](edd2841182.conrad.gnu.190421.024245) | 
+| conrad | cray | edd2841182 | 2019-04-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](edd2841182.conrad.cray.190421.024245) | 
 | gordon | pgi | edd2841182 | 2019-04-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](edd2841182.gordon.pgi.190421.020532) | 
 | gordon | intel | edd2841182 | 2019-04-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](edd2841182.gordon.intel.190421.020532) | 
 | gordon | gnu | edd2841182 | 2019-04-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](edd2841182.gordon.gnu.190421.020532) | 
