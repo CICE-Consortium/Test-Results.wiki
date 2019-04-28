@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | ac6195df8f | 2019-04-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](ac6195df8f.conrad.pgi.190428.000041) | 
+| conrad | intel | ac6195df8f | 2019-04-28 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](ac6195df8f.conrad.intel.190428.000041) | 
+| conrad | gnu | ac6195df8f | 2019-04-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](ac6195df8f.conrad.gnu.190428.000041) | 
+| conrad | cray | ac6195df8f | 2019-04-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](ac6195df8f.conrad.cray.190428.000041) | 
 | gaffney | pgi | ac6195df8f | 2019-04-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](ac6195df8f.gaffney.pgi.190428.020055) | 
 | gaffney | intel | ac6195df8f | 2019-04-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](ac6195df8f.gaffney.intel.190428.020055) | 
 | gaffney | gnu | ac6195df8f | 2019-04-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](ac6195df8f.gaffney.gnu.190428.020055) | 
