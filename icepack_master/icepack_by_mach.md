@@ -418,6 +418,7 @@
 
 | version | hash | compiler | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_v1.1.0 | ac6195df8f | intel | 2019-04-28 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](ac6195df8f.cheyenne.intel.190428.045005) | 
 | ICEPACK_v1.1.0 | ac6195df8f | intel | 2019-04-21 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](ac6195df8f.cheyenne.intel.190421.045004) | 
 | ICEPACK_v1.1.0 | ac6195df8f | intel | 2019-04-14 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](ac6195df8f.cheyenne.intel.190414.045005) | 
 | ICEPACK_v1.1.0 | ac6195df8f | intel | 2019-04-07 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](ac6195df8f.cheyenne.intel.190407.045004) | 
