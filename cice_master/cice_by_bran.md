@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | b0063cbec5 | 2019-05-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](b0063cbec5.gordon.pgi.190505.020031) | 
+| gordon | intel | b0063cbec5 | 2019-05-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](b0063cbec5.gordon.intel.190505.020031) | 
+| gordon | gnu | b0063cbec5 | 2019-05-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](b0063cbec5.gordon.gnu.190505.020031) | 
+| gordon | cray | b0063cbec5 | 2019-05-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](b0063cbec5.gordon.cray.190505.020031) | 
 | cheyenne | intel | b0063cbec5 | 2019-05-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](b0063cbec5.cheyenne.intel.190505.025007) | 
 | gaffney | intel | b0063cbec5 | 2019-05-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 75 | [75](b0063cbec5.gaffney.intel.190505.020055) | 
 | gordon | pgi | edd2841182 | 2019-04-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](edd2841182.gordon.pgi.190428.020034) | 
