@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | CICE_6.0.0 | 2019-05-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](b0063cbec5.cheyenne.intel.190505.025007) | 
 | gaffney | intel | CICE_6.0.0 | 2019-05-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 75 | [75](b0063cbec5.gaffney.intel.190505.020055) |
 
 **edd28411823e2fc9130f468cda92284fc6bfc69e** :
