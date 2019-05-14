@@ -49,6 +49,8 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.0 | 8e0824ac9c | nag | 2019-05-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 75 | [75](8e0824ac9c.hobart.nag.190513.222008) | 
+| CICE_6.0.0 | 8e0824ac9c | intel | 2019-05-13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 67, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 75 | [75](8e0824ac9c.hobart.intel.190513.222008) | 
 | CICE_6.0.0 | edd2841182 | nag | 2019-04-01 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [75](edd2841182.hobart.nag.190401.192243) | 
 | CICE_6.0.0 | edd2841182 | intel | 2019-04-01 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 67, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 18, 49 | [75](edd2841182.hobart.intel.190401.192243) | 
 | CICE_6.0.0 | edd2841182 | nag | 2019-03-28 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 21 | [75](edd2841182.hobart.nag.190328.155558) | 

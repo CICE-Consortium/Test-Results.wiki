@@ -2,6 +2,8 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | 8e0824ac9c | 2019-05-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 75 | [75](8e0824ac9c.hobart.nag.190513.222008) | 
+| hobart | intel | 8e0824ac9c | 2019-05-13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 67, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 75 | [75](8e0824ac9c.hobart.intel.190513.222008) | 
 | conrad | pgi | 8e0824ac9c | 2019-05-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](8e0824ac9c.conrad.pgi.190513.221253) | 
 | conrad | intel | 8e0824ac9c | 2019-05-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [75](8e0824ac9c.conrad.intel.190513.221253) | 
 | conrad | gnu | 8e0824ac9c | 2019-05-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](8e0824ac9c.conrad.gnu.190513.221253) | 
