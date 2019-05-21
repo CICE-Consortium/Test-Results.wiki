@@ -1,3 +1,9 @@
+**coriport** **https://github.com/apcraig/icepack**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | ce05903831 | 2019-05-21 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](ce05903831.cori.intel.190521.174418) |
+
 **bfb** **https://github.com/apcraig/icepack**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
