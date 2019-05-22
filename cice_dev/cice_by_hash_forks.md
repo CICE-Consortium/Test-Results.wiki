@@ -1,3 +1,9 @@
+**9c88426f14a5022105bf4fa4c233922021d873cb** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | CICE_6.0.0 | 2019-05-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](9c88426f14.cori.intel.190521.174734) |
+
 **edd28411823e2fc9130f468cda92284fc6bfc69e** :
 
 | machine | compiler | version | date | test fail | comp fail | total |

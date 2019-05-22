@@ -1,3 +1,9 @@
+**cori** :
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.0 | 9c88426f14 | intel | 2019-05-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](9c88426f14.cori.intel.190521.174734) |
+
 **onyx** :
 
 | version | hash | compiler | date | test fail | comp fail | total |

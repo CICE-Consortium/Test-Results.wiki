@@ -1,3 +1,9 @@
+**coriport** **https://github.com/apcraig/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | 9c88426f14 | 2019-05-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](9c88426f14.cori.intel.190521.174734) |
+
 **reproc** **https://github.com/apcraig/cice**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
