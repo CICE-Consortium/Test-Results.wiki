@@ -1,3 +1,9 @@
+**1591eecfad800c60ace2d15d1eb70b5a01236703** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | ICEPACK_v1.1.0 | 2019-05-24 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](1591eecfad.cori.intel.190524.185813) |
+
 **81f1d07bf8c16468474d44c56522d509e3fb15b0** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
