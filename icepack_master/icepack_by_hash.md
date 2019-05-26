@@ -2,6 +2,9 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | pgi | ICEPACK_v1.1.0 | 2019-05-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](1591eecfad.gaffney.pgi.190526.020008) | 
+| gaffney | intel | ICEPACK_v1.1.0 | 2019-05-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](1591eecfad.gaffney.intel.190526.020008) | 
+| gaffney | gnu | ICEPACK_v1.1.0 | 2019-05-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](1591eecfad.gaffney.gnu.190526.020008) | 
 | koehr | pgi | ICEPACK_v1.1.0 | 2019-05-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](1591eecfad.koehr.pgi.190526.000007) | 
 | koehr | intel | ICEPACK_v1.1.0 | 2019-05-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](1591eecfad.koehr.intel.190526.000007) | 
 | koehr | gnu | ICEPACK_v1.1.0 | 2019-05-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](1591eecfad.koehr.gnu.190526.000007) | 
