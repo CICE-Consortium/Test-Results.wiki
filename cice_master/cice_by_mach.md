@@ -116,6 +116,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.0 | 280d5caca9 | intel | 2019-05-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](280d5caca9.onyx.intel.190526.162749) | 
+| CICE_6.0.0 | 280d5caca9 | gnu | 2019-05-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](280d5caca9.onyx.gnu.190526.162749) | 
+| CICE_6.0.0 | 280d5caca9 | cray | 2019-05-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](280d5caca9.onyx.cray.190526.162749) | 
 | CICE_6.0.0 | 8e0824ac9c | intel | 2019-05-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 55 | [75](8e0824ac9c.onyx.intel.190515.222734) | 
 | CICE_6.0.0 | 8e0824ac9c | gnu | 2019-05-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 73 | [75](8e0824ac9c.onyx.gnu.190515.222734) | 
 | CICE_6.0.0 | 8e0824ac9c | cray | 2019-05-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 74 | [75](8e0824ac9c.onyx.cray.190515.222734) | 
