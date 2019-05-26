@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | ICEPACK_v1.1.0 | 2019-05-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](1591eecfad.cheyenne.intel.190526.045004) | 
 | gordon | pgi | ICEPACK_v1.1.0 | 2019-05-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](1591eecfad.gordon.pgi.190526.020031) | 
 | gordon | intel | ICEPACK_v1.1.0 | 2019-05-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](1591eecfad.gordon.intel.190526.020031) | 
 | gordon | gnu | ICEPACK_v1.1.0 | 2019-05-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](1591eecfad.gordon.gnu.190526.020031) | 
