@@ -1,3 +1,9 @@
+**cori** :
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.0 | 280d5caca9 | intel | 2019-05-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 75 | [75](280d5caca9.cori.intel.190525.173841) |
+
 **gaffney** :
 
 | version | hash | compiler | date | test fail | comp fail | total |
