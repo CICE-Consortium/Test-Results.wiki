@@ -1,3 +1,12 @@
+**evp2c** **https://github.com/apcraig/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | 280d5caca9 | 2019-05-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](280d5caca9.conrad.pgi.190530.161418) | 
+| conrad | intel | 280d5caca9 | 2019-05-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](280d5caca9.conrad.intel.190530.161418) | 
+| conrad | gnu | 280d5caca9 | 2019-05-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](280d5caca9.conrad.gnu.190530.161418) | 
+| conrad | cray | 280d5caca9 | 2019-05-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](280d5caca9.conrad.cray.190530.161418) |
+
 **hycomforc** **https://github.com/apcraig/cice**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |

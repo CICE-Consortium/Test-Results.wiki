@@ -1,3 +1,12 @@
+**280d5caca949396d125312d7f6e8a35adfbf2626** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | CICE_6.0.0 | 2019-05-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](280d5caca9.conrad.pgi.190530.161418) | 
+| conrad | intel | CICE_6.0.0 | 2019-05-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](280d5caca9.conrad.intel.190530.161418) | 
+| conrad | gnu | CICE_6.0.0 | 2019-05-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](280d5caca9.conrad.gnu.190530.161418) | 
+| conrad | cray | CICE_6.0.0 | 2019-05-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](280d5caca9.conrad.cray.190530.161418) |
+
 **37b799c5e29248b3cd169297a87115d95bf2d97c** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
