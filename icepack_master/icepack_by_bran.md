@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | 8fde91db02 | 2019-06-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](8fde91db02.cheyenne.intel.190609.045004) | 
 | gordon | pgi | 8fde91db02 | 2019-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](8fde91db02.gordon.pgi.190609.020020) | 
 | gordon | intel | 8fde91db02 | 2019-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](8fde91db02.gordon.intel.190609.020020) | 
 | gordon | gnu | 8fde91db02 | 2019-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](8fde91db02.gordon.gnu.190609.020020) | 
