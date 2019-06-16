@@ -485,6 +485,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.0 | 03bc8cba09 | pgi | 2019-06-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](03bc8cba09.conrad.pgi.190616.000441) | 
+| CICE_6.0.0 | 03bc8cba09 | intel | 2019-06-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](03bc8cba09.conrad.intel.190616.000441) | 
+| CICE_6.0.0 | 03bc8cba09 | gnu | 2019-06-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](03bc8cba09.conrad.gnu.190616.000441) | 
+| CICE_6.0.0 | 03bc8cba09 | cray | 2019-06-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](03bc8cba09.conrad.cray.190616.000441) | 
 | CICE_6.0.0 | d014f4b720 | pgi | 2019-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](d014f4b720.conrad.pgi.190609.000101) | 
 | CICE_6.0.0 | d014f4b720 | intel | 2019-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](d014f4b720.conrad.intel.190609.000101) | 
 | CICE_6.0.0 | d014f4b720 | gnu | 2019-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](d014f4b720.conrad.gnu.190609.000101) | 
