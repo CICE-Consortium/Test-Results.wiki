@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | ICEPACK_v1.1.0 | 2019-06-17 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](8fde91db02.cori.intel.190617.181401) | 
 | gaffney | pgi | ICEPACK_v1.1.0 | 2019-06-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](8fde91db02.gaffney.pgi.190617.180734) | 
 | gaffney | intel | ICEPACK_v1.1.0 | 2019-06-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](8fde91db02.gaffney.intel.190617.180734) | 
 | gaffney | gnu | ICEPACK_v1.1.0 | 2019-06-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](8fde91db02.gaffney.gnu.190617.180734) | 
