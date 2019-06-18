@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | a31e75534f | 2019-06-18 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a31e75534f.cori.intel.190618.154641) | 
 | gaffney | pgi | a31e75534f | 2019-06-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a31e75534f.gaffney.pgi.190618.154538) | 
 | gaffney | intel | a31e75534f | 2019-06-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a31e75534f.gaffney.intel.190618.154538) | 
 | gaffney | gnu | a31e75534f | 2019-06-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a31e75534f.gaffney.gnu.190618.154538) | 
