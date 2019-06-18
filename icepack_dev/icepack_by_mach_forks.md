@@ -30,6 +30,8 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_v1.1.0 | a31e75534f | nag | 2019-06-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](a31e75534f.hobart.nag.190618.161823) | 
+| ICEPACK_v1.1.0 | a31e75534f | intel | 2019-06-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](a31e75534f.hobart.intel.190618.161823) | 
 | ICEPACK_v1.0.0.d0003 | dd40b549b8 | intel | 2018-08-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](dd40b549b8.hobart.intel.180820.150139) |
 
 **conrad** :

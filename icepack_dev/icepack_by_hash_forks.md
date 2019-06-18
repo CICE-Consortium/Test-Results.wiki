@@ -1,3 +1,10 @@
+**a31e75534fc358cd57d7e909bdbcef2971d1fe9c** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hobart | nag | ICEPACK_v1.1.0 | 2019-06-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](a31e75534f.hobart.nag.190618.161823) | 
+| hobart | intel | ICEPACK_v1.1.0 | 2019-06-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](a31e75534f.hobart.intel.190618.161823) |
+
 **ce0590383153cd76f26f216e1906c6e89b937e3a** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
