@@ -1,4 +1,4 @@
-Icepack1.1.1, **0b442b3fe96d65b3c54c5facbc69653e1b87b740** :
+**Icepack1.1.1, 0b442b3fe96d65b3c54c5facbc69653e1b87b740** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
