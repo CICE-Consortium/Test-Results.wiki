@@ -1,3 +1,12 @@
+**CICE_6.0.1** :
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | efdb29b4e2 | 2019-06-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](efdb29b4e2.gordon.pgi.190620.175821) | 
+| gordon | intel | efdb29b4e2 | 2019-06-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](efdb29b4e2.gordon.intel.190620.175821) | 
+| gordon | gnu | efdb29b4e2 | 2019-06-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](efdb29b4e2.gordon.gnu.190620.175821) | 
+| gordon | cray | efdb29b4e2 | 2019-06-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](efdb29b4e2.gordon.cray.190620.175821) |
+
 **CICE_6.0.0** :
 
 | machine | compiler | hash | date | test fail | comp fail | total |
