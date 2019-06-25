@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | CICE_6.0.1 | 2019-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](a6b6c3c417.gordon.pgi.190625.173047) | 
+| gordon | intel | CICE_6.0.1 | 2019-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](a6b6c3c417.gordon.intel.190625.173047) | 
+| gordon | gnu | CICE_6.0.1 | 2019-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](a6b6c3c417.gordon.gnu.190625.173047) | 
+| gordon | cray | CICE_6.0.1 | 2019-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](a6b6c3c417.gordon.cray.190625.173047) | 
 | onyx | intel | CICE_6.0.1 | 2019-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](a6b6c3c417.onyx.intel.190625.172524) | 
 | onyx | gnu | CICE_6.0.1 | 2019-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](a6b6c3c417.onyx.gnu.190625.172524) | 
 | onyx | cray | CICE_6.0.1 | 2019-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](a6b6c3c417.onyx.cray.190625.172524) | 
