@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | a6b6c3c417 | 2019-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](a6b6c3c417.gaffney.intel.190625.172654) | 
 | gordon | pgi | efdb29b4e2 | 2019-06-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](efdb29b4e2.gordon.pgi.190623.020030) | 
 | gordon | intel | efdb29b4e2 | 2019-06-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](efdb29b4e2.gordon.intel.190623.020030) | 
 | gordon | gnu | efdb29b4e2 | 2019-06-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](efdb29b4e2.gordon.gnu.190623.020030) | 

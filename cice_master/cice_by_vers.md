@@ -1,3 +1,9 @@
+**CICE_6.0.1** :
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | a6b6c3c417 | 2019-06-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](a6b6c3c417.gaffney.intel.190625.172654) |
+
 **CICE_6.0.0** :
 
 | machine | compiler | hash | date | test fail | comp fail | total |
