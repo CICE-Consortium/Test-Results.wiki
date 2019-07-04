@@ -12,6 +12,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | cf2585e87d | 2019-07-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](cf2585e87d.conrad.pgi.190704.093454) | 
+| conrad | intel | cf2585e87d | 2019-07-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](cf2585e87d.conrad.intel.190704.093454) | 
+| conrad | gnu | cf2585e87d | 2019-07-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](cf2585e87d.conrad.gnu.190704.093454) | 
+| conrad | cray | cf2585e87d | 2019-07-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [75](cf2585e87d.conrad.cray.190704.093454) | 
 | conrad | pgi | 280d5caca9 | 2019-05-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](280d5caca9.conrad.pgi.190530.161418) | 
 | conrad | intel | 280d5caca9 | 2019-05-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](280d5caca9.conrad.intel.190530.161418) | 
 | conrad | gnu | 280d5caca9 | 2019-05-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](280d5caca9.conrad.gnu.190530.161418) | 
