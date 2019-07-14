@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | CICE_6.0.1 | 2019-07-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](93ea7a794d.cheyenne.intel.190714.025009) | 
 | conrad | pgi | CICE_6.0.1 | 2019-07-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](93ea7a794d.conrad.pgi.190714.000132) | 
 | conrad | intel | CICE_6.0.1 | 2019-07-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](93ea7a794d.conrad.intel.190714.000132) | 
 | conrad | gnu | CICE_6.0.1 | 2019-07-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](93ea7a794d.conrad.gnu.190714.000132) | 
