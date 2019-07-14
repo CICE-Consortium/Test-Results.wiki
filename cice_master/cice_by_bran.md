@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | 93ea7a794d | 2019-07-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](93ea7a794d.gordon.pgi.190714.020237) | 
+| gordon | intel | 93ea7a794d | 2019-07-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](93ea7a794d.gordon.intel.190714.020237) | 
+| gordon | gnu | 93ea7a794d | 2019-07-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](93ea7a794d.gordon.gnu.190714.020237) | 
+| gordon | cray | 93ea7a794d | 2019-07-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](93ea7a794d.gordon.cray.190714.020237) | 
 | cheyenne | intel | 93ea7a794d | 2019-07-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](93ea7a794d.cheyenne.intel.190714.025009) | 
 | conrad | pgi | 93ea7a794d | 2019-07-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](93ea7a794d.conrad.pgi.190714.000132) | 
 | conrad | intel | 93ea7a794d | 2019-07-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](93ea7a794d.conrad.intel.190714.000132) | 
