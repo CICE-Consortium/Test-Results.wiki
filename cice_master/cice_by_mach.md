@@ -37,6 +37,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.1 | 93ea7a794d | intel | 2019-07-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](93ea7a794d.koehr.intel.190714.000510) | 
 | CICE_6.0.1 | a6b6c3c417 | intel | 2019-07-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](a6b6c3c417.koehr.intel.190707.000012) | 
 | CICE_6.0.1 | a6b6c3c417 | intel | 2019-06-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](a6b6c3c417.koehr.intel.190630.000019) | 
 | CICE_6.0.1 | a6b6c3c417 | intel | 2019-06-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](a6b6c3c417.koehr.intel.190626.035756) | 
