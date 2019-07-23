@@ -2,6 +2,9 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | 647aa1f8cb | 2019-07-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [75](647aa1f8cb.onyx.intel.190723.182521) | 
+| onyx | gnu | 647aa1f8cb | 2019-07-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [75](647aa1f8cb.onyx.gnu.190723.182521) | 
+| onyx | cray | 647aa1f8cb | 2019-07-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 34 | [75](647aa1f8cb.onyx.cray.190723.182521) | 
 | hobart | nag | 647aa1f8cb | 2019-07-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 75 | [75](647aa1f8cb.hobart.nag.190723.153412) | 
 | hobart | intel | 647aa1f8cb | 2019-07-23 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 67, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 75 | [75](647aa1f8cb.hobart.intel.190723.153412) | 
 | gordon | pgi | 647aa1f8cb | 2019-07-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](647aa1f8cb.gordon.pgi.190721.020058) | 
