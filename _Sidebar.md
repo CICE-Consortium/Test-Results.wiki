@@ -3,6 +3,7 @@
 
 CICE:
 * [CICE6.0.0](CICE6.0.0)
+* [CICE6.0.1](CICE6.0.1)
 * [Master by hash](cice_by_hash)
 * [Master by version](cice_by_vers)
 * [Master by machine](cice_by_mach)
