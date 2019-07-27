@@ -38,6 +38,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.1.1 | 5989276fb2 | pgi | 2019-07-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5989276fb2.conrad.pgi.190727.183930) | 
+| ICEPACK_1.1.1 | 5989276fb2 | intel | 2019-07-27 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5989276fb2.conrad.intel.190727.183930) | 
+| ICEPACK_1.1.1 | 5989276fb2 | gnu | 2019-07-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5989276fb2.conrad.gnu.190727.183930) | 
+| ICEPACK_1.1.1 | 5989276fb2 | cray | 2019-07-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5989276fb2.conrad.cray.190727.183930) | 
 | ICEPACK_v1.1.0 | 03fce56e4f | pgi | 2019-03-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](03fce56e4f.conrad.pgi.190314.172422) | 
 | ICEPACK_v1.1.0 | 03fce56e4f | intel | 2019-03-14 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](03fce56e4f.conrad.intel.190314.172422) | 
 | ICEPACK_v1.1.0 | 03fce56e4f | gnu | 2019-03-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](03fce56e4f.conrad.gnu.190314.172422) | 

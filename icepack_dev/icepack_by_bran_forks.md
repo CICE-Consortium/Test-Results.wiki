@@ -1,3 +1,12 @@
+**codecov** **https://github.com/apcraig/icepack**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | 5989276fb2 | 2019-07-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5989276fb2.conrad.pgi.190727.183930) | 
+| conrad | intel | 5989276fb2 | 2019-07-27 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5989276fb2.conrad.intel.190727.183930) | 
+| conrad | gnu | 5989276fb2 | 2019-07-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5989276fb2.conrad.gnu.190727.183930) | 
+| conrad | cray | 5989276fb2 | 2019-07-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5989276fb2.conrad.cray.190727.183930) |
+
 **coriport** **https://github.com/apcraig/icepack**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
