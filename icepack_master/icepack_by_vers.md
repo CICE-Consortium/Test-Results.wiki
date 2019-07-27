@@ -2,6 +2,9 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | 0b442b3fe9 | 2019-07-27 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](0b442b3fe9.onyx.intel.190727.174826) | 
+| onyx | gnu | 0b442b3fe9 | 2019-07-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](0b442b3fe9.onyx.gnu.190727.174826) | 
+| onyx | cray | 0b442b3fe9 | 2019-07-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](0b442b3fe9.onyx.cray.190727.174826) | 
 | gaffney | pgi | 0b442b3fe9 | 2019-07-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](0b442b3fe9.gaffney.pgi.190723.152950) | 
 | gaffney | intel | 0b442b3fe9 | 2019-07-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](0b442b3fe9.gaffney.intel.190723.152950) | 
 | gaffney | gnu | 0b442b3fe9 | 2019-07-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](0b442b3fe9.gaffney.gnu.190723.152950) | 

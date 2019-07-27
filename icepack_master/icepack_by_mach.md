@@ -642,6 +642,9 @@
 
 | version | hash | compiler | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.1.1 | 0b442b3fe9 | intel | 2019-07-27 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](0b442b3fe9.onyx.intel.190727.174826) | 
+| ICEPACK_1.1.1 | 0b442b3fe9 | gnu | 2019-07-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](0b442b3fe9.onyx.gnu.190727.174826) | 
+| ICEPACK_1.1.1 | 0b442b3fe9 | cray | 2019-07-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](0b442b3fe9.onyx.cray.190727.174826) | 
 | Icepack 1.0.0 | 0fcee3aa27 | intel | 2018-02-13 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](0fcee3aa27.onyx.intel.180213.031845) | 
 | Icepack 1.0.0 | 0fcee3aa27 | gnu | 2018-02-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](0fcee3aa27.onyx.gnu.180213.031845) | 
 | Icepack 1.0.0 | 0fcee3aa27 | cray | 2018-02-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 18 | [20](0fcee3aa27.onyx.cray.180213.031845) | 
