@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | 0b442b3fe9 | 2019-07-28 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](0b442b3fe9.cheyenne.intel.190728.045004) | 
 | conrad | pgi | 0b442b3fe9 | 2019-07-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](0b442b3fe9.conrad.pgi.190728.000035) | 
 | conrad | intel | 0b442b3fe9 | 2019-07-28 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](0b442b3fe9.conrad.intel.190728.000035) | 
 | conrad | gnu | 0b442b3fe9 | 2019-07-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](0b442b3fe9.conrad.gnu.190728.000035) | 
