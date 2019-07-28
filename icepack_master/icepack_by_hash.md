@@ -2,6 +2,9 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | pgi | ICEPACK_1.1.1 | 2019-07-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](0b442b3fe9.koehr.pgi.190728.000008) | 
+| koehr | intel | ICEPACK_1.1.1 | 2019-07-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](0b442b3fe9.koehr.intel.190728.000008) | 
+| koehr | gnu | ICEPACK_1.1.1 | 2019-07-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](0b442b3fe9.koehr.gnu.190728.000008) | 
 | onyx | intel | ICEPACK_1.1.1 | 2019-07-27 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](0b442b3fe9.onyx.intel.190727.174826) | 
 | onyx | gnu | ICEPACK_1.1.1 | 2019-07-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](0b442b3fe9.onyx.gnu.190727.174826) | 
 | onyx | cray | ICEPACK_1.1.1 | 2019-07-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](0b442b3fe9.onyx.cray.190727.174826) | 
