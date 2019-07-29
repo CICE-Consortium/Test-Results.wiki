@@ -1,3 +1,9 @@
+**6a30b42b4035ca02d506647d58779a557d0ae018** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | gnu | CICE_6.0.1 | 2019-07-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](6a30b42b40.conrad.gnu.190729.190930) |
+
 **cf2585e87d687cc2e3d06847fdb5706e68261754** :
 
 | machine | compiler | version | date | test fail | comp fail | total |

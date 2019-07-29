@@ -74,6 +74,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.1 | 6a30b42b40 | gnu | 2019-07-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](6a30b42b40.conrad.gnu.190729.190930) | 
 | CICE_6.0.0 | cf2585e87d | pgi | 2019-07-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](cf2585e87d.conrad.pgi.190704.093454) | 
 | CICE_6.0.0 | cf2585e87d | intel | 2019-07-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](cf2585e87d.conrad.intel.190704.093454) | 
 | CICE_6.0.0 | cf2585e87d | gnu | 2019-07-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](cf2585e87d.conrad.gnu.190704.093454) | 

@@ -1,3 +1,9 @@
+**xenial** **https://github.com/apcraig/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | gnu | 6a30b42b40 | 2019-07-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](6a30b42b40.conrad.gnu.190729.190930) |
+
 **maxdepthGrounding** **https://github.com/phil-blain/CICE.git**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
