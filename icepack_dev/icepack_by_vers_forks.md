@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | gnu | 2a14a4cf9c | 2019-07-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](2a14a4cf9c.conrad.gnu.190729.193832) | 
 | conrad | pgi | 5989276fb2 | 2019-07-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5989276fb2.conrad.pgi.190727.183930) | 
 | conrad | intel | 5989276fb2 | 2019-07-27 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5989276fb2.conrad.intel.190727.183930) | 
 | conrad | gnu | 5989276fb2 | 2019-07-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5989276fb2.conrad.gnu.190727.183930) | 
