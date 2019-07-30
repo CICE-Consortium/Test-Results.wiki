@@ -2,6 +2,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.1.1 | 914ea2d49f | intel | 2019-07-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 9, 2 | [26](914ea2d49f.cori.intel.190730.155116) | 
 | ICEPACK_v1.1.0 | ce05903831 | intel | 2019-05-21 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [26](ce05903831.cori.intel.190521.174418) |
 
 **gaffney** :

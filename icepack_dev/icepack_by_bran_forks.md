@@ -1,3 +1,9 @@
+**cori2** **https://github.com/apcraig/icepack**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | 914ea2d49f | 2019-07-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 9, 2 | [26](914ea2d49f.cori.intel.190730.155116) |
+
 **xenial** **https://github.com/apcraig/icepack**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
