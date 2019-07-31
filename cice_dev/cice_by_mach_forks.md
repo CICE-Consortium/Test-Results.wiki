@@ -2,6 +2,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.1 | de87b579c9 | intel | 2019-07-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [75](de87b579c9.cori.intel.190730.174602) | 
 | CICE_6.0.0 | 9c88426f14 | intel | 2019-05-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](9c88426f14.cori.intel.190521.174734) |
 
 **onyx** :

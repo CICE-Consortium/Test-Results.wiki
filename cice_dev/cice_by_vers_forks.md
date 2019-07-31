@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | de87b579c9 | 2019-07-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [75](de87b579c9.cori.intel.190730.174602) | 
 | conrad | gnu | 6a30b42b40 | 2019-07-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](6a30b42b40.conrad.gnu.190729.190930) | 
 | cheyenne | intel | a6b6c3c417 | 2019-07-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](a6b6c3c417.cheyenne.intel.190704.090822) | 
 | gordon | pgi | efdb29b4e2 | 2019-06-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](efdb29b4e2.gordon.pgi.190620.175821) | 
