@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | eff67a2d25 | 2019-08-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](eff67a2d25.cheyenne.intel.190804.025009) | 
 | conrad | pgi | eff67a2d25 | 2019-08-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](eff67a2d25.conrad.pgi.190804.000043) | 
 | conrad | intel | eff67a2d25 | 2019-08-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](eff67a2d25.conrad.intel.190804.000043) | 
 | conrad | gnu | eff67a2d25 | 2019-08-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](eff67a2d25.conrad.gnu.190804.000043) | 
