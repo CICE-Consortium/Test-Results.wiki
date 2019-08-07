@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | eff67a2d25 | 2019-08-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 51, 0 | [75](eff67a2d25.cheyenne.intel.190807.151921) | 
 | cheyenne | intel | eff67a2d25 | 2019-08-07 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 48, 2 | [75](eff67a2d25.cheyenne.intel.190807.013430) |
 
 **cori2** **https://github.com/apcraig/cice**:
