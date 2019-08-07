@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | ICEPACK_1.1.1 | 2019-08-07 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 11, 0 | [26](782dc47be7.cheyenne.intel.190807.151906) | 
 | cheyenne | intel | ICEPACK_1.1.1 | 2019-08-07 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 11, 0 | [26](782dc47be7.cheyenne.intel.190807.013347) |
 
 **914ea2d49f8ede8912bf9f9771653151b11ed514** :
