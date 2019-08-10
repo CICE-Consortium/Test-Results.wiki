@@ -1,3 +1,12 @@
+**add-circular-dep-warnings** **https://github.com/phil-blain/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | 2cdeeb3733 | 2019-08-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](2cdeeb3733.conrad.pgi.190810.172009) | 
+| conrad | intel | 2cdeeb3733 | 2019-08-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](2cdeeb3733.conrad.intel.190810.172009) | 
+| conrad | gnu | 2cdeeb3733 | 2019-08-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](2cdeeb3733.conrad.gnu.190810.172009) | 
+| conrad | cray | 2cdeeb3733 | 2019-08-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [75](2cdeeb3733.conrad.cray.190810.172009) |
+
 **chey2** **https://github.com/apcraig/cice**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
