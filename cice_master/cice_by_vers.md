@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | d92e2d347a | 2019-08-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 51, 0 | [75](d92e2d347a.cheyenne.intel.190811.025047) | 
 | conrad | pgi | d92e2d347a | 2019-08-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](d92e2d347a.conrad.pgi.190811.000146) | 
 | conrad | intel | d92e2d347a | 2019-08-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](d92e2d347a.conrad.intel.190811.000146) | 
 | conrad | gnu | d92e2d347a | 2019-08-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](d92e2d347a.conrad.gnu.190811.000146) | 
