@@ -1,9 +1,3 @@
-**2253cca91c8bb7ee38dba79674127cb5f60f3838** :
-
-| machine | compiler | version | date | test fail | comp fail | total |
-| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
-| conrad | intel | CICE_6.0.1 | 2019-08-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [75](2253cca91c.conrad.intel.190813.235829) | 
-| conrad | gnu | CICE_6.0.1 | 2019-08-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [75](2253cca91c.conrad.gnu.190813.235829) |
 
 **2cdeeb37333b014ddd245e90e586a43afff2994b** :
 
