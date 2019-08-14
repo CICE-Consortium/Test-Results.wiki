@@ -2,6 +2,8 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | intel | 2253cca91c | 2019-08-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [75](2253cca91c.conrad.intel.190813.235829) | 
+| conrad | gnu | 2253cca91c | 2019-08-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [75](2253cca91c.conrad.gnu.190813.235829) | 
 | conrad | pgi | 2cdeeb3733 | 2019-08-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](2cdeeb3733.conrad.pgi.190810.172009) | 
 | conrad | intel | 2cdeeb3733 | 2019-08-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](2cdeeb3733.conrad.intel.190810.172009) | 
 | conrad | gnu | 2cdeeb3733 | 2019-08-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](2cdeeb3733.conrad.gnu.190810.172009) | 

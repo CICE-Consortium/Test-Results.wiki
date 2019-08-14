@@ -1,3 +1,10 @@
+**machlim** **https://github.com/apcraig/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | intel | 2253cca91c | 2019-08-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [75](2253cca91c.conrad.intel.190813.235829) | 
+| conrad | gnu | 2253cca91c | 2019-08-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [75](2253cca91c.conrad.gnu.190813.235829) |
+
 **add-circular-dep-warnings** **https://github.com/phil-blain/cice**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
