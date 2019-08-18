@@ -2,6 +2,9 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | pgi | a789413520 | 2019-08-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a789413520.koehr.pgi.190818.014044) | 
+| koehr | intel | a789413520 | 2019-08-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a789413520.koehr.intel.190818.014044) | 
+| koehr | gnu | a789413520 | 2019-08-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a789413520.koehr.gnu.190818.014044) | 
 | cheyenne | intel | a789413520 | 2019-08-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 11, 0 | [26](a789413520.cheyenne.intel.190811.045009) | 
 | gordon | pgi | a789413520 | 2019-08-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a789413520.gordon.pgi.190811.020914) | 
 | gordon | intel | a789413520 | 2019-08-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a789413520.gordon.intel.190811.020914) | 
