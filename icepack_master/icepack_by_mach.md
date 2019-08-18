@@ -240,6 +240,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.1.1 | a789413520 | pgi | 2019-08-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a789413520.gordon.pgi.190818.021215) | 
+| ICEPACK_1.1.1 | a789413520 | intel | 2019-08-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a789413520.gordon.intel.190818.021215) | 
+| ICEPACK_1.1.1 | a789413520 | gnu | 2019-08-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a789413520.gordon.gnu.190818.021215) | 
+| ICEPACK_1.1.1 | a789413520 | cray | 2019-08-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a789413520.gordon.cray.190818.021215) | 
 | ICEPACK_1.1.1 | a789413520 | pgi | 2019-08-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a789413520.gordon.pgi.190811.020914) | 
 | ICEPACK_1.1.1 | a789413520 | intel | 2019-08-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a789413520.gordon.intel.190811.020914) | 
 | ICEPACK_1.1.1 | a789413520 | gnu | 2019-08-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a789413520.gordon.gnu.190811.020914) | 
