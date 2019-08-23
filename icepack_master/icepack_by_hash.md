@@ -1,3 +1,10 @@
+**960f7a709efefc838fff26c359697c9264d682dc** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | ICEPACK_1.1.1 | 2019-08-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](960f7a709e.izumi.nag.190823.200320) | 
+| izumi | intel | ICEPACK_1.1.1 | 2019-08-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](960f7a709e.izumi.intel.190823.200320) |
+
 **a7894135205d46d9c411b9d8dc74d79642cb017a** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
