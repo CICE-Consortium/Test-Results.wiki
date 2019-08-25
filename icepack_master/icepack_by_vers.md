@@ -2,6 +2,9 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | pgi | 960f7a709e | 2019-08-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](960f7a709e.gaffney.pgi.190825.040651) | 
+| gaffney | intel | 960f7a709e | 2019-08-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](960f7a709e.gaffney.intel.190825.040651) | 
+| gaffney | gnu | 960f7a709e | 2019-08-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](960f7a709e.gaffney.gnu.190825.040651) | 
 | conrad | pgi | 960f7a709e | 2019-08-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](960f7a709e.conrad.pgi.190825.001838) | 
 | conrad | intel | 960f7a709e | 2019-08-25 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](960f7a709e.conrad.intel.190825.001838) | 
 | conrad | gnu | 960f7a709e | 2019-08-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](960f7a709e.conrad.gnu.190825.001838) | 
