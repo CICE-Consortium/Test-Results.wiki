@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | c0cad11689 | 2019-08-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](c0cad11689.conrad.pgi.190825.001902) | 
+| conrad | intel | c0cad11689 | 2019-08-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](c0cad11689.conrad.intel.190825.001902) | 
+| conrad | gnu | c0cad11689 | 2019-08-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](c0cad11689.conrad.gnu.190825.001902) | 
+| conrad | cray | c0cad11689 | 2019-08-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](c0cad11689.conrad.cray.190825.001902) | 
 | onyx | intel | 10ae328c1f | 2019-08-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | [75](10ae328c1f.onyx.intel.190818.163744) | 
 | onyx | gnu | 10ae328c1f | 2019-08-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | [75](10ae328c1f.onyx.gnu.190818.163744) | 
 | onyx | cray | 10ae328c1f | 2019-08-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | [75](10ae328c1f.onyx.cray.190818.163744) | 
