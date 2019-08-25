@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | 960f7a709e | 2019-08-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](960f7a709e.gordon.pgi.190825.021010) | 
+| gordon | intel | 960f7a709e | 2019-08-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](960f7a709e.gordon.intel.190825.021010) | 
+| gordon | gnu | 960f7a709e | 2019-08-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](960f7a709e.gordon.gnu.190825.021010) | 
+| gordon | cray | 960f7a709e | 2019-08-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](960f7a709e.gordon.cray.190825.021010) | 
 | gaffney | pgi | 960f7a709e | 2019-08-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](960f7a709e.gaffney.pgi.190825.040651) | 
 | gaffney | intel | 960f7a709e | 2019-08-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](960f7a709e.gaffney.intel.190825.040651) | 
 | gaffney | gnu | 960f7a709e | 2019-08-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](960f7a709e.gaffney.gnu.190825.040651) | 
