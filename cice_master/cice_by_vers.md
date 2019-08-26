@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | c0cad11689 | 2019-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 0 | [75](c0cad11689.cori.intel.190826.020752) | 
 | onyx | intel | c0cad11689 | 2019-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](c0cad11689.onyx.intel.190826.020614) | 
 | onyx | gnu | c0cad11689 | 2019-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](c0cad11689.onyx.gnu.190826.020614) | 
 | onyx | cray | c0cad11689 | 2019-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](c0cad11689.onyx.cray.190826.020614) | 
