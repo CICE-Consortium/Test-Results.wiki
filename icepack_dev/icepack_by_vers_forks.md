@@ -6,6 +6,10 @@
 | izumi | nag | 2b36bee95f | 2019-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](2b36bee95f.izumi.nag.190826.163116) | 
 | izumi | intel | 2b36bee95f | 2019-08-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [26](2b36bee95f.izumi.intel.190826.163116) | 
 | izumi | gnu | 2b36bee95f | 2019-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](2b36bee95f.izumi.gnu.190826.163116) | 
+| izumi | pgi | 2b36bee95f | 2019-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](2b36bee95f.izumi.pgi.190826.163116) | 
+| izumi | nag | 2b36bee95f | 2019-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](2b36bee95f.izumi.nag.190826.163116) | 
+| izumi | intel | 2b36bee95f | 2019-08-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [26](2b36bee95f.izumi.intel.190826.163116) | 
+| izumi | gnu | 2b36bee95f | 2019-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](2b36bee95f.izumi.gnu.190826.163116) | 
 | izumi | nag | 960f7a709e | 2019-08-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](960f7a709e.izumi.nag.190823.183442) | 
 | izumi | intel | 960f7a709e | 2019-08-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](960f7a709e.izumi.intel.190823.183442) | 
 | cheyenne | intel | 782dc47be7 | 2019-08-07 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 11, 0 | [26](782dc47be7.cheyenne.intel.190807.151906) | 
