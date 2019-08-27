@@ -1,3 +1,12 @@
+**izumi** :
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.1 | daa1689e38 | pgi | 2019-08-27 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 63 | [63](daa1689e38.izumi.pgi.190827.013800) | 
+| CICE_6.0.1 | daa1689e38 | nag | 2019-08-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 63 | [63](daa1689e38.izumi.nag.190827.013800) | 
+| CICE_6.0.1 | daa1689e38 | intel | 2019-08-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [63](daa1689e38.izumi.intel.190827.013800) | 
+| CICE_6.0.1 | daa1689e38 | gnu | 2019-08-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [63](daa1689e38.izumi.gnu.190827.013800) |
+
 **cori** :
 
 | version | hash | compiler | date | test fail | comp fail | total |
