@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | eab1b65bd5 | 2019-08-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | [75](eab1b65bd5.conrad.pgi.190827.014650) | 
+| conrad | intel | eab1b65bd5 | 2019-08-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | [75](eab1b65bd5.conrad.intel.190827.014650) | 
+| conrad | gnu | eab1b65bd5 | 2019-08-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | [75](eab1b65bd5.conrad.gnu.190827.014650) | 
+| conrad | cray | eab1b65bd5 | 2019-08-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | [75](eab1b65bd5.conrad.cray.190827.014650) | 
 | conrad | intel | 2253cca91c | 2019-08-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](2253cca91c.conrad.intel.190813.235829) | 
 | conrad | gnu | 2253cca91c | 2019-08-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](2253cca91c.conrad.gnu.190813.235829) | 
 | conrad | intel | 2253cca91c | 2019-08-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [75](2253cca91c.conrad.intel.190813.235829) | 
