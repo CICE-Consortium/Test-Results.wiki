@@ -1,3 +1,12 @@
+**c4c82941bbbad873a34ce0db3a4c89af7a7e7b94** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.0.1 | 2019-08-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 63 | [63](c4c82941bb.izumi.pgi.190830.235308) | 
+| izumi | nag | CICE_6.0.1 | 2019-08-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 63 | [63](c4c82941bb.izumi.nag.190830.235308) | 
+| izumi | intel | CICE_6.0.1 | 2019-08-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 63 | [63](c4c82941bb.izumi.intel.190830.235308) | 
+| izumi | gnu | CICE_6.0.1 | 2019-08-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 63 | [63](c4c82941bb.izumi.gnu.190830.235308) |
+
 **c0cad1168916dd650c8dcc40aad23aa8e128eaca** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
