@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | a5449f5207 | 2019-09-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a5449f5207.izumi.pgi.190905.200002) | 
 | izumi | pgi | 2b36bee95f | 2019-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](2b36bee95f.izumi.pgi.190826.163116) | 
 | izumi | nag | 2b36bee95f | 2019-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](2b36bee95f.izumi.nag.190826.163116) | 
 | izumi | intel | 2b36bee95f | 2019-08-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [26](2b36bee95f.izumi.intel.190826.163116) | 
