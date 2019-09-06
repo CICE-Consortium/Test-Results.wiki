@@ -1,3 +1,11 @@
+**nagclean** **https://github.com/apcraig/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | c4c82941bb | 2019-09-05 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 4 | [63](c4c82941bb.izumi.pgi.190905.220154) | 
+| izumi | intel | c4c82941bb | 2019-09-05 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [63](c4c82941bb.izumi.intel.190905.220154) | 
+| izumi | gnu | c4c82941bb | 2019-09-05 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [63](c4c82941bb.izumi.gnu.190905.220154) |
+
 **izumi** **https://github.com/apcraig/cice**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |

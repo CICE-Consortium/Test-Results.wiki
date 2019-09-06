@@ -2,6 +2,9 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | c4c82941bb | 2019-09-05 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 4 | [63](c4c82941bb.izumi.pgi.190905.220154) | 
+| izumi | intel | c4c82941bb | 2019-09-05 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [63](c4c82941bb.izumi.intel.190905.220154) | 
+| izumi | gnu | c4c82941bb | 2019-09-05 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [63](c4c82941bb.izumi.gnu.190905.220154) | 
 | izumi | pgi | daa1689e38 | 2019-08-27 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 63 | [63](daa1689e38.izumi.pgi.190827.013800) | 
 | izumi | nag | daa1689e38 | 2019-08-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 63 | [63](daa1689e38.izumi.nag.190827.013800) | 
 | izumi | intel | daa1689e38 | 2019-08-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [63](daa1689e38.izumi.intel.190827.013800) | 
