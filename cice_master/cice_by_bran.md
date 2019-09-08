@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | c4c82941bb | 2019-09-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](c4c82941bb.gaffney.intel.190908.023722) | 
 | conrad | pgi | c4c82941bb | 2019-09-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](c4c82941bb.conrad.pgi.190908.002242) | 
 | conrad | intel | c4c82941bb | 2019-09-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](c4c82941bb.conrad.intel.190908.002242) | 
 | conrad | gnu | c4c82941bb | 2019-09-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](c4c82941bb.conrad.gnu.190908.002242) | 
