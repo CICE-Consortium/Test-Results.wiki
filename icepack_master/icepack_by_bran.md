@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | 423c816791 | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.izumi.pgi.190922.022615) | 
+| izumi | nag | 423c816791 | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.izumi.nag.190922.022615) | 
+| izumi | intel | 423c816791 | 2019-09-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [26](423c816791.izumi.intel.190922.022615) | 
+| izumi | gnu | 423c816791 | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.izumi.gnu.190922.022615) | 
 | koehr | pgi | 423c816791 | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.koehr.pgi.190922.010057) | 
 | koehr | intel | 423c816791 | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.koehr.intel.190922.010057) | 
 | koehr | gnu | 423c816791 | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.koehr.gnu.190922.010057) | 
