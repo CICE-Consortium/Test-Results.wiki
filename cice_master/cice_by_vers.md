@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | 2d6710ab96 | 2019-09-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [63](2d6710ab96.izumi.pgi.190922.043008) | 
+| izumi | nag | 2d6710ab96 | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 2 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 16 | [63](2d6710ab96.izumi.nag.190922.043008) | 
+| izumi | intel | 2d6710ab96 | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 16 | [63](2d6710ab96.izumi.intel.190922.043008) | 
+| izumi | gnu | 2d6710ab96 | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 29 | [63](2d6710ab96.izumi.gnu.190922.043008) | 
 | cheyenne | intel | 2d6710ab96 | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [77](2d6710ab96.cheyenne.intel.190922.025052) | 
 | gordon | pgi | d709a167e2 | 2019-09-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](d709a167e2.gordon.pgi.190915.041218) | 
 | gordon | intel | d709a167e2 | 2019-09-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [75](d709a167e2.gordon.intel.190915.041218) | 

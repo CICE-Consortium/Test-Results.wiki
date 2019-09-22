@@ -2,6 +2,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.1 | 2d6710ab96 | pgi | 2019-09-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [63](2d6710ab96.izumi.pgi.190922.043008) | 
+| CICE_6.0.1 | 2d6710ab96 | nag | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 2 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 16 | [63](2d6710ab96.izumi.nag.190922.043008) | 
+| CICE_6.0.1 | 2d6710ab96 | intel | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 16 | [63](2d6710ab96.izumi.intel.190922.043008) | 
+| CICE_6.0.1 | 2d6710ab96 | gnu | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 29 | [63](2d6710ab96.izumi.gnu.190922.043008) | 
 | CICE_6.0.1 | d709a167e2 | pgi | 2019-09-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [63](d709a167e2.izumi.pgi.190913.225203) | 
 | CICE_6.0.1 | d709a167e2 | nag | 2019-09-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [63](d709a167e2.izumi.nag.190913.225203) | 
 | CICE_6.0.1 | d709a167e2 | intel | 2019-09-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [63](d709a167e2.izumi.intel.190913.225203) | 
