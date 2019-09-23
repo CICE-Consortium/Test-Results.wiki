@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | 2d6710ab96 | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [77](2d6710ab96.gaffney.intel.190922.222104) | 
 | gordon | pgi | 2d6710ab96 | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [77](2d6710ab96.gordon.pgi.190922.065658) | 
 | gordon | intel | 2d6710ab96 | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [77](2d6710ab96.gordon.intel.190922.065658) | 
 | gordon | gnu | 2d6710ab96 | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [77](2d6710ab96.gordon.gnu.190922.065658) | 
