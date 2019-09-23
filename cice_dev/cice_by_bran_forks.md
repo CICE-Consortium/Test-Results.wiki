@@ -1,3 +1,12 @@
+**rasm61** **https://github.com/apcraig/cice**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | c21d34b373 | 2019-09-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [63](c21d34b373.izumi.pgi.190922.234819) | 
+| izumi | nag | c21d34b373 | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [63](c21d34b373.izumi.nag.190922.234819) | 
+| izumi | intel | c21d34b373 | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [63](c21d34b373.izumi.intel.190922.234819) | 
+| izumi | gnu | c21d34b373 | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [63](c21d34b373.izumi.gnu.190922.234819) |
+
 **jra55** **https://github.com/rallard77/cice**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
