@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | fb1dd12a8b | 2019-09-28 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 4 | [63](fb1dd12a8b.izumi.pgi.190928.120016) | 
+| izumi | nag | fb1dd12a8b | 2019-09-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [63](fb1dd12a8b.izumi.nag.190928.120016) | 
+| izumi | intel | fb1dd12a8b | 2019-09-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [63](fb1dd12a8b.izumi.intel.190928.120016) | 
+| izumi | gnu | fb1dd12a8b | 2019-09-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [63](fb1dd12a8b.izumi.gnu.190928.120016) | 
 | gaffney | intel | 2d6710ab96 | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [77](2d6710ab96.gaffney.intel.190922.222104) | 
 | gordon | pgi | 2d6710ab96 | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [77](2d6710ab96.gordon.pgi.190922.065658) | 
 | gordon | intel | 2d6710ab96 | 2019-09-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [77](2d6710ab96.gordon.intel.190922.065658) | 
