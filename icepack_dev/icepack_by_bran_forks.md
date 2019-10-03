@@ -1,3 +1,12 @@
+**ifsd1** **https://github.com/lettie-roach/icepack**:
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | a9db1bc4e9 | 2019-10-03 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 12, 1 | [26](a9db1bc4e9.gordon.pgi.191003.000310) | 
+| gordon | intel | a9db1bc4e9 | 2019-10-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | [26](a9db1bc4e9.gordon.intel.191003.000310) | 
+| gordon | gnu | a9db1bc4e9 | 2019-10-03 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 12, 1 | [26](a9db1bc4e9.gordon.gnu.191003.000310) | 
+| gordon | cray | a9db1bc4e9 | 2019-10-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](a9db1bc4e9.gordon.cray.191003.000310) |
+
 **isotope** **https://github.com/ESCOMP/Icepack**:
 
 | machine | compiler | hash | date | test fail | comp fail | total |
