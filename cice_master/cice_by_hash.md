@@ -2,6 +2,9 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.0.1 | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [77](fb1dd12a8b.onyx.intel.191006.152502) | 
+| onyx | gnu | CICE_6.0.1 | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [77](fb1dd12a8b.onyx.gnu.191006.152502) | 
+| onyx | cray | CICE_6.0.1 | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [77](fb1dd12a8b.onyx.cray.191006.152502) | 
 | gaffney | intel | CICE_6.0.1 | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](fb1dd12a8b.gaffney.intel.191006.154124) | 
 | koehr | intel | CICE_6.0.1 | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 77 | [77](fb1dd12a8b.koehr.intel.191006.151957) | 
 | cheyenne | intel | CICE_6.0.1 | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](fb1dd12a8b.cheyenne.intel.191006.025156) | 
