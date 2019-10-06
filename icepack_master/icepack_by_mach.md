@@ -768,6 +768,9 @@
 
 | version | hash | compiler | date | test fail | comp fail| total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.1.1 | 423c816791 | intel | 2019-10-06 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.onyx.intel.191006.152422) | 
+| ICEPACK_1.1.1 | 423c816791 | gnu | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.onyx.gnu.191006.152422) | 
+| ICEPACK_1.1.1 | 423c816791 | cray | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.onyx.cray.191006.152422) | 
 | ICEPACK_1.1.1 | 423c816791 | intel | 2019-09-02 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.onyx.intel.190902.161128) | 
 | ICEPACK_1.1.1 | 423c816791 | gnu | 2019-09-02 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.onyx.gnu.190902.161128) | 
 | ICEPACK_1.1.1 | 423c816791 | cray | 2019-09-02 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 11 | [26](423c816791.onyx.cray.190902.161128) | 

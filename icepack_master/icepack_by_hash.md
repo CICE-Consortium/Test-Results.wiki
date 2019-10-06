@@ -2,6 +2,9 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.1.1 | 2019-10-06 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.onyx.intel.191006.152422) | 
+| onyx | gnu | ICEPACK_1.1.1 | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.onyx.gnu.191006.152422) | 
+| onyx | cray | ICEPACK_1.1.1 | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.onyx.cray.191006.152422) | 
 | cheyenne | intel | ICEPACK_1.1.1 | 2019-10-06 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [26](423c816791.cheyenne.intel.191006.045008) | 
 | gaffney | pgi | ICEPACK_1.1.1 | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.gaffney.pgi.191006.020439) | 
 | gaffney | intel | ICEPACK_1.1.1 | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.gaffney.intel.191006.020439) | 
