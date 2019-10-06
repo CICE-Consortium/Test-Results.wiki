@@ -10,10 +10,6 @@
 | gordon | intel | ICEPACK_1.1.1 | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.gordon.intel.191006.153038) | 
 | gordon | gnu | ICEPACK_1.1.1 | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.gordon.gnu.191006.153038) | 
 | gordon | cray | ICEPACK_1.1.1 | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.gordon.cray.191006.153038) | 
-| izumi | pgi | ICEPACK_1.1.1 | 2019-10-06 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 6 | [26](423c816791.izumi.pgi.191006.152845) | 
-| izumi | nag | ICEPACK_1.1.1 | 2019-10-06 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 26 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](423c816791.izumi.nag.191006.152845) | 
-| izumi | intel | ICEPACK_1.1.1 | 2019-10-06 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 26 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](423c816791.izumi.intel.191006.152845) | 
-| izumi | gnu | ICEPACK_1.1.1 | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.izumi.gnu.191006.152845) | 
 | onyx | intel | ICEPACK_1.1.1 | 2019-10-06 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.onyx.intel.191006.152422) | 
 | onyx | gnu | ICEPACK_1.1.1 | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.onyx.gnu.191006.152422) | 
 | onyx | cray | ICEPACK_1.1.1 | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](423c816791.onyx.cray.191006.152422) | 
