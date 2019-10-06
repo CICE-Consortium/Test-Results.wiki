@@ -2,6 +2,10 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | fb1dd12a8b | 2019-10-06 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 63 | [63](fb1dd12a8b.izumi.pgi.191006.152956) | 
+| izumi | nag | fb1dd12a8b | 2019-10-06 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 52, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 52 | [52](fb1dd12a8b.izumi.nag.191006.152956) | 
+| izumi | intel | fb1dd12a8b | 2019-10-06 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 48, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 52 | [52](fb1dd12a8b.izumi.intel.191006.152956) | 
+| izumi | gnu | fb1dd12a8b | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 63 | [63](fb1dd12a8b.izumi.gnu.191006.152956) | 
 | onyx | intel | fb1dd12a8b | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [77](fb1dd12a8b.onyx.intel.191006.152502) | 
 | onyx | gnu | fb1dd12a8b | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [77](fb1dd12a8b.onyx.gnu.191006.152502) | 
 | onyx | cray | fb1dd12a8b | 2019-10-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [77](fb1dd12a8b.onyx.cray.191006.152502) | 
