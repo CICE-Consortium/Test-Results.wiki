@@ -1,3 +1,9 @@
+**CICE_6.0.2** :
+
+| machine | compiler | hash | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | 13c6b03f77 | 2019-10-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](13c6b03f77.cheyenne.intel.191011.224544) |
+
 **CICE_6.0.1** :
 
 | machine | compiler | hash | date | test fail | comp fail | total |
