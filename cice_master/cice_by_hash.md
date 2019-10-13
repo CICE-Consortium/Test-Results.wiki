@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | CICE_6.0.2 | 2019-10-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](13c6b03f77.cheyenne.intel.191013.025112) | 
 | onyx | intel | CICE_6.0.2 | 2019-10-12 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 28, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 26 | [77](13c6b03f77.onyx.intel.191012.034423) | 
 | onyx | gnu | CICE_6.0.2 | 2019-10-12 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 11, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 10 | [77](13c6b03f77.onyx.gnu.191012.034423) | 
 | onyx | cray | CICE_6.0.2 | 2019-10-12 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 29, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 27 | [77](13c6b03f77.onyx.cray.191012.034423) | 
