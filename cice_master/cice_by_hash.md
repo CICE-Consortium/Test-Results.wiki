@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | CICE_6.0.2 | 2019-10-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](13c6b03f77.gaffney.intel.191013.083031) | 
 | gordon | pgi | CICE_6.0.2 | 2019-10-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](13c6b03f77.gordon.pgi.191013.030723) | 
 | gordon | intel | CICE_6.0.2 | 2019-10-13 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 12, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 12 | [77](13c6b03f77.gordon.intel.191013.030723) | 
 | gordon | gnu | CICE_6.0.2 | 2019-10-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](13c6b03f77.gordon.gnu.191013.030723) | 
