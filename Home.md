@@ -24,6 +24,7 @@
 
 ## Icepack Model Test Results
 - ### Releases
+  - [[Icepack1.1.2|icepack1.1.2]]
   - [[Icepack1.1.1|icepack1.1.1]]
   - [[Icepack1.1.0|icepack1.1.0]]
   - [[Icepack1.0.0|icepack1.0.0]]
