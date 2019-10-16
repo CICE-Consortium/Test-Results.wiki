@@ -8,7 +8,6 @@
 | izumi | gnu | CICE_6.0.2 | 2019-10-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [63](333a5a28cc.izumi.gnu.191016.154538) | 
 | gaffney | intel | CICE_6.0.2 | 2019-10-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](333a5a28cc.gaffney.intel.191016.161332) | 
 | cheyenne | intel | CICE_6.0.2 | 2019-10-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](333a5a28cc.cheyenne.intel.191016.153732) | 
-| gaffney | intel | CICE_6.0.2 | 2019-10-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 77 | [77](333a5a28cc.gaffney.intel.191016.153650) | 
 | koehr | intel | CICE_6.0.2 | 2019-10-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](333a5a28cc.koehr.intel.191016.153642) |
 
 **13c6b03f7787d90283625578a50023524c5e748b** :
