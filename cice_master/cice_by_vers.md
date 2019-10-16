@@ -2,6 +2,7 @@
 
 | machine | compiler | hash | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | intel | 333a5a28cc | 2019-10-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](333a5a28cc.koehr.intel.191016.153642) | 
 | onyx | intel | 13c6b03f77 | 2019-10-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 28 | [77](13c6b03f77.onyx.intel.191013.152803) | 
 | onyx | gnu | 13c6b03f77 | 2019-10-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 11 | [77](13c6b03f77.onyx.gnu.191013.152803) | 
 | onyx | cray | 13c6b03f77 | 2019-10-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 29 | [77](13c6b03f77.onyx.cray.191013.152803) | 
