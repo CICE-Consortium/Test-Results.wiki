@@ -6,6 +6,7 @@
 
 ## CICE Model Test Results
 - ### Releases
+  - [[CICE6.0.2|CICE6.0.2]]
   - [[CICE6.0.1|CICE6.0.1]]
   - [[CICE6.0.0|CICE6.0.0]]
 
