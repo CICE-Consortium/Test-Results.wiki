@@ -2,6 +2,7 @@
 * [Legend and Notes](legend)
 
 CICE:
+* [CICE6.0.2](CICE6.0.2)
 * [CICE6.0.1](CICE6.0.1)
 * [CICE6.0.0](CICE6.0.0)
 * [Master by hash](cice_by_hash)
