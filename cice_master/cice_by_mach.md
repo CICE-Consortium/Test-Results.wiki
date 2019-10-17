@@ -208,6 +208,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.0.2 | 333a5a28cc | intel | 2019-10-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [77](333a5a28cc.onyx.intel.191017.041544) | 
+| CICE_6.0.2 | 333a5a28cc | gnu | 2019-10-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 11 | [77](333a5a28cc.onyx.gnu.191017.041544) | 
+| CICE_6.0.2 | 333a5a28cc | cray | 2019-10-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 58 | [77](333a5a28cc.onyx.cray.191017.041544) | 
 | CICE_6.0.2 | 13c6b03f77 | intel | 2019-10-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 28 | [77](13c6b03f77.onyx.intel.191013.152803) | 
 | CICE_6.0.2 | 13c6b03f77 | gnu | 2019-10-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 11 | [77](13c6b03f77.onyx.gnu.191013.152803) | 
 | CICE_6.0.2 | 13c6b03f77 | cray | 2019-10-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 29 | [77](13c6b03f77.onyx.cray.191013.152803) | 
