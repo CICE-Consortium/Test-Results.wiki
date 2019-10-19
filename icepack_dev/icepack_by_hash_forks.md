@@ -1,3 +1,12 @@
+**3d7d5366bc9bea48fac8256412adc25994a65b7b** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | ICEPACK_1.1.2 | 2019-10-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](3d7d5366bc.gordon.pgi.19-10-19.160803) | 
+| gordon | intel | ICEPACK_1.1.2 | 2019-10-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](3d7d5366bc.gordon.intel.19-10-19.160803) | 
+| gordon | gnu | ICEPACK_1.1.2 | 2019-10-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](3d7d5366bc.gordon.gnu.19-10-19.160803) | 
+| gordon | cray | ICEPACK_1.1.2 | 2019-10-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](3d7d5366bc.gordon.cray.19-10-19.160803) |
+
 **5af4649222c6f1529288b721ddaf62ef0e935375** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
