@@ -24,4 +24,5 @@ Icepack1.1.2, 5af4649222c6f1529288b721ddaf62ef0e935375
 | izumi | nag | 5af4649222 | 2019-10-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [26](5af4649222.izumi.nag.191011.221437) | 
 | izumi | intel | 5af4649222 | 2019-10-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [26](5af4649222.izumi.intel.191011.221437) | 
 | izumi | gnu | 5af4649222 | 2019-10-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](5af4649222.izumi.gnu.191011.221437) | 
+| cori | intel | ICEPACK_1.1.2 | 2019-10-19 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [26](5af4649222.cori.intel.191019.205232) | 
 
