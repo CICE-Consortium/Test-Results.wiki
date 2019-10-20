@@ -1,3 +1,12 @@
+**6cc6dd5a65e4c6f42d23ab1c7d1496b7ae690896** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | CICE_6.0.2 | 2019-10-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](6cc6dd5a65.gordon.pgi.19-10-19.161012) | 
+| gordon | intel | CICE_6.0.2 | 2019-10-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [77](6cc6dd5a65.gordon.intel.19-10-19.161012) | 
+| gordon | gnu | CICE_6.0.2 | 2019-10-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](6cc6dd5a65.gordon.gnu.19-10-19.161012) | 
+| gordon | cray | CICE_6.0.2 | 2019-10-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](6cc6dd5a65.gordon.cray.19-10-19.161012) |
+
 **333a5a28ccd0bfc3059a1b35a290509ee6513102** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
