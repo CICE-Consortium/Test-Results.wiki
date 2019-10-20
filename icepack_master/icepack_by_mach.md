@@ -707,6 +707,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.1.2 | 5af4649222 | intel | 2019-10-19 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [26](5af4649222.cori.intel.191019.205232) | 
 | ICEPACK_1.1.1 | 423c816791 | intel | 2019-09-02 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 11, 0 | [26](423c816791.cori.intel.190902.022549) | 
 | ICEPACK_1.1.1 | 0b442b3fe9 | intel | 2019-06-20 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](0b442b3fe9.cori.intel.190620.170824) | 
 | ICEPACK_1.1.1 | 9185bd89ad | intel | 2019-06-18 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [26](9185bd89ad.cori.intel.190618.231711) | 
