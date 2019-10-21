@@ -21,3 +21,4 @@ CICE6.0.2, 333a5a28ccd0bfc3059a1b35a290509ee6513102
 | gaffney | intel | CICE_6.0.2 | 2019-10-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](333a5a28cc.gaffney.intel.191016.161332) | 
 | cheyenne | intel | CICE_6.0.2 | 2019-10-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](333a5a28cc.cheyenne.intel.191016.153732) | 
 | koehr | intel | CICE_6.0.2 | 2019-10-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](333a5a28cc.koehr.intel.191016.153642) |
+| cori | intel | CICE_6.0.2 | 2019-10-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 19 | [77](333a5a28cc.cori.intel.191017.192919) | 
