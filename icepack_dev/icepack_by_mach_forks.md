@@ -2,6 +2,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.1.2 | 9b5a5670e4 | intel | 2019-10-31 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3, 3 | [29](9b5a5670e4.badger.intel.19-10-31.041919) | 
 | ICEPACK_1.1.2 | 87402e0f84 | intel | 2019-10-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 28 | [28](87402e0f84.badger.intel.19-10-29.225715) |
 
 **izumi** :
