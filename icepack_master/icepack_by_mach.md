@@ -59,6 +59,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.1.2 | 68bc397d7b | pgi | 2019-11-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](68bc397d7b.gaffney.pgi.19-11-10.023959) | 
+| ICEPACK_1.1.2 | 68bc397d7b | intel | 2019-11-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](68bc397d7b.gaffney.intel.19-11-10.023959) | 
+| ICEPACK_1.1.2 | 68bc397d7b | gnu | 2019-11-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](68bc397d7b.gaffney.gnu.19-11-10.023959) | 
 | ICEPACK_1.1.2 | 6b55dce215 | pgi | 2019-10-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](6b55dce215.gaffney.pgi.19-10-27.020105) | 
 | ICEPACK_1.1.2 | 6b55dce215 | intel | 2019-10-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](6b55dce215.gaffney.intel.19-10-27.020105) | 
 | ICEPACK_1.1.2 | 6b55dce215 | gnu | 2019-10-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](6b55dce215.gaffney.gnu.19-10-27.020105) | 
