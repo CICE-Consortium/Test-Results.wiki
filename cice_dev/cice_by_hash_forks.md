@@ -1,3 +1,12 @@
+**d3d1aafe588ed795b7fb6fdf32ac40a538535f70** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.0.2 | 2019-11-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [63](d3d1aafe58.izumi.pgi.19-11-13.192450) | 
+| izumi | nag | CICE_6.0.2 | 2019-11-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [63](d3d1aafe58.izumi.nag.19-11-13.192450) | 
+| izumi | intel | CICE_6.0.2 | 2019-11-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [63](d3d1aafe58.izumi.intel.19-11-13.192450) | 
+| izumi | gnu | CICE_6.0.2 | 2019-11-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [63](d3d1aafe58.izumi.gnu.19-11-13.192450) |
+
 **20e183daebe8c1646089c902528024097eec04a7** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
