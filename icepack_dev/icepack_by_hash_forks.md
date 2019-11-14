@@ -6,10 +6,6 @@
 | izumi | nag | ICEPACK_1.1.2 | 2019-11-12 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [29](4b7abae372.izumi.nag.19-11-12.195040) | 
 | izumi | intel | ICEPACK_1.1.2 | 2019-11-12 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 5 | [29](4b7abae372.izumi.intel.19-11-12.195040) | 
 | izumi | gnu | ICEPACK_1.1.2 | 2019-11-12 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [29](4b7abae372.izumi.gnu.19-11-12.195040) | 
-| izumi | pgi | ICEPACK_1.1.2 | 2019-11-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [29](4b7abae372.izumi.pgi.19-11-12.195040) | 
-| izumi | nag | ICEPACK_1.1.2 | 2019-11-12 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [29](4b7abae372.izumi.nag.19-11-12.195040) | 
-| izumi | intel | ICEPACK_1.1.2 | 2019-11-12 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 5 | [29](4b7abae372.izumi.intel.19-11-12.195040) | 
-| izumi | gnu | ICEPACK_1.1.2 | 2019-11-12 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [29](4b7abae372.izumi.gnu.19-11-12.195040) |
 
 **33beb3aa87a90ac667bee921bbd762df2c199984** :
 
