@@ -2,6 +2,9 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | pgi | ICEPACK_1.1.2 | 2019-11-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](68bc397d7b.koehr.pgi.19-11-17.013908) | 
+| koehr | intel | ICEPACK_1.1.2 | 2019-11-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](68bc397d7b.koehr.intel.19-11-17.013908) | 
+| koehr | gnu | ICEPACK_1.1.2 | 2019-11-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](68bc397d7b.koehr.gnu.19-11-17.013908) | 
 | izumi | pgi | ICEPACK_1.1.2 | 2019-11-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](68bc397d7b.izumi.pgi.19-11-16.110005) | 
 | izumi | nag | ICEPACK_1.1.2 | 2019-11-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](68bc397d7b.izumi.nag.19-11-16.110005) | 
 | izumi | intel | ICEPACK_1.1.2 | 2019-11-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [26](68bc397d7b.izumi.intel.19-11-16.110005) | 
