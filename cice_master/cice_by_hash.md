@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | CICE_6.0.2 | 2019-11-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](85f7dac5a7.conrad.pgi.19-11-17.000409) | 
+| conrad | intel | CICE_6.0.2 | 2019-11-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](85f7dac5a7.conrad.intel.19-11-17.000409) | 
+| conrad | gnu | CICE_6.0.2 | 2019-11-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](85f7dac5a7.conrad.gnu.19-11-17.000409) | 
+| conrad | cray | CICE_6.0.2 | 2019-11-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](85f7dac5a7.conrad.cray.19-11-17.000409) | 
 | koehr | intel | CICE_6.0.2 | 2019-11-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 77 | [77](85f7dac5a7.koehr.intel.19-11-16.120726) | 
 | izumi | pgi | CICE_6.0.2 | 2019-11-16 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [63](85f7dac5a7.izumi.pgi.19-11-16.130009) | 
 | izumi | nag | CICE_6.0.2 | 2019-11-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [63](85f7dac5a7.izumi.nag.19-11-16.130009) | 
