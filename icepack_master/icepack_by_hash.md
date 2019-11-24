@@ -2,6 +2,9 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | pgi | ICEPACK_1.1.2 | 2019-11-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](f4edf71237.gaffney.pgi.19-11-24.025616) | 
+| gaffney | intel | ICEPACK_1.1.2 | 2019-11-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](f4edf71237.gaffney.intel.19-11-24.025616) | 
+| gaffney | gnu | ICEPACK_1.1.2 | 2019-11-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](f4edf71237.gaffney.gnu.19-11-24.025616) | 
 | izumi | pgi | ICEPACK_1.1.2 | 2019-11-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 9 | [26](f4edf71237.izumi.pgi.19-11-23.110004) | 
 | izumi | nag | ICEPACK_1.1.2 | 2019-11-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](f4edf71237.izumi.nag.19-11-23.110004) | 
 | izumi | intel | ICEPACK_1.1.2 | 2019-11-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 26 | [26](f4edf71237.izumi.intel.19-11-23.110004) | 
