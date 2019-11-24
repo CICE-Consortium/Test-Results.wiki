@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | CICE_6.0.2 | 2019-11-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 64, 0 | [77](38816bac93.gordon.pgi.19-11-24.040834) | 
+| gordon | intel | CICE_6.0.2 | 2019-11-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 64, 0 | [77](38816bac93.gordon.intel.19-11-24.040834) | 
+| gordon | gnu | CICE_6.0.2 | 2019-11-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 64, 0 | [77](38816bac93.gordon.gnu.19-11-24.040834) | 
+| gordon | cray | CICE_6.0.2 | 2019-11-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 64, 0 | [77](38816bac93.gordon.cray.19-11-24.040834) | 
 | gaffney | intel | CICE_6.0.2 | 2019-11-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 77 | [77](38816bac93.gaffney.intel.19-11-24.071710) | 
 | cheyenne | intel | CICE_6.0.2 | 2019-11-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 64, 0 | [77](38816bac93.cheyenne.intel.19-11-24.035046) | 
 | izumi | pgi | CICE_6.0.2 | 2019-11-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 4 | [63](38816bac93.izumi.pgi.19-11-23.130009) | 
