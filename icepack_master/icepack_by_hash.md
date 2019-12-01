@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | ICEPACK_1.1.2 | 2019-12-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](f4edf71237.conrad.pgi.19-12-01.001050) | 
+| conrad | intel | ICEPACK_1.1.2 | 2019-12-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](f4edf71237.conrad.intel.19-12-01.001050) | 
+| conrad | gnu | ICEPACK_1.1.2 | 2019-12-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](f4edf71237.conrad.gnu.19-12-01.001050) | 
+| conrad | cray | ICEPACK_1.1.2 | 2019-12-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](f4edf71237.conrad.cray.19-12-01.001050) | 
 | koehr | pgi | ICEPACK_1.1.2 | 2019-11-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](f4edf71237.koehr.pgi.19-11-30.224806) | 
 | koehr | intel | ICEPACK_1.1.2 | 2019-11-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](f4edf71237.koehr.intel.19-11-30.224806) | 
 | koehr | gnu | ICEPACK_1.1.2 | 2019-11-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [26](f4edf71237.koehr.gnu.19-11-30.224806) | 
