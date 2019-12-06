@@ -10,6 +10,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.1.2 | 6167eba7ad | pgi | 2019-12-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [29](6167eba7ad.izumi.pgi.19-12-06.213253) | 
+| ICEPACK_1.1.2 | 6167eba7ad | nag | 2019-12-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [29](6167eba7ad.izumi.nag.19-12-06.213253) | 
+| ICEPACK_1.1.2 | 6167eba7ad | intel | 2019-12-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 5 | [29](6167eba7ad.izumi.intel.19-12-06.213253) | 
+| ICEPACK_1.1.2 | 6167eba7ad | gnu | 2019-12-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [29](6167eba7ad.izumi.gnu.19-12-06.213253) | 
 | ICEPACK_1.1.2 | 9b4af6b835 | pgi | 2019-11-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [29](9b4af6b835.izumi.pgi.19-11-28.181912) | 
 | ICEPACK_1.1.2 | 9b4af6b835 | nag | 2019-11-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [29](9b4af6b835.izumi.nag.19-11-28.181912) | 
 | ICEPACK_1.1.2 | 9b4af6b835 | intel | 2019-11-28 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 5 | [29](9b4af6b835.izumi.intel.19-11-28.181912) | 
