@@ -1,3 +1,9 @@
+**888902b0b50fcb8aea940ba2832b85ab5be9f430** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| badger | intel | ICEPACK_1.1.2 | 2019-12-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](888902b0b5.badger.intel.19-12-06.042115) |
+
 **9b4af6b835da627a067e2c236203ad4a213f23da** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
