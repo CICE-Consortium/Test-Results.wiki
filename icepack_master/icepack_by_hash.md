@@ -1,3 +1,12 @@
+**32c817d1858c31f34167eb20f4d92b01f8ffd52f** :
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | ICEPACK_1.2.0 | 2019-12-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [29](32c817d185.gordon.pgi.19-12-07.051003) | 
+| gordon | intel | ICEPACK_1.2.0 | 2019-12-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 3 | [29](32c817d185.gordon.intel.19-12-07.051003) | 
+| gordon | gnu | ICEPACK_1.2.0 | 2019-12-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [29](32c817d185.gordon.gnu.19-12-07.051003) | 
+| gordon | cray | ICEPACK_1.2.0 | 2019-12-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [29](32c817d185.gordon.cray.19-12-07.051003) |
+
 **f4edf71237c590f1c21d343e1f60eae30afcbed3** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
