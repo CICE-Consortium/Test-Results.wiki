@@ -335,6 +335,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.0 | d964a74f10 | pgi | 2019-12-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [81](d964a74f10.gordon.pgi.19-12-08.031236) | 
+| CICE_6.1.0 | d964a74f10 | intel | 2019-12-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [81](d964a74f10.gordon.intel.19-12-08.031236) | 
+| CICE_6.1.0 | d964a74f10 | gnu | 2019-12-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [81](d964a74f10.gordon.gnu.19-12-08.031236) | 
+| CICE_6.1.0 | d964a74f10 | cray | 2019-12-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [81](d964a74f10.gordon.cray.19-12-08.031236) | 
 | CICE_6.0.2 | 38816bac93 | pgi | 2019-12-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](38816bac93.gordon.pgi.19-12-07.052939) | 
 | CICE_6.0.2 | 38816bac93 | intel | 2019-12-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](38816bac93.gordon.intel.19-12-07.052939) | 
 | CICE_6.0.2 | 38816bac93 | gnu | 2019-12-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [77](38816bac93.gordon.gnu.19-12-07.052939) | 
