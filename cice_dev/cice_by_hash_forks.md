@@ -409,7 +409,7 @@
 | gordon | gnu | CICE_6.0.0 | 2019-01-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 0 | [68](aa6de33f19.gordon.gnu.190127.005522) | 
 | gordon | cray | CICE_6.0.0 | 2019-01-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [68](aa6de33f19.gordon.cray.190127.005522) |
 
-**aff46951a7436420a5e80c8141c691c65464755e** :
+#### **aff46951a7436420a5e80c8141c691c65464755e** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
