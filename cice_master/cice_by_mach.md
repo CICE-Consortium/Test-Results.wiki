@@ -99,6 +99,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.0 | 73fb4d02f0 | intel | 2019-12-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [81](73fb4d02f0.gaffney.intel.19-12-09.034557) | 
 | CICE_6.1.0 | d964a74f10 | intel | 2019-12-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 81 | [81](d964a74f10.gaffney.intel.19-12-08.034752) | 
 | CICE_6.0.2 | 38816bac93 | intel | 2019-11-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 77 | [77](38816bac93.gaffney.intel.19-11-24.071710) | 
 | CICE_6.0.2 | 85f7dac5a7 | intel | 2019-11-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 77 | [77](85f7dac5a7.gaffney.intel.19-11-10.050113) | 
