@@ -2,6 +2,9 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | pgi | ICEPACK_1.2.0 | 2019-12-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 3 | [29](74839d2128.koehr.pgi.19-12-09.020813) | 
+| koehr | intel | ICEPACK_1.2.0 | 2019-12-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 3 | [29](74839d2128.koehr.intel.19-12-09.020813) | 
+| koehr | gnu | ICEPACK_1.2.0 | 2019-12-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 3 | [29](74839d2128.koehr.gnu.19-12-09.020813) | 
 | cheyenne | intel | ICEPACK_1.2.0 | 2019-12-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [29](74839d2128.cheyenne.intel.19-12-09.021045) |
 
 **4a58d16b742caaa7f2206fb4cfc0ec63d96ec9b6** :
