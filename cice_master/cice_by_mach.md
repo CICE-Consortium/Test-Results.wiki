@@ -2,6 +2,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.0 | 73fb4d02f0 | pgi | 2019-12-14 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [61](73fb4d02f0.izumi.pgi.19-12-14.130009) | 
+| CICE_6.1.0 | 73fb4d02f0 | nag | 2019-12-14 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [61](73fb4d02f0.izumi.nag.19-12-14.130009) | 
+| CICE_6.1.0 | 73fb4d02f0 | intel | 2019-12-14 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [61](73fb4d02f0.izumi.intel.19-12-14.130009) | 
+| CICE_6.1.0 | 73fb4d02f0 | gnu | 2019-12-14 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [61](73fb4d02f0.izumi.gnu.19-12-14.130009) | 
 | CICE_6.1.0 | 73fb4d02f0 | pgi | 2019-12-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [61](73fb4d02f0.izumi.pgi.19-12-09.164450) | 
 | CICE_6.1.0 | 73fb4d02f0 | nag | 2019-12-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 15 | [61](73fb4d02f0.izumi.nag.19-12-09.164450) | 
 | CICE_6.1.0 | 73fb4d02f0 | intel | 2019-12-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [61](73fb4d02f0.izumi.intel.19-12-09.164450) | 
