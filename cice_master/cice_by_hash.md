@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | intel | CICE_6.1.0 | 2019-12-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [81](73fb4d02f0.koehr.intel.19-12-14.194724) | 
 | izumi | pgi | CICE_6.1.0 | 2019-12-14 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [61](73fb4d02f0.izumi.pgi.19-12-14.130009) | 
 | izumi | nag | CICE_6.1.0 | 2019-12-14 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [61](73fb4d02f0.izumi.nag.19-12-14.130009) | 
 | izumi | intel | CICE_6.1.0 | 2019-12-14 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [61](73fb4d02f0.izumi.intel.19-12-14.130009) | 

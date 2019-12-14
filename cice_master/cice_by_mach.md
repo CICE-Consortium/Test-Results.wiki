@@ -149,6 +149,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.0 | 73fb4d02f0 | intel | 2019-12-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [81](73fb4d02f0.koehr.intel.19-12-14.194724) | 
 | CICE_6.1.0 | 73fb4d02f0 | intel | 2019-12-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [81](73fb4d02f0.koehr.intel.19-12-09.020659) | 
 | CICE_6.1.0 | d964a74f10 | intel | 2019-12-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 81 | [81](d964a74f10.koehr.intel.19-12-08.031413) | 
 | CICE_6.0.2 | 38816bac93 | intel | 2019-12-02 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 77 | [77](38816bac93.koehr.intel.19-12-02.184007) | 
