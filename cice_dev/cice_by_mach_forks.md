@@ -1,3 +1,12 @@
+#### izumi
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.0 | 36083d76d0 | pgi | 2019-12-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [3](36083d76d0.izumi.pgi.19-12-19.175332) | 
+| CICE_6.1.0 | 36083d76d0 | nag | 2019-12-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [3](36083d76d0.izumi.nag.19-12-19.175332) | 
+| CICE_6.1.0 | 36083d76d0 | intel | 2019-12-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [3](36083d76d0.izumi.intel.19-12-19.175332) | 
+| CICE_6.1.0 | 36083d76d0 | gnu | 2019-12-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [3](36083d76d0.izumi.gnu.19-12-19.175332) |
+
 **izumi** :
 
 | version | hash | compiler | date | test fail | comp fail | total |
