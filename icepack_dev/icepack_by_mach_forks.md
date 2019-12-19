@@ -1,3 +1,12 @@
+#### izumi
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.0 | e71eb83e1b | pgi | 2019-12-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](e71eb83e1b.izumi.pgi.19-12-19.165413) | 
+| ICEPACK_1.2.0 | e71eb83e1b | nag | 2019-12-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](e71eb83e1b.izumi.nag.19-12-19.165413) | 
+| ICEPACK_1.2.0 | e71eb83e1b | intel | 2019-12-19 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 1, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [3](e71eb83e1b.izumi.intel.19-12-19.165413) | 
+| ICEPACK_1.2.0 | e71eb83e1b | gnu | 2019-12-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](e71eb83e1b.izumi.gnu.19-12-19.165413) |
+
 **badger** :
 
 | version | hash | compiler | date | test fail | comp fail | total |
