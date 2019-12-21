@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.1.0 | 2019-12-21 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [61](3e5f6936b3.izumi.pgi.19-12-21.130010) | 
+| izumi | nag | CICE_6.1.0 | 2019-12-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [61](3e5f6936b3.izumi.nag.19-12-21.130010) | 
+| izumi | intel | CICE_6.1.0 | 2019-12-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [61](3e5f6936b3.izumi.intel.19-12-21.130010) | 
+| izumi | gnu | CICE_6.1.0 | 2019-12-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [61](3e5f6936b3.izumi.gnu.19-12-21.130010) | 
 | gaffney | intel | CICE_6.1.0 | 2019-12-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 81 | [81](3e5f6936b3.gaffney.intel.19-12-21.040022) |
 
 **73fb4d02f0ae3378e94e594154ca9d46c8d34198** :
