@@ -1,3 +1,12 @@
+#### izumi
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.0 | 9c735fe6dd | pgi | 2019-12-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](9c735fe6dd.izumi.pgi.19-12-21.110004) | 
+| ICEPACK_1.2.0 | 9c735fe6dd | nag | 2019-12-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](9c735fe6dd.izumi.nag.19-12-21.110004) | 
+| ICEPACK_1.2.0 | 9c735fe6dd | intel | 2019-12-21 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](9c735fe6dd.izumi.intel.19-12-21.110004) | 
+| ICEPACK_1.2.0 | 9c735fe6dd | gnu | 2019-12-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](9c735fe6dd.izumi.gnu.19-12-21.110004) |
+
 #### gaffney
 
 | version | hash | compiler | date | test fail | comp fail | total |
