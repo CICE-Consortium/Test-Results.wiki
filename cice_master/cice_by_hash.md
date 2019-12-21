@@ -1,3 +1,9 @@
+#### 3e5f6936b3b31853757e72d1daf3cf41fd7179b9
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | CICE_6.1.0 | 2019-12-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 81 | [81](3e5f6936b3.gaffney.intel.19-12-21.040022) |
+
 **73fb4d02f0ae3378e94e594154ca9d46c8d34198** :
 
 | machine | compiler | version | date | test fail | comp fail | total |
