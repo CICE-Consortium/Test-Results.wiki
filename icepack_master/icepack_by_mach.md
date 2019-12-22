@@ -1,3 +1,9 @@
+#### cheyenne
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.0 | 9c735fe6dd | intel | 2019-12-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](9c735fe6dd.cheyenne.intel.19-12-22.055008) |
+
 #### izumi
 
 | version | hash | compiler | date | test fail | comp fail | total |
