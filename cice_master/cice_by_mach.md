@@ -1,3 +1,9 @@
+#### cheyenne
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.0 | 3e5f6936b3 | intel | 2019-12-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [81](3e5f6936b3.cheyenne.intel.19-12-22.035052) |
+
 #### izumi
 
 | version | hash | compiler | date | test fail | comp fail | total |
