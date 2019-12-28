@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | ICEPACK_1.2.0 | 2019-12-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](9c735fe6dd.conrad.pgi.19-12-28.020027) | 
+| conrad | intel | ICEPACK_1.2.0 | 2019-12-28 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](9c735fe6dd.conrad.intel.19-12-28.020027) | 
+| conrad | gnu | ICEPACK_1.2.0 | 2019-12-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](9c735fe6dd.conrad.gnu.19-12-28.020027) | 
+| conrad | cray | ICEPACK_1.2.0 | 2019-12-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](9c735fe6dd.conrad.cray.19-12-28.020027) | 
 | cheyenne | intel | ICEPACK_1.2.0 | 2019-12-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](9c735fe6dd.cheyenne.intel.19-12-22.055008) | 
 | izumi | pgi | ICEPACK_1.2.0 | 2019-12-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](9c735fe6dd.izumi.pgi.19-12-21.110004) | 
 | izumi | nag | ICEPACK_1.2.0 | 2019-12-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](9c735fe6dd.izumi.nag.19-12-21.110004) | 

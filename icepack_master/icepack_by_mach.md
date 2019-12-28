@@ -1,3 +1,12 @@
+#### conrad
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.0 | 9c735fe6dd | pgi | 2019-12-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](9c735fe6dd.conrad.pgi.19-12-28.020027) | 
+| ICEPACK_1.2.0 | 9c735fe6dd | intel | 2019-12-28 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](9c735fe6dd.conrad.intel.19-12-28.020027) | 
+| ICEPACK_1.2.0 | 9c735fe6dd | gnu | 2019-12-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](9c735fe6dd.conrad.gnu.19-12-28.020027) | 
+| ICEPACK_1.2.0 | 9c735fe6dd | cray | 2019-12-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](9c735fe6dd.conrad.cray.19-12-28.020027) |
+
 #### cheyenne
 
 | version | hash | compiler | date | test fail | comp fail | total |
