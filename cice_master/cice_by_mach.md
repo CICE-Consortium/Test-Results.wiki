@@ -1,3 +1,12 @@
+#### conrad
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.0 | 3e5f6936b3 | pgi | 2019-12-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [81](3e5f6936b3.conrad.pgi.19-12-29.040145) | 
+| CICE_6.1.0 | 3e5f6936b3 | intel | 2019-12-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [81](3e5f6936b3.conrad.intel.19-12-29.040145) | 
+| CICE_6.1.0 | 3e5f6936b3 | gnu | 2019-12-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [81](3e5f6936b3.conrad.gnu.19-12-29.040145) | 
+| CICE_6.1.0 | 3e5f6936b3 | cray | 2019-12-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [81](3e5f6936b3.conrad.cray.19-12-29.040145) |
+
 #### koehr
 
 | version | hash | compiler | date | test fail | comp fail | total |
