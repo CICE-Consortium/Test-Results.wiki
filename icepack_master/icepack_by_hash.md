@@ -1,3 +1,11 @@
+#### 2fa887f6445652eb7ea67637c061f299df2a1f66
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | pgi | ICEPACK_1.2.0 | 2020-01-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](2fa887f644.gaffney.pgi.20-01-04.031135) | 
+| gaffney | intel | ICEPACK_1.2.0 | 2020-01-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](2fa887f644.gaffney.intel.20-01-04.031135) | 
+| gaffney | gnu | ICEPACK_1.2.0 | 2020-01-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](2fa887f644.gaffney.gnu.20-01-04.031135) |
+
 #### 9c735fe6ddc4c19d2f0677340144ef457be92793
 
 | machine | compiler | version | date | test fail | comp fail | total |
