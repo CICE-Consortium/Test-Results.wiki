@@ -11,6 +11,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.0 | b5134adc04 | intel | 2020-01-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 81 | [81](b5134adc04.koehr.intel.20-01-11.031657) | 
 | CICE_6.1.0 | 3e5f6936b3 | intel | 2019-12-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 81 | [81](3e5f6936b3.koehr.intel.19-12-28.051158) |
 
 #### cheyenne
