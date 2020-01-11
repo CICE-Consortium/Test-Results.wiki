@@ -2,6 +2,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.0 | 2fa887f644 | pgi | 2020-01-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](2fa887f644.koehr.pgi.20-01-11.022417) | 
+| ICEPACK_1.2.0 | 2fa887f644 | intel | 2020-01-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](2fa887f644.koehr.intel.20-01-11.022417) | 
+| ICEPACK_1.2.0 | 2fa887f644 | gnu | 2020-01-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](2fa887f644.koehr.gnu.20-01-11.022417) | 
 | ICEPACK_1.2.0 | 9c735fe6dd | pgi | 2019-12-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](9c735fe6dd.koehr.pgi.19-12-28.050921) | 
 | ICEPACK_1.2.0 | 9c735fe6dd | intel | 2019-12-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](9c735fe6dd.koehr.intel.19-12-28.050921) | 
 | ICEPACK_1.2.0 | 9c735fe6dd | gnu | 2019-12-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](9c735fe6dd.koehr.gnu.19-12-28.050921) |
