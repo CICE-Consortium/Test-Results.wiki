@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.1.0 | 2020-01-12 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 2 | [61](b5134adc04.izumi.pgi.20-01-12.174918) | 
+| izumi | nag | CICE_6.1.0 | 2020-01-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [61](b5134adc04.izumi.nag.20-01-12.174918) | 
+| izumi | intel | CICE_6.1.0 | 2020-01-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [61](b5134adc04.izumi.intel.20-01-12.174918) | 
+| izumi | gnu | CICE_6.1.0 | 2020-01-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [61](b5134adc04.izumi.gnu.20-01-12.174918) | 
 | conrad | pgi | CICE_6.1.0 | 2020-01-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [81](b5134adc04.conrad.pgi.20-01-12.040157) | 
 | conrad | intel | CICE_6.1.0 | 2020-01-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [81](b5134adc04.conrad.intel.20-01-12.040157) | 
 | conrad | gnu | CICE_6.1.0 | 2020-01-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [81](b5134adc04.conrad.gnu.20-01-12.040157) | 
