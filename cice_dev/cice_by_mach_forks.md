@@ -2,6 +2,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.0 | af3d93e40c | intel | 2020-01-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 50, 0 | [81](af3d93e40c.cheyenne.intel.20-01-17.183453) | 
 | CICE_6.1.0 | 5bbe517b77 | intel | 2020-01-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 7 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 44, 7 | [81](5bbe517b77.cheyenne.intel.20-01-17.012453) |
 
 #### izumi
