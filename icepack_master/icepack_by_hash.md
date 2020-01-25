@@ -2,6 +2,9 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | pgi | ICEPACK_1.2.0 | 2020-01-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](2fa887f644.koehr.pgi.20-01-25.093235) | 
+| koehr | intel | ICEPACK_1.2.0 | 2020-01-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](2fa887f644.koehr.intel.20-01-25.093235) | 
+| koehr | gnu | ICEPACK_1.2.0 | 2020-01-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](2fa887f644.koehr.gnu.20-01-25.093235) | 
 | conrad | pgi | ICEPACK_1.2.0 | 2020-01-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](2fa887f644.conrad.pgi.20-01-25.022609) | 
 | conrad | intel | ICEPACK_1.2.0 | 2020-01-25 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](2fa887f644.conrad.intel.20-01-25.022609) | 
 | conrad | gnu | ICEPACK_1.2.0 | 2020-01-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](2fa887f644.conrad.gnu.20-01-25.022609) | 
