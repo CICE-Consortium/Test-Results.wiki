@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | CICE_6.1.0 | 2020-01-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [81](a2b9fab9b5.conrad.pgi.20-01-26.040146) | 
+| conrad | intel | CICE_6.1.0 | 2020-01-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [81](a2b9fab9b5.conrad.intel.20-01-26.040146) | 
+| conrad | gnu | CICE_6.1.0 | 2020-01-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [81](a2b9fab9b5.conrad.gnu.20-01-26.040146) | 
+| conrad | cray | CICE_6.1.0 | 2020-01-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [81](a2b9fab9b5.conrad.cray.20-01-26.040146) | 
 | cheyenne | intel | CICE_6.1.0 | 2020-01-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [81](a2b9fab9b5.cheyenne.intel.20-01-26.035114) | 
 | izumi | pgi | CICE_6.1.0 | 2020-01-25 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 2 | [61](a2b9fab9b5.izumi.pgi.20-01-25.130010) | 
 | izumi | nag | CICE_6.1.0 | 2020-01-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [61](a2b9fab9b5.izumi.nag.20-01-25.130010) | 
