@@ -1,3 +1,12 @@
+#### gordon
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.0 | 001198066d | pgi | 2020-02-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 81 | [81](001198066d.gordon.pgi.20-02-01.165331) | 
+| CICE_6.1.0 | 001198066d | intel | 2020-02-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 81 | [81](001198066d.gordon.intel.20-02-01.165331) | 
+| CICE_6.1.0 | 001198066d | gnu | 2020-02-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 81 | [81](001198066d.gordon.gnu.20-02-01.165331) | 
+| CICE_6.1.0 | 001198066d | cray | 2020-02-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 81 | [81](001198066d.gordon.cray.20-02-01.165331) |
+
 #### conrad
 
 | version | hash | compiler | date | test fail | comp fail | total |
