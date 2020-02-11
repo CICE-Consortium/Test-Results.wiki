@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | intel | CICE_6.1.0 | 2020-02-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 81 | [81](0bd9cdc157.koehr.intel.20-02-08.043300) | 
 | conrad | pgi | CICE_6.1.0 | 2020-02-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [81](0bd9cdc157.conrad.pgi.20-02-09.040048) | 
 | conrad | intel | CICE_6.1.0 | 2020-02-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [81](0bd9cdc157.conrad.intel.20-02-09.040048) | 
 | conrad | gnu | CICE_6.1.0 | 2020-02-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [81](0bd9cdc157.conrad.gnu.20-02-09.040048) | 
