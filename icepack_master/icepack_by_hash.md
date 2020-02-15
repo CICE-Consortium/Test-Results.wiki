@@ -1,3 +1,12 @@
+#### 003b48a5e965458fcb85bad560fd7d15f6025052
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | ICEPACK_1.2.0 | 2020-02-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [29](003b48a5e9.gordon.pgi.20-02-15.030021) | 
+| gordon | intel | ICEPACK_1.2.0 | 2020-02-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [29](003b48a5e9.gordon.intel.20-02-15.030021) | 
+| gordon | gnu | ICEPACK_1.2.0 | 2020-02-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [29](003b48a5e9.gordon.gnu.20-02-15.030021) | 
+| gordon | cray | ICEPACK_1.2.0 | 2020-02-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [29](003b48a5e9.gordon.cray.20-02-15.030021) |
+
 #### e23e302daf29b7488cb5cc7676a52fc740812058
 
 | machine | compiler | version | date | test fail | comp fail | total |
