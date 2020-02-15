@@ -2,6 +2,9 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | pgi | ICEPACK_1.2.0 | 2020-02-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [29](003b48a5e9.gaffney.pgi.20-02-15.143510) | 
+| gaffney | intel | ICEPACK_1.2.0 | 2020-02-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [29](003b48a5e9.gaffney.intel.20-02-15.143510) | 
+| gaffney | gnu | ICEPACK_1.2.0 | 2020-02-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [29](003b48a5e9.gaffney.gnu.20-02-15.143510) | 
 | izumi | pgi | ICEPACK_1.2.0 | 2020-02-15 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3, 1 | [29](003b48a5e9.izumi.pgi.20-02-15.110004) | 
 | izumi | nag | ICEPACK_1.2.0 | 2020-02-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [29](003b48a5e9.izumi.nag.20-02-15.110004) | 
 | izumi | intel | ICEPACK_1.2.0 | 2020-02-15 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 2 | [29](003b48a5e9.izumi.intel.20-02-15.110004) | 
