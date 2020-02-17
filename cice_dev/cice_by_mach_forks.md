@@ -1,3 +1,9 @@
+#### gordon
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.0 | 1561e76774 | intel | 2020-02-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [54](1561e76774.gordon.intel.20-02-16.135917) |
+
 #### conrad
 
 | version | hash | compiler | date | test fail | comp fail | total |

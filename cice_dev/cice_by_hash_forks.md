@@ -1,3 +1,9 @@
+#### 1561e767748e808d91629fc5abde6fac4d888fa0
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | intel | CICE_6.1.0 | 2020-02-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [54](1561e76774.gordon.intel.20-02-16.135917) |
+
 #### 0bd9cdc1574fe86110039c43fd53ce5e2b1c5548
 
 | machine | compiler | version | date | test fail | comp fail | total |
