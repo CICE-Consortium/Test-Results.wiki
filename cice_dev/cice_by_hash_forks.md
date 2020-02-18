@@ -1,3 +1,12 @@
+#### b2ca7858f35d20b2ba00a1e73d3ddfe2299c9f6f
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.1.0 | 2020-02-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [3](b2ca7858f3.izumi.pgi.20-02-18.015740) | 
+| izumi | nag | CICE_6.1.0 | 2020-02-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [3](b2ca7858f3.izumi.nag.20-02-18.015740) | 
+| izumi | intel | CICE_6.1.0 | 2020-02-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [3](b2ca7858f3.izumi.intel.20-02-18.015740) | 
+| izumi | gnu | CICE_6.1.0 | 2020-02-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [3](b2ca7858f3.izumi.gnu.20-02-18.015740) |
+
 #### 1561e767748e808d91629fc5abde6fac4d888fa0
 
 | machine | compiler | version | date | test fail | comp fail | total |
