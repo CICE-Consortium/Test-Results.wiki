@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | ICEPACK_1.2.1 | 2020-02-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](92d673e5ad.izumi.pgi.20-02-22.110005) | 
+| izumi | nag | ICEPACK_1.2.1 | 2020-02-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](92d673e5ad.izumi.nag.20-02-22.110005) | 
+| izumi | intel | ICEPACK_1.2.1 | 2020-02-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](92d673e5ad.izumi.intel.20-02-22.110005) | 
+| izumi | gnu | ICEPACK_1.2.1 | 2020-02-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](92d673e5ad.izumi.gnu.20-02-22.110005) | 
 | conrad | pgi | ICEPACK_1.2.1 | 2020-02-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3, 0 | [29](92d673e5ad.conrad.pgi.20-02-22.020034) | 
 | conrad | intel | ICEPACK_1.2.1 | 2020-02-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3, 0 | [29](92d673e5ad.conrad.intel.20-02-22.020034) | 
 | conrad | gnu | ICEPACK_1.2.1 | 2020-02-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3, 0 | [29](92d673e5ad.conrad.gnu.20-02-22.020034) | 
