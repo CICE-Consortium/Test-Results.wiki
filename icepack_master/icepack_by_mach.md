@@ -15,6 +15,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.1 | 92d673e5ad | pgi | 2020-02-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3, 0 | [29](92d673e5ad.koehr.pgi.20-02-22.162851) | 
+| ICEPACK_1.2.1 | 92d673e5ad | intel | 2020-02-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3, 0 | [29](92d673e5ad.koehr.intel.20-02-22.162851) | 
+| ICEPACK_1.2.1 | 92d673e5ad | gnu | 2020-02-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3, 0 | [29](92d673e5ad.koehr.gnu.20-02-22.162851) | 
 | ICEPACK_1.2.0 | e23e302daf | pgi | 2020-02-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](e23e302daf.koehr.pgi.20-02-08.011408) | 
 | ICEPACK_1.2.0 | e23e302daf | intel | 2020-02-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](e23e302daf.koehr.intel.20-02-08.011408) | 
 | ICEPACK_1.2.0 | e23e302daf | gnu | 2020-02-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](e23e302daf.koehr.gnu.20-02-08.011408) | 
