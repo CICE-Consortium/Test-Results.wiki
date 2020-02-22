@@ -1,3 +1,12 @@
+#### 92d673e5ad3084b2aa07606e4875a3614cc675c1
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | ICEPACK_1.2.1 | 2020-02-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3, 0 | [29](92d673e5ad.conrad.pgi.20-02-22.020034) | 
+| conrad | intel | ICEPACK_1.2.1 | 2020-02-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3, 0 | [29](92d673e5ad.conrad.intel.20-02-22.020034) | 
+| conrad | gnu | ICEPACK_1.2.1 | 2020-02-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3, 0 | [29](92d673e5ad.conrad.gnu.20-02-22.020034) | 
+| conrad | cray | ICEPACK_1.2.1 | 2020-02-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3, 0 | [29](92d673e5ad.conrad.cray.20-02-22.020034) |
+
 #### 003b48a5e965458fcb85bad560fd7d15f6025052
 
 | machine | compiler | version | date | test fail | comp fail | total |
