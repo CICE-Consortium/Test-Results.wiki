@@ -26,6 +26,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.1 | 7e11a34b9a | pgi | 2020-02-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 1 | [81](7e11a34b9a.conrad.pgi.20-02-23.040046) | 
+| CICE_6.1.1 | 7e11a34b9a | intel | 2020-02-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | [81](7e11a34b9a.conrad.intel.20-02-23.040046) | 
+| CICE_6.1.1 | 7e11a34b9a | gnu | 2020-02-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | [81](7e11a34b9a.conrad.gnu.20-02-23.040046) | 
+| CICE_6.1.1 | 7e11a34b9a | cray | 2020-02-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | [81](7e11a34b9a.conrad.cray.20-02-23.040046) | 
 | CICE_6.1.0 | 0bd9cdc157 | pgi | 2020-02-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [81](0bd9cdc157.conrad.pgi.20-02-09.040048) | 
 | CICE_6.1.0 | 0bd9cdc157 | intel | 2020-02-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [81](0bd9cdc157.conrad.intel.20-02-09.040048) | 
 | CICE_6.1.0 | 0bd9cdc157 | gnu | 2020-02-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [81](0bd9cdc157.conrad.gnu.20-02-09.040048) | 
