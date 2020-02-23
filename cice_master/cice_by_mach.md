@@ -1,3 +1,9 @@
+#### conda
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.1 | 7e11a34b9a | macos | 2020-02-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 6 | [6](7e11a34b9a.conda.macos.20-02-23.034041) |
+
 #### gordon
 
 | version | hash | compiler | date | test fail | comp fail | total |
