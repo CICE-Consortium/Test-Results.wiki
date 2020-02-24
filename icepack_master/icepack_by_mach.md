@@ -1,3 +1,11 @@
+#### onyx
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.1 | 92d673e5ad | intel | 2020-02-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](92d673e5ad.onyx.intel.20-02-23.231500) | 
+| ICEPACK_1.2.1 | 92d673e5ad | gnu | 2020-02-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](92d673e5ad.onyx.gnu.20-02-23.231500) | 
+| ICEPACK_1.2.1 | 92d673e5ad | cray | 2020-02-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](92d673e5ad.onyx.cray.20-02-23.231500) |
+
 #### conda
 
 | version | hash | compiler | date | test fail | comp fail | total |
