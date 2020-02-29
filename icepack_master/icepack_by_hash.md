@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | ICEPACK_1.2.1 | 2020-02-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](92d673e5ad.gordon.pgi.20-02-29.030518) | 
+| gordon | intel | ICEPACK_1.2.1 | 2020-02-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](92d673e5ad.gordon.intel.20-02-29.030518) | 
+| gordon | gnu | ICEPACK_1.2.1 | 2020-02-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](92d673e5ad.gordon.gnu.20-02-29.030518) | 
+| gordon | cray | ICEPACK_1.2.1 | 2020-02-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](92d673e5ad.gordon.cray.20-02-29.030518) | 
 | onyx | intel | ICEPACK_1.2.1 | 2020-02-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](92d673e5ad.onyx.intel.20-02-23.231500) | 
 | onyx | gnu | ICEPACK_1.2.1 | 2020-02-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](92d673e5ad.onyx.gnu.20-02-23.231500) | 
 | onyx | cray | ICEPACK_1.2.1 | 2020-02-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](92d673e5ad.onyx.cray.20-02-23.231500) | 
