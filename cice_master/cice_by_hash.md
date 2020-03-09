@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | CICE_6.1.1 | 2020-03-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [6](7e2a1d9997.conda.macos.20-03-09.161557) | 
 | conrad | pgi | CICE_6.1.1 | 2020-03-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 5 | [83](7e2a1d9997.conrad.pgi.20-03-08.040055) | 
 | conrad | intel | CICE_6.1.1 | 2020-03-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [83](7e2a1d9997.conrad.intel.20-03-08.040055) | 
 | conrad | gnu | CICE_6.1.1 | 2020-03-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 4 | [83](7e2a1d9997.conrad.gnu.20-03-08.040055) | 
