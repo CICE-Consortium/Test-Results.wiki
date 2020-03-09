@@ -2,6 +2,9 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.2.1 | 2020-03-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [29](6a6bb3fe62.onyx.intel.20-03-09.153239) | 
+| onyx | gnu | ICEPACK_1.2.1 | 2020-03-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](6a6bb3fe62.onyx.gnu.20-03-09.153239) | 
+| onyx | cray | ICEPACK_1.2.1 | 2020-03-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](6a6bb3fe62.onyx.cray.20-03-09.153239) | 
 | conda | macos | ICEPACK_1.2.1 | 2020-03-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](6a6bb3fe62.conda.macos.20-03-09.154550) | 
 | cheyenne | intel | ICEPACK_1.2.1 | 2020-03-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | [29](6a6bb3fe62.cheyenne.intel.20-03-08.055011) | 
 | izumi | pgi | ICEPACK_1.2.1 | 2020-03-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](6a6bb3fe62.izumi.pgi.20-03-07.110005) | 
