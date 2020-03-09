@@ -1,3 +1,9 @@
+#### 6a6bb3fe62b80727e9b31145dcaf1bf224a359ef
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | ICEPACK_1.2.1 | 2020-03-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4, 0 | [29](6a6bb3fe62.cori.intel.20-03-09.162007) |
+
 #### d3f51086772d228d276484d45b8a4263033266b4
 
 | machine | compiler | version | date | test fail | comp fail | total |

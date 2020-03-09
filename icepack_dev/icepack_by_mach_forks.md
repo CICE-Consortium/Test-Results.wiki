@@ -1,3 +1,9 @@
+#### cori
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.1 | 6a6bb3fe62 | intel | 2020-03-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4, 0 | [29](6a6bb3fe62.cori.intel.20-03-09.162007) |
+
 #### conrad
 
 | version | hash | compiler | date | test fail | comp fail | total |
