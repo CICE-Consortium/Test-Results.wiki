@@ -1,3 +1,9 @@
+#### 7e2a1d99974d21c28a0983721a2453fbf14adbfe
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | CICE_6.1.1 | 2020-03-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 7 | [83](7e2a1d9997.cori.intel.20-03-09.171504) |
+
 #### abc7b5a6153765617e6bd36c432aad4df68d8221
 
 | machine | compiler | version | date | test fail | comp fail | total |

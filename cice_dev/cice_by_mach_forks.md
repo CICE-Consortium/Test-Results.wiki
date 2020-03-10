@@ -1,3 +1,9 @@
+#### cori
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.1 | 7e2a1d9997 | intel | 2020-03-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 7 | [83](7e2a1d9997.cori.intel.20-03-09.171504) |
+
 #### gordon
 
 | version | hash | compiler | date | test fail | comp fail | total |
