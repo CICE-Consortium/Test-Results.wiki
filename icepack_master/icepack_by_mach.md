@@ -13,6 +13,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.1 | edb8c34593 | macos | 2020-03-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](edb8c34593.conda.macos.20-03-13.194003) | 
 | ICEPACK_1.2.1 | 6a6bb3fe62 | macos | 2020-03-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](6a6bb3fe62.conda.macos.20-03-09.154550) | 
 | ICEPACK_1.2.1 | 92d673e5ad | macos | 2020-02-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 9 | [29](92d673e5ad.conda.macos.20-02-23.031405) | 
 | ICEPACK_1.2.1 | 92d673e5ad | macos | 2020-02-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 20 | [20](92d673e5ad.conda.macos.20-02-23.001110) |
