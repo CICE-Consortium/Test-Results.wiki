@@ -1,3 +1,9 @@
+#### 771aecb6c4a191977a1c3a153a3a99e4d5d9259e
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | CICE_6.1.1 | 2020-03-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [6](771aecb6c4.conda.macos.20-03-13.200644) |
+
 #### 7e2a1d99974d21c28a0983721a2453fbf14adbfe
 
 | machine | compiler | version | date | test fail | comp fail | total |
