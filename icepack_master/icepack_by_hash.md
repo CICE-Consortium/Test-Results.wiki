@@ -2,6 +2,9 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.2.1 | 2020-03-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](edb8c34593.onyx.intel.20-03-13.194054) | 
+| onyx | gnu | ICEPACK_1.2.1 | 2020-03-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](edb8c34593.onyx.gnu.20-03-13.194054) | 
+| onyx | cray | ICEPACK_1.2.1 | 2020-03-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](edb8c34593.onyx.cray.20-03-13.194054) | 
 | conda | macos | ICEPACK_1.2.1 | 2020-03-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](edb8c34593.conda.macos.20-03-13.194003) |
 
 #### 6a6bb3fe62b80727e9b31145dcaf1bf224a359ef
