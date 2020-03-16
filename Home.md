@@ -6,6 +6,7 @@
 
 ## CICE Model Test Results
 - ### Releases
+  - [[CICE6.1.1|CICE6.1.1]]
   - [[CICE6.1.0|CICE6.1.0]]
   - [[CICE6.0.2|CICE6.0.2]]
   - [[CICE6.0.1|CICE6.0.1]]
@@ -22,6 +23,7 @@
 
 ## Icepack Model Test Results
 - ### Releases
+  - [[Icepack1.2.1|icepack1.2.1]]
   - [[Icepack1.2.0|icepack1.2.0]]
   - [[Icepack1.1.2|icepack1.1.2]]
   - [[Icepack1.1.1|icepack1.1.1]]
