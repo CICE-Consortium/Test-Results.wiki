@@ -89,6 +89,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.1 | 13c39cc3f6 | pgi | 2020-03-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](13c39cc3f6.conrad.pgi.20-03-21.021807) | 
+| ICEPACK_1.2.1 | 13c39cc3f6 | intel | 2020-03-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](13c39cc3f6.conrad.intel.20-03-21.021807) | 
+| ICEPACK_1.2.1 | 13c39cc3f6 | gnu | 2020-03-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](13c39cc3f6.conrad.gnu.20-03-21.021807) | 
+| ICEPACK_1.2.1 | 13c39cc3f6 | cray | 2020-03-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](13c39cc3f6.conrad.cray.20-03-21.021807) | 
 | ICEPACK_1.2.1 | edb8c34593 | pgi | 2020-03-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](edb8c34593.conrad.pgi.20-03-13.193223) | 
 | ICEPACK_1.2.1 | edb8c34593 | intel | 2020-03-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](edb8c34593.conrad.intel.20-03-13.193223) | 
 | ICEPACK_1.2.1 | edb8c34593 | gnu | 2020-03-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](edb8c34593.conrad.gnu.20-03-13.193223) | 
