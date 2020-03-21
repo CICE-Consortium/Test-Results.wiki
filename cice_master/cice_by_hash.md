@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.1.1 | 2020-03-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [61](5f97e45e23.izumi.pgi.20-03-21.120009) | 
+| izumi | nag | CICE_6.1.1 | 2020-03-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [61](5f97e45e23.izumi.nag.20-03-21.120009) | 
+| izumi | intel | CICE_6.1.1 | 2020-03-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [61](5f97e45e23.izumi.intel.20-03-21.120009) | 
+| izumi | gnu | CICE_6.1.1 | 2020-03-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [61](5f97e45e23.izumi.gnu.20-03-21.120009) | 
 | koehr | intel | CICE_6.1.1 | 2020-03-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [83](5f97e45e23.koehr.intel.20-03-21.025926) |
 
 #### 771aecb6c4a191977a1c3a153a3a99e4d5d9259e
