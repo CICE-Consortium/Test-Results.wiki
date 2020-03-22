@@ -126,6 +126,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.1 | 13c39cc3f6 | intel | 2020-03-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [29](13c39cc3f6.cheyenne.intel.20-03-22.045013) | 
 | ICEPACK_1.2.1 | edb8c34593 | intel | 2020-03-15 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [29](edb8c34593.cheyenne.intel.20-03-15.045011) | 
 | ICEPACK_1.2.1 | 6a6bb3fe62 | intel | 2020-03-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | [29](6a6bb3fe62.cheyenne.intel.20-03-08.055011) | 
 | ICEPACK_1.2.1 | 92d673e5ad | intel | 2020-03-01 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [29](92d673e5ad.cheyenne.intel.20-03-01.055011) | 
