@@ -2,6 +2,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.1 | 8a2ad35d51 | macos | 2020-03-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](8a2ad35d51.conda.macos.20-03-27.201025) | 
 | ICEPACK_1.2.1 | 8a2ad35d51 | macos | 2020-03-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](8a2ad35d51.conda.macos.20-03-27.200614) |
 
 #### cori
