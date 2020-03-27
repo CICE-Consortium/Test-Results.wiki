@@ -2,6 +2,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.1 | 105384af7d | macos | 2020-03-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 6 | [6](105384af7d.conda.macos.20-03-27.203221) | 
 | CICE_6.1.1 | 105384af7d | macos | 2020-03-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 6 | [6](105384af7d.conda.macos.20-03-27.202954) |
 
 #### cori
