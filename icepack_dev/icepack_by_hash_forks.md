@@ -1,3 +1,9 @@
+#### 8a2ad35d51d010c6826ac5766627ab75fb17b2d9
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | ICEPACK_1.2.1 | 2020-03-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](8a2ad35d51.conda.macos.20-03-27.200614) |
+
 #### fcde3831d47645335c615a30da4393639cf1e3fe
 
 | machine | compiler | version | date | test fail | comp fail | total |
