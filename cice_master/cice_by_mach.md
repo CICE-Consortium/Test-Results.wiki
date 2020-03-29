@@ -31,6 +31,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.1 | 9040fe2be7 | pgi | 2020-03-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [83](9040fe2be7.gordon.pgi.20-03-28.092838) | 
+| CICE_6.1.1 | 9040fe2be7 | intel | 2020-03-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [83](9040fe2be7.gordon.intel.20-03-28.092838) | 
+| CICE_6.1.1 | 9040fe2be7 | gnu | 2020-03-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [83](9040fe2be7.gordon.gnu.20-03-28.092838) | 
+| CICE_6.1.1 | 9040fe2be7 | cray | 2020-03-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [83](9040fe2be7.gordon.cray.20-03-28.092838) | 
 | CICE_6.1.1 | 771aecb6c4 | pgi | 2020-03-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [83](771aecb6c4.gordon.pgi.20-03-14.065415) | 
 | CICE_6.1.1 | 771aecb6c4 | intel | 2020-03-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [83](771aecb6c4.gordon.intel.20-03-14.065415) | 
 | CICE_6.1.1 | 771aecb6c4 | gnu | 2020-03-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [83](771aecb6c4.gordon.gnu.20-03-14.065415) | 
