@@ -2,6 +2,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.1 | 9040fe2be7 | intel | 2020-03-29 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 28, 4 | [56](9040fe2be7.badger.intel.20-03-29.122009) | 
 | CICE_6.1.1 | 9040fe2be7 | intel | 2020-03-29 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 56 | [56](9040fe2be7.badger.intel.20-03-29.114803) |
 
 #### cori
