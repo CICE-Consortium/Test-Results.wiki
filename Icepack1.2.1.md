@@ -3,6 +3,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| badger | intel | ICEPACK_1.2.1 | 2020-03-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](edb8c34593.badger.intel.20-03-29.115033) | 
 | cheyenne | intel | ICEPACK_1.2.1 | 2020-03-15 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [29](edb8c34593.cheyenne.intel.20-03-15.045011) | 
 | izumi | pgi | ICEPACK_1.2.1 | 2020-03-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](edb8c34593.izumi.pgi.20-03-14.100007) | 
 | izumi | nag | ICEPACK_1.2.1 | 2020-03-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](edb8c34593.izumi.nag.20-03-14.100007) | 
