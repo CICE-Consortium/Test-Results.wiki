@@ -1,3 +1,9 @@
+#### badger
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.1 | cb7aa7b255 | intel | 2020-03-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [30](cb7aa7b255.badger.intel.20-03-29.120228) |
+
 #### conda
 
 | version | hash | compiler | date | test fail | comp fail | total |
