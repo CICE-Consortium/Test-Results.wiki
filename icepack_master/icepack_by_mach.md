@@ -1,3 +1,9 @@
+#### badger
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.1 | edb8c34593 | intel | 2020-03-29 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 3 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](edb8c34593.badger.intel.20-03-29.115033) |
+
 #### cori
 
 | version | hash | compiler | date | test fail | comp fail | total |
