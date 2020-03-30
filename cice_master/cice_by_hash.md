@@ -11,6 +11,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| badger | intel | CICE_6.1.1 | 2020-03-29 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 56 | [56](9040fe2be7.badger.intel.20-03-29.114803) | 
 | cheyenne | intel | CICE_6.1.1 | 2020-03-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [83](9040fe2be7.cheyenne.intel.20-03-29.025034) | 
 | gordon | pgi | CICE_6.1.1 | 2020-03-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [83](9040fe2be7.gordon.pgi.20-03-28.092838) | 
 | gordon | intel | CICE_6.1.1 | 2020-03-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [83](9040fe2be7.gordon.intel.20-03-28.092838) | 
