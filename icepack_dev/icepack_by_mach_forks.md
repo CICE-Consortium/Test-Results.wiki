@@ -21,6 +21,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.1 | b408817a20 | pgi | 2020-03-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [30](b408817a20.conrad.pgi.20-03-30.200808) | 
+| ICEPACK_1.2.1 | b408817a20 | intel | 2020-03-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 7, 1 | [30](b408817a20.conrad.intel.20-03-30.200808) | 
+| ICEPACK_1.2.1 | b408817a20 | gnu | 2020-03-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [30](b408817a20.conrad.gnu.20-03-30.200808) | 
+| ICEPACK_1.2.1 | b408817a20 | cray | 2020-03-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [30](b408817a20.conrad.cray.20-03-30.200808) | 
 | ICEPACK_1.2.1 | fcde3831d4 | pgi | 2020-03-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](fcde3831d4.conrad.pgi.20-03-11.011658) | 
 | ICEPACK_1.2.1 | fcde3831d4 | intel | 2020-03-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](fcde3831d4.conrad.intel.20-03-11.011658) | 
 | ICEPACK_1.2.1 | fcde3831d4 | gnu | 2020-03-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](fcde3831d4.conrad.gnu.20-03-11.011658) | 
