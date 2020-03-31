@@ -21,6 +21,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.1 | 9ac1863e6b | intel | 2020-03-31 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 56, 0 | [83](9ac1863e6b.conrad.intel.20-03-31.172744) | 
 | CICE_6.1.1 | f831086a74 | intel | 2020-03-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 55, 3 | [85](f831086a74.conrad.intel.20-03-30.222653) | 
 | CICE_6.1.1 | f831086a74 | pgi | 2020-03-31 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [85](f831086a74.conrad.pgi.20-03-31.000838) | 
 | CICE_6.1.1 | f831086a74 | gnu | 2020-03-31 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [85](f831086a74.conrad.gnu.20-03-31.000838) | 
