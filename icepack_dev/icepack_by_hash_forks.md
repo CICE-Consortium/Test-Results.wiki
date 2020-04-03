@@ -1,3 +1,10 @@
+#### 826dc8827a7cdad194256c441a897d827d3b2d64
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | intel | ICEPACK_1.2.1 | 2020-04-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](826dc8827a.conrad.intel.20-04-03.183349.0) | 
+| conrad | cray | ICEPACK_1.2.1 | 2020-04-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](826dc8827a.conrad.cray.20-04-03.183349.0) |
+
 #### b408817a20f6b6ae821ad734103ea4c0ac8814b3
 
 | machine | compiler | version | date | test fail | comp fail | total |
