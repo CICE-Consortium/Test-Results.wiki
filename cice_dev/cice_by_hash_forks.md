@@ -1,3 +1,12 @@
+#### 7fb8d693c87fe0b4a26f1da030daa91c2e1876e5
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | CICE_6.1.1 | 2020-04-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [85](7fb8d693c8.conrad.pgi.20-04-06.160708) | 
+| conrad | intel | CICE_6.1.1 | 2020-04-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 56, 2 | [85](7fb8d693c8.conrad.intel.20-04-06.160708) | 
+| conrad | gnu | CICE_6.1.1 | 2020-04-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [85](7fb8d693c8.conrad.gnu.20-04-06.160708) | 
+| conrad | cray | CICE_6.1.1 | 2020-04-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 2 | [85](7fb8d693c8.conrad.cray.20-04-06.160708) |
+
 #### 7ab48ebeec78466f9136d78e53001de6b123b226
 
 | machine | compiler | version | date | test fail | comp fail | total |
