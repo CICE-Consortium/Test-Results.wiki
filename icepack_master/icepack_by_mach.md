@@ -10,6 +10,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.1 | 1ae0446044 | intel | 2020-04-06 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 30, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 30 | [30](1ae0446044.cori.intel.20-04-06.165525) | 
 | ICEPACK_1.2.1 | edb8c34593 | intel | 2020-03-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 28 | [29](edb8c34593.cori.intel.20-03-13.193539) |
 
 #### onyx

@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | ICEPACK_1.2.1 | 2020-04-06 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 30, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 30 | [30](1ae0446044.cori.intel.20-04-06.165525) | 
 | cheyenne | intel | ICEPACK_1.2.1 | 2020-04-06 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 6, 2 | [30](1ae0446044.cheyenne.intel.20-04-06.164715) |
 
 #### 826dc8827a7cdad194256c441a897d827d3b2d64
