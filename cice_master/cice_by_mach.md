@@ -9,6 +9,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.1 | 1bf6e8dfce | intel | 2020-04-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 55, 3 | [85](1bf6e8dfce.cori.intel.20-04-08.175353) | 
 | CICE_6.1.1 | 771aecb6c4 | intel | 2020-03-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 7 | [83](771aecb6c4.cori.intel.20-03-13.194426) |
 
 #### onyx

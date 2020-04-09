@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | CICE_6.1.1 | 2020-04-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 55, 3 | [85](1bf6e8dfce.cori.intel.20-04-08.175353) | 
 | koehr | intel | CICE_6.1.1 | 2020-04-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 56, 2 | [85](1bf6e8dfce.koehr.intel.20-04-08.211612) | 
 | izumi | pgi | CICE_6.1.1 | 2020-04-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 41, 0 | [61](1bf6e8dfce.izumi.pgi.20-04-08.175602) | 
 | izumi | nag | CICE_6.1.1 | 2020-04-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 1 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [61](1bf6e8dfce.izumi.nag.20-04-08.175602) | 
