@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | ICEPACK_1.2.1 | 2020-04-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](6757006c25.cheyenne.intel.20-04-10.174559.1) | 
 | cheyenne | intel | ICEPACK_1.2.1 | 2020-04-10 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [30](6757006c25.cheyenne.intel.20-04-10.174559.0) |
 
 #### 1ae044604498b8d268df6c577556d22d2baa7758
