@@ -1,12 +1,4 @@
 
-* [badger](#badger)
-* [cheyenne](#cheyenne)
-* [conda](#conda)
-* [conrad](#conrad)
-* [cori](#cori)
-* [gordon](#gordon)
-* [izumi](#izumi)
-
 #### 7fb8d693c87fe0b4a26f1da030daa91c2e1876e5
 
 | machine | compiler | version | date | test fail | comp fail | total |
