@@ -1,16 +1,16 @@
 
-[badger](#badger)
-[cheyenne](#cheyenne)
-[conda](#conda)
-[conrad](#conrad)
-[cori](#cori)
-[gaffney](#gaffney)
-[gordon](#gordon)
-[hobart](#hobart)
-[izumi](#izumi)
-[koehr](#koehr)
-[onyx](#onyx)
-[thunder](#thunder)
+* [badger](#badger)
+* [cheyenne](#cheyenne)
+* [conda](#conda)
+* [conrad](#conrad)
+* [cori](#cori)
+* [gaffney](#gaffney)
+* [gordon](#gordon)
+* [hobart](#hobart)
+* [izumi](#izumi)
+* [koehr](#koehr)
+* [onyx](#onyx)
+* [thunder](#thunder)
 
 
 #### badger
