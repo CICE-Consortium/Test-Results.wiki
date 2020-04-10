@@ -108,6 +108,8 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.1 | 31a1975df2 | nag | 2020-04-10 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 8, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 8 | [58](31a1975df2.izumi.nag.20-04-10.154347.0) | 
+| CICE_6.1.1 | 31a1975df2 | intel | 2020-04-10 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 6, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 6 | [58](31a1975df2.izumi.intel.20-04-10.154347.0) | 
 | CICE_6.1.0 | b2ca7858f3 | pgi | 2020-02-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [3](b2ca7858f3.izumi.pgi.20-02-18.015740) | 
 | CICE_6.1.0 | b2ca7858f3 | nag | 2020-02-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [3](b2ca7858f3.izumi.nag.20-02-18.015740) | 
 | CICE_6.1.0 | b2ca7858f3 | intel | 2020-02-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [3](b2ca7858f3.izumi.intel.20-02-18.015740) | 

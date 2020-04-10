@@ -1,3 +1,10 @@
+#### 31a1975df2a76fd24cf08c97aa909fea3a8f7ae5
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | CICE_6.1.1 | 2020-04-10 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 8, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 8 | [58](31a1975df2.izumi.nag.20-04-10.154347.0) | 
+| izumi | intel | CICE_6.1.1 | 2020-04-10 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 6, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 6 | [58](31a1975df2.izumi.intel.20-04-10.154347.0) |
+
 
 #### 7fb8d693c87fe0b4a26f1da030daa91c2e1876e5
 
