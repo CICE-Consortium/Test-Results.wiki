@@ -778,6 +778,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.1 | 6757006c25 | pgi | 2020-04-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](6757006c25.izumi.pgi.20-04-12.160752.0) | 
+| ICEPACK_1.2.1 | 6757006c25 | nag | 2020-04-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](6757006c25.izumi.nag.20-04-12.160752.0) | 
+| ICEPACK_1.2.1 | 6757006c25 | intel | 2020-04-12 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [30](6757006c25.izumi.intel.20-04-12.160752.0) | 
+| ICEPACK_1.2.1 | 6757006c25 | gnu | 2020-04-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 14 | [30](6757006c25.izumi.gnu.20-04-12.160752.0) | 
 | ICEPACK_1.2.1 | 1ae0446044 | pgi | 2020-04-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [30](1ae0446044.izumi.pgi.20-04-06.164815) | 
 | ICEPACK_1.2.1 | 1ae0446044 | nag | 2020-04-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [30](1ae0446044.izumi.nag.20-04-06.164815) | 
 | ICEPACK_1.2.1 | 1ae0446044 | intel | 2020-04-06 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 2 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [30](1ae0446044.izumi.intel.20-04-06.164815) | 
