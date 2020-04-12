@@ -657,6 +657,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.1 | 6d8a6b4d2b | intel | 2020-04-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [85](6d8a6b4d2b.cheyenne.intel.20-04-12.025116.0) | 
 | CICE_6.1.1 | 31a1975df2 | intel | 2020-04-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [85](31a1975df2.cheyenne.intel.20-04-10.171759.0) | 
 | CICE_6.1.1 | 1bf6e8dfce | intel | 2020-04-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 56, 2 | [85](1bf6e8dfce.cheyenne.intel.20-04-08.175445) | 
 | CICE_6.1.1 | 9ac1863e6b | intel | 2020-04-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [83](9ac1863e6b.cheyenne.intel.20-04-05.025034) | 
