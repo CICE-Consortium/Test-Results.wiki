@@ -86,6 +86,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.1 | 9ac1863e6b | gnu | 2020-04-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 30 | [30](9ac1863e6b.gordon.gnu.20-04-15.203529.0) | 
 | ICEPACK_1.2.1 | 6757006c25 | pgi | 2020-04-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](6757006c25.gordon.pgi.20-04-11.032133.0) | 
 | ICEPACK_1.2.1 | 6757006c25 | intel | 2020-04-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](6757006c25.gordon.intel.20-04-11.032133.0) | 
 | ICEPACK_1.2.1 | 6757006c25 | gnu | 2020-04-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](6757006c25.gordon.gnu.20-04-11.032133.0) | 
