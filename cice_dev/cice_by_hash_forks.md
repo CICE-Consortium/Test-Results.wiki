@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | gnu | CICE_6.1.1 | 2020-04-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 5 | [5](.gordon.gnu.20-04-22.133856.0) | 
 | gordon | pgi | CICE_6.1.1 | 2020-04-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [85](725a2c54df.gordon.pgi.20-04-13.204958.0) | 
 | gordon | intel | CICE_6.1.1 | 2020-04-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [85](725a2c54df.gordon.intel.20-04-13.204958.0) | 
 | gordon | gnu | CICE_6.1.1 | 2020-04-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [85](725a2c54df.gordon.gnu.20-04-13.204958.0) | 
