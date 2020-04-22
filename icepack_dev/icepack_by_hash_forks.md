@@ -2,6 +2,8 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | ICEPACK_1.2.1 | 2020-04-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](b25d616c3e.izumi.nag.20-04-22.212638.0) | 
+| izumi | intel | ICEPACK_1.2.1 | 2020-04-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](b25d616c3e.izumi.intel.20-04-22.212638.0) | 
 | gordon | gnu | ICEPACK_1.2.1 | 2020-04-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 3 | [3](b25d616c3e.gordon.gnu.20-04-21.211103.0) |
 
 #### 5b68a9cf3082923dd006e26102c0d564b2b602ac
