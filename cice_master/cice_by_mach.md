@@ -919,6 +919,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.1 | 9d07d0b872 | intel | 2020-04-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 85 | [85](9d07d0b872.gaffney.intel.20-04-25.050707.0) | 
 | CICE_6.1.1 | 6d8a6b4d2b | intel | 2020-04-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [85](6d8a6b4d2b.gaffney.intel.20-04-12.012313.0) | 
 | CICE_6.1.1 | 6d8a6b4d2b | intel | 2020-04-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 85 | [85](6d8a6b4d2b.gaffney.intel.20-04-11.094726.0) | 
 | CICE_6.1.1 | 9040fe2be7 | intel | 2020-03-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 5 | [83](9040fe2be7.gaffney.intel.20-03-28.081324) | 
