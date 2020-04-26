@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | ICEPACK_1.2.1 | 2020-04-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [30](fcc2657879.cheyenne.intel.20-04-26.045006.0) | 
 | izumi | pgi | ICEPACK_1.2.1 | 2020-04-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](fcc2657879.izumi.pgi.20-04-25.100032.0) | 
 | izumi | nag | ICEPACK_1.2.1 | 2020-04-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](fcc2657879.izumi.nag.20-04-25.100032.0) | 
 | izumi | intel | ICEPACK_1.2.1 | 2020-04-25 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 3, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [30](fcc2657879.izumi.intel.20-04-25.100032.0) | 
