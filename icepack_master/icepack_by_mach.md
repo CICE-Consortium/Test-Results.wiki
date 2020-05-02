@@ -320,6 +320,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.1 | fcc2657879 | pgi | 2020-05-02 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](fcc2657879.koehr.pgi.20-05-02.083733.0) | 
+| ICEPACK_1.2.1 | fcc2657879 | intel | 2020-05-02 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](fcc2657879.koehr.intel.20-05-02.083733.0) | 
+| ICEPACK_1.2.1 | fcc2657879 | gnu | 2020-05-02 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](fcc2657879.koehr.gnu.20-05-02.083733.0) | 
 | ICEPACK_1.2.1 | b25d616c3e | pgi | 2020-04-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](b25d616c3e.koehr.pgi.20-04-18.160942.0) | 
 | ICEPACK_1.2.1 | b25d616c3e | intel | 2020-04-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](b25d616c3e.koehr.intel.20-04-18.160942.0) | 
 | ICEPACK_1.2.1 | b25d616c3e | gnu | 2020-04-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](b25d616c3e.koehr.gnu.20-04-18.160942.0) | 
