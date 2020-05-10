@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | CICE_6.1.1 | 2020-05-10 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [85](9d07d0b872.cheyenne.intel.20-05-10.025049.0) | 
 | izumi | pgi | CICE_6.1.1 | 2020-05-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [69](9d07d0b872.izumi.pgi.20-05-09.120007.0) | 
 | izumi | nag | CICE_6.1.1 | 2020-05-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [69](9d07d0b872.izumi.nag.20-05-09.120007.0) | 
 | izumi | intel | CICE_6.1.1 | 2020-05-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [69](9d07d0b872.izumi.intel.20-05-09.120007.0) | 
