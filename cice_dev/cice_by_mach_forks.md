@@ -1,3 +1,9 @@
+#### orion
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.1 | 26511f3294 | intel | 2020-05-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 32 | [88](26511f3294.orion.intel.20-05-22.193250.0) |
+
 #### hera
 
 | version | hash | compiler | date | test fail | comp fail | total |

@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| orion | intel | CICE_6.1.1 | 2020-05-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 32 | [88](26511f3294.orion.intel.20-05-22.193250.0) | 
 | hera | intel | CICE_6.1.1 | 2020-05-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [88](26511f3294.hera.intel.20-05-22.175816.0) |
 
 #### a900320512801bd1389ec35a5da62b49e13c2359
