@@ -1,3 +1,9 @@
+#### 26511f32946e2e59f1e527e24d927c54b78723e3
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hera | intel | CICE_6.1.1 | 2020-05-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [88](26511f3294.hera.intel.20-05-22.175816.0) |
+
 #### a900320512801bd1389ec35a5da62b49e13c2359
 
 | machine | compiler | version | date | test fail | comp fail | total |
