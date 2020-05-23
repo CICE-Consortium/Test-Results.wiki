@@ -1,3 +1,9 @@
+#### 6daeab569af22071bf0431881709228ea93da3d9
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | CICE_6.1.1 | 2020-05-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](6daeab569a.gaffney.intel.20-05-23.104010.0) |
+
 #### bce31c2f85da934f0778f5adf938800d1977521a
 
 | machine | compiler | version | date | test fail | comp fail | total |
