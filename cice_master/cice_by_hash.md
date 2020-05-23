@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | CICE_6.1.1 | 2020-05-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [88](6daeab569a.gordon.pgi.20-05-23.052241.0) | 
+| gordon | intel | CICE_6.1.1 | 2020-05-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [88](6daeab569a.gordon.intel.20-05-23.052241.0) | 
+| gordon | gnu | CICE_6.1.1 | 2020-05-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [88](6daeab569a.gordon.gnu.20-05-23.052241.0) | 
+| gordon | cray | CICE_6.1.1 | 2020-05-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [88](6daeab569a.gordon.cray.20-05-23.052241.0) | 
 | gaffney | intel | CICE_6.1.1 | 2020-05-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](6daeab569a.gaffney.intel.20-05-23.104010.0) |
 
 #### bce31c2f85da934f0778f5adf938800d1977521a
