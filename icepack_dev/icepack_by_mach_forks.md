@@ -2,6 +2,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.1 | addc97e2e2 | pgi | 2020-05-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 30 | [30](addc97e2e2.cheyenne.pgi.20-05-26.005249.0) | 
+| ICEPACK_1.2.1 | addc97e2e2 | intel | 2020-05-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](addc97e2e2.cheyenne.intel.20-05-26.005249.0) | 
+| ICEPACK_1.2.1 | addc97e2e2 | gnu | 2020-05-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 30 | [30](addc97e2e2.cheyenne.gnu.20-05-26.005249.0) | 
 | ICEPACK_1.2.1 | 75185037cf | intel | 2020-05-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](75185037cf.cheyenne.intel.20-05-25.195131.0) |
 
 #### gordon
