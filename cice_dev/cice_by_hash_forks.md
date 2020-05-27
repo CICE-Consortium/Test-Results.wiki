@@ -1,3 +1,12 @@
+#### 587b972ff83d5e69815172faa59ee025ce41ddf6
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.1.1 | 2020-05-27 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 1 | [69](587b972ff8.izumi.pgi.20-05-27.155909.0) | 
+| izumi | nag | CICE_6.1.1 | 2020-05-27 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 3 | [69](587b972ff8.izumi.nag.20-05-27.155909.0) | 
+| izumi | intel | CICE_6.1.1 | 2020-05-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 1 | [69](587b972ff8.izumi.intel.20-05-27.155909.0) | 
+| izumi | gnu | CICE_6.1.1 | 2020-05-27 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 3 | [69](587b972ff8.izumi.gnu.20-05-27.155909.0) |
+
 #### 52b875401168ae7591cee21a99e680e51329eaa0
 
 | machine | compiler | version | date | test fail | comp fail | total |
