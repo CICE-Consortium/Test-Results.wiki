@@ -1,3 +1,9 @@
+#### 2054d0984a4a0eb1293e9fd3266bf3dbbd45753e
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | intel | CICE_6.1.1 | 2020-05-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 6, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](2054d0984a.koehr.intel.20-05-30.090322.0) |
+
 #### 6daeab569af22071bf0431881709228ea93da3d9
 
 | machine | compiler | version | date | test fail | comp fail | total |
