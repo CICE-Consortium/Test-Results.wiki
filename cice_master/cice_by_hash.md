@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.1.1 | 2020-05-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 5, 1 | [69](2054d0984a.izumi.pgi.20-05-30.120008.0) | 
+| izumi | nag | CICE_6.1.1 | 2020-05-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 3 | [69](2054d0984a.izumi.nag.20-05-30.120008.0) | 
+| izumi | intel | CICE_6.1.1 | 2020-05-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 1 | [69](2054d0984a.izumi.intel.20-05-30.120008.0) | 
+| izumi | gnu | CICE_6.1.1 | 2020-05-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 3, 3 | [69](2054d0984a.izumi.gnu.20-05-30.120008.0) | 
 | koehr | intel | CICE_6.1.1 | 2020-05-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 6, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](2054d0984a.koehr.intel.20-05-30.090322.0) |
 
 #### 6daeab569af22071bf0431881709228ea93da3d9
