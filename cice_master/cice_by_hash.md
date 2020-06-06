@@ -1,3 +1,12 @@
+#### e49a405cafd11187ce9f027d742d991b50f2207a
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | CICE_6.1.2 | 2020-06-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | [88](e49a405caf.gordon.pgi.20-06-06.050033.0) | 
+| gordon | intel | CICE_6.1.2 | 2020-06-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | [88](e49a405caf.gordon.intel.20-06-06.050033.0) | 
+| gordon | gnu | CICE_6.1.2 | 2020-06-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | [88](e49a405caf.gordon.gnu.20-06-06.050033.0) | 
+| gordon | cray | CICE_6.1.2 | 2020-06-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 67, 0 | [88](e49a405caf.gordon.cray.20-06-06.050033.0) |
+
 #### 2054d0984a4a0eb1293e9fd3266bf3dbbd45753e
 
 | machine | compiler | version | date | test fail | comp fail | total |
