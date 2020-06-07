@@ -2,6 +2,10 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.1.2 | 2020-06-07 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 21, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 63, 4 | [69](2b1727d51f.izumi.pgi.20-06-07.170748.0) | 
+| izumi | nag | CICE_6.1.2 | 2020-06-07 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [69](2b1727d51f.izumi.nag.20-06-07.170748.0) | 
+| izumi | intel | CICE_6.1.2 | 2020-06-07 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [69](2b1727d51f.izumi.intel.20-06-07.170748.0) | 
+| izumi | gnu | CICE_6.1.2 | 2020-06-07 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 2 | [69](2b1727d51f.izumi.gnu.20-06-07.170748.0) | 
 | onyx | intel | CICE_6.1.2 | 2020-06-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](2b1727d51f.onyx.intel.20-06-07.170619.0) | 
 | onyx | gnu | CICE_6.1.2 | 2020-06-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](2b1727d51f.onyx.gnu.20-06-07.170619.0) | 
 | onyx | cray | CICE_6.1.2 | 2020-06-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](2b1727d51f.onyx.cray.20-06-07.170619.0) | 
