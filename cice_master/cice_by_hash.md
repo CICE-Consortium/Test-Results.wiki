@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | CICE_6.1.2 | 2020-06-07 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 5 | [88](2b1727d51f.cori.intel.20-06-07.170537.0) | 
 | cheyenne | pgi | CICE_6.1.2 | 2020-06-07 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 9, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 9 | [148](2b1727d51f.cheyenne.pgi.20-06-07.170911.0) | 
 | cheyenne | intel | CICE_6.1.2 | 2020-06-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [148](2b1727d51f.cheyenne.intel.20-06-07.170911.0) | 
 | cheyenne | gnu | CICE_6.1.2 | 2020-06-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [148](2b1727d51f.cheyenne.gnu.20-06-07.170911.0) | 
