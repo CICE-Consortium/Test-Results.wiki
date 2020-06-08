@@ -2,6 +2,9 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| mustang | intel20 | CICE_6.1.2 | 2020-06-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 8, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 83 | [88](2b1727d51f.mustang.intel20.20-06-08.042149.0) | 
+| mustang | intel19 | CICE_6.1.2 | 2020-06-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 8, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 83 | [88](2b1727d51f.mustang.intel19.20-06-08.042149.0) | 
+| mustang | intel18 | CICE_6.1.2 | 2020-06-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 8, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 83 | [88](2b1727d51f.mustang.intel18.20-06-08.042149.0) | 
 | mustang | intel20 | CICE_6.1.2 | 2020-06-07 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 8, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](2b1727d51f.mustang.intel20.20-06-07.214827.0) | 
 | mustang | intel | CICE_6.1.2 | 2020-06-07 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 8, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](2b1727d51f.mustang.intel.20-06-07.214827.0) |
 
