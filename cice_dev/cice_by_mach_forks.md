@@ -1,3 +1,10 @@
+#### mustang
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.2 | 2b1727d51f | intel20 | 2020-06-07 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 8, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](2b1727d51f.mustang.intel20.20-06-07.214827.0) | 
+| CICE_6.1.2 | 2b1727d51f | intel | 2020-06-07 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 8, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](2b1727d51f.mustang.intel.20-06-07.214827.0) |
+
 #### orion
 
 | version | hash | compiler | date | test fail | comp fail | total |
