@@ -2,6 +2,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.2 | 89641bbf41 | intel20 | 2020-06-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 83 | [88](89641bbf41.mustang.intel20.20-06-08.195417.0) | 
+| CICE_6.1.2 | 89641bbf41 | intel19 | 2020-06-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 83 | [88](89641bbf41.mustang.intel19.20-06-08.195417.0) | 
+| CICE_6.1.2 | 89641bbf41 | intel18 | 2020-06-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 83 | [88](89641bbf41.mustang.intel18.20-06-08.195417.0) | 
 | CICE_6.1.2 | 2b1727d51f | intel20 | 2020-06-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 8, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 83 | [88](2b1727d51f.mustang.intel20.20-06-08.042149.0) | 
 | CICE_6.1.2 | 2b1727d51f | intel19 | 2020-06-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 8, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 83 | [88](2b1727d51f.mustang.intel19.20-06-08.042149.0) | 
 | CICE_6.1.2 | 2b1727d51f | intel18 | 2020-06-08 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 8, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 83 | [88](2b1727d51f.mustang.intel18.20-06-08.042149.0) | 
