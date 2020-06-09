@@ -1,3 +1,9 @@
+#### hera
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.2 | f31cfc99e2 | intel | 2020-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](f31cfc99e2.hera.intel.20-06-09.191520.0) |
+
 #### orion
 
 | version | hash | compiler | date | test fail | comp fail | total |
