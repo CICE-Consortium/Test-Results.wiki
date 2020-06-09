@@ -1,3 +1,9 @@
+#### orion
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.2 | f31cfc99e2 | intel | 2020-06-09 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 132, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 148 | [148](f31cfc99e2.orion.intel.20-06-09.163025.0) |
+
 
 * [badger](#badger)
 * [cheyenne](#cheyenne)
