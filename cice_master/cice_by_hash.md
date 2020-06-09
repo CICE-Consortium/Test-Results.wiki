@@ -2,6 +2,9 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.1.2 | 2020-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](f31cfc99e2.onyx.intel.20-06-09.154707.0) | 
+| onyx | gnu | CICE_6.1.2 | 2020-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](f31cfc99e2.onyx.gnu.20-06-09.154707.0) | 
+| onyx | cray | CICE_6.1.2 | 2020-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](f31cfc99e2.onyx.cray.20-06-09.154707.0) | 
 | hera | intel | CICE_6.1.2 | 2020-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](f31cfc99e2.hera.intel.20-06-09.191520.0) | 
 | orion | intel | CICE_6.1.2 | 2020-06-09 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 81, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 81 | [88](f31cfc99e2.orion.intel.20-06-09.191702.0) | 
 | conda | macos | CICE_6.1.2 | 2020-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [6](f31cfc99e2.conda.macos.20-06-09.191841.0) | 
