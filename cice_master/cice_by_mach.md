@@ -1,3 +1,11 @@
+#### mustang
+
+| version | hash | compiler | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.2 | f31cfc99e2 | intel20 | 2020-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](f31cfc99e2.mustang.intel20.20-06-09.154614.0) | 
+| CICE_6.1.2 | f31cfc99e2 | intel19 | 2020-06-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](f31cfc99e2.mustang.intel19.20-06-09.154614.0) | 
+| CICE_6.1.2 | f31cfc99e2 | intel18 | 2020-06-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](f31cfc99e2.mustang.intel18.20-06-09.154614.0) |
+
 #### hera
 
 | version | hash | compiler | date | test fail | comp fail | total |

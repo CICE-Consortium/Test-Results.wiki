@@ -2,6 +2,9 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| mustang | intel20 | CICE_6.1.2 | 2020-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](f31cfc99e2.mustang.intel20.20-06-09.154614.0) | 
+| mustang | intel19 | CICE_6.1.2 | 2020-06-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](f31cfc99e2.mustang.intel19.20-06-09.154614.0) | 
+| mustang | intel18 | CICE_6.1.2 | 2020-06-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](f31cfc99e2.mustang.intel18.20-06-09.154614.0) | 
 | conrad | pgi | CICE_6.1.2 | 2020-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](f31cfc99e2.conrad.pgi.20-06-09.155253.0) | 
 | conrad | intel | CICE_6.1.2 | 2020-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](f31cfc99e2.conrad.intel.20-06-09.155253.0) | 
 | conrad | gnu | CICE_6.1.2 | 2020-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](f31cfc99e2.conrad.gnu.20-06-09.155253.0) | 
