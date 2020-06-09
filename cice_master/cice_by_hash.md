@@ -2,6 +2,7 @@
 
 | machine | compiler | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| orion | intel | CICE_6.1.2 | 2020-06-09 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 81, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 81 | [88](f31cfc99e2.orion.intel.20-06-09.191702.0) | 
 | conda | macos | CICE_6.1.2 | 2020-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [6](f31cfc99e2.conda.macos.20-06-09.191841.0) | 
 | izumi | pgi | CICE_6.1.2 | 2020-06-09 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 21, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 4 | [69](f31cfc99e2.izumi.pgi.20-06-09.154709.0) | 
 | izumi | nag | CICE_6.1.2 | 2020-06-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [69](f31cfc99e2.izumi.nag.20-06-09.154709.0) | 
