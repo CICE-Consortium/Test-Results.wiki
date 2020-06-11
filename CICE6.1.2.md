@@ -28,3 +28,19 @@
 | cheyenne | pgi | CICE_6.1.2 | 2020-06-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 9, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 9 | [148](f31cfc99e2.cheyenne.pgi.20-06-09.154925.0) | 
 | cheyenne | intel | CICE_6.1.2 | 2020-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [148](f31cfc99e2.cheyenne.intel.20-06-09.154925.0) | 
 | cheyenne | gnu | CICE_6.1.2 | 2020-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [148](f31cfc99e2.cheyenne.gnu.20-06-09.154925.0) |
+
+
+* cheyenne : SGI ICE XA Xeon E5-2697V4 Broadwell
+  * intel : ifort 19.0.2.187 20190117, mpt2.19, netcdf4.6.3, pio1.11.1, pio2.4.4
+  * gnu : GNU Fortran (GCC) 8.3.0, mpt2.19, netcdf4.6.3, pnetcdf1.11.1, pio1.10.1, pio2.4.4
+  * pgi : pgf90 19.9-0, mpt2.21, netcdf4.7.3, pnetcdf1.12.1,  pio1.10.1, pio2.4.4
+* conrad : Cray XC40 Xeon E5-2698v3 Haswell
+  * gnu : GNU Fortran (GCC) 6.3.0 20161221, mpich 7.5.3, netcdf 4.4.1.1
+  * pgi : pgf90 16.10-0, mpich 7.5.3, netcdf 4.4.1.1
+  * intel : ifort 17.0.2 20170213, mpich 7.3.2, netcdf 4.3.2
+  * cray : cce 8.5.8, mpich 7.5.3, netcdf 4.4.1.1
+* mustang : HPE SGI 8600 Xeon Platinum 8168
+  * intel18 : ifort 18.0.3 20180410, mpt2.19, netcdf4.4.2
+  * intel19 : ifort 19.0.3.199 20190206, mpt2.20, netcdf4.4.2
+  * intel20 : ifort 19.1.1.217 20200306, mpt2.19, netcdf4.4.2
+
