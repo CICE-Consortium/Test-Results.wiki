@@ -1,3 +1,9 @@
+#### 77e398d81e6c27f29580c75978f8de49e2911e42
+
+| machine | compiler | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | gnu | ICEPACK_1.2.2 | 2020-06-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](77e398d81e.izumi.gnu.20-06-19.143928.0) |
+
 #### b299062d2e46acd561ca329a9434aff03fc338c5
 
 | machine | compiler | version | date | test fail | comp fail | total |
