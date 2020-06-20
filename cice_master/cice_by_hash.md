@@ -1,3 +1,12 @@
+#### 61a3a05858e437354a6bdd111210104d4d5bcf38
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | CICE_6.1.2 | 2020-06-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](61a3a05858.gordon.pgi.20-06-20.050119.0) | 
+| gordon | intel | CICE_6.1.2 | 2020-06-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](61a3a05858.gordon.intel.20-06-20.050119.0) | 
+| gordon | gnu | CICE_6.1.2 | 2020-06-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](61a3a05858.gordon.gnu.20-06-20.050119.0) | 
+| gordon | cray | CICE_6.1.2 | 2020-06-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](61a3a05858.gordon.cray.20-06-20.050119.0) |
+
 #### 4b4af198bf09f30887c00965dd2a34cb7dc48e97
 
 | machine | envname | version | date | test fail | comp fail | total |
