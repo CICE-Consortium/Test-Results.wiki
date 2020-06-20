@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| mustang | intel20 | CICE_6.1.2 | 2020-06-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](61a3a05858.mustang.intel20.20-06-20.105809.0) | 
+| mustang | intel19 | CICE_6.1.2 | 2020-06-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [88](61a3a05858.mustang.intel19.20-06-20.105809.0) | 
+| mustang | intel18 | CICE_6.1.2 | 2020-06-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [88](61a3a05858.mustang.intel18.20-06-20.105809.0) | 
 | gordon | pgi | CICE_6.1.2 | 2020-06-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](61a3a05858.gordon.pgi.20-06-20.050119.0) | 
 | gordon | intel | CICE_6.1.2 | 2020-06-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](61a3a05858.gordon.intel.20-06-20.050119.0) | 
 | gordon | gnu | CICE_6.1.2 | 2020-06-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](61a3a05858.gordon.gnu.20-06-20.050119.0) | 
