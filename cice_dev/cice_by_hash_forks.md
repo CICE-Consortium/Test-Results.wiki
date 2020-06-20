@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| badger | intel | CICE_6.1.2 | 2020-06-19 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [61](d9d3af0844.badger.intel.20-06-19.235645.0) | 
 | badger | intel | CICE_6.1.2 | 2020-06-18 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 61 | [61](d9d3af0844.badger.intel.20-06-18.234105.0) |
 
 #### 7a56a0f2e573eacd8892610a2f52160b937a84de
