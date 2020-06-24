@@ -1,3 +1,11 @@
+#### 22b19855e02599dc100ccda78c666664a00f35a4
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | ICEPACK_1.2.2 | 2020-06-24 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [30](22b19855e0.cheyenne.pgi.20-06-24.012222.0) | 
+| cheyenne | intel | ICEPACK_1.2.2 | 2020-06-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](22b19855e0.cheyenne.intel.20-06-24.012222.0) | 
+| cheyenne | gnu | ICEPACK_1.2.2 | 2020-06-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](22b19855e0.cheyenne.gnu.20-06-24.012222.0) |
+
 #### 0a37e99f7cb37105c3297ebe591d762ae85720e1
 
 | machine | envname | version | date | test fail | comp fail | total |
