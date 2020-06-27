@@ -871,6 +871,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.2 | c9cfebd7d0 | pgi | 2020-06-27 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 21, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 32, 35 | [69](c9cfebd7d0.izumi.pgi.20-06-27.120010.0) | 
+| CICE_6.1.2 | c9cfebd7d0 | nag | 2020-06-27 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 46 | [69](c9cfebd7d0.izumi.nag.20-06-27.120010.0) | 
+| CICE_6.1.2 | c9cfebd7d0 | intel | 2020-06-27 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 32, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 55 | [69](c9cfebd7d0.izumi.intel.20-06-27.120010.0) | 
+| CICE_6.1.2 | c9cfebd7d0 | gnu | 2020-06-27 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 21 | [69](c9cfebd7d0.izumi.gnu.20-06-27.120010.0) | 
 | CICE_6.1.2 | 61a3a05858 | pgi | 2020-06-20 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 21, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 60, 7 | [69](61a3a05858.izumi.pgi.20-06-20.120014.0) | 
 | CICE_6.1.2 | 61a3a05858 | nag | 2020-06-20 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 4 | [69](61a3a05858.izumi.nag.20-06-20.120014.0) | 
 | CICE_6.1.2 | 61a3a05858 | intel | 2020-06-20 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 32, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 36 | [69](61a3a05858.izumi.intel.20-06-20.120014.0) | 
