@@ -1,3 +1,12 @@
+#### 73ff1aa4b43071490cca0303416247340957917b
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | ICEPACK_1.2.2 | 2020-06-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](73ff1aa4b4.conrad.pgi.20-06-27.020033.0) | 
+| conrad | intel | ICEPACK_1.2.2 | 2020-06-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](73ff1aa4b4.conrad.intel.20-06-27.020033.0) | 
+| conrad | gnu | ICEPACK_1.2.2 | 2020-06-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](73ff1aa4b4.conrad.gnu.20-06-27.020033.0) | 
+| conrad | cray | ICEPACK_1.2.2 | 2020-06-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](73ff1aa4b4.conrad.cray.20-06-27.020033.0) |
+
 #### 2b27a78aaecb3635d14b94464d918a67df750ff0
 
 | machine | compiler | version | date | test fail | comp fail | total |
