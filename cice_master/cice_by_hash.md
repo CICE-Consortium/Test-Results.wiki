@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.1.2 | 2020-07-04 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 21, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 32, 35 | [69](fcf8989f34.izumi.pgi.20-07-04.120012.0) | 
+| izumi | nag | CICE_6.1.2 | 2020-07-04 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 46 | [69](fcf8989f34.izumi.nag.20-07-04.120012.0) | 
+| izumi | intel | CICE_6.1.2 | 2020-07-04 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 32, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 55 | [69](fcf8989f34.izumi.intel.20-07-04.120012.0) | 
+| izumi | gnu | CICE_6.1.2 | 2020-07-04 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 21 | [69](fcf8989f34.izumi.gnu.20-07-04.120012.0) | 
 | gordon | pgi | CICE_6.1.2 | 2020-07-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 8, 0 | [88](fcf8989f34.gordon.pgi.20-07-04.052346.0) | 
 | gordon | intel | CICE_6.1.2 | 2020-07-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 28, 0 | [88](fcf8989f34.gordon.intel.20-07-04.052346.0) | 
 | gordon | gnu | CICE_6.1.2 | 2020-07-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 28, 0 | [88](fcf8989f34.gordon.gnu.20-07-04.052346.0) | 
