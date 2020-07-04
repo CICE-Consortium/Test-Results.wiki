@@ -1,3 +1,12 @@
+#### fcf8989f34710c42da567431db001ad7590864cd
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | CICE_6.1.2 | 2020-07-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 8, 0 | [88](fcf8989f34.gordon.pgi.20-07-04.052346.0) | 
+| gordon | intel | CICE_6.1.2 | 2020-07-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 28, 0 | [88](fcf8989f34.gordon.intel.20-07-04.052346.0) | 
+| gordon | gnu | CICE_6.1.2 | 2020-07-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 28, 0 | [88](fcf8989f34.gordon.gnu.20-07-04.052346.0) | 
+| gordon | cray | CICE_6.1.2 | 2020-07-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](fcf8989f34.gordon.cray.20-07-04.052346.0) |
+
 #### 55ca18b596a9722c0c0b0670ccc2acdc1fb287b8
 
 | machine | envname | version | date | test fail | comp fail | total |
