@@ -1,3 +1,12 @@
+#### 7008c5c34965d41f4d9d42350b56188202a28663
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | ICEPACK_1.2.2 | 2020-07-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](7008c5c349.izumi.pgi.20-07-06.223535.0) | 
+| izumi | nag | ICEPACK_1.2.2 | 2020-07-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](7008c5c349.izumi.nag.20-07-06.223535.0) | 
+| izumi | intel | ICEPACK_1.2.2 | 2020-07-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [30](7008c5c349.izumi.intel.20-07-06.223535.0) | 
+| izumi | gnu | ICEPACK_1.2.2 | 2020-07-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](7008c5c349.izumi.gnu.20-07-06.223535.0) |
+
 #### f9cfc10804fe7a037b93ba53daa4f3d9e805568b
 
 | machine | compiler | version | date | test fail | comp fail | total |
