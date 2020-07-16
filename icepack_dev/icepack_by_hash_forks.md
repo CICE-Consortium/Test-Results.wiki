@@ -1,3 +1,12 @@
+#### a40bbf9caa55ef5d8f57ab840089cc9f8a1bc231
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | ICEPACK_1.2.2 | 2020-07-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 18, 0 | [30](a40bbf9caa.izumi.pgi.20-07-13.230250.0) | 
+| izumi | nag | ICEPACK_1.2.2 | 2020-07-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](a40bbf9caa.izumi.nag.20-07-13.230250.0) | 
+| izumi | intel | ICEPACK_1.2.2 | 2020-07-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [30](a40bbf9caa.izumi.intel.20-07-13.230250.0) | 
+| izumi | gnu | ICEPACK_1.2.2 | 2020-07-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](a40bbf9caa.izumi.gnu.20-07-13.230250.0) |
+
 #### 7008c5c34965d41f4d9d42350b56188202a28663
 
 | machine | envname | version | date | test fail | comp fail | total |
