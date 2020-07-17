@@ -1,3 +1,12 @@
+#### faa181f67c2ab4fde638ac5dd18656e199e85a88
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | ICEPACK_1.2.2 | 2020-07-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [30](faa181f67c.izumi.pgi.20-07-16.211837.0) | 
+| izumi | nag | ICEPACK_1.2.2 | 2020-07-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [30](faa181f67c.izumi.nag.20-07-16.211837.0) | 
+| izumi | intel | ICEPACK_1.2.2 | 2020-07-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | [30](faa181f67c.izumi.intel.20-07-16.211837.0) | 
+| izumi | gnu | ICEPACK_1.2.2 | 2020-07-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [30](faa181f67c.izumi.gnu.20-07-16.211837.0) |
+
 #### a40bbf9caa55ef5d8f57ab840089cc9f8a1bc231
 
 | machine | envname | version | date | test fail | comp fail | total |
