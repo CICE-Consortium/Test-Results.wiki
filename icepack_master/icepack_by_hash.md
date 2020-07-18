@@ -1,3 +1,12 @@
+#### aecc9b7d200ba95d3a76a953bc5098419731076a
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | ICEPACK_1.2.2 | 2020-07-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](aecc9b7d20.gordon.pgi.20-07-18.051925.0) | 
+| gordon | intel | ICEPACK_1.2.2 | 2020-07-18 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](aecc9b7d20.gordon.intel.20-07-18.051925.0) | 
+| gordon | gnu | ICEPACK_1.2.2 | 2020-07-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](aecc9b7d20.gordon.gnu.20-07-18.051925.0) | 
+| gordon | cray | ICEPACK_1.2.2 | 2020-07-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](aecc9b7d20.gordon.cray.20-07-18.051925.0) |
+
 #### b1e41d9f12a59390aacdb933889c3c4a87c9e8d2
 
 | machine | envname | version | date | test fail | comp fail | total |
