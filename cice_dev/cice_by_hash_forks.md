@@ -1,3 +1,9 @@
+#### c1caa647ad670e04641689caba2c23d569a6d097
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| daley | intel | CICE_6.1.2 | 2020-07-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 31, 1 | [62](c1caa647ad.daley.intel.20-07-20.163306.0) |
+
 #### 1f6ce894f5dd396fd1a370612ed5a45a3be01b6c
 
 | machine | envname | version | date | test fail | comp fail | total |
