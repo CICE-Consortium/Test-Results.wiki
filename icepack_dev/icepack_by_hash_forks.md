@@ -1,3 +1,12 @@
+#### 8efeb5970607894ee4286684680f4acb57614ae8
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | ICEPACK_1.2.2 | 2020-07-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](8efeb59706.gordon.pgi.20-07-23.052405.0) | 
+| gordon | intel | ICEPACK_1.2.2 | 2020-07-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](8efeb59706.gordon.intel.20-07-23.052405.0) | 
+| gordon | gnu | ICEPACK_1.2.2 | 2020-07-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](8efeb59706.gordon.gnu.20-07-23.052405.0) | 
+| gordon | cray | ICEPACK_1.2.2 | 2020-07-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](8efeb59706.gordon.cray.20-07-23.052405.0) |
+
 #### faa181f67c2ab4fde638ac5dd18656e199e85a88
 
 | machine | envname | version | date | test fail | comp fail | total |

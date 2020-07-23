@@ -23,6 +23,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.2 | 8efeb59706 | pgi | 2020-07-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](8efeb59706.gordon.pgi.20-07-23.052405.0) | 
+| ICEPACK_1.2.2 | 8efeb59706 | intel | 2020-07-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](8efeb59706.gordon.intel.20-07-23.052405.0) | 
+| ICEPACK_1.2.2 | 8efeb59706 | gnu | 2020-07-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](8efeb59706.gordon.gnu.20-07-23.052405.0) | 
+| ICEPACK_1.2.2 | 8efeb59706 | cray | 2020-07-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](8efeb59706.gordon.cray.20-07-23.052405.0) | 
 | ICEPACK_1.2.1 |  | gnu | 2020-04-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 30 | [30](.gordon.gnu.20-04-30.143231.0) | 
 | ICEPACK_1.2.1 | b25d616c3e | gnu | 2020-04-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 3 | [3](b25d616c3e.gordon.gnu.20-04-21.211103.0) | 
 | ICEPACK_1.2.1 | 5b68a9cf30 | pgi | 2020-04-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](5b68a9cf30.gordon.pgi.20-04-13.204817.0) | 
