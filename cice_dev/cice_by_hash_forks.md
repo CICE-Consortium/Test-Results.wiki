@@ -1,3 +1,11 @@
+#### fb002e8ea6b08cd19e4df77c984be04c3084a609
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | CICE_6.1.2 | 2020-07-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [61](fb002e8ea6.cheyenne.pgi.20-07-23.203739.0) | 
+| cheyenne | intel | CICE_6.1.2 | 2020-07-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [61](fb002e8ea6.cheyenne.intel.20-07-23.203739.0) | 
+| cheyenne | gnu | CICE_6.1.2 | 2020-07-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [61](fb002e8ea6.cheyenne.gnu.20-07-23.203739.0) |
+
 #### b055c7f01ad4ad8f5d946d4456188a8f8b8eb55d
 
 | machine | envname | version | date | test fail | comp fail | total |
