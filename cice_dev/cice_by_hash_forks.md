@@ -13,6 +13,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | CICE_6.1.2 | 2020-07-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](b055c7f01a.gordon.pgi.20-07-29.063001.0) | 
+| gordon | intel | CICE_6.1.2 | 2020-07-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](b055c7f01a.gordon.intel.20-07-29.063001.0) | 
+| gordon | gnu | CICE_6.1.2 | 2020-07-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](b055c7f01a.gordon.gnu.20-07-29.063001.0) | 
+| gordon | cray | CICE_6.1.2 | 2020-07-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](b055c7f01a.gordon.cray.20-07-29.063001.0) | 
 | gordon | gnu | CICE_6.1.2 | 2020-07-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](b055c7f01a.gordon.gnu.20-07-22.212159.0) | 
 | cheyenne | pgi | CICE_6.1.2 | 2020-07-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 41, 0 | [61](b055c7f01a.cheyenne.pgi.20-07-22.202044.0) | 
 | cheyenne | intel | CICE_6.1.2 | 2020-07-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 34, 0 | [61](b055c7f01a.cheyenne.intel.20-07-22.202044.0) | 
