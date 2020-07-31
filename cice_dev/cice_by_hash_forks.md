@@ -1,3 +1,12 @@
+#### 91acad70660303035754f32c36eca863f00b29d1
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | CICE_6.1.2 | 2020-07-31 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 8, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 8 | [88](91acad7066.gordon.pgi.20-07-31.164552.0) | 
+| gordon | intel | CICE_6.1.2 | 2020-07-31 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 7, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 7 | [88](91acad7066.gordon.intel.20-07-31.164552.0) | 
+| gordon | gnu | CICE_6.1.2 | 2020-07-31 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 8, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 8 | [88](91acad7066.gordon.gnu.20-07-31.164552.0) | 
+| gordon | cray | CICE_6.1.2 | 2020-07-31 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 8, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 8 | [88](91acad7066.gordon.cray.20-07-31.164552.0) |
+
 #### fb002e8ea6b08cd19e4df77c984be04c3084a609
 
 | machine | envname | version | date | test fail | comp fail | total |
