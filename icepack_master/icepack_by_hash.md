@@ -1,3 +1,12 @@
+#### 4c42a82e3d92f191a9c52bca3831e8d242e2e4c0
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | ICEPACK_1.2.2 | 2020-08-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 17, 0 | [30](4c42a82e3d.gordon.pgi.20-08-01.192009.0) | 
+| gordon | intel | ICEPACK_1.2.2 | 2020-08-01 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 8, 0 | [30](4c42a82e3d.gordon.intel.20-08-01.192009.0) | 
+| gordon | gnu | ICEPACK_1.2.2 | 2020-08-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 9, 0 | [30](4c42a82e3d.gordon.gnu.20-08-01.192009.0) | 
+| gordon | cray | ICEPACK_1.2.2 | 2020-08-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [30](4c42a82e3d.gordon.cray.20-08-01.192009.0) |
+
 #### cd78f5a872c14206979c073ceee59cd6762085a8
 
 | machine | envname | version | date | test fail | comp fail | total |
