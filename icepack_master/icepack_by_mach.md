@@ -1119,6 +1119,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.2 | 4c42a82e3d | pgi | 2020-08-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 17, 0 | [30](4c42a82e3d.gaffney.pgi.20-08-01.213328.0) | 
+| ICEPACK_1.2.2 | 4c42a82e3d | intel | 2020-08-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 9, 0 | [30](4c42a82e3d.gaffney.intel.20-08-01.213328.0) | 
+| ICEPACK_1.2.2 | 4c42a82e3d | gnu | 2020-08-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [30](4c42a82e3d.gaffney.gnu.20-08-01.213328.0) | 
 | ICEPACK_1.2.2 | aecc9b7d20 | pgi | 2020-07-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](aecc9b7d20.gaffney.pgi.20-07-18.145642.0) | 
 | ICEPACK_1.2.2 | aecc9b7d20 | intel | 2020-07-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](aecc9b7d20.gaffney.intel.20-07-18.145642.0) | 
 | ICEPACK_1.2.2 | aecc9b7d20 | gnu | 2020-07-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](aecc9b7d20.gaffney.gnu.20-07-18.145642.0) | 
