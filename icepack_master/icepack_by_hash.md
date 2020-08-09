@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | pgi | ICEPACK_1.2.2 | 2020-08-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [30](4c42a82e3d.koehr.pgi.20-08-09.211856.0) | 
+| koehr | intel | ICEPACK_1.2.2 | 2020-08-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [30](4c42a82e3d.koehr.intel.20-08-09.211856.0) | 
+| koehr | gnu | ICEPACK_1.2.2 | 2020-08-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [30](4c42a82e3d.koehr.gnu.20-08-09.211856.0) | 
 | cheyenne | pgi | ICEPACK_1.2.2 | 2020-08-09 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [30](4c42a82e3d.cheyenne.pgi.20-08-09.045008.0) | 
 | cheyenne | intel | ICEPACK_1.2.2 | 2020-08-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](4c42a82e3d.cheyenne.intel.20-08-09.045008.0) | 
 | cheyenne | gnu | ICEPACK_1.2.2 | 2020-08-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](4c42a82e3d.cheyenne.gnu.20-08-09.045008.0) | 
