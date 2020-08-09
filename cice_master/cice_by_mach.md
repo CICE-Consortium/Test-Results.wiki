@@ -730,6 +730,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.2 | 12d16ed9e6 | intel | 2020-08-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 61, 0 | [88](12d16ed9e6.koehr.intel.20-08-09.212713.0) | 
 | CICE_6.1.2 | b055c7f01a | intel | 2020-07-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](b055c7f01a.koehr.intel.20-07-26.211935.0) | 
 | CICE_6.1.2 | d6a1d80ede | intel | 2020-07-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 14, 0 | [88](d6a1d80ede.koehr.intel.20-07-12.172515.0) | 
 | CICE_6.1.2 | 55ca18b596 | intel | 2020-06-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](55ca18b596.koehr.intel.20-06-29.233959.0) | 
