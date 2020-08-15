@@ -921,6 +921,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.2 | 4c42a82e3d | pgi | 2020-08-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 19, 0 | [30](4c42a82e3d.izumi.pgi.20-08-15.100006.0) | 
+| ICEPACK_1.2.2 | 4c42a82e3d | nag | 2020-08-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [30](4c42a82e3d.izumi.nag.20-08-15.100006.0) | 
+| ICEPACK_1.2.2 | 4c42a82e3d | intel | 2020-08-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | [30](4c42a82e3d.izumi.intel.20-08-15.100006.0) | 
+| ICEPACK_1.2.2 | 4c42a82e3d | gnu | 2020-08-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [30](4c42a82e3d.izumi.gnu.20-08-15.100006.0) | 
 | ICEPACK_1.2.2 | 4c42a82e3d | pgi | 2020-08-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 19, 0 | [30](4c42a82e3d.izumi.pgi.20-08-08.100005.0) | 
 | ICEPACK_1.2.2 | 4c42a82e3d | nag | 2020-08-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 5 | [30](4c42a82e3d.izumi.nag.20-08-08.100005.0) | 
 | ICEPACK_1.2.2 | 4c42a82e3d | intel | 2020-08-08 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 5 | [30](4c42a82e3d.izumi.intel.20-08-08.100005.0) | 
