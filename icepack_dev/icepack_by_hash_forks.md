@@ -1,3 +1,12 @@
+#### 0cdcf4265283ab17a18c23037d12c2d371694722
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | ICEPACK_1.2.2 | 2020-08-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [31](0cdcf42652.izumi.pgi.20-08-18.174219.0) | 
+| izumi | nag | ICEPACK_1.2.2 | 2020-08-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [31](0cdcf42652.izumi.nag.20-08-18.174219.0) | 
+| izumi | intel | ICEPACK_1.2.2 | 2020-08-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [31](0cdcf42652.izumi.intel.20-08-18.174219.0) | 
+| izumi | gnu | ICEPACK_1.2.2 | 2020-08-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [31](0cdcf42652.izumi.gnu.20-08-18.174219.0) |
+
 #### 8efeb5970607894ee4286684680f4acb57614ae8
 
 | machine | envname | version | date | test fail | comp fail | total |
