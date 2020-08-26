@@ -1,3 +1,9 @@
+#### 1e6bed9fd44512c332d11adf6b7fcb0dd8472e58
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | ICEPACK_1.2.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | [31](1e6bed9fd4.conda.macos.20-08-26.165157.0) |
+
 #### ddec41ec6e1cbafeb2dad5ea87dc19fac2661f7e
 
 | machine | envname | version | date | test fail | comp fail | total |
