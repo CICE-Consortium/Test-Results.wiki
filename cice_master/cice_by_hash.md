@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.1.3 | 2020-08-26 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 21, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 4 | [69](7888bc824d.izumi.pgi.20-08-26.160650.0) | 
+| izumi | nag | CICE_6.1.3 | 2020-08-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 1 | [69](7888bc824d.izumi.nag.20-08-26.160650.0) | 
+| izumi | intel | CICE_6.1.3 | 2020-08-26 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 32, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 32 | [69](7888bc824d.izumi.intel.20-08-26.160650.0) | 
+| izumi | gnu | CICE_6.1.3 | 2020-08-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 2 | [69](7888bc824d.izumi.gnu.20-08-26.160650.0) | 
 | hera | intel | CICE_6.1.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 63, 0 | [88](7888bc824d.hera.intel.20-08-26.160857.0) | 
 | orion | intel | CICE_6.1.3 | 2020-08-26 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 67, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 83 | [88](7888bc824d.orion.intel.20-08-26.161341.0) | 
 | conda | macos | CICE_6.1.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [6](7888bc824d.conda.macos.20-08-26.161649.0) |
