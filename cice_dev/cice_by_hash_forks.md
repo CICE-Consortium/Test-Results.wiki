@@ -1,3 +1,12 @@
+#### ef75d8cdb5b5c41939fdae0efdfa6f4053128354
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conrad | pgi | CICE_6.1.3 | 2020-08-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](ef75d8cdb5.conrad.pgi.20-08-25.231700.0) | 
+| conrad | intel | CICE_6.1.3 | 2020-08-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](ef75d8cdb5.conrad.intel.20-08-25.231700.0) | 
+| conrad | gnu | CICE_6.1.3 | 2020-08-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](ef75d8cdb5.conrad.gnu.20-08-25.231700.0) | 
+| conrad | cray | CICE_6.1.3 | 2020-08-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](ef75d8cdb5.conrad.cray.20-08-25.231700.0) |
+
 #### eb775174709983bbae9f09d4abd9d442f53e4c49
 
 | machine | envname | version | date | test fail | comp fail | total |
