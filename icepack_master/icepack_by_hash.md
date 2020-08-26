@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gordon | pgi | ICEPACK_1.2.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [31](1e6bed9fd4.gordon.pgi.20-08-26.195658.0) | 
+| gordon | intel | ICEPACK_1.2.3 | 2020-08-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [31](1e6bed9fd4.gordon.intel.20-08-26.195658.0) | 
+| gordon | gnu | ICEPACK_1.2.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [31](1e6bed9fd4.gordon.gnu.20-08-26.195658.0) | 
+| gordon | cray | ICEPACK_1.2.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [31](1e6bed9fd4.gordon.cray.20-08-26.195658.0) | 
 | gaffney | pgi | ICEPACK_1.2.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [31](1e6bed9fd4.gaffney.pgi.20-08-26.210512.0) | 
 | gaffney | intel | ICEPACK_1.2.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [31](1e6bed9fd4.gaffney.intel.20-08-26.210512.0) | 
 | gaffney | gnu | ICEPACK_1.2.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [31](1e6bed9fd4.gaffney.gnu.20-08-26.210512.0) | 
