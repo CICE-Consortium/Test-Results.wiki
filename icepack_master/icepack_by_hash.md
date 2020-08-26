@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | ICEPACK_1.2.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](1e6bed9fd4.izumi.pgi.20-08-26.180945.0) | 
+| izumi | nag | ICEPACK_1.2.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](1e6bed9fd4.izumi.nag.20-08-26.180945.0) | 
+| izumi | intel | ICEPACK_1.2.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](1e6bed9fd4.izumi.intel.20-08-26.180945.0) | 
+| izumi | gnu | ICEPACK_1.2.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](1e6bed9fd4.izumi.gnu.20-08-26.180945.0) | 
 | conda | macos | ICEPACK_1.2.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | [31](1e6bed9fd4.conda.macos.20-08-26.165157.0) |
 
 #### ddec41ec6e1cbafeb2dad5ea87dc19fac2661f7e
