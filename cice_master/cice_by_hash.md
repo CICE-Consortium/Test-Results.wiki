@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| orion | intel | CICE_6.1.3 | 2020-08-26 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 67, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 83 | [88](7888bc824d.orion.intel.20-08-26.161341.0) | 
 | conda | macos | CICE_6.1.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [6](7888bc824d.conda.macos.20-08-26.161649.0) |
 
 #### e5ff1f2431ff2df5acbe132c88de9cdb027f4f16
