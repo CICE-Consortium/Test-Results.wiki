@@ -148,6 +148,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.3 | 7888bc824d | macos | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [6](7888bc824d.conda.macos.20-08-26.161649.0) | 
 | CICE_6.1.2 | f31cfc99e2 | macos | 2020-06-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [6](f31cfc99e2.conda.macos.20-06-09.191841.0) | 
 | CICE_6.1.2 | 2b1727d51f | macos | 2020-06-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 6 | [6](2b1727d51f.conda.macos.20-06-07.235433.0) | 
 | CICE_6.1.1 | 771aecb6c4 | macos | 2020-03-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [6](771aecb6c4.conda.macos.20-03-13.200644) | 

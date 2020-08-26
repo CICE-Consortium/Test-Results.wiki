@@ -1,3 +1,9 @@
+#### 7888bc824d97069b4ac48543d3fd6888a74f73a9
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | CICE_6.1.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [6](7888bc824d.conda.macos.20-08-26.161649.0) |
+
 #### e5ff1f2431ff2df5acbe132c88de9cdb027f4f16
 
 | machine | envname | version | date | test fail | comp fail | total |
