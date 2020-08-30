@@ -19,6 +19,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| mustang | intel20 | CICE_6.1.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](7888bc824d.mustang.intel20.20-08-26.160306.0) | 
+| mustang | intel19 | CICE_6.1.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](7888bc824d.mustang.intel19.20-08-26.160306.0) | 
+| mustang | intel18 | CICE_6.1.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](7888bc824d.mustang.intel18.20-08-26.160306.0) | 
 | onyx | intel | CICE_6.1.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](7888bc824d.onyx.intel.20-08-26.160124.0) | 
 | onyx | gnu | CICE_6.1.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](7888bc824d.onyx.gnu.20-08-26.160124.0) | 
 | onyx | cray | CICE_6.1.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](7888bc824d.onyx.cray.20-08-26.160124.0) | 
