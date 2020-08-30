@@ -831,6 +831,8 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.3 | 19b4ed4c2c | intel | 2020-08-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](19b4ed4c2c.cheyenne.intel.20-08-30.045007.0) | 
+| ICEPACK_1.2.3 | 19b4ed4c2c | gnu | 2020-08-30 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [17](19b4ed4c2c.cheyenne.gnu.20-08-30.045007.0) | 
 | ICEPACK_1.2.3 | 1e6bed9fd4 | pgi | 2020-08-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [31](1e6bed9fd4.cheyenne.pgi.20-08-26.195713.0) | 
 | ICEPACK_1.2.3 | 1e6bed9fd4 | intel | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](1e6bed9fd4.cheyenne.intel.20-08-26.195713.0) | 
 | ICEPACK_1.2.3 | 1e6bed9fd4 | gnu | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [31](1e6bed9fd4.cheyenne.gnu.20-08-26.195713.0) | 
