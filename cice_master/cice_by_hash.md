@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | CICE_6.1.3 | 2020-08-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [146](c0a2e2d80f.cheyenne.pgi.20-08-30.025053.0) | 
+| cheyenne | intel | CICE_6.1.3 | 2020-08-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [146](c0a2e2d80f.cheyenne.intel.20-08-30.025053.0) | 
+| cheyenne | gnu | CICE_6.1.3 | 2020-08-30 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 68, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 67 | [146](c0a2e2d80f.cheyenne.gnu.20-08-30.025053.0) | 
 | gaffney | intel | CICE_6.1.3 | 2020-08-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [88](c0a2e2d80f.gaffney.intel.20-08-29.164202.0) | 
 | izumi | pgi | CICE_6.1.3 | 2020-08-29 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 21, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 4 | [69](c0a2e2d80f.izumi.pgi.20-08-29.120008.0) | 
 | izumi | nag | CICE_6.1.3 | 2020-08-29 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [69](c0a2e2d80f.izumi.nag.20-08-29.120008.0) | 
