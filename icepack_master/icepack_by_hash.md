@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | ICEPACK_1.2.3 | 2020-08-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 10, 1 | [31](19b4ed4c2c.cori.intel.20-08-30.190345.0) | 
 | cheyenne | pgi | ICEPACK_1.2.3 | 2020-08-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 31 | [31](19b4ed4c2c.cheyenne.pgi.20-08-30.192904.0) | 
 | cheyenne | intel | ICEPACK_1.2.3 | 2020-08-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](19b4ed4c2c.cheyenne.intel.20-08-30.192904.0) | 
 | cheyenne | gnu | ICEPACK_1.2.3 | 2020-08-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 16 | [31](19b4ed4c2c.cheyenne.gnu.20-08-30.192904.0) | 
