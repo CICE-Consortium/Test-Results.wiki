@@ -2,7 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
-| cori | intel | CICE_6.1.3 | 2020-08-26 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 18, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 39, 18 | [77](7888bc824d.cori.intel.20-08-26.160414.0) | 
+| cori | intel | CICE_6.1.3 | 2020-09-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 25 | [88](7888bc824d.cori.intel.20-09-03.170755.0) | 
 | mustang | intel20 | CICE_6.1.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](7888bc824d.mustang.intel20.20-08-26.160306.0) | 
 | mustang | intel19 | CICE_6.1.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](7888bc824d.mustang.intel19.20-08-26.160306.0) | 
 | mustang | intel18 | CICE_6.1.3 | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](7888bc824d.mustang.intel18.20-08-26.160306.0) | 
