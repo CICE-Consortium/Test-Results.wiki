@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.1.3 | 2020-09-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 52, 1 | [89](b0a7ee6a85.onyx.intel.20-09-23.181727.0) | 
+| onyx | gnu | CICE_6.1.3 | 2020-09-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | [89](b0a7ee6a85.onyx.gnu.20-09-23.181727.0) | 
+| onyx | cray | CICE_6.1.3 | 2020-09-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | [89](b0a7ee6a85.onyx.cray.20-09-23.181727.0) | 
 | cheyenne | pgi | CICE_6.1.3 | 2020-09-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | [147](b0a7ee6a85.cheyenne.pgi.20-09-23.164131.0) | 
 | cheyenne | intel | CICE_6.1.3 | 2020-09-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 77, 1 | [147](b0a7ee6a85.cheyenne.intel.20-09-23.164131.0) | 
 | cheyenne | gnu | CICE_6.1.3 | 2020-09-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | [147](b0a7ee6a85.cheyenne.gnu.20-09-23.164131.0) |

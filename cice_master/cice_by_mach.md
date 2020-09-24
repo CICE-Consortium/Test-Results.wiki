@@ -72,6 +72,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.3 | b0a7ee6a85 | intel | 2020-09-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 52, 1 | [89](b0a7ee6a85.onyx.intel.20-09-23.181727.0) | 
+| CICE_6.1.3 | b0a7ee6a85 | gnu | 2020-09-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | [89](b0a7ee6a85.onyx.gnu.20-09-23.181727.0) | 
+| CICE_6.1.3 | b0a7ee6a85 | cray | 2020-09-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | [89](b0a7ee6a85.onyx.cray.20-09-23.181727.0) | 
 | CICE_6.1.3 | 7888bc824d | intel | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](7888bc824d.onyx.intel.20-08-26.160124.0) | 
 | CICE_6.1.3 | 7888bc824d | gnu | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](7888bc824d.onyx.gnu.20-08-26.160124.0) | 
 | CICE_6.1.3 | 7888bc824d | cray | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 88 | [88](7888bc824d.onyx.cray.20-08-26.160124.0) | 
