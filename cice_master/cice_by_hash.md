@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | gnu | CICE_6.1.3 | 2020-09-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [5](e662c79089.onyx.gnu.20-09-25.215247.0) | 
 | onyx | gnu | CICE_6.1.3 | 2020-09-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [5](e662c79089.onyx.gnu.20-09-25.214020.0) |
 
 #### b0a7ee6a85ba2283ff2d12ac20c01a92595644e4
