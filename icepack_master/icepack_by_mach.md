@@ -44,6 +44,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.3 | 19b4ed4c2c | intel | 2020-10-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](19b4ed4c2c.onyx.intel.20-10-18.104457.0) | 
+| ICEPACK_1.2.3 | 19b4ed4c2c | gnu | 2020-10-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](19b4ed4c2c.onyx.gnu.20-10-18.104457.0) | 
+| ICEPACK_1.2.3 | 19b4ed4c2c | cray | 2020-10-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](19b4ed4c2c.onyx.cray.20-10-18.104457.0) | 
 | ICEPACK_1.2.3 | 19b4ed4c2c | intel | 2020-10-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](19b4ed4c2c.onyx.intel.20-10-11.003751.0) | 
 | ICEPACK_1.2.3 | 19b4ed4c2c | gnu | 2020-10-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](19b4ed4c2c.onyx.gnu.20-10-11.003751.0) | 
 | ICEPACK_1.2.3 | 19b4ed4c2c | cray | 2020-10-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](19b4ed4c2c.onyx.cray.20-10-11.003751.0) | 
