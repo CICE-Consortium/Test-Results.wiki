@@ -184,6 +184,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.3 | 922b998005 | intel | 2020-10-26 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 6, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 112, 4 | [147](922b998005.cheyenne.intel.20-10-26.221713.0) | 
 | CICE_6.1.3 | b1b1f9d49b | pgi | 2020-09-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [147](b1b1f9d49b.cheyenne.pgi.20-09-25.000528.0) | 
 | CICE_6.1.3 | b1b1f9d49b | intel | 2020-09-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 77, 1 | [147](b1b1f9d49b.cheyenne.intel.20-09-25.000528.0) | 
 | CICE_6.1.3 | b1b1f9d49b | gnu | 2020-09-25 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [147](b1b1f9d49b.cheyenne.gnu.20-09-25.000528.0) | 
