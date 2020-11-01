@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | pgi | ICEPACK_1.2.3 | 2020-11-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](fabd9879b0.koehr.pgi.20-11-01.022046.0) | 
+| koehr | intel | ICEPACK_1.2.3 | 2020-11-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](fabd9879b0.koehr.intel.20-11-01.022046.0) | 
+| koehr | gnu | ICEPACK_1.2.3 | 2020-11-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](fabd9879b0.koehr.gnu.20-11-01.022046.0) | 
 | onyx | intel | ICEPACK_1.2.3 | 2020-11-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](fabd9879b0.onyx.intel.20-11-01.000707.0) | 
 | onyx | gnu | ICEPACK_1.2.3 | 2020-11-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](fabd9879b0.onyx.gnu.20-11-01.000707.0) | 
 | onyx | cray | ICEPACK_1.2.3 | 2020-11-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](fabd9879b0.onyx.cray.20-11-01.000707.0) | 
