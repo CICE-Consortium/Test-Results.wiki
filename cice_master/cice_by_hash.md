@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | intel | CICE_6.1.3 | 2020-11-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [89](12fdb470f0.koehr.intel.20-11-01.032207.0) | 
 | cheyenne | pgi | CICE_6.1.3 | 2020-11-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [147](12fdb470f0.cheyenne.pgi.20-11-01.025017.0) | 
 | cheyenne | intel | CICE_6.1.3 | 2020-11-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [147](12fdb470f0.cheyenne.intel.20-11-01.025017.0) | 
 | cheyenne | gnu | CICE_6.1.3 | 2020-11-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [147](12fdb470f0.cheyenne.gnu.20-11-01.025017.0) | 
