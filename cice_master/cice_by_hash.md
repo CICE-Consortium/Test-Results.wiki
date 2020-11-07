@@ -1,3 +1,9 @@
+#### d95a4f35ee7800af0bacbd8a61359f8ebe104519
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | CICE_6.1.3 | 2020-11-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [89](d95a4f35ee.gaffney.intel.20-11-07.140023.0) |
+
 #### 12fdb470f083b7bb182d7cdba4d0d2da3207c080
 
 | machine | envname | version | date | test fail | comp fail | total |
