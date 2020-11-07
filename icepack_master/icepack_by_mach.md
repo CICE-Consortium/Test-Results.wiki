@@ -1313,6 +1313,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.3 | fabd9879b0 | pgi | 2020-11-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](fabd9879b0.gaffney.pgi.20-11-07.120015.0) | 
+| ICEPACK_1.2.3 | fabd9879b0 | intel | 2020-11-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](fabd9879b0.gaffney.intel.20-11-07.120015.0) | 
+| ICEPACK_1.2.3 | fabd9879b0 | gnu | 2020-11-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](fabd9879b0.gaffney.gnu.20-11-07.120015.0) | 
 | ICEPACK_1.2.3 | fabd9879b0 | pgi | 2020-10-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](fabd9879b0.gaffney.pgi.20-10-24.135513.0) | 
 | ICEPACK_1.2.3 | fabd9879b0 | intel | 2020-10-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](fabd9879b0.gaffney.intel.20-10-24.135513.0) | 
 | ICEPACK_1.2.3 | fabd9879b0 | gnu | 2020-10-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](fabd9879b0.gaffney.gnu.20-10-24.135513.0) | 
