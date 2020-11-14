@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.2.3 | 2020-11-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 8, 0 | [31](782a1b7d78.onyx.intel.20-11-14.175147.0) | 
+| onyx | gnu | ICEPACK_1.2.3 | 2020-11-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [31](782a1b7d78.onyx.gnu.20-11-14.175147.0) | 
+| onyx | cray | ICEPACK_1.2.3 | 2020-11-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4, 0 | [31](782a1b7d78.onyx.cray.20-11-14.175147.0) | 
 | izumi | pgi | ICEPACK_1.2.3 | 2020-11-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [31](782a1b7d78.izumi.pgi.20-11-14.110005.0) | 
 | izumi | nag | ICEPACK_1.2.3 | 2020-11-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 10, 0 | [31](782a1b7d78.izumi.nag.20-11-14.110005.0) | 
 | izumi | intel | ICEPACK_1.2.3 | 2020-11-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 12, 0 | [31](782a1b7d78.izumi.intel.20-11-14.110005.0) | 
