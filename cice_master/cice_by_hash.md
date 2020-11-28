@@ -1,3 +1,11 @@
+#### 066070ecef5081f68313ab7b1185e4184640cef2
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.1.3 | 2020-11-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [89](066070ecef.onyx.intel.20-11-28.080404.0) | 
+| onyx | gnu | CICE_6.1.3 | 2020-11-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [89](066070ecef.onyx.gnu.20-11-28.080404.0) | 
+| onyx | cray | CICE_6.1.3 | 2020-11-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [89](066070ecef.onyx.cray.20-11-28.080404.0) |
+
 #### d95a4f35ee7800af0bacbd8a61359f8ebe104519
 
 | machine | envname | version | date | test fail | comp fail | total |
