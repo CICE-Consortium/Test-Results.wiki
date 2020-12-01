@@ -187,6 +187,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.3 | c5c1a83708 | pgi | 2020-12-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 8, 0 | [147](c5c1a83708.cheyenne.pgi.20-12-01.183621.0) | 
+| CICE_6.1.3 | c5c1a83708 | intel | 2020-12-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 8, 0 | [147](c5c1a83708.cheyenne.intel.20-12-01.183621.0) | 
+| CICE_6.1.3 | c5c1a83708 | gnu | 2020-12-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 8, 0 | [147](c5c1a83708.cheyenne.gnu.20-12-01.183621.0) | 
 | CICE_6.1.3 | 08d6f70c6f | pgi | 2020-11-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 138 | [274](08d6f70c6f.cheyenne.pgi.20-11-30.182324.0) | 
 | CICE_6.1.3 | 08d6f70c6f | intel | 2020-11-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 138 | [274](08d6f70c6f.cheyenne.intel.20-11-30.182324.0) | 
 | CICE_6.1.3 | 08d6f70c6f | gnu | 2020-11-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 138 | [274](08d6f70c6f.cheyenne.gnu.20-11-30.182324.0) | 
