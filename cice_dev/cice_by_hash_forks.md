@@ -1,3 +1,9 @@
+#### 610f440ba3455d3e57e8cfdd77fdf2082c7eb41e
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | gnu | CICE_6.1.3 | 2020-12-02 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 8, 0 | [147](610f440ba3.cheyenne.gnu.20-12-02.191149.0) |
+
 #### 3a90f39ca315b1a51a45000db10d64ff62ffaf93
 
 | machine | envname | version | date | test fail | comp fail | total |
