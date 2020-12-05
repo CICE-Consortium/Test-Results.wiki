@@ -1,3 +1,12 @@
+#### f299b33bf91f8e53557a863c91f60b7e1dad7f2a
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.1.3 | 2020-12-05 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 21, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 42, 4 | [69](f299b33bf9.izumi.pgi.20-12-05.130008.0) | 
+| izumi | nag | CICE_6.1.3 | 2020-12-05 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 29, 2 | [69](f299b33bf9.izumi.nag.20-12-05.130008.0) | 
+| izumi | intel | CICE_6.1.3 | 2020-12-05 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 32, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 25, 32 | [69](f299b33bf9.izumi.intel.20-12-05.130008.0) | 
+| izumi | gnu | CICE_6.1.3 | 2020-12-05 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 25, 3 | [69](f299b33bf9.izumi.gnu.20-12-05.130008.0) |
+
 #### 066070ecef5081f68313ab7b1185e4184640cef2
 
 | machine | envname | version | date | test fail | comp fail | total |
