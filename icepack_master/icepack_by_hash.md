@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.2.3 | 2020-12-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](77c523efc6.onyx.intel.20-12-05.132229.0) | 
+| onyx | gnu | ICEPACK_1.2.3 | 2020-12-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](77c523efc6.onyx.gnu.20-12-05.132229.0) | 
+| onyx | cray | ICEPACK_1.2.3 | 2020-12-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](77c523efc6.onyx.cray.20-12-05.132229.0) | 
 | gaffney | pgi | ICEPACK_1.2.3 | 2020-12-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [31](77c523efc6.gaffney.pgi.20-12-05.135051.0) | 
 | gaffney | intel | ICEPACK_1.2.3 | 2020-12-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [31](77c523efc6.gaffney.intel.20-12-05.135051.0) | 
 | gaffney | gnu | ICEPACK_1.2.3 | 2020-12-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [31](77c523efc6.gaffney.gnu.20-12-05.135051.0) | 
