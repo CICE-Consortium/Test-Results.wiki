@@ -2,6 +2,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.4 | dc1e02f148 | pgi | 2020-12-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](dc1e02f148.cheyenne.pgi.20-12-07.191344.0) | 
+| ICEPACK_1.2.4 | dc1e02f148 | intel | 2020-12-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](dc1e02f148.cheyenne.intel.20-12-07.191344.0) | 
+| ICEPACK_1.2.4 | dc1e02f148 | gnu | 2020-12-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](dc1e02f148.cheyenne.gnu.20-12-07.191344.0) | 
 | ICEPACK_1.2.3 | d94b1d60f7 | pgi | 2020-11-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [31](d94b1d60f7.cheyenne.pgi.20-11-23.200123.0) | 
 | ICEPACK_1.2.3 | d94b1d60f7 | intel | 2020-11-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [31](d94b1d60f7.cheyenne.intel.20-11-23.200123.0) | 
 | ICEPACK_1.2.3 | d94b1d60f7 | gnu | 2020-11-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [31](d94b1d60f7.cheyenne.gnu.20-11-23.200123.0) | 
