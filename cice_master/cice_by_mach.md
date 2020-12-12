@@ -23,6 +23,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.4 | 8d9352dc35 | intel | 2020-12-12 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 66, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 16, 68 | [89](8d9352dc35.orion.intel.20-12-12.023746.0) | 
 | CICE_6.1.3 | 7888bc824d | intel | 2020-08-26 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 67, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 83 | [88](7888bc824d.orion.intel.20-08-26.161341.0) | 
 | CICE_6.1.2 | f31cfc99e2 | intel | 2020-06-09 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 81, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 81 | [88](f31cfc99e2.orion.intel.20-06-09.191702.0) | 
 | CICE_6.1.2 | f31cfc99e2 | intel | 2020-06-09 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 132, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 148 | [148](f31cfc99e2.orion.intel.20-06-09.163025.0) |

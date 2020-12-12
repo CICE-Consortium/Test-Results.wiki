@@ -1,3 +1,9 @@
+#### 8d9352dc35da5293905d879023a4b9d0964d3837
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| orion | intel | CICE_6.1.4 | 2020-12-12 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 66, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 16, 68 | [89](8d9352dc35.orion.intel.20-12-12.023746.0) |
+
 #### f299b33bf91f8e53557a863c91f60b7e1dad7f2a
 
 | machine | envname | version | date | test fail | comp fail | total |
