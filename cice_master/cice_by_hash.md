@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| mustang | intel20 | CICE_6.1.4 | 2020-12-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 89 | [89](8d9352dc35.mustang.intel20.20-12-12.023014.0) | 
+| mustang | intel19 | CICE_6.1.4 | 2020-12-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 89 | [89](8d9352dc35.mustang.intel19.20-12-12.023014.0) | 
+| mustang | intel18 | CICE_6.1.4 | 2020-12-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 89 | [89](8d9352dc35.mustang.intel18.20-12-12.023014.0) | 
 | gaffney | intel | CICE_6.1.4 | 2020-12-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [89](8d9352dc35.gaffney.intel.20-12-12.030202.0) | 
 | hera | intel | CICE_6.1.4 | 2020-12-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 75, 1 | [89](8d9352dc35.hera.intel.20-12-12.023512.0) | 
 | orion | intel | CICE_6.1.4 | 2020-12-12 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 66, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 16, 68 | [89](8d9352dc35.orion.intel.20-12-12.023746.0) |
