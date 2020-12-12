@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | ICEPACK_1.2.4 | 2020-12-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](3ca0dda63c.izumi.pgi.20-12-12.110004.0) | 
+| izumi | nag | ICEPACK_1.2.4 | 2020-12-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](3ca0dda63c.izumi.nag.20-12-12.110004.0) | 
+| izumi | intel | ICEPACK_1.2.4 | 2020-12-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](3ca0dda63c.izumi.intel.20-12-12.110004.0) | 
+| izumi | gnu | ICEPACK_1.2.4 | 2020-12-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](3ca0dda63c.izumi.gnu.20-12-12.110004.0) | 
 | cori | intel | ICEPACK_1.2.4 | 2020-12-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 9, 0 | [31](3ca0dda63c.cori.intel.20-12-12.023307.0) | 
 | gaffney | pgi | ICEPACK_1.2.4 | 2020-12-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](3ca0dda63c.gaffney.pgi.20-12-12.022551.0) | 
 | gaffney | intel | ICEPACK_1.2.4 | 2020-12-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](3ca0dda63c.gaffney.intel.20-12-12.022551.0) | 
