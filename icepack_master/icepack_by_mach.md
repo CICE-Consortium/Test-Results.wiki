@@ -25,6 +25,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.4 | 3ca0dda63c | intel | 2020-12-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 9, 0 | [31](3ca0dda63c.cori.intel.20-12-12.023307.0) | 
 | ICEPACK_1.2.3 | 19b4ed4c2c | intel | 2020-08-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 10, 1 | [31](19b4ed4c2c.cori.intel.20-08-30.190345.0) | 
 | ICEPACK_1.2.2 | 2b27a78aae | intel | 2020-06-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](2b27a78aae.cori.intel.20-06-07.230220.0) | 
 | ICEPACK_1.2.1 | 1ae0446044 | intel | 2020-04-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 7, 1 | [30](1ae0446044.cori.intel.20-04-06.203220) | 
