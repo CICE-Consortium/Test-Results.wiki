@@ -1,3 +1,11 @@
+* [badger](#badger)
+* [cheyenne](#cheyenne)
+* [conda](#conda)
+* [conrad](#conrad)
+* [cori](#cori)
+* [gordon](#gordon)
+* [izumi](#izumi)
+
 #### cheyenne
 
 | version | hash | compiler | date | test fail | comp fail | total |
@@ -45,12 +53,6 @@
 | ICEPACK_1.2.1 | 5b68a9cf30 | intel | 2020-04-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](5b68a9cf30.gordon.intel.20-04-13.204817.0) | 
 | ICEPACK_1.2.1 | 5b68a9cf30 | gnu | 2020-04-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](5b68a9cf30.gordon.gnu.20-04-13.204817.0) | 
 | ICEPACK_1.2.1 | 5b68a9cf30 | cray | 2020-04-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](5b68a9cf30.gordon.cray.20-04-13.204817.0) |
-
-* [badger](#badger)
-* [conda](#conda)
-* [conrad](#conrad)
-* [cori](#cori)
-* [izumi](#izumi)
 
 
 #### badger

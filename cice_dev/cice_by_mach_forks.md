@@ -1,3 +1,16 @@
+* [badger](#badger)
+* [cheyenne](#cheyenne)
+* [conda](#conda)
+* [conrad](#conrad)
+* [cori](#cori)
+* [daley](#daley)
+* [gordon](#gordon)
+* [hera](#hera)
+* [izumi](#izumi)
+* [mustang](#mustang)
+* [orion](#orion)
+
+
 #### daley
 
 | version | hash | envname | date | test fail | comp fail | total |
@@ -29,14 +42,6 @@
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
 | CICE_6.1.1 | 26511f3294 | intel | 2020-05-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [88](26511f3294.hera.intel.20-05-22.175816.0) |
 
-
-* [badger](#badger)
-* [cheyenne](#cheyenne)
-* [conda](#conda)
-* [conrad](#conrad)
-* [cori](#cori)
-* [gordon](#gordon)
-* [izumi](#izumi)
 
 #### conda
 
