@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | ICEPACK_1.2.4 | 2020-12-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 5, 0 | [31](3ca0dda63c.conda.macos.20-12-14.205015.0) | 
 | conda | macos | ICEPACK_1.2.4 | 2020-12-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4, 0 | [31](3ca0dda63c.conda.macos.20-12-14.010116.0) | 
 | onyx | intel | ICEPACK_1.2.4 | 2020-12-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](3ca0dda63c.onyx.intel.20-12-12.103747.0) | 
 | onyx | gnu | ICEPACK_1.2.4 | 2020-12-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](3ca0dda63c.onyx.gnu.20-12-12.103747.0) | 
