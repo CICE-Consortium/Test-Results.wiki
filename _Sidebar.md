@@ -15,6 +15,7 @@ CICE:
 * [Dev by machine](cice_by_mach_forks)
 
 Icepack:
+* [Icepack1.2.4](Icepack1.2.4)
 * [Icepack1.2.3](Icepack1.2.3)
 * [Icepack1.2.2](Icepack1.2.2)
 * [Icepack1.2.1](Icepack1.2.1)
