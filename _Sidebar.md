@@ -2,6 +2,7 @@
 * [Legend and Notes](legend)
 
 CICE:
+* [CICE6.1.4](CICE6.1.4)
 * [CICE6.1.3](CICE6.1.3)
 * [CICE6.1.2](CICE6.1.2)
 * [CICE6.1.1](CICE6.1.1)
