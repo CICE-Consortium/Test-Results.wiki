@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | CICE_6.1.4 | 2020-12-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [6](a45765d8dd.conda.macos.20-12-23.024310.0) | 
 | cheyenne | pgi | CICE_6.1.4 | 2020-12-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [147](a45765d8dd.cheyenne.pgi.20-12-20.035007.0) | 
 | cheyenne | intel | CICE_6.1.4 | 2020-12-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [147](a45765d8dd.cheyenne.intel.20-12-20.035007.0) | 
 | cheyenne | gnu | CICE_6.1.4 | 2020-12-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [147](a45765d8dd.cheyenne.gnu.20-12-20.035007.0) | 
