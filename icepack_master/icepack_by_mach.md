@@ -96,6 +96,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.4 | 171adc2b12 | macos | 2020-12-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](171adc2b12.conda.macos.20-12-23.025857.0) | 
 | ICEPACK_1.2.4 | 3ca0dda63c | macos | 2020-12-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 5, 0 | [31](3ca0dda63c.conda.macos.20-12-14.205015.0) | 
 | ICEPACK_1.2.4 | 3ca0dda63c | macos | 2020-12-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4, 0 | [31](3ca0dda63c.conda.macos.20-12-14.010116.0) | 
 | ICEPACK_1.2.3 | 1e6bed9fd4 | macos | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 1 | [31](1e6bed9fd4.conda.macos.20-08-26.165157.0) | 

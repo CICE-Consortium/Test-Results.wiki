@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | ICEPACK_1.2.4 | 2020-12-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](171adc2b12.conda.macos.20-12-23.025857.0) | 
 | cheyenne | pgi | ICEPACK_1.2.4 | 2020-12-20 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [31](171adc2b12.cheyenne.pgi.20-12-20.055003.0) | 
 | cheyenne | intel | ICEPACK_1.2.4 | 2020-12-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](171adc2b12.cheyenne.intel.20-12-20.055003.0) | 
 | cheyenne | gnu | ICEPACK_1.2.4 | 2020-12-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [31](171adc2b12.cheyenne.gnu.20-12-20.055003.0) | 
