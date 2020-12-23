@@ -1,3 +1,9 @@
+#### 0eeefcfd19ee448cef3315caf9e2a615b6098b42
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | CICE_6.1.4 | 2020-12-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 7 | [150](0eeefcfd19.cheyenne.intel.20-12-23.204025.0) |
+
 #### a98f3adf9221e302b27ac5074ae03392257a3223
 
 | machine | envname | version | date | test fail | comp fail | total |
