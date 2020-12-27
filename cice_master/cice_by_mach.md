@@ -407,6 +407,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.4 | f5f487f973 | pgi | 2020-12-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [152](f5f487f973.cheyenne.pgi.20-12-27.035007.0) | 
+| CICE_6.1.4 | f5f487f973 | intel | 2020-12-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [152](f5f487f973.cheyenne.intel.20-12-27.035007.0) | 
+| CICE_6.1.4 | f5f487f973 | gnu | 2020-12-27 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [152](f5f487f973.cheyenne.gnu.20-12-27.035007.0) | 
 | CICE_6.1.4 | f5f487f973 | pgi | 2020-12-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 139 | [152](f5f487f973.cheyenne.pgi.20-12-23.235355.0) | 
 | CICE_6.1.4 | f5f487f973 | intel | 2020-12-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 139 | [152](f5f487f973.cheyenne.intel.20-12-23.235355.0) | 
 | CICE_6.1.4 | f5f487f973 | gnu | 2020-12-23 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 139 | [152](f5f487f973.cheyenne.gnu.20-12-23.235355.0) | 
