@@ -1,3 +1,9 @@
+#### 9c335516293edb8e53b2403a3ecee9aae4726411
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| badger | intel | ICEPACK_1.2.4 | 2020-12-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](9c33551629.badger.intel.20-12-30.174250.0) |
+
 #### 3ca0dda63ccb60d1d9329fc37173210d03dc19a1
 
 | machine | envname | version | date | test fail | comp fail | total |
