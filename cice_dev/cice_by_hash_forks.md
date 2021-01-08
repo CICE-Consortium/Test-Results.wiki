@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | CICE_6.1.4 | 2021-01-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [152](dd6e38f84d.cheyenne.pgi.21-01-07.233707.0) | 
+| cheyenne | intel | CICE_6.1.4 | 2021-01-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [152](dd6e38f84d.cheyenne.intel.21-01-07.233707.0) | 
+| cheyenne | gnu | CICE_6.1.4 | 2021-01-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [152](dd6e38f84d.cheyenne.gnu.21-01-07.233707.0) | 
 | badger | intel | CICE_6.1.4 | 2020-12-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 14 | [67](dd6e38f84d.badger.intel.20-12-30.213751.0) |
 
 #### 0eeefcfd19ee448cef3315caf9e2a615b6098b42
