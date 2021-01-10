@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | ICEPACK_1.2.4 | 2021-01-10 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [33](af7e38f810.cheyenne.pgi.21-01-10.055003.0) | 
+| cheyenne | intel | ICEPACK_1.2.4 | 2021-01-10 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [33](af7e38f810.cheyenne.intel.21-01-10.055003.0) | 
+| cheyenne | gnu | ICEPACK_1.2.4 | 2021-01-10 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [32](af7e38f810.cheyenne.gnu.21-01-10.055003.0) | 
 | izumi | pgi | ICEPACK_1.2.4 | 2021-01-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](af7e38f810.izumi.pgi.21-01-09.110005.0) | 
 | izumi | nag | ICEPACK_1.2.4 | 2021-01-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](af7e38f810.izumi.nag.21-01-09.110005.0) | 
 | izumi | intel | ICEPACK_1.2.4 | 2021-01-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](af7e38f810.izumi.intel.21-01-09.110005.0) | 
