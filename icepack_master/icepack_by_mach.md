@@ -770,6 +770,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.4 | 757cbcb53c | pgi | 2021-01-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 33, 0 | [33](757cbcb53c.gaffney.pgi.21-01-23.120516.0) | 
+| ICEPACK_1.2.4 | 757cbcb53c | intel | 2021-01-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 33, 0 | [33](757cbcb53c.gaffney.intel.21-01-23.120516.0) | 
+| ICEPACK_1.2.4 | 757cbcb53c | gnu | 2021-01-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 33, 0 | [33](757cbcb53c.gaffney.gnu.21-01-23.120516.0) | 
 | ICEPACK_1.2.4 | af7e38f810 | pgi | 2021-01-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](af7e38f810.gaffney.pgi.21-01-16.120821.0) | 
 | ICEPACK_1.2.4 | af7e38f810 | intel | 2021-01-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](af7e38f810.gaffney.intel.21-01-16.120821.0) | 
 | ICEPACK_1.2.4 | af7e38f810 | gnu | 2021-01-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](af7e38f810.gaffney.gnu.21-01-16.120821.0) | 
