@@ -827,6 +827,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.4 | 792c23a0c7 | intel | 2021-01-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 90, 0 | [94](792c23a0c7.gaffney.intel.21-01-30.140307.0) | 
 | CICE_6.1.4 | 078c49ab1f | intel | 2021-01-23 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [94](078c49ab1f.gaffney.intel.21-01-23.140207.0) | 
 | CICE_6.1.4 | f5f487f973 | intel | 2021-01-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [94](f5f487f973.gaffney.intel.21-01-16.140438.0) | 
 | CICE_6.1.4 | f5f487f973 | intel | 2021-01-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [94](f5f487f973.gaffney.intel.21-01-09.140013.0) | 
