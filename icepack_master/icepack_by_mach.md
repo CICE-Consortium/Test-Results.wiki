@@ -34,6 +34,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.4 | 757cbcb53c | intel | 2021-01-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](757cbcb53c.onyx.intel.21-01-30.130146.0) | 
+| ICEPACK_1.2.4 | 757cbcb53c | gnu | 2021-01-30 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 33, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 33 | [33](757cbcb53c.onyx.gnu.21-01-30.130146.0) | 
+| ICEPACK_1.2.4 | 757cbcb53c | cray | 2021-01-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](757cbcb53c.onyx.cray.21-01-30.130146.0) | 
 | ICEPACK_1.2.4 | af7e38f810 | intel | 2021-01-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](af7e38f810.onyx.intel.21-01-16.074220.0) | 
 | ICEPACK_1.2.4 | af7e38f810 | gnu | 2021-01-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](af7e38f810.onyx.gnu.21-01-16.074220.0) | 
 | ICEPACK_1.2.4 | af7e38f810 | cray | 2021-01-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](af7e38f810.onyx.cray.21-01-16.074220.0) | 
