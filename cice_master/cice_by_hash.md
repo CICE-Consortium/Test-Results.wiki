@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | CICE_6.1.4 | 2021-02-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [94](6bf09ec40b.gaffney.intel.21-02-07.021050.0) | 
 | cheyenne | pgi | CICE_6.1.4 | 2021-02-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [152](6bf09ec40b.cheyenne.pgi.21-02-07.035014.0) | 
 | cheyenne | intel | CICE_6.1.4 | 2021-02-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [152](6bf09ec40b.cheyenne.intel.21-02-07.035014.0) | 
 | cheyenne | gnu | CICE_6.1.4 | 2021-02-07 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [152](6bf09ec40b.cheyenne.gnu.21-02-07.035014.0) | 
