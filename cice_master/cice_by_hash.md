@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.1.4 | 2021-02-13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 21, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 54, 4 | [69](d9a9f6d3f2.izumi.pgi.21-02-13.130007.0) | 
+| izumi | nag | CICE_6.1.4 | 2021-02-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 56, 2 | [69](d9a9f6d3f2.izumi.nag.21-02-13.130007.0) | 
+| izumi | intel | CICE_6.1.4 | 2021-02-13 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 32, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 26, 32 | [69](d9a9f6d3f2.izumi.intel.21-02-13.130007.0) | 
+| izumi | gnu | CICE_6.1.4 | 2021-02-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 55, 2 | [69](d9a9f6d3f2.izumi.gnu.21-02-13.130007.0) | 
 | mustang | intel20 | CICE_6.1.4 | 2021-02-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 94 | [94](d9a9f6d3f2.mustang.intel20.21-02-12.171210.0) | 
 | mustang | intel19 | CICE_6.1.4 | 2021-02-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 94 | [94](d9a9f6d3f2.mustang.intel19.21-02-12.171210.0) | 
 | mustang | intel18 | CICE_6.1.4 | 2021-02-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 94 | [94](d9a9f6d3f2.mustang.intel18.21-02-12.171210.0) | 
