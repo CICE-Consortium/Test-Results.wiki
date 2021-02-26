@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.1.4 | 2021-02-24 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [94](3c516c8955.onyx.intel.21-02-24.070918.0) | 
+| onyx | gnu | CICE_6.1.4 | 2021-02-24 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [94](3c516c8955.onyx.gnu.21-02-24.070918.0) | 
+| onyx | cray | CICE_6.1.4 | 2021-02-24 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [94](3c516c8955.onyx.cray.21-02-24.070918.0) | 
 | cheyenne | pgi | CICE_6.1.4 | 2021-02-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [152](3c516c8955.cheyenne.pgi.21-02-24.163530.0) | 
 | cheyenne | intel | CICE_6.1.4 | 2021-02-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [152](3c516c8955.cheyenne.intel.21-02-24.163530.0) | 
 | cheyenne | gnu | CICE_6.1.4 | 2021-02-24 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [152](3c516c8955.cheyenne.gnu.21-02-24.163530.0) |

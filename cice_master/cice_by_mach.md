@@ -78,6 +78,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.4 | 3c516c8955 | intel | 2021-02-24 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [94](3c516c8955.onyx.intel.21-02-24.070918.0) | 
+| CICE_6.1.4 | 3c516c8955 | gnu | 2021-02-24 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [94](3c516c8955.onyx.gnu.21-02-24.070918.0) | 
+| CICE_6.1.4 | 3c516c8955 | cray | 2021-02-24 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [94](3c516c8955.onyx.cray.21-02-24.070918.0) | 
 | CICE_6.1.4 | d9a9f6d3f2 | intel | 2021-02-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 78, 0 | [94](d9a9f6d3f2.onyx.intel.21-02-14.135242.0) | 
 | CICE_6.1.4 | d9a9f6d3f2 | gnu | 2021-02-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 78, 0 | [94](d9a9f6d3f2.onyx.gnu.21-02-14.135242.0) | 
 | CICE_6.1.4 | d9a9f6d3f2 | cray | 2021-02-14 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 78, 0 | [94](d9a9f6d3f2.onyx.cray.21-02-14.135242.0) | 
