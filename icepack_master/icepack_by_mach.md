@@ -409,6 +409,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.4 | 757cbcb53c | pgi | 2021-02-28 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [33](757cbcb53c.cheyenne.pgi.21-02-28.055003.0) | 
+| ICEPACK_1.2.4 | 757cbcb53c | intel | 2021-02-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](757cbcb53c.cheyenne.intel.21-02-28.055003.0) | 
+| ICEPACK_1.2.4 | 757cbcb53c | gnu | 2021-02-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](757cbcb53c.cheyenne.gnu.21-02-28.055003.0) | 
 | ICEPACK_1.2.4 | 757cbcb53c | pgi | 2021-02-22 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 33 | [33](757cbcb53c.cheyenne.pgi.21-02-22.184849.0) | 
 | ICEPACK_1.2.4 | 757cbcb53c | intel | 2021-02-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](757cbcb53c.cheyenne.intel.21-02-22.184849.0) | 
 | ICEPACK_1.2.4 | 757cbcb53c | gnu | 2021-02-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 9 | [33](757cbcb53c.cheyenne.gnu.21-02-22.184849.0) | 
