@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.2.4 | 2021-03-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](757cbcb53c.onyx.intel.21-03-01.095702.0) | 
+| onyx | gnu | ICEPACK_1.2.4 | 2021-03-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](757cbcb53c.onyx.gnu.21-03-01.095702.0) | 
+| onyx | cray | ICEPACK_1.2.4 | 2021-03-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](757cbcb53c.onyx.cray.21-03-01.095702.0) | 
 | gaffney | pgi | ICEPACK_1.2.4 | 2021-02-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](757cbcb53c.gaffney.pgi.21-02-28.070655.0) | 
 | gaffney | intel | ICEPACK_1.2.4 | 2021-02-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](757cbcb53c.gaffney.intel.21-02-28.070655.0) | 
 | gaffney | gnu | ICEPACK_1.2.4 | 2021-02-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](757cbcb53c.gaffney.gnu.21-02-28.070655.0) | 
