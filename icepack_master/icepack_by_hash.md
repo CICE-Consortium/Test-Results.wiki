@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | ICEPACK_1.2.4 | 2021-03-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](757cbcb53c.izumi.pgi.21-03-06.110006.0) | 
+| izumi | nag | ICEPACK_1.2.4 | 2021-03-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](757cbcb53c.izumi.nag.21-03-06.110006.0) | 
+| izumi | intel | ICEPACK_1.2.4 | 2021-03-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](757cbcb53c.izumi.intel.21-03-06.110006.0) | 
+| izumi | gnu | ICEPACK_1.2.4 | 2021-03-06 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](757cbcb53c.izumi.gnu.21-03-06.110006.0) | 
 | onyx | intel | ICEPACK_1.2.4 | 2021-03-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](757cbcb53c.onyx.intel.21-03-01.095702.0) | 
 | onyx | gnu | ICEPACK_1.2.4 | 2021-03-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](757cbcb53c.onyx.gnu.21-03-01.095702.0) | 
 | onyx | cray | ICEPACK_1.2.4 | 2021-03-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](757cbcb53c.onyx.cray.21-03-01.095702.0) | 
