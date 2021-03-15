@@ -1,3 +1,9 @@
+#### 7ba26347b2fdd6d43c43cf3c6f03637b2343ecec
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| badger | intel | CICE_6.1.4 | 2021-03-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 2, 0 | [2](7ba26347b2.badger.intel.21-03-15.174352.0) |
+
 #### 5a0a559aaffa55d6d26382b43d4f4f67e259aaa6
 
 | machine | envname | version | date | test fail | comp fail | total |

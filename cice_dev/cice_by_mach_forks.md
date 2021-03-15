@@ -176,6 +176,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.4 | 7ba26347b2 | intel | 2021-03-15 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 2, 0 | [2](7ba26347b2.badger.intel.21-03-15.174352.0) | 
 | CICE_6.1.4 | 5a0a559aaf | intel | 2021-03-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [67](5a0a559aaf.badger.intel.21-03-13.231354.0) | 
 | CICE_6.1.4 | 5a0a559aaf | intel | 2021-03-13 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 67 | [67](5a0a559aaf.badger.intel.21-03-13.220406.0) | 
 | CICE_6.1.4 | dd6e38f84d | intel | 2020-12-30 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 14 | [67](dd6e38f84d.badger.intel.20-12-30.213751.0) | 
