@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.1.4 | 2021-03-17 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 22, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 67, 4 | [71](714dba689b.izumi.pgi.21-03-17.160228.0) | 
+| izumi | nag | CICE_6.1.4 | 2021-03-17 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 69, 2 | [71](714dba689b.izumi.nag.21-03-17.160228.0) | 
+| izumi | intel | CICE_6.1.4 | 2021-03-17 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 32, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 39, 32 | [71](714dba689b.izumi.intel.21-03-17.160228.0) | 
+| izumi | gnu | CICE_6.1.4 | 2021-03-17 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 69, 2 | [71](714dba689b.izumi.gnu.21-03-17.160228.0) | 
 | cheyenne | pgi | CICE_6.1.4 | 2021-03-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 151, 1 | [152](714dba689b.cheyenne.pgi.21-03-16.223325.0) | 
 | cheyenne | intel | CICE_6.1.4 | 2021-03-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 149, 3 | [152](714dba689b.cheyenne.intel.21-03-16.223325.0) | 
 | cheyenne | gnu | CICE_6.1.4 | 2021-03-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 151, 1 | [152](714dba689b.cheyenne.gnu.21-03-16.223325.0) |
