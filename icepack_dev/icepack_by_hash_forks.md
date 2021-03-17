@@ -1,3 +1,9 @@
+#### 0f0169e632ebd947390e95df2f698defabaec2fc
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| compy | intel | ICEPACK_1.2.4 | 2021-03-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 33 | [33](0f0169e632.compy.intel.21-03-17.000845.0) |
+
 #### 213a227010291e0a6dfd4a5f9c58d1c2f46c5e48
 
 | machine | envname | version | date | test fail | comp fail | total |
