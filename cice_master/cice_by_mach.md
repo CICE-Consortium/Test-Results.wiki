@@ -17,6 +17,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.4 | 714dba689b | intel20 | 2021-03-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 95, 1 | [96](714dba689b.mustang.intel20.21-03-17.155817.0) | 
+| CICE_6.1.4 | 714dba689b | intel19 | 2021-03-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 95, 1 | [96](714dba689b.mustang.intel19.21-03-17.155817.0) | 
+| CICE_6.1.4 | 714dba689b | intel18 | 2021-03-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 95, 1 | [96](714dba689b.mustang.intel18.21-03-17.155817.0) | 
 | CICE_6.1.4 | d9a9f6d3f2 | intel20 | 2021-02-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 94 | [94](d9a9f6d3f2.mustang.intel20.21-02-12.171210.0) | 
 | CICE_6.1.4 | d9a9f6d3f2 | intel19 | 2021-02-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 94 | [94](d9a9f6d3f2.mustang.intel19.21-02-12.171210.0) | 
 | CICE_6.1.4 | d9a9f6d3f2 | intel18 | 2021-02-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 94 | [94](d9a9f6d3f2.mustang.intel18.21-02-12.171210.0) | 
