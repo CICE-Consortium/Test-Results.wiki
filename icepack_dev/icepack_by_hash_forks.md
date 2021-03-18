@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| compy | intel | ICEPACK_1.2.4 | 2021-03-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](e8df0ad846.compy.intel.21-03-18.015614.0) | 
 | conda | macos | ICEPACK_1.2.4 | 2021-03-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](e8df0ad846.conda.macos.21-03-17.201310.0) |
 
 #### 8d68802687d01cf7224a2803be88394c8c3e5ced

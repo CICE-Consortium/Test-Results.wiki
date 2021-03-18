@@ -11,6 +11,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.4 | e8df0ad846 | intel | 2021-03-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](e8df0ad846.compy.intel.21-03-18.015614.0) | 
 | ICEPACK_1.2.4 | 0f0169e632 | intel | 2021-03-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 33 | [33](0f0169e632.compy.intel.21-03-17.000845.0) |
 
 
