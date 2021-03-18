@@ -1,3 +1,9 @@
+#### d627ea24f29d4f456cd7258340c67d892cc62449
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hera | intel | CICE_6.1.4 | 2021-03-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 93, 1 | [94](d627ea24f2.hera.intel.21-03-18.152718.0) |
+
 #### 714dba689bfd2ab53298c93206add1e90bf1de3a
 
 | machine | envname | version | date | test fail | comp fail | total |

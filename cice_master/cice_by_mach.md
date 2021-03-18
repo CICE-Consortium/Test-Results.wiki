@@ -40,6 +40,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.4 | d627ea24f2 | intel | 2021-03-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 93, 1 | [94](d627ea24f2.hera.intel.21-03-18.152718.0) | 
 | CICE_6.1.4 | d9a9f6d3f2 | intel | 2021-02-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 11, 81 | [94](d9a9f6d3f2.hera.intel.21-02-12.171406.0) | 
 | CICE_6.1.4 | 8d9352dc35 | intel | 2020-12-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 75, 1 | [89](8d9352dc35.hera.intel.20-12-12.023512.0) | 
 | CICE_6.1.3 | 7888bc824d | intel | 2020-08-26 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 63, 0 | [88](7888bc824d.hera.intel.20-08-26.160857.0) | 
