@@ -1,16 +1,18 @@
+* [badger](#badger)
+* [cheyenne](#cheyenne)
+* [compy](#compy)
+* [conda](#conda)
+* [conrad](#conrad)
+* [cori](#cori)
+* [gordon](#gordon)
+* [izumi](#izumi)
+
 #### compy
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
 | ICEPACK_1.2.4 | 0f0169e632 | intel | 2021-03-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 33 | [33](0f0169e632.compy.intel.21-03-17.000845.0) |
 
-* [badger](#badger)
-* [cheyenne](#cheyenne)
-* [conda](#conda)
-* [conrad](#conrad)
-* [cori](#cori)
-* [gordon](#gordon)
-* [izumi](#izumi)
 
 #### cheyenne
 
