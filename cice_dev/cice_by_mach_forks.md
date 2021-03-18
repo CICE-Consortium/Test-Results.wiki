@@ -1,11 +1,7 @@
-#### compy
-
-| version | hash | envname | date | test fail | comp fail | total |
-| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
-| CICE_6.1.4 | 3307499870 | intel | 2021-03-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [96](3307499870.compy.intel.21-03-18.002757.0) |
 
 * [badger](#badger)
 * [cheyenne](#cheyenne)
+* [compy](#compy)
 * [conda](#conda)
 * [conrad](#conrad)
 * [cori](#cori)
@@ -15,6 +11,12 @@
 * [izumi](#izumi)
 * [mustang](#mustang)
 * [orion](#orion)
+
+#### compy
+
+| version | hash | envname | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.4 | 3307499870 | intel | 2021-03-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [96](3307499870.compy.intel.21-03-18.002757.0) |
 
 
 #### daley
