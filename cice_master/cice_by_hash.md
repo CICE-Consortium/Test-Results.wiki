@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.1.4 | 2021-03-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 95, 1 | [96](714dba689b.onyx.intel.21-03-17.155610.0) | 
+| onyx | gnu | CICE_6.1.4 | 2021-03-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 95, 1 | [96](714dba689b.onyx.gnu.21-03-17.155610.0) | 
+| onyx | cray | CICE_6.1.4 | 2021-03-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 95, 1 | [96](714dba689b.onyx.cray.21-03-17.155610.0) | 
 | mustang | intel20 | CICE_6.1.4 | 2021-03-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 95, 1 | [96](714dba689b.mustang.intel20.21-03-17.155817.0) | 
 | mustang | intel19 | CICE_6.1.4 | 2021-03-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 95, 1 | [96](714dba689b.mustang.intel19.21-03-17.155817.0) | 
 | mustang | intel18 | CICE_6.1.4 | 2021-03-17 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 95, 1 | [96](714dba689b.mustang.intel18.21-03-17.155817.0) | 
