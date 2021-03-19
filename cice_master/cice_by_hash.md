@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | CICE_6.1.4 | 2021-03-18 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 93, 3 | [96](d627ea24f2.cori.intel.21-03-18.160447.0) | 
 | hera | intel | CICE_6.1.4 | 2021-03-18 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 93, 1 | [94](d627ea24f2.hera.intel.21-03-18.152718.0) |
 
 #### 714dba689bfd2ab53298c93206add1e90bf1de3a

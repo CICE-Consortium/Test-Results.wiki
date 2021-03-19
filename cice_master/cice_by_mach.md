@@ -69,6 +69,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.4 | d627ea24f2 | intel | 2021-03-18 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 93, 3 | [96](d627ea24f2.cori.intel.21-03-18.160447.0) | 
 | CICE_6.1.4 | d9a9f6d3f2 | intel | 2021-02-12 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 10, 82 | [94](d9a9f6d3f2.cori.intel.21-02-12.171456.0) | 
 | CICE_6.1.4 | 8d9352dc35 | intel | 2020-12-12 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 73, 3 | [89](8d9352dc35.cori.intel.20-12-12.060408.0) | 
 | CICE_6.1.3 | 7888bc824d | intel | 2020-09-03 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 25 | [88](7888bc824d.cori.intel.20-09-03.170755.0) | 
