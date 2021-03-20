@@ -851,6 +851,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.4 | f298152f6d | pgi | 2021-03-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](f298152f6d.gaffney.pgi.21-03-20.132827.0) | 
+| ICEPACK_1.2.4 | f298152f6d | intel | 2021-03-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](f298152f6d.gaffney.intel.21-03-20.132827.0) | 
+| ICEPACK_1.2.4 | f298152f6d | gnu | 2021-03-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](f298152f6d.gaffney.gnu.21-03-20.132827.0) | 
 | ICEPACK_1.2.4 | 91af7acab4 | pgi | 2021-03-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](91af7acab4.gaffney.pgi.21-03-13.164347.0) | 
 | ICEPACK_1.2.4 | 91af7acab4 | intel | 2021-03-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](91af7acab4.gaffney.intel.21-03-13.164347.0) | 
 | ICEPACK_1.2.4 | 91af7acab4 | gnu | 2021-03-13 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](91af7acab4.gaffney.gnu.21-03-13.164347.0) | 
