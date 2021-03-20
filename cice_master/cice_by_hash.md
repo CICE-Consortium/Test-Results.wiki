@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | CICE_6.1.4 | 2021-03-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [94](f843756a68.gaffney.intel.21-03-20.140205.0) | 
 | izumi | pgi | CICE_6.1.4 | 2021-03-20 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 22, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 4 | [71](f843756a68.izumi.pgi.21-03-20.120009.0) | 
 | izumi | nag | CICE_6.1.4 | 2021-03-20 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 2 | [71](f843756a68.izumi.nag.21-03-20.120009.0) | 
 | izumi | intel | CICE_6.1.4 | 2021-03-20 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 32, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 32 | [71](f843756a68.izumi.intel.21-03-20.120009.0) | 
