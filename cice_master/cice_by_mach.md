@@ -446,6 +446,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.1.4 | f843756a68 | pgi | 2021-03-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [154](f843756a68.cheyenne.pgi.21-03-21.025037.0) | 
+| CICE_6.1.4 | f843756a68 | intel | 2021-03-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [154](f843756a68.cheyenne.intel.21-03-21.025037.0) | 
+| CICE_6.1.4 | f843756a68 | gnu | 2021-03-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [154](f843756a68.cheyenne.gnu.21-03-21.025037.0) | 
 | CICE_6.1.4 | 714dba689b | pgi | 2021-03-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 151, 1 | [152](714dba689b.cheyenne.pgi.21-03-16.223325.0) | 
 | CICE_6.1.4 | 714dba689b | intel | 2021-03-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 149, 3 | [152](714dba689b.cheyenne.intel.21-03-16.223325.0) | 
 | CICE_6.1.4 | 714dba689b | gnu | 2021-03-16 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 151, 1 | [152](714dba689b.cheyenne.gnu.21-03-16.223325.0) | 
