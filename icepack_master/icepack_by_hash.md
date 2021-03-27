@@ -1,3 +1,12 @@
+#### ed0a991e469d77ead6cf8c472c9a9b96bf5c3db7
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | ICEPACK_1.2.5 | 2021-03-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](ed0a991e46.izumi.pgi.21-03-27.100006.0) | 
+| izumi | nag | ICEPACK_1.2.5 | 2021-03-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](ed0a991e46.izumi.nag.21-03-27.100006.0) | 
+| izumi | intel | ICEPACK_1.2.5 | 2021-03-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](ed0a991e46.izumi.intel.21-03-27.100006.0) | 
+| izumi | gnu | ICEPACK_1.2.5 | 2021-03-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](ed0a991e46.izumi.gnu.21-03-27.100006.0) |
+
 #### f298152f6dddfda558a784fa949757735902795e
 
 | machine | envname | version | date | test fail | comp fail | total |
