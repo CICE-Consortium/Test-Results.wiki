@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | CICE_6.1.4 | 2021-03-28 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 24 | [120](e204fb8264.gaffney.intel.21-03-28.234044.0) | 
 | onyx | intel | CICE_6.1.4 | 2021-03-27 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 24 | [120](e204fb8264.onyx.intel.21-03-27.190840.0) | 
 | onyx | gnu | CICE_6.1.4 | 2021-03-27 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 24 | [120](e204fb8264.onyx.gnu.21-03-27.190840.0) | 
 | onyx | cray | CICE_6.1.4 | 2021-03-27 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 4, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 24 | [120](e204fb8264.onyx.cray.21-03-27.190840.0) | 
