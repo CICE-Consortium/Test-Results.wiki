@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | ICEPACK_1.2.5 | 2021-04-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](ed0a991e46.izumi.pgi.21-04-03.100005.0) | 
+| izumi | nag | ICEPACK_1.2.5 | 2021-04-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](ed0a991e46.izumi.nag.21-04-03.100005.0) | 
+| izumi | intel | ICEPACK_1.2.5 | 2021-04-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](ed0a991e46.izumi.intel.21-04-03.100005.0) | 
+| izumi | gnu | ICEPACK_1.2.5 | 2021-04-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](ed0a991e46.izumi.gnu.21-04-03.100005.0) | 
 | gaffney | pgi | ICEPACK_1.2.5 | 2021-03-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](ed0a991e46.gaffney.pgi.21-03-28.234005.0) | 
 | gaffney | intel | ICEPACK_1.2.5 | 2021-03-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](ed0a991e46.gaffney.intel.21-03-28.234005.0) | 
 | gaffney | gnu | ICEPACK_1.2.5 | 2021-03-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](ed0a991e46.gaffney.gnu.21-03-28.234005.0) | 
