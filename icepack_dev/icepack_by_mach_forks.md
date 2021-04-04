@@ -79,20 +79,16 @@
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
 | ICEPACK_1.2.4 | 9c33551629 | intel | 2020-12-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](9c33551629.badger.intel.20-12-30.174250.0) | 
 | ICEPACK_1.2.4 | 3ca0dda63c | intel | 2020-12-12 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 33 | [33](3ca0dda63c.badger.intel.20-12-12.193908.0) | 
-| ICEPACK_1.2.1 | cb7aa7b255 | intel | 2020-03-29 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [30](cb7aa7b255.badger.intel.20-03-29.120228) |
 
 #### conda
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
-| ICEPACK_1.2.1 | 8a2ad35d51 | macos | 2020-03-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](8a2ad35d51.conda.macos.20-03-27.201025) | 
-| ICEPACK_1.2.1 | 8a2ad35d51 | macos | 2020-03-27 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 29 | [29](8a2ad35d51.conda.macos.20-03-27.200614) |
 
 #### cori
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
-| ICEPACK_1.2.1 | 6a6bb3fe62 | intel | 2020-03-09 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) 4, 0 | [29](6a6bb3fe62.cori.intel.20-03-09.162007) |
 
 #### conrad
 
@@ -102,46 +98,6 @@
 | ICEPACK_1.2.1 | 826dc8827a | cray | 2020-04-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](826dc8827a.conrad.cray.20-04-03.183349.1) | 
 | ICEPACK_1.2.1 | 826dc8827a | intel | 2020-04-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](826dc8827a.conrad.intel.20-04-03.183349.0) | 
 | ICEPACK_1.2.1 | 826dc8827a | cray | 2020-04-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](826dc8827a.conrad.cray.20-04-03.183349.0) | 
-| ICEPACK_1.2.1 | b408817a20 | pgi | 2020-03-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [30](b408817a20.conrad.pgi.20-03-30.200808) | 
-| ICEPACK_1.2.1 | b408817a20 | intel | 2020-03-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 7, 1 | [30](b408817a20.conrad.intel.20-03-30.200808) | 
-| ICEPACK_1.2.1 | b408817a20 | gnu | 2020-03-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [30](b408817a20.conrad.gnu.20-03-30.200808) | 
-| ICEPACK_1.2.1 | b408817a20 | cray | 2020-03-30 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [30](b408817a20.conrad.cray.20-03-30.200808) | 
-| ICEPACK_1.2.1 | fcde3831d4 | pgi | 2020-03-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](fcde3831d4.conrad.pgi.20-03-11.011658) | 
-| ICEPACK_1.2.1 | fcde3831d4 | intel | 2020-03-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](fcde3831d4.conrad.intel.20-03-11.011658) | 
-| ICEPACK_1.2.1 | fcde3831d4 | gnu | 2020-03-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](fcde3831d4.conrad.gnu.20-03-11.011658) | 
-| ICEPACK_1.2.1 | fcde3831d4 | cray | 2020-03-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](fcde3831d4.conrad.cray.20-03-11.011658) | 
-| ICEPACK_1.2.1 | d3f5108677 | pgi | 2020-03-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](d3f5108677.conrad.pgi.20-03-05.214711) | 
-| ICEPACK_1.2.1 | d3f5108677 | intel | 2020-03-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 8, 0 | [29](d3f5108677.conrad.intel.20-03-05.214711) | 
-| ICEPACK_1.2.1 | d3f5108677 | gnu | 2020-03-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](d3f5108677.conrad.gnu.20-03-05.214711) | 
-| ICEPACK_1.2.1 | d3f5108677 | cray | 2020-03-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](d3f5108677.conrad.cray.20-03-05.214711) | 
-| ICEPACK_1.2.1 | 92d673e5ad | pgi | 2020-03-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](92d673e5ad.conrad.pgi.20-03-05.200652) | 
-| ICEPACK_1.2.1 | 92d673e5ad | intel | 2020-03-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [29](92d673e5ad.conrad.intel.20-03-05.200652) | 
-| ICEPACK_1.2.1 | 92d673e5ad | gnu | 2020-03-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](92d673e5ad.conrad.gnu.20-03-05.200652) | 
-| ICEPACK_1.2.1 | 92d673e5ad | cray | 2020-03-05 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](92d673e5ad.conrad.cray.20-03-05.200652) | 
-| ICEPACK_1.2.1 | 90dc5afb6f | pgi | 2020-02-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](90dc5afb6f.conrad.pgi.20-02-28.042843) | 
-| ICEPACK_1.2.1 | 90dc5afb6f | intel | 2020-02-28 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 7, 0 | [29](90dc5afb6f.conrad.intel.20-02-28.042843) | 
-| ICEPACK_1.2.1 | 90dc5afb6f | gnu | 2020-02-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](90dc5afb6f.conrad.gnu.20-02-28.042843) | 
-| ICEPACK_1.2.1 | 90dc5afb6f | cray | 2020-02-28 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](90dc5afb6f.conrad.cray.20-02-28.042843) | 
-| ICEPACK_1.2.1 | 7259556232 | pgi | 2020-02-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [29](7259556232.conrad.pgi.20-02-21.002023) | 
-| ICEPACK_1.2.1 | 7259556232 | intel | 2020-02-21 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [29](7259556232.conrad.intel.20-02-21.002023) | 
-| ICEPACK_1.2.1 | 7259556232 | gnu | 2020-02-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [29](7259556232.conrad.gnu.20-02-21.002023) | 
-| ICEPACK_1.2.1 | 7259556232 | cray | 2020-02-21 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | [29](7259556232.conrad.cray.20-02-21.002023) | 
-| ICEPACK_1.2.1 | 243ac613d9 | pgi | 2020-02-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](243ac613d9.conrad.pgi.20-02-20.164032) | 
-| ICEPACK_1.2.1 | 243ac613d9 | intel | 2020-02-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](243ac613d9.conrad.intel.20-02-20.164032) | 
-| ICEPACK_1.2.1 | 243ac613d9 | gnu | 2020-02-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](243ac613d9.conrad.gnu.20-02-20.164032) | 
-| ICEPACK_1.2.1 | 243ac613d9 | cray | 2020-02-20 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [3](243ac613d9.conrad.cray.20-02-20.164032) | 
-| ICEPACK_1.2.0 | a8711fb888 | pgi | 2020-02-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [29](a8711fb888.conrad.pgi.20-02-19.232730) | 
-| ICEPACK_1.2.0 | a8711fb888 | intel | 2020-02-19 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [29](a8711fb888.conrad.intel.20-02-19.232730) | 
-| ICEPACK_1.2.0 | a8711fb888 | gnu | 2020-02-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [29](a8711fb888.conrad.gnu.20-02-19.232730) | 
-| ICEPACK_1.2.0 | a8711fb888 | cray | 2020-02-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [29](a8711fb888.conrad.cray.20-02-19.232730) | 
-| ICEPACK_1.2.0 | ad9a54270d | pgi | 2020-02-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [29](ad9a54270d.conrad.pgi.20-02-19.161951) | 
-| ICEPACK_1.2.0 | ad9a54270d | intel | 2020-02-19 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [29](ad9a54270d.conrad.intel.20-02-19.161951) | 
-| ICEPACK_1.2.0 | ad9a54270d | gnu | 2020-02-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [29](ad9a54270d.conrad.gnu.20-02-19.161951) | 
-| ICEPACK_1.2.0 | ad9a54270d | cray | 2020-02-19 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [29](ad9a54270d.conrad.cray.20-02-19.161951) | 
-| ICEPACK_1.2.0 | 122fb3d35d | pgi | 2020-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [29](122fb3d35d.conrad.pgi.20-02-11.215122) | 
-| ICEPACK_1.2.0 | 122fb3d35d | intel | 2020-02-11 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [29](122fb3d35d.conrad.intel.20-02-11.215122) | 
-| ICEPACK_1.2.0 | 122fb3d35d | gnu | 2020-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [29](122fb3d35d.conrad.gnu.20-02-11.215122) | 
-| ICEPACK_1.2.0 | 122fb3d35d | cray | 2020-02-11 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 2, 0 | [29](122fb3d35d.conrad.cray.20-02-11.215122) |
 
 #### izumi
 
@@ -188,8 +144,4 @@
 | ICEPACK_1.2.1 | b25d616c3e | intel | 2020-04-22 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [30](b25d616c3e.izumi.intel.20-04-22.212638.0) | 
 | ICEPACK_1.2.1 | 3c1a91f431 | nag | 2020-04-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](3c1a91f431.izumi.nag.20-04-03.215249) | 
 | ICEPACK_1.2.1 | 3c1a91f431 | intel | 2020-04-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](3c1a91f431.izumi.intel.20-04-03.215249) | 
-| ICEPACK_1.2.0 | 82b56594cf | pgi | 2020-02-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [29](82b56594cf.izumi.pgi.20-02-01.002326) | 
-| ICEPACK_1.2.0 | 82b56594cf | nag | 2020-02-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](82b56594cf.izumi.nag.20-02-01.002326) | 
-| ICEPACK_1.2.0 | 82b56594cf | intel | 2020-02-01 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 2 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 3 | [29](82b56594cf.izumi.intel.20-02-01.002326) | 
-| ICEPACK_1.2.0 | 82b56594cf | gnu | 2020-02-01 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [29](82b56594cf.izumi.gnu.20-02-01.002326) | 
 
