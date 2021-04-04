@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.2.5 | 2021-04-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](ed0a991e46.onyx.intel.21-04-03.050254.0) | 
+| onyx | gnu | ICEPACK_1.2.5 | 2021-04-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](ed0a991e46.onyx.gnu.21-04-03.050254.0) | 
+| onyx | cray | ICEPACK_1.2.5 | 2021-04-03 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](ed0a991e46.onyx.cray.21-04-03.050254.0) | 
 | cheyenne | pgi | ICEPACK_1.2.5 | 2021-04-04 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 1, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [33](ed0a991e46.cheyenne.pgi.21-04-04.045003.0) | 
 | cheyenne | intel | ICEPACK_1.2.5 | 2021-04-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) 0, 1 | [33](ed0a991e46.cheyenne.intel.21-04-04.045003.0) | 
 | cheyenne | gnu | ICEPACK_1.2.5 | 2021-04-04 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | ![#00C000](https://placehold.it/15/00C000/000000?text=+) 0, 0 | [33](ed0a991e46.cheyenne.gnu.21-04-04.045003.0) | 
