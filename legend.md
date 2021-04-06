@@ -17,11 +17,11 @@ The columns in the summary table are
 
 The summary tables color legend is as follows,
 
-- ![#00C000](https://placehold.it/15/00C000/000000?text=+) = all tests pass
-- ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) = at least 1 test fails
-- ![#FFA500](https://placehold.it/15/FFA500/000000?text=+) = more than 10% of tests fail
-- ![#F00000](https://placehold.it/15/F00000/000000?text=+) = more than 20% of tests fail
-- ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) = unknown
+- ![#00C000](images/00C000.png) = all tests pass
+- ![#FFE600](images/FFE600.png) = at least 1 test fails
+- ![#FFA500](images/FFA500.png) = more than 10% of tests fail
+- ![#F00000](images/F00000.png) = more than 20% of tests fail
+- ![#AAAAAA](images/AAAAAA.png) = unknown
 
 ------
 
@@ -37,10 +37,10 @@ The columns in the detailed results are
 
 The individual test results legend is as follows,
 
-- ![#00C000](https://placehold.it/15/00C000/000000?text=+) = pass
-- ![#F00000](https://placehold.it/15/F00000/000000?text=+) = fail
-- ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) = other
-- ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) = unknown
+- ![#00C000](images/00C000.png) = pass
+- ![#F00000](images/F00000.png) = fail
+- ![#FFE600](images/FFE600.png) = other
+- ![#AAAAAA](images/AAAAAA.png) = unknown
 
 -------
 
