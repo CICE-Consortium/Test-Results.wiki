@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| orion | intel | CICE_6.2.0 | 2021-04-06 | ![#F00000](images/F00000.png) 90, 0 | ![#FFA500](images/FFA500.png) 20, 102 | [122](afc3a58ea3.orion.intel.21-04-06.224420.0) | 
 | gaffney | intel | CICE_6.2.0 | 2021-04-06 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 3, 15 | [122](afc3a58ea3.gaffney.intel.21-04-06.222155.0) |
 
 #### 3d0e747d06e6a6d2f4e3fe62e4c26c7416bdfaec
