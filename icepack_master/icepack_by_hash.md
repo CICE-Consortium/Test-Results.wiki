@@ -2,7 +2,6 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
-| conda | macos | ICEPACK_1.2.5 | 2021-04-06 | ![#F00000](https://placehold.it/15/F00000/000000?text=+) 33, 0 | ![#AAAAAA](https://placehold.it/15/AAAAAA/000000?text=+) 0, 33 | [33](ed0a991e46.conda.macos.21-04-06.223715.0) | 
 | gaffney | pgi | ICEPACK_1.2.5 | 2021-04-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](ed0a991e46.gaffney.pgi.21-04-04.222552.0) | 
 | gaffney | intel | ICEPACK_1.2.5 | 2021-04-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](ed0a991e46.gaffney.intel.21-04-04.222552.0) | 
 | gaffney | gnu | ICEPACK_1.2.5 | 2021-04-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](ed0a991e46.gaffney.gnu.21-04-04.222552.0) | 
