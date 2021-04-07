@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| mustang | intel20 | CICE_6.2.0 | 2021-04-06 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 3, 38 | [122](afc3a58ea3.mustang.intel20.21-04-06.222319.0) | 
+| mustang | intel19 | CICE_6.2.0 | 2021-04-06 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 3, 38 | [122](afc3a58ea3.mustang.intel19.21-04-06.222319.0) | 
+| mustang | intel18 | CICE_6.2.0 | 2021-04-06 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 3, 38 | [122](afc3a58ea3.mustang.intel18.21-04-06.222319.0) | 
 | izumi | pgi | CICE_6.2.0 | 2021-04-06 | ![#F00000](images/F00000.png) 22, 0 | ![#FFE600](images/FFE600.png) 3, 68 | [71](afc3a58ea3.izumi.pgi.21-04-06.222649.0) | 
 | izumi | nag | CICE_6.2.0 | 2021-04-06 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 3, 68 | [71](afc3a58ea3.izumi.nag.21-04-06.222649.0) | 
 | izumi | intel | CICE_6.2.0 | 2021-04-06 | ![#F00000](images/F00000.png) 34, 0 | ![#FFE600](images/FFE600.png) 3, 68 | [71](afc3a58ea3.izumi.intel.21-04-06.222649.0) | 
