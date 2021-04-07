@@ -1,3 +1,9 @@
+#### 9b511797f8728959d87ee709177d2d83c033d0d2
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hera | intel | CICE_6.2.0 | 2021-04-07 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 3, 39 | [122](9b511797f8.hera.intel.21-04-07.161905.0) |
+
 #### afc3a58ea343a22fcaa79435143806514e9d72da
 
 | machine | envname | version | date | test fail | comp fail | total |
