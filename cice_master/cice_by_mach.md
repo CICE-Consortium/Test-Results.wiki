@@ -1,3 +1,9 @@
+#### compy
+
+| version | hash | envname | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.2.0 | 9b511797f8 | intel | 2021-04-07 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 2, 120 | [122](9b511797f8.compy.intel.21-04-07.161623.0) |
+
 * [badger](#badger)
 * [cheyenne](#cheyenne)
 * [conda](#conda)

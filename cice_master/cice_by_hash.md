@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| compy | intel | CICE_6.2.0 | 2021-04-07 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 2, 120 | [122](9b511797f8.compy.intel.21-04-07.161623.0) | 
 | orion | intel | CICE_6.2.0 | 2021-04-07 | ![#F00000](images/F00000.png) 89, 0 | ![#FFE600](images/FFE600.png) 0, 90 | [122](9b511797f8.orion.intel.21-04-07.161300.0) | 
 | hera | intel | CICE_6.2.0 | 2021-04-07 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 3, 39 | [122](9b511797f8.hera.intel.21-04-07.161905.0) |
 
