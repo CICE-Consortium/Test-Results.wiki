@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| compy | intel | ICEPACK_1.2.5 | 2021-04-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 33 | [33](5cf223287d.compy.intel.21-04-07.031405.0) | 
 | cori | intel | ICEPACK_1.2.5 | 2021-04-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [33](5cf223287d.cori.intel.21-04-07.031332.0) | 
 | conda | macos | ICEPACK_1.2.5 | 2021-04-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 19 | [20](5cf223287d.conda.macos.21-04-07.010836.0) |
 
