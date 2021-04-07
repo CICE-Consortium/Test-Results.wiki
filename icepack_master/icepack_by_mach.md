@@ -23,6 +23,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.5 | 5cf223287d | intel | 2021-04-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [33](5cf223287d.cori.intel.21-04-07.031332.0) | 
 | ICEPACK_1.2.4 | 3ca0dda63c | intel | 2020-12-12 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 9, 0 | [31](3ca0dda63c.cori.intel.20-12-12.023307.0) | 
 | ICEPACK_1.2.3 | 19b4ed4c2c | intel | 2020-08-30 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 10, 1 | [31](19b4ed4c2c.cori.intel.20-08-30.190345.0) | 
 | ICEPACK_1.2.2 | 2b27a78aae | intel | 2020-06-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.cori.intel.20-06-07.230220.0) | 
