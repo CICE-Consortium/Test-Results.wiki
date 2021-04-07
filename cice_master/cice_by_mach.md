@@ -54,6 +54,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.2.0 | 9b511797f8 | intel | 2021-04-07 | ![#F00000](images/F00000.png) 89, 0 | ![#FFE600](images/FFE600.png) 0, 90 | [122](9b511797f8.orion.intel.21-04-07.161300.0) | 
 | CICE_6.2.0 | afc3a58ea3 | intel | 2021-04-06 | ![#F00000](images/F00000.png) 90, 0 | ![#FFA500](images/FFA500.png) 20, 102 | [122](afc3a58ea3.orion.intel.21-04-06.224420.0) | 
 | CICE_6.1.4 | d9a9f6d3f2 | intel | 2021-02-12 | ![#F00000](images/F00000.png) 69, 0 | ![#FFE600](images/FFE600.png) 5, 88 | [94](d9a9f6d3f2.orion.intel.21-02-12.171808.0) | 
 | CICE_6.1.4 | 8d9352dc35 | intel | 2020-12-12 | ![#F00000](images/F00000.png) 66, 0 | ![#FFA500](images/FFA500.png) 16, 68 | [89](8d9352dc35.orion.intel.20-12-12.023746.0) | 
