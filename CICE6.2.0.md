@@ -24,6 +24,8 @@
   - gnu : GNU Fortran (GCC) 8.3.0, mpt2.19, netcdf4.6.3, pnetcdf1.11.1, pio1.10.1, pio2.4.4
   - intel : ifort 19.0.2.187 20190117, mpt2.19, netcdf4.6.3, pnetcdf1.11.1, pio1.10.1, pio2.4.4
   - pgi : pgf90 19.9-0, mpt2.21, netcdf4.7.3, pnetcdf1.12.1, pio1.10.1, pio2.4.4
+- compy : Intel Xeon Skylake with 192 GB of DDR4 DRAM
+  - intel : intel/19.0.5, intelmpi/2019u4, netcdf/4.6.3
 - conda : Generic conda setup
   - macos : (NOTE: may vary) GNU Fortran 9.3.0, clang 11.1.0, openmpi 4.1.0, netcdf 4.5.3
 - cori : Cray XC40 Xeon E5-2698v3 Haswell
