@@ -250,6 +250,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.5 | 5cf223287d | pgi | 2021-04-08 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 33 | [33](5cf223287d.koehr.pgi.21-04-08.024753.0) | 
+| ICEPACK_1.2.5 | 5cf223287d | intel | 2021-04-08 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 33 | [33](5cf223287d.koehr.intel.21-04-08.024753.0) | 
+| ICEPACK_1.2.5 | 5cf223287d | gnu | 2021-04-08 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 33 | [33](5cf223287d.koehr.gnu.21-04-08.024753.0) | 
 | ICEPACK_1.2.4 | 9c33551629 | pgi | 2020-12-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [33](9c33551629.koehr.pgi.20-12-26.110007.0) | 
 | ICEPACK_1.2.4 | 9c33551629 | intel | 2020-12-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [33](9c33551629.koehr.intel.20-12-26.110007.0) | 
 | ICEPACK_1.2.4 | 9c33551629 | gnu | 2020-12-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [33](9c33551629.koehr.gnu.20-12-26.110007.0) | 
