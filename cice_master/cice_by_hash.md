@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | CICE_6.2.0 | 2021-04-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [122](9b511797f8.gaffney.intel.21-04-07.161142.0) | 
 | mustang | intel20 | CICE_6.2.0 | 2021-04-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [122](9b511797f8.mustang.intel20.21-04-07.161317.0) | 
 | mustang | intel19 | CICE_6.2.0 | 2021-04-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [122](9b511797f8.mustang.intel19.21-04-07.161317.0) | 
 | mustang | intel18 | CICE_6.2.0 | 2021-04-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [122](9b511797f8.mustang.intel18.21-04-07.161317.0) | 
