@@ -41,6 +41,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.5 | 5cf223287d | intel | 2021-04-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](5cf223287d.onyx.intel.21-04-11.001956.0) | 
+| ICEPACK_1.2.5 | 5cf223287d | gnu | 2021-04-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](5cf223287d.onyx.gnu.21-04-11.001956.0) | 
+| ICEPACK_1.2.5 | 5cf223287d | cray | 2021-04-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](5cf223287d.onyx.cray.21-04-11.001956.0) | 
 | ICEPACK_1.2.5 | 5cf223287d | intel | 2021-04-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 33 | [33](5cf223287d.onyx.intel.21-04-07.031531.0) | 
 | ICEPACK_1.2.5 | 5cf223287d | gnu | 2021-04-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 33 | [33](5cf223287d.onyx.gnu.21-04-07.031531.0) | 
 | ICEPACK_1.2.5 | 5cf223287d | cray | 2021-04-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 33 | [33](5cf223287d.onyx.cray.21-04-07.031531.0) | 
