@@ -85,6 +85,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.2.0 | 9b511797f8 | intel | 2021-04-07 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 5, 39 | [122](9b511797f8.cori.intel.21-04-07.161316.0) | 
 | CICE_6.1.4 | d627ea24f2 | intel | 2021-03-18 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 93, 3 | [96](d627ea24f2.cori.intel.21-03-18.160447.0) | 
 | CICE_6.1.4 | d9a9f6d3f2 | intel | 2021-02-12 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 10, 82 | [94](d9a9f6d3f2.cori.intel.21-02-12.171456.0) | 
 | CICE_6.1.4 | 8d9352dc35 | intel | 2020-12-12 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 73, 3 | [89](8d9352dc35.cori.intel.20-12-12.060408.0) | 

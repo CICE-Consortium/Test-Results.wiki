@@ -18,6 +18,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | CICE_6.2.0 | 2021-04-07 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 5, 39 | [122](9b511797f8.cori.intel.21-04-07.161316.0) | 
 | onyx | intel | CICE_6.2.0 | 2021-04-07 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 5, 17 | [122](9b511797f8.onyx.intel.21-04-07.161108.0) | 
 | onyx | gnu | CICE_6.2.0 | 2021-04-07 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 5, 17 | [122](9b511797f8.onyx.gnu.21-04-07.161108.0) | 
 | onyx | cray | CICE_6.2.0 | 2021-04-07 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 5, 17 | [122](9b511797f8.onyx.cray.21-04-07.161108.0) | 
