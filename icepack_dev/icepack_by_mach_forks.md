@@ -19,6 +19,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.5 | 61b79b59f6 | pgi | 2021-04-16 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 9, 0 | [33](61b79b59f6.cheyenne.pgi.21-04-16.183523.0) | 
+| ICEPACK_1.2.5 | 61b79b59f6 | intel | 2021-04-16 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 4, 0 | [33](61b79b59f6.cheyenne.intel.21-04-16.183523.0) | 
+| ICEPACK_1.2.5 | 61b79b59f6 | gnu | 2021-04-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](61b79b59f6.cheyenne.gnu.21-04-16.183523.0) | 
 | ICEPACK_1.2.5 | ed0a991e46 | pgi | 2021-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 3 | [3](ed0a991e46.cheyenne.pgi.21-04-06.225156.0) | 
 | ICEPACK_1.2.5 | ed0a991e46 | intel | 2021-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 3 | [3](ed0a991e46.cheyenne.intel.21-04-06.225156.0) | 
 | ICEPACK_1.2.5 | ed0a991e46 | gnu | 2021-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 3 | [3](ed0a991e46.cheyenne.gnu.21-04-06.225156.0) | 
