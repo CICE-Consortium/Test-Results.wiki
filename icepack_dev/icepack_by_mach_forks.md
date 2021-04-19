@@ -2,6 +2,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.5 | 5cf223287d | cray | 2021-04-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [3](5cf223287d.onyx.cray.21-04-19.192106.1) | 
 | ICEPACK_1.2.5 | 5cf223287d | cray | 2021-04-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [3](5cf223287d.onyx.cray.21-04-19.192106.0) |
 
 * [badger](#badger)
