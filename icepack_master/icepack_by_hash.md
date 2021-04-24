@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.2.5 | 2021-04-24 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](5cf223287d.onyx.intel.21-04-24.071553.0) | 
+| onyx | gnu | ICEPACK_1.2.5 | 2021-04-24 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](5cf223287d.onyx.gnu.21-04-24.071553.0) | 
+| onyx | cray | ICEPACK_1.2.5 | 2021-04-24 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](5cf223287d.onyx.cray.21-04-24.071553.0) | 
 | onyx | intel | ICEPACK_1.2.5 | 2021-04-18 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 33 | [33](5cf223287d.onyx.intel.21-04-18.084550.0) | 
 | onyx | gnu | ICEPACK_1.2.5 | 2021-04-18 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 33 | [33](5cf223287d.onyx.gnu.21-04-18.084550.0) | 
 | onyx | cray | ICEPACK_1.2.5 | 2021-04-18 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 33 | [33](5cf223287d.onyx.cray.21-04-18.084550.0) | 
