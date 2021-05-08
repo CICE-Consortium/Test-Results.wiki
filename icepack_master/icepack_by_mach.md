@@ -640,6 +640,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.5 | 5cf223287d | pgi | 2021-05-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](5cf223287d.izumi.pgi.21-05-08.100005.0) | 
+| ICEPACK_1.2.5 | 5cf223287d | nag | 2021-05-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](5cf223287d.izumi.nag.21-05-08.100005.0) | 
+| ICEPACK_1.2.5 | 5cf223287d | intel | 2021-05-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](5cf223287d.izumi.intel.21-05-08.100005.0) | 
+| ICEPACK_1.2.5 | 5cf223287d | gnu | 2021-05-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](5cf223287d.izumi.gnu.21-05-08.100005.0) | 
 | ICEPACK_1.2.5 | 5cf223287d | pgi | 2021-05-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](5cf223287d.izumi.pgi.21-05-01.100006.0) | 
 | ICEPACK_1.2.5 | 5cf223287d | nag | 2021-05-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](5cf223287d.izumi.nag.21-05-01.100006.0) | 
 | ICEPACK_1.2.5 | 5cf223287d | intel | 2021-05-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](5cf223287d.izumi.intel.21-05-01.100006.0) | 
