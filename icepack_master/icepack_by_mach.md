@@ -946,6 +946,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.5 | 5cf223287d | pgi | 2021-05-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](5cf223287d.gaffney.pgi.21-05-08.120009.0) | 
+| ICEPACK_1.2.5 | 5cf223287d | intel | 2021-05-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](5cf223287d.gaffney.intel.21-05-08.120009.0) | 
+| ICEPACK_1.2.5 | 5cf223287d | gnu | 2021-05-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](5cf223287d.gaffney.gnu.21-05-08.120009.0) | 
 | ICEPACK_1.2.5 | 5cf223287d | pgi | 2021-05-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](5cf223287d.gaffney.pgi.21-05-01.120027.0) | 
 | ICEPACK_1.2.5 | 5cf223287d | intel | 2021-05-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](5cf223287d.gaffney.intel.21-05-01.120027.0) | 
 | ICEPACK_1.2.5 | 5cf223287d | gnu | 2021-05-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](5cf223287d.gaffney.gnu.21-05-01.120027.0) | 
