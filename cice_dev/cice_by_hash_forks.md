@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | CICE_6.2.0 | 2021-05-08 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 147, 3 | [181](5c95294bc5.cheyenne.pgi.21-05-08.230321.0) | 
+| cheyenne | intel | CICE_6.2.0 | 2021-05-08 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [181](5c95294bc5.cheyenne.intel.21-05-08.230321.0) | 
+| cheyenne | gnu | CICE_6.2.0 | 2021-05-08 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [181](5c95294bc5.cheyenne.gnu.21-05-08.230321.0) | 
 | cheyenne | pgi | CICE_6.2.0 | 2021-05-08 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 5, 0 | [5](5c95294bc5.cheyenne.pgi.21-05-08.194334.0) | 
 | cheyenne | intel | CICE_6.2.0 | 2021-05-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [5](5c95294bc5.cheyenne.intel.21-05-08.194334.0) | 
 | cheyenne | gnu | CICE_6.2.0 | 2021-05-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [5](5c95294bc5.cheyenne.gnu.21-05-08.194334.0) |
