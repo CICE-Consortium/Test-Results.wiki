@@ -1,3 +1,9 @@
+#### daley
+
+| version | hash | envname | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.5 | 43a909ac2a | intel | 2021-05-26 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 33 | [33](43a909ac2a.daley.intel.21-05-26.193124.0) |
+
 #### compy
 
 | version | hash | envname | date | test fail | comp fail | total |
