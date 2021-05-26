@@ -23,6 +23,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.2.0 | 1cddc8474d | intel | 2021-05-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [70](1cddc8474d.daley.intel.21-05-19.184355.0) | 
 | CICE_6.1.2 | c1caa647ad | intel | 2020-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 31, 1 | [62](c1caa647ad.daley.intel.20-07-20.163306.0) |
 
 #### mustang

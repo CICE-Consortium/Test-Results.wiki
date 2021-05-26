@@ -1,3 +1,9 @@
+#### 1cddc8474d3f3621d49a1b8c45b4c3919eba8728
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| daley | intel | CICE_6.2.0 | 2021-05-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [70](1cddc8474d.daley.intel.21-05-19.184355.0) |
+
 #### 2d81f5680f434d859c758ada8194acde439d9169
 
 | machine | envname | version | date | test fail | comp fail | total |
