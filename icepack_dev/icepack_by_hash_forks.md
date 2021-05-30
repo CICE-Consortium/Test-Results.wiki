@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| badger | intel | ICEPACK_1.2.5 | 2021-05-28 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 4, 3 | [36](94bf11b34d.badger.intel.21-05-28.221914.0) | 
 | badger | intel | ICEPACK_1.2.5 | 2021-05-29 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 3, 0 | [4](94bf11b34d.badger.intel.21-05-29.120004.0) |
 
 #### a3824f10e3510615067f91e6c8ee97dddb9c2b24
