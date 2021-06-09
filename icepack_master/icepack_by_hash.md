@@ -1,3 +1,9 @@
+#### 2e761e581b26343ebde98c454152315e34280a3c
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| daley | intel | ICEPACK_1.2.5 | 2021-06-09 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [34](2e761e581b.daley.intel.21-06-09.191841.0) |
+
 #### 37f2a17b97a5314c2c76c7ccd30b9bada9653bd0
 
 | machine | envname | version | date | test fail | comp fail | total |

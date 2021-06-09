@@ -2,6 +2,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.5 | 2e761e581b | intel | 2021-06-09 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [34](2e761e581b.daley.intel.21-06-09.191841.0) | 
 | ICEPACK_1.2.5 | 5fcfe7d103 | intel | 2021-05-26 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](5fcfe7d103.daley.intel.21-05-26.201401.0) | 
 | ICEPACK_1.2.5 | 43a909ac2a | intel | 2021-05-26 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 33 | [33](43a909ac2a.daley.intel.21-05-26.193124.0) |
 
