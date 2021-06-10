@@ -1,3 +1,9 @@
+#### 8a90b84895c3a42806db0345a4183e22715ee066
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | CICE_6.2.0 | 2021-06-10 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 120, 3 | [202](8a90b84895.cheyenne.intel.21-06-10.171554.0) |
+
 #### d7d59a49665d432dfd06216d16915c3b52d4b98f
 
 | machine | envname | version | date | test fail | comp fail | total |
