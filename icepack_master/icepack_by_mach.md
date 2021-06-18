@@ -1,3 +1,16 @@
+* [badger](#badger)
+* [cheyenne](#cheyenne)
+* [compy](#compy)
+* [conda](#conda)
+* [conrad](#conrad)
+* [cori](#cori)
+* [daley](#daley)
+* [gaffney](#gaffney)
+* [gordon](#gordon)
+* [izumi](#izumi)
+* [koehr](#koehr)
+* [onyx](#onyx)
+
 #### daley
 
 | version | hash | envname | date | test fail | comp fail | total |
@@ -11,18 +24,6 @@
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
 | ICEPACK_1.2.5 | 5cf223287d | intel | 2021-04-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 33 | [33](5cf223287d.compy.intel.21-04-07.031405.0) |
-
-
-* [badger](#badger)
-* [cheyenne](#cheyenne)
-* [conda](#conda)
-* [conrad](#conrad)
-* [cori](#cori)
-* [gaffney](#gaffney)
-* [gordon](#gordon)
-* [izumi](#izumi)
-* [koehr](#koehr)
-* [onyx](#onyx)
 
 
 #### badger
@@ -40,10 +41,6 @@
 | ICEPACK_1.2.5 | 5cf223287d | intel | 2021-04-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [33](5cf223287d.cori.intel.21-04-07.031332.0) | 
 | ICEPACK_1.2.4 | 3ca0dda63c | intel | 2020-12-12 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 9, 0 | [31](3ca0dda63c.cori.intel.20-12-12.023307.0) | 
 | ICEPACK_1.2.3 | 19b4ed4c2c | intel | 2020-08-30 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 10, 1 | [31](19b4ed4c2c.cori.intel.20-08-30.190345.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | intel | 2020-06-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.cori.intel.20-06-07.230220.0) | 
-| ICEPACK_1.2.1 | 1ae0446044 | intel | 2020-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 7, 1 | [30](1ae0446044.cori.intel.20-04-06.203220) | 
-| ICEPACK_1.2.1 | 1ae0446044 | intel | 2020-04-06 | ![#F00000](images/F00000.png) 30, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 30 | [30](1ae0446044.cori.intel.20-04-06.165525) | 
-| ICEPACK_1.2.1 | edb8c34593 | intel | 2020-03-13 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 28 | [29](edb8c34593.cori.intel.20-03-13.193539) |
 
 #### onyx
 
@@ -158,21 +155,6 @@
 | ICEPACK_1.2.3 | 1e6bed9fd4 | intel | 2020-08-27 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 31 | [31](1e6bed9fd4.onyx.intel.20-08-27.161226.0) | 
 | ICEPACK_1.2.3 | 1e6bed9fd4 | gnu | 2020-08-27 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 31 | [31](1e6bed9fd4.onyx.gnu.20-08-27.161226.0) | 
 | ICEPACK_1.2.3 | 1e6bed9fd4 | cray | 2020-08-27 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 31 | [31](1e6bed9fd4.onyx.cray.20-08-27.161226.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | intel | 2020-06-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 30 | [30](2b27a78aae.onyx.intel.20-06-07.195116.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | gnu | 2020-06-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 30 | [30](2b27a78aae.onyx.gnu.20-06-07.195116.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | cray | 2020-06-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 30 | [30](2b27a78aae.onyx.cray.20-06-07.195116.0) | 
-| ICEPACK_1.2.1 | 1ae0446044 | intel | 2020-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 7, 1 | [30](1ae0446044.onyx.intel.20-04-06.165346) | 
-| ICEPACK_1.2.1 | 1ae0446044 | gnu | 2020-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](1ae0446044.onyx.gnu.20-04-06.165346) | 
-| ICEPACK_1.2.1 | 1ae0446044 | cray | 2020-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](1ae0446044.onyx.cray.20-04-06.165346) | 
-| ICEPACK_1.2.1 | edb8c34593 | intel | 2020-03-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.onyx.intel.20-03-13.194054) | 
-| ICEPACK_1.2.1 | edb8c34593 | gnu | 2020-03-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.onyx.gnu.20-03-13.194054) | 
-| ICEPACK_1.2.1 | edb8c34593 | cray | 2020-03-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.onyx.cray.20-03-13.194054) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | intel | 2020-03-09 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 1, 0 | [29](6a6bb3fe62.onyx.intel.20-03-09.153239) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | gnu | 2020-03-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](6a6bb3fe62.onyx.gnu.20-03-09.153239) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | cray | 2020-03-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](6a6bb3fe62.onyx.cray.20-03-09.153239) | 
-| ICEPACK_1.2.1 | 92d673e5ad | intel | 2020-02-23 | ![#FFE600](images/FFE600.png) 1, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 29 | [29](92d673e5ad.onyx.intel.20-02-23.231500) | 
-| ICEPACK_1.2.1 | 92d673e5ad | gnu | 2020-02-23 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 29 | [29](92d673e5ad.onyx.gnu.20-02-23.231500) | 
-| ICEPACK_1.2.1 | 92d673e5ad | cray | 2020-02-23 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 29 | [29](92d673e5ad.onyx.cray.20-02-23.231500) |
 
 #### conda
 
@@ -184,11 +166,6 @@
 | ICEPACK_1.2.4 | 3ca0dda63c | macos | 2020-12-14 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 5, 0 | [31](3ca0dda63c.conda.macos.20-12-14.205015.0) | 
 | ICEPACK_1.2.4 | 3ca0dda63c | macos | 2020-12-14 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 4, 0 | [31](3ca0dda63c.conda.macos.20-12-14.010116.0) | 
 | ICEPACK_1.2.3 | 1e6bed9fd4 | macos | 2020-08-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 1, 1 | [31](1e6bed9fd4.conda.macos.20-08-26.165157.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | macos | 2020-06-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 30 | [30](2b27a78aae.conda.macos.20-06-07.230503.0) | 
-| ICEPACK_1.2.1 | edb8c34593 | macos | 2020-03-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.conda.macos.20-03-13.194003) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | macos | 2020-03-09 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 29 | [29](6a6bb3fe62.conda.macos.20-03-09.154550) | 
-| ICEPACK_1.2.1 | 92d673e5ad | macos | 2020-02-23 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 9 | [29](92d673e5ad.conda.macos.20-02-23.031405) | 
-| ICEPACK_1.2.1 | 92d673e5ad | macos | 2020-02-23 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 20 | [20](92d673e5ad.conda.macos.20-02-23.001110) |
 
 #### gordon
 
@@ -226,63 +203,6 @@
 | ICEPACK_1.2.2 | b1e41d9f12 | intel | 2020-07-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [30](b1e41d9f12.gordon.intel.20-07-04.041632.0) | 
 | ICEPACK_1.2.2 | b1e41d9f12 | gnu | 2020-07-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 1, 0 | [30](b1e41d9f12.gordon.gnu.20-07-04.041632.0) | 
 | ICEPACK_1.2.2 | b1e41d9f12 | cray | 2020-07-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](b1e41d9f12.gordon.cray.20-07-04.041632.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | pgi | 2020-06-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.gordon.pgi.20-06-20.030012.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | intel | 2020-06-20 | ![#FFE600](images/FFE600.png) 1, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.gordon.intel.20-06-20.030012.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | gnu | 2020-06-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.gordon.gnu.20-06-20.030012.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | cray | 2020-06-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.gordon.cray.20-06-20.030012.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | pgi | 2020-06-06 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.gordon.pgi.20-06-06.030021.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | intel | 2020-06-06 | ![#FFE600](images/FFE600.png) 1, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.gordon.intel.20-06-06.030021.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | gnu | 2020-06-06 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.gordon.gnu.20-06-06.030021.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | cray | 2020-06-06 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.gordon.cray.20-06-06.030021.0) | 
-| ICEPACK_1.2.1 | addc97e2e2 | pgi | 2020-05-23 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](addc97e2e2.gordon.pgi.20-05-23.031747.0) | 
-| ICEPACK_1.2.1 | addc97e2e2 | intel | 2020-05-23 | ![#FFE600](images/FFE600.png) 1, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](addc97e2e2.gordon.intel.20-05-23.031747.0) | 
-| ICEPACK_1.2.1 | addc97e2e2 | gnu | 2020-05-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](addc97e2e2.gordon.gnu.20-05-23.031747.0) | 
-| ICEPACK_1.2.1 | addc97e2e2 | cray | 2020-05-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](addc97e2e2.gordon.cray.20-05-23.031747.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | pgi | 2020-05-09 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](fcc2657879.gordon.pgi.20-05-09.030012.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | intel | 2020-05-09 | ![#FFE600](images/FFE600.png) 1, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.gordon.intel.20-05-09.030012.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | gnu | 2020-05-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.gordon.gnu.20-05-09.030012.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | cray | 2020-05-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.gordon.cray.20-05-09.030012.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | pgi | 2020-04-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.gordon.pgi.20-04-25.081253.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | intel | 2020-04-25 | ![#FFE600](images/FFE600.png) 1, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.gordon.intel.20-04-25.081253.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | gnu | 2020-04-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.gordon.gnu.20-04-25.081253.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | cray | 2020-04-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.gordon.cray.20-04-25.081253.0) | 
-| ICEPACK_1.2.1 | 9ac1863e6b | gnu | 2020-04-15 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 30 | [30](9ac1863e6b.gordon.gnu.20-04-15.203529.0) | 
-| ICEPACK_1.2.1 | 6757006c25 | pgi | 2020-04-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](6757006c25.gordon.pgi.20-04-11.032133.0) | 
-| ICEPACK_1.2.1 | 6757006c25 | intel | 2020-04-11 | ![#FFE600](images/FFE600.png) 1, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](6757006c25.gordon.intel.20-04-11.032133.0) | 
-| ICEPACK_1.2.1 | 6757006c25 | gnu | 2020-04-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](6757006c25.gordon.gnu.20-04-11.032133.0) | 
-| ICEPACK_1.2.1 | 6757006c25 | cray | 2020-04-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](6757006c25.gordon.cray.20-04-11.032133.0) | 
-| ICEPACK_1.2.1 | 1ae0446044 | pgi | 2020-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](1ae0446044.gordon.pgi.20-04-06.233342) | 
-| ICEPACK_1.2.1 | 1ae0446044 | intel | 2020-04-06 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](1ae0446044.gordon.intel.20-04-06.233342) | 
-| ICEPACK_1.2.1 | 1ae0446044 | gnu | 2020-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](1ae0446044.gordon.gnu.20-04-06.233342) | 
-| ICEPACK_1.2.1 | 1ae0446044 | cray | 2020-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](1ae0446044.gordon.cray.20-04-06.233342) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | pgi | 2020-03-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](13c39cc3f6.gordon.pgi.20-03-28.084613) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | intel | 2020-03-28 | ![#FFE600](images/FFE600.png) 1, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](13c39cc3f6.gordon.intel.20-03-28.084613) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | gnu | 2020-03-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](13c39cc3f6.gordon.gnu.20-03-28.084613) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | cray | 2020-03-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](13c39cc3f6.gordon.cray.20-03-28.084613) | 
-| ICEPACK_1.2.1 | edb8c34593 | pgi | 2020-03-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.gordon.pgi.20-03-14.060943) | 
-| ICEPACK_1.2.1 | edb8c34593 | intel | 2020-03-14 | ![#FFE600](images/FFE600.png) 1, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.gordon.intel.20-03-14.060943) | 
-| ICEPACK_1.2.1 | edb8c34593 | gnu | 2020-03-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.gordon.gnu.20-03-14.060943) | 
-| ICEPACK_1.2.1 | edb8c34593 | cray | 2020-03-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.gordon.cray.20-03-14.060943) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | pgi | 2020-03-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](6a6bb3fe62.gordon.pgi.20-03-09.153444) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | intel | 2020-03-09 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 1, 0 | [29](6a6bb3fe62.gordon.intel.20-03-09.153444) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | gnu | 2020-03-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](6a6bb3fe62.gordon.gnu.20-03-09.153444) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | cray | 2020-03-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](6a6bb3fe62.gordon.cray.20-03-09.153444) | 
-| ICEPACK_1.2.1 | 92d673e5ad | pgi | 2020-02-29 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](92d673e5ad.gordon.pgi.20-02-29.030518) | 
-| ICEPACK_1.2.1 | 92d673e5ad | intel | 2020-02-29 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](92d673e5ad.gordon.intel.20-02-29.030518) | 
-| ICEPACK_1.2.1 | 92d673e5ad | gnu | 2020-02-29 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](92d673e5ad.gordon.gnu.20-02-29.030518) | 
-| ICEPACK_1.2.1 | 92d673e5ad | cray | 2020-02-29 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](92d673e5ad.gordon.cray.20-02-29.030518) | 
-| ICEPACK_1.2.1 | 92d673e5ad | pgi | 2020-02-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 3, 0 | [29](92d673e5ad.gordon.pgi.20-02-22.235124) | 
-| ICEPACK_1.2.1 | 92d673e5ad | intel | 2020-02-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 3, 0 | [29](92d673e5ad.gordon.intel.20-02-22.235124) | 
-| ICEPACK_1.2.1 | 92d673e5ad | gnu | 2020-02-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 3, 0 | [29](92d673e5ad.gordon.gnu.20-02-22.235124) | 
-| ICEPACK_1.2.1 | 92d673e5ad | cray | 2020-02-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 3, 0 | [29](92d673e5ad.gordon.cray.20-02-22.235124) | 
-| ICEPACK_1.2.0 | 003b48a5e9 | pgi | 2020-02-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [29](003b48a5e9.gordon.pgi.20-02-15.030021) | 
-| ICEPACK_1.2.0 | 003b48a5e9 | intel | 2020-02-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [29](003b48a5e9.gordon.intel.20-02-15.030021) | 
-| ICEPACK_1.2.0 | 003b48a5e9 | gnu | 2020-02-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [29](003b48a5e9.gordon.gnu.20-02-15.030021) | 
-| ICEPACK_1.2.0 | 003b48a5e9 | cray | 2020-02-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [29](003b48a5e9.gordon.cray.20-02-15.030021) | 
-| ICEPACK_1.2.0 | 82b56594cf | pgi | 2020-02-01 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 29 | [29](82b56594cf.gordon.pgi.20-02-01.164709) | 
-| ICEPACK_1.2.0 | 82b56594cf | intel | 2020-02-01 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 29 | [29](82b56594cf.gordon.intel.20-02-01.164709) | 
-| ICEPACK_1.2.0 | 82b56594cf | gnu | 2020-02-01 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 29 | [29](82b56594cf.gordon.gnu.20-02-01.164709) | 
-| ICEPACK_1.2.0 | 82b56594cf | cray | 2020-02-01 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 29 | [29](82b56594cf.gordon.cray.20-02-01.164709) |
 
 #### koehr
 
@@ -333,54 +253,6 @@
 | ICEPACK_1.2.2 | b1e41d9f12 | pgi | 2020-07-12 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 1, 0 | [30](b1e41d9f12.koehr.pgi.20-07-12.172422.0) | 
 | ICEPACK_1.2.2 | b1e41d9f12 | intel | 2020-07-12 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [30](b1e41d9f12.koehr.intel.20-07-12.172422.0) | 
 | ICEPACK_1.2.2 | b1e41d9f12 | gnu | 2020-07-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](b1e41d9f12.koehr.gnu.20-07-12.172422.0) | 
-| ICEPACK_1.2.2 | 73ff1aa4b4 | pgi | 2020-06-29 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](73ff1aa4b4.koehr.pgi.20-06-29.214245.0) | 
-| ICEPACK_1.2.2 | 73ff1aa4b4 | intel | 2020-06-29 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](73ff1aa4b4.koehr.intel.20-06-29.214245.0) | 
-| ICEPACK_1.2.2 | 73ff1aa4b4 | gnu | 2020-06-29 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](73ff1aa4b4.koehr.gnu.20-06-29.214245.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | pgi | 2020-06-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.koehr.pgi.20-06-13.093343.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | intel | 2020-06-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.koehr.intel.20-06-13.093343.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | gnu | 2020-06-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.koehr.gnu.20-06-13.093343.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | pgi | 2020-06-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.koehr.pgi.20-06-07.195236.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | intel | 2020-06-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.koehr.intel.20-06-07.195236.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | gnu | 2020-06-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.koehr.gnu.20-06-07.195236.0) | 
-| ICEPACK_1.2.1 | 09a5e19f00 | pgi | 2020-05-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](09a5e19f00.koehr.pgi.20-05-30.022746.0) | 
-| ICEPACK_1.2.1 | 09a5e19f00 | intel | 2020-05-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](09a5e19f00.koehr.intel.20-05-30.022746.0) | 
-| ICEPACK_1.2.1 | 09a5e19f00 | gnu | 2020-05-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](09a5e19f00.koehr.gnu.20-05-30.022746.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | pgi | 2020-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.koehr.pgi.20-05-17.001006.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | intel | 2020-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.koehr.intel.20-05-17.001006.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | gnu | 2020-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.koehr.gnu.20-05-17.001006.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | pgi | 2020-05-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.koehr.pgi.20-05-02.083733.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | intel | 2020-05-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.koehr.intel.20-05-02.083733.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | gnu | 2020-05-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.koehr.gnu.20-05-02.083733.0) | 
-| ICEPACK_1.2.1 | b25d616c3e | pgi | 2020-04-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](b25d616c3e.koehr.pgi.20-04-18.160942.0) | 
-| ICEPACK_1.2.1 | b25d616c3e | intel | 2020-04-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](b25d616c3e.koehr.intel.20-04-18.160942.0) | 
-| ICEPACK_1.2.1 | b25d616c3e | gnu | 2020-04-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](b25d616c3e.koehr.gnu.20-04-18.160942.0) | 
-| ICEPACK_1.2.1 | 1ae0446044 | pgi | 2020-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](1ae0446044.koehr.pgi.20-04-06.175005) | 
-| ICEPACK_1.2.1 | 1ae0446044 | intel | 2020-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 7, 1 | [30](1ae0446044.koehr.intel.20-04-06.175005) | 
-| ICEPACK_1.2.1 | 1ae0446044 | gnu | 2020-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](1ae0446044.koehr.gnu.20-04-06.175005) | 
-| ICEPACK_1.2.1 | 826dc8827a | pgi | 2020-04-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](826dc8827a.koehr.pgi.20-04-04.005954) | 
-| ICEPACK_1.2.1 | 826dc8827a | intel | 2020-04-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](826dc8827a.koehr.intel.20-04-04.005954) | 
-| ICEPACK_1.2.1 | 826dc8827a | gnu | 2020-04-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](826dc8827a.koehr.gnu.20-04-04.005954) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | pgi | 2020-03-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](13c39cc3f6.koehr.pgi.20-03-21.010257) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | intel | 2020-03-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](13c39cc3f6.koehr.intel.20-03-21.010257) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | gnu | 2020-03-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](13c39cc3f6.koehr.gnu.20-03-21.010257) | 
-| ICEPACK_1.2.1 | edb8c34593 | pgi | 2020-03-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.koehr.pgi.20-03-13.232234) | 
-| ICEPACK_1.2.1 | edb8c34593 | intel | 2020-03-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.koehr.intel.20-03-13.232234) | 
-| ICEPACK_1.2.1 | edb8c34593 | gnu | 2020-03-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.koehr.gnu.20-03-13.232234) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | pgi | 2020-03-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](6a6bb3fe62.koehr.pgi.20-03-07.010345) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | intel | 2020-03-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](6a6bb3fe62.koehr.intel.20-03-07.010345) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | gnu | 2020-03-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](6a6bb3fe62.koehr.gnu.20-03-07.010345) | 
-| ICEPACK_1.2.1 | 92d673e5ad | pgi | 2020-02-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 3, 0 | [29](92d673e5ad.koehr.pgi.20-02-22.162851) | 
-| ICEPACK_1.2.1 | 92d673e5ad | intel | 2020-02-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 3, 0 | [29](92d673e5ad.koehr.intel.20-02-22.162851) | 
-| ICEPACK_1.2.1 | 92d673e5ad | gnu | 2020-02-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 3, 0 | [29](92d673e5ad.koehr.gnu.20-02-22.162851) | 
-| ICEPACK_1.2.0 | e23e302daf | pgi | 2020-02-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](e23e302daf.koehr.pgi.20-02-08.011408) | 
-| ICEPACK_1.2.0 | e23e302daf | intel | 2020-02-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](e23e302daf.koehr.intel.20-02-08.011408) | 
-| ICEPACK_1.2.0 | e23e302daf | gnu | 2020-02-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](e23e302daf.koehr.gnu.20-02-08.011408) | 
-| ICEPACK_1.2.0 | 2fa887f644 | pgi | 2020-01-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.koehr.pgi.20-01-25.093235) | 
-| ICEPACK_1.2.0 | 2fa887f644 | intel | 2020-01-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.koehr.intel.20-01-25.093235) | 
-| ICEPACK_1.2.0 | 2fa887f644 | gnu | 2020-01-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.koehr.gnu.20-01-25.093235) | 
-| ICEPACK_1.2.0 | 2fa887f644 | pgi | 2020-01-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.koehr.pgi.20-01-11.022417) | 
-| ICEPACK_1.2.0 | 2fa887f644 | intel | 2020-01-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.koehr.intel.20-01-11.022417) | 
-| ICEPACK_1.2.0 | 2fa887f644 | gnu | 2020-01-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.koehr.gnu.20-01-11.022417) | 
 
 #### conrad
 
@@ -414,66 +286,6 @@
 | ICEPACK_1.2.2 | b1e41d9f12 | intel | 2020-07-11 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 3, 0 | [30](b1e41d9f12.conrad.intel.20-07-11.031050.0) | 
 | ICEPACK_1.2.2 | b1e41d9f12 | gnu | 2020-07-11 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 1, 0 | [30](b1e41d9f12.conrad.gnu.20-07-11.031050.0) | 
 | ICEPACK_1.2.2 | b1e41d9f12 | cray | 2020-07-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](b1e41d9f12.conrad.cray.20-07-11.031050.0) | 
-| ICEPACK_1.2.2 | 73ff1aa4b4 | pgi | 2020-06-27 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](73ff1aa4b4.conrad.pgi.20-06-27.020033.0) | 
-| ICEPACK_1.2.2 | 73ff1aa4b4 | intel | 2020-06-27 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](73ff1aa4b4.conrad.intel.20-06-27.020033.0) | 
-| ICEPACK_1.2.2 | 73ff1aa4b4 | gnu | 2020-06-27 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](73ff1aa4b4.conrad.gnu.20-06-27.020033.0) | 
-| ICEPACK_1.2.2 | 73ff1aa4b4 | cray | 2020-06-27 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](73ff1aa4b4.conrad.cray.20-06-27.020033.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | pgi | 2020-06-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.conrad.pgi.20-06-13.020944.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | intel | 2020-06-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.conrad.intel.20-06-13.020944.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | gnu | 2020-06-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.conrad.gnu.20-06-13.020944.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | cray | 2020-06-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.conrad.cray.20-06-13.020944.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | pgi | 2020-06-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.conrad.pgi.20-06-07.195209.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | intel | 2020-06-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.conrad.intel.20-06-07.195209.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | gnu | 2020-06-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.conrad.gnu.20-06-07.195209.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | cray | 2020-06-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.conrad.cray.20-06-07.195209.0) | 
-| ICEPACK_1.2.1 | 09a5e19f00 | pgi | 2020-05-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](09a5e19f00.conrad.pgi.20-05-30.020034.0) | 
-| ICEPACK_1.2.1 | 09a5e19f00 | intel | 2020-05-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](09a5e19f00.conrad.intel.20-05-30.020034.0) | 
-| ICEPACK_1.2.1 | 09a5e19f00 | gnu | 2020-05-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](09a5e19f00.conrad.gnu.20-05-30.020034.0) | 
-| ICEPACK_1.2.1 | 09a5e19f00 | cray | 2020-05-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](09a5e19f00.conrad.cray.20-05-30.020034.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | pgi | 2020-05-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.conrad.pgi.20-05-16.075043.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | intel | 2020-05-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.conrad.intel.20-05-16.075043.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | gnu | 2020-05-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.conrad.gnu.20-05-16.075043.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | cray | 2020-05-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.conrad.cray.20-05-16.075043.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | pgi | 2020-05-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.conrad.pgi.20-05-02.021145.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | intel | 2020-05-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.conrad.intel.20-05-02.021145.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | gnu | 2020-05-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.conrad.gnu.20-05-02.021145.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | cray | 2020-05-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.conrad.cray.20-05-02.021145.0) | 
-| ICEPACK_1.2.1 | 1ae0446044 | pgi | 2020-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](1ae0446044.conrad.pgi.20-04-06.164802) | 
-| ICEPACK_1.2.1 | 1ae0446044 | intel | 2020-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 7, 1 | [30](1ae0446044.conrad.intel.20-04-06.164802) | 
-| ICEPACK_1.2.1 | 1ae0446044 | gnu | 2020-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](1ae0446044.conrad.gnu.20-04-06.164802) | 
-| ICEPACK_1.2.1 | 1ae0446044 | cray | 2020-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](1ae0446044.conrad.cray.20-04-06.164802) | 
-| ICEPACK_1.2.1 | 826dc8827a | pgi | 2020-04-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](826dc8827a.conrad.pgi.20-04-04.050958) | 
-| ICEPACK_1.2.1 | 826dc8827a | intel | 2020-04-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](826dc8827a.conrad.intel.20-04-04.050958) | 
-| ICEPACK_1.2.1 | 826dc8827a | gnu | 2020-04-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](826dc8827a.conrad.gnu.20-04-04.050958) | 
-| ICEPACK_1.2.1 | 826dc8827a | cray | 2020-04-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](826dc8827a.conrad.cray.20-04-04.050958) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | pgi | 2020-03-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](13c39cc3f6.conrad.pgi.20-03-21.021807) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | intel | 2020-03-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](13c39cc3f6.conrad.intel.20-03-21.021807) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | gnu | 2020-03-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](13c39cc3f6.conrad.gnu.20-03-21.021807) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | cray | 2020-03-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](13c39cc3f6.conrad.cray.20-03-21.021807) | 
-| ICEPACK_1.2.1 | edb8c34593 | pgi | 2020-03-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.conrad.pgi.20-03-13.193223) | 
-| ICEPACK_1.2.1 | edb8c34593 | intel | 2020-03-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.conrad.intel.20-03-13.193223) | 
-| ICEPACK_1.2.1 | edb8c34593 | gnu | 2020-03-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.conrad.gnu.20-03-13.193223) | 
-| ICEPACK_1.2.1 | edb8c34593 | cray | 2020-03-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.conrad.cray.20-03-13.193223) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | pgi | 2020-03-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](6a6bb3fe62.conrad.pgi.20-03-07.022631) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | intel | 2020-03-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 1, 0 | [29](6a6bb3fe62.conrad.intel.20-03-07.022631) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | gnu | 2020-03-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](6a6bb3fe62.conrad.gnu.20-03-07.022631) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | cray | 2020-03-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](6a6bb3fe62.conrad.cray.20-03-07.022631) | 
-| ICEPACK_1.2.1 | 92d673e5ad | pgi | 2020-02-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 3, 0 | [29](92d673e5ad.conrad.pgi.20-02-22.020034) | 
-| ICEPACK_1.2.1 | 92d673e5ad | intel | 2020-02-22 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 3, 0 | [29](92d673e5ad.conrad.intel.20-02-22.020034) | 
-| ICEPACK_1.2.1 | 92d673e5ad | gnu | 2020-02-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 3, 0 | [29](92d673e5ad.conrad.gnu.20-02-22.020034) | 
-| ICEPACK_1.2.1 | 92d673e5ad | cray | 2020-02-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 3, 0 | [29](92d673e5ad.conrad.cray.20-02-22.020034) | 
-| ICEPACK_1.2.0 | e23e302daf | pgi | 2020-02-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](e23e302daf.conrad.pgi.20-02-08.020654) | 
-| ICEPACK_1.2.0 | e23e302daf | intel | 2020-02-08 | ![#FFE600](images/FFE600.png) 1, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](e23e302daf.conrad.intel.20-02-08.020654) | 
-| ICEPACK_1.2.0 | e23e302daf | gnu | 2020-02-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](e23e302daf.conrad.gnu.20-02-08.020654) | 
-| ICEPACK_1.2.0 | e23e302daf | cray | 2020-02-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](e23e302daf.conrad.cray.20-02-08.020654) | 
-| ICEPACK_1.2.0 | 2fa887f644 | pgi | 2020-01-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.conrad.pgi.20-01-25.022609) | 
-| ICEPACK_1.2.0 | 2fa887f644 | intel | 2020-01-25 | ![#FFE600](images/FFE600.png) 1, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.conrad.intel.20-01-25.022609) | 
-| ICEPACK_1.2.0 | 2fa887f644 | gnu | 2020-01-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.conrad.gnu.20-01-25.022609) | 
-| ICEPACK_1.2.0 | 2fa887f644 | cray | 2020-01-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.conrad.cray.20-01-25.022609) | 
-| ICEPACK_1.2.0 | 2fa887f644 | pgi | 2020-01-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.conrad.pgi.20-01-11.095510) | 
-| ICEPACK_1.2.0 | 2fa887f644 | intel | 2020-01-11 | ![#FFE600](images/FFE600.png) 1, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.conrad.intel.20-01-11.095510) | 
-| ICEPACK_1.2.0 | 2fa887f644 | gnu | 2020-01-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.conrad.gnu.20-01-11.095510) | 
-| ICEPACK_1.2.0 | 2fa887f644 | cray | 2020-01-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.conrad.cray.20-01-11.095510) | 
 
 
 #### cheyenne
@@ -640,45 +452,6 @@
 | ICEPACK_1.2.2 | b1e41d9f12 | pgi | 2020-07-05 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](b1e41d9f12.cheyenne.pgi.20-07-05.045008.0) | 
 | ICEPACK_1.2.2 | b1e41d9f12 | intel | 2020-07-05 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [30](b1e41d9f12.cheyenne.intel.20-07-05.045008.0) | 
 | ICEPACK_1.2.2 | b1e41d9f12 | gnu | 2020-07-05 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](b1e41d9f12.cheyenne.gnu.20-07-05.045008.0) | 
-| ICEPACK_1.2.2 | 73ff1aa4b4 | pgi | 2020-06-28 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](73ff1aa4b4.cheyenne.pgi.20-06-28.045006.0) | 
-| ICEPACK_1.2.2 | 73ff1aa4b4 | intel | 2020-06-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](73ff1aa4b4.cheyenne.intel.20-06-28.045006.0) | 
-| ICEPACK_1.2.2 | 73ff1aa4b4 | gnu | 2020-06-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](73ff1aa4b4.cheyenne.gnu.20-06-28.045006.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | pgi | 2020-06-21 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](2b27a78aae.cheyenne.pgi.20-06-21.045008.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | intel | 2020-06-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.cheyenne.intel.20-06-21.045008.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | gnu | 2020-06-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.cheyenne.gnu.20-06-21.045008.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | pgi | 2020-06-14 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](2b27a78aae.cheyenne.pgi.20-06-14.045006.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | intel | 2020-06-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.cheyenne.intel.20-06-14.045006.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | gnu | 2020-06-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.cheyenne.gnu.20-06-14.045006.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | pgi | 2020-06-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.cheyenne.pgi.20-06-07.045006.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | intel | 2020-06-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.cheyenne.intel.20-06-07.045006.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | gnu | 2020-06-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.cheyenne.gnu.20-06-07.045006.0) | 
-| ICEPACK_1.2.1 | 09a5e19f00 | pgi | 2020-05-31 | ![#FFE600](images/FFE600.png) 1, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 30 | [30](09a5e19f00.cheyenne.pgi.20-05-31.045008.0) | 
-| ICEPACK_1.2.1 | 09a5e19f00 | intel | 2020-05-31 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](09a5e19f00.cheyenne.intel.20-05-31.045008.0) | 
-| ICEPACK_1.2.1 | 09a5e19f00 | gnu | 2020-05-31 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 30 | [30](09a5e19f00.cheyenne.gnu.20-05-31.045008.0) | 
-| ICEPACK_1.2.1 | addc97e2e2 | intel | 2020-05-24 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](addc97e2e2.cheyenne.intel.20-05-24.045006.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | intel | 2020-05-17 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](fcc2657879.cheyenne.intel.20-05-17.045006.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | intel | 2020-05-10 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](fcc2657879.cheyenne.intel.20-05-10.045038.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | intel | 2020-05-03 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](fcc2657879.cheyenne.intel.20-05-03.045006.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | intel | 2020-04-26 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](fcc2657879.cheyenne.intel.20-04-26.045006.0) | 
-| ICEPACK_1.2.1 | b25d616c3e | intel | 2020-04-19 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](b25d616c3e.cheyenne.intel.20-04-19.045013.0) | 
-| ICEPACK_1.2.1 | 6757006c25 | intel | 2020-04-12 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](6757006c25.cheyenne.intel.20-04-12.045006.0) | 
-| ICEPACK_1.2.1 | 6757006c25 | intel | 2020-04-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](6757006c25.cheyenne.intel.20-04-10.174559.1) | 
-| ICEPACK_1.2.1 | 6757006c25 | intel | 2020-04-10 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](6757006c25.cheyenne.intel.20-04-10.174559.0) | 
-| ICEPACK_1.2.1 | 1ae0446044 | intel | 2020-04-06 | ![#FFE600](images/FFE600.png) 1, 0 | ![#F00000](images/F00000.png) 6, 2 | [30](1ae0446044.cheyenne.intel.20-04-06.164715) | 
-| ICEPACK_1.2.1 | 826dc8827a | intel | 2020-04-05 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [29](826dc8827a.cheyenne.intel.20-04-05.045007) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | intel | 2020-03-29 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [29](13c39cc3f6.cheyenne.intel.20-03-29.045011) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | intel | 2020-03-22 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [29](13c39cc3f6.cheyenne.intel.20-03-22.045013) | 
-| ICEPACK_1.2.1 | edb8c34593 | intel | 2020-03-15 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [29](edb8c34593.cheyenne.intel.20-03-15.045011) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | intel | 2020-03-08 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 1, 1 | [29](6a6bb3fe62.cheyenne.intel.20-03-08.055011) | 
-| ICEPACK_1.2.1 | 92d673e5ad | intel | 2020-03-01 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [29](92d673e5ad.cheyenne.intel.20-03-01.055011) | 
-| ICEPACK_1.2.1 | 92d673e5ad | intel | 2020-02-23 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 2, 1 | [29](92d673e5ad.cheyenne.intel.20-02-23.055011) | 
-| ICEPACK_1.2.0 | 003b48a5e9 | intel | 2020-02-16 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [29](003b48a5e9.cheyenne.intel.20-02-16.055008) | 
-| ICEPACK_1.2.0 | e23e302daf | intel | 2020-02-09 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [29](e23e302daf.cheyenne.intel.20-02-09.055008) | 
-| ICEPACK_1.2.0 | 82b56594cf | intel | 2020-02-02 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [29](82b56594cf.cheyenne.intel.20-02-02.055008) | 
-| ICEPACK_1.2.0 | 2fa887f644 | intel | 2020-01-26 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [29](2fa887f644.cheyenne.intel.20-01-26.055007) | 
-| ICEPACK_1.2.0 | 2fa887f644 | intel | 2020-01-19 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [29](2fa887f644.cheyenne.intel.20-01-19.055011) | 
-| ICEPACK_1.2.0 | 2fa887f644 | intel | 2020-01-12 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [29](2fa887f644.cheyenne.intel.20-01-12.055008) | 
-| ICEPACK_1.2.0 | 2fa887f644 | intel | 2020-01-05 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [29](2fa887f644.cheyenne.intel.20-01-05.055011) | 
 
 #### izumi
 
@@ -892,116 +665,6 @@
 | ICEPACK_1.2.2 | b1e41d9f12 | nag | 2020-07-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](b1e41d9f12.izumi.nag.20-07-04.100005.0) | 
 | ICEPACK_1.2.2 | b1e41d9f12 | intel | 2020-07-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [30](b1e41d9f12.izumi.intel.20-07-04.100005.0) | 
 | ICEPACK_1.2.2 | b1e41d9f12 | gnu | 2020-07-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](b1e41d9f12.izumi.gnu.20-07-04.100005.0) | 
-| ICEPACK_1.2.2 | 73ff1aa4b4 | pgi | 2020-06-27 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](73ff1aa4b4.izumi.pgi.20-06-27.100006.0) | 
-| ICEPACK_1.2.2 | 73ff1aa4b4 | nag | 2020-06-27 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](73ff1aa4b4.izumi.nag.20-06-27.100006.0) | 
-| ICEPACK_1.2.2 | 73ff1aa4b4 | intel | 2020-06-27 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](73ff1aa4b4.izumi.intel.20-06-27.100006.0) | 
-| ICEPACK_1.2.2 | 73ff1aa4b4 | gnu | 2020-06-27 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](73ff1aa4b4.izumi.gnu.20-06-27.100006.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | pgi | 2020-06-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.izumi.pgi.20-06-20.100006.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | nag | 2020-06-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.izumi.nag.20-06-20.100006.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | intel | 2020-06-20 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](2b27a78aae.izumi.intel.20-06-20.100006.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | gnu | 2020-06-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.izumi.gnu.20-06-20.100006.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | pgi | 2020-06-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.izumi.pgi.20-06-13.100005.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | nag | 2020-06-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.izumi.nag.20-06-13.100005.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | intel | 2020-06-13 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 1, 0 | [30](2b27a78aae.izumi.intel.20-06-13.100005.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | gnu | 2020-06-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.izumi.gnu.20-06-13.100005.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | pgi | 2020-06-06 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 28, 0 | [30](2b27a78aae.izumi.pgi.20-06-06.100008.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | nag | 2020-06-06 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.izumi.nag.20-06-06.100008.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | intel | 2020-06-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](2b27a78aae.izumi.intel.20-06-06.100008.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | gnu | 2020-06-06 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.izumi.gnu.20-06-06.100008.0) | 
-| ICEPACK_1.2.1 | 09a5e19f00 | nag | 2020-06-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](09a5e19f00.izumi.nag.20-06-04.213138.0) | 
-| ICEPACK_1.2.1 | 09a5e19f00 | intel | 2020-06-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](09a5e19f00.izumi.intel.20-06-04.213138.0) | 
-| ICEPACK_1.2.1 | 09a5e19f00 | pgi | 2020-05-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](09a5e19f00.izumi.pgi.20-05-30.100005.0) | 
-| ICEPACK_1.2.1 | 09a5e19f00 | nag | 2020-05-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](09a5e19f00.izumi.nag.20-05-30.100005.0) | 
-| ICEPACK_1.2.1 | 09a5e19f00 | intel | 2020-05-30 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [30](09a5e19f00.izumi.intel.20-05-30.100005.0) | 
-| ICEPACK_1.2.1 | 09a5e19f00 | gnu | 2020-05-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](09a5e19f00.izumi.gnu.20-05-30.100005.0) | 
-| ICEPACK_1.2.1 | addc97e2e2 | pgi | 2020-05-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](addc97e2e2.izumi.pgi.20-05-23.100005.0) | 
-| ICEPACK_1.2.1 | addc97e2e2 | nag | 2020-05-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](addc97e2e2.izumi.nag.20-05-23.100005.0) | 
-| ICEPACK_1.2.1 | addc97e2e2 | intel | 2020-05-23 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [30](addc97e2e2.izumi.intel.20-05-23.100005.0) | 
-| ICEPACK_1.2.1 | addc97e2e2 | gnu | 2020-05-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](addc97e2e2.izumi.gnu.20-05-23.100005.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | pgi | 2020-05-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.izumi.pgi.20-05-16.100005.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | nag | 2020-05-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.izumi.nag.20-05-16.100005.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | intel | 2020-05-16 | ![#FFA500](images/FFA500.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [30](fcc2657879.izumi.intel.20-05-16.100005.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | gnu | 2020-05-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.izumi.gnu.20-05-16.100005.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | pgi | 2020-05-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.izumi.pgi.20-05-09.100004.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | nag | 2020-05-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.izumi.nag.20-05-09.100004.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | intel | 2020-05-09 | ![#FFA500](images/FFA500.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [30](fcc2657879.izumi.intel.20-05-09.100004.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | gnu | 2020-05-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.izumi.gnu.20-05-09.100004.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | pgi | 2020-05-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.izumi.pgi.20-05-02.100004.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | nag | 2020-05-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.izumi.nag.20-05-02.100004.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | intel | 2020-05-02 | ![#FFA500](images/FFA500.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [30](fcc2657879.izumi.intel.20-05-02.100004.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | gnu | 2020-05-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.izumi.gnu.20-05-02.100004.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | pgi | 2020-04-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.izumi.pgi.20-04-25.100032.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | nag | 2020-04-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.izumi.nag.20-04-25.100032.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | intel | 2020-04-25 | ![#FFA500](images/FFA500.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [30](fcc2657879.izumi.intel.20-04-25.100032.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | gnu | 2020-04-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.izumi.gnu.20-04-25.100032.0) | 
-| ICEPACK_1.2.1 | b25d616c3e | pgi | 2020-04-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](b25d616c3e.izumi.pgi.20-04-18.100004.0) | 
-| ICEPACK_1.2.1 | b25d616c3e | nag | 2020-04-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](b25d616c3e.izumi.nag.20-04-18.100004.0) | 
-| ICEPACK_1.2.1 | b25d616c3e | intel | 2020-04-18 | ![#FFA500](images/FFA500.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [30](b25d616c3e.izumi.intel.20-04-18.100004.0) | 
-| ICEPACK_1.2.1 | b25d616c3e | gnu | 2020-04-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](b25d616c3e.izumi.gnu.20-04-18.100004.0) | 
-| ICEPACK_1.2.1 | 6757006c25 | pgi | 2020-04-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](6757006c25.izumi.pgi.20-04-12.160752.0) | 
-| ICEPACK_1.2.1 | 6757006c25 | nag | 2020-04-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](6757006c25.izumi.nag.20-04-12.160752.0) | 
-| ICEPACK_1.2.1 | 6757006c25 | intel | 2020-04-12 | ![#FFA500](images/FFA500.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [30](6757006c25.izumi.intel.20-04-12.160752.0) | 
-| ICEPACK_1.2.1 | 6757006c25 | gnu | 2020-04-12 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 14 | [30](6757006c25.izumi.gnu.20-04-12.160752.0) | 
-| ICEPACK_1.2.1 | 1ae0446044 | pgi | 2020-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](1ae0446044.izumi.pgi.20-04-06.164815) | 
-| ICEPACK_1.2.1 | 1ae0446044 | nag | 2020-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](1ae0446044.izumi.nag.20-04-06.164815) | 
-| ICEPACK_1.2.1 | 1ae0446044 | intel | 2020-04-06 | ![#FFE600](images/FFE600.png) 1, 2 | ![#FFE600](images/FFE600.png) 0, 4 | [30](1ae0446044.izumi.intel.20-04-06.164815) | 
-| ICEPACK_1.2.1 | 1ae0446044 | gnu | 2020-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](1ae0446044.izumi.gnu.20-04-06.164815) | 
-| ICEPACK_1.2.1 | 826dc8827a | pgi | 2020-04-04 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 24, 0 | [29](826dc8827a.izumi.pgi.20-04-04.100005) | 
-| ICEPACK_1.2.1 | 826dc8827a | nag | 2020-04-04 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 29 | [29](826dc8827a.izumi.nag.20-04-04.100005) | 
-| ICEPACK_1.2.1 | 826dc8827a | intel | 2020-04-04 | ![#FFE600](images/FFE600.png) 1, 2 | ![#AAAAAA](images/AAAAAA.png) 0, 29 | [29](826dc8827a.izumi.intel.20-04-04.100005) | 
-| ICEPACK_1.2.1 | 826dc8827a | gnu | 2020-04-04 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 29 | [29](826dc8827a.izumi.gnu.20-04-04.100005) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | pgi | 2020-03-28 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 14, 15 | [29](13c39cc3f6.izumi.pgi.20-03-28.100005) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | nag | 2020-03-28 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 29 | [29](13c39cc3f6.izumi.nag.20-03-28.100005) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | intel | 2020-03-28 | ![#FFE600](images/FFE600.png) 1, 2 | ![#AAAAAA](images/AAAAAA.png) 0, 29 | [29](13c39cc3f6.izumi.intel.20-03-28.100005) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | gnu | 2020-03-28 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 29 | [29](13c39cc3f6.izumi.gnu.20-03-28.100005) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | pgi | 2020-03-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](13c39cc3f6.izumi.pgi.20-03-21.100006) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | nag | 2020-03-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](13c39cc3f6.izumi.nag.20-03-21.100006) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | intel | 2020-03-21 | ![#FFE600](images/FFE600.png) 1, 2 | ![#FFE600](images/FFE600.png) 0, 3 | [29](13c39cc3f6.izumi.intel.20-03-21.100006) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | gnu | 2020-03-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](13c39cc3f6.izumi.gnu.20-03-21.100006) | 
-| ICEPACK_1.2.1 | edb8c34593 | pgi | 2020-03-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.izumi.pgi.20-03-14.100007) | 
-| ICEPACK_1.2.1 | edb8c34593 | nag | 2020-03-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.izumi.nag.20-03-14.100007) | 
-| ICEPACK_1.2.1 | edb8c34593 | intel | 2020-03-14 | ![#FFE600](images/FFE600.png) 1, 2 | ![#FFE600](images/FFE600.png) 0, 4 | [29](edb8c34593.izumi.intel.20-03-14.100007) | 
-| ICEPACK_1.2.1 | edb8c34593 | gnu | 2020-03-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.izumi.gnu.20-03-14.100007) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | pgi | 2020-03-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](6a6bb3fe62.izumi.pgi.20-03-07.110005) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | nag | 2020-03-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](6a6bb3fe62.izumi.nag.20-03-07.110005) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | intel | 2020-03-07 | ![#FFE600](images/FFE600.png) 2, 2 | ![#FFE600](images/FFE600.png) 0, 4 | [29](6a6bb3fe62.izumi.intel.20-03-07.110005) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | gnu | 2020-03-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](6a6bb3fe62.izumi.gnu.20-03-07.110005) | 
-| ICEPACK_1.2.1 | 92d673e5ad | pgi | 2020-02-29 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [29](92d673e5ad.izumi.pgi.20-02-29.110004) | 
-| ICEPACK_1.2.1 | 92d673e5ad | nag | 2020-02-29 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](92d673e5ad.izumi.nag.20-02-29.110004) | 
-| ICEPACK_1.2.1 | 92d673e5ad | intel | 2020-02-29 | ![#FFE600](images/FFE600.png) 1, 1 | ![#FFE600](images/FFE600.png) 0, 2 | [29](92d673e5ad.izumi.intel.20-02-29.110004) | 
-| ICEPACK_1.2.1 | 92d673e5ad | gnu | 2020-02-29 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](92d673e5ad.izumi.gnu.20-02-29.110004) | 
-| ICEPACK_1.2.1 | 92d673e5ad | pgi | 2020-02-22 | ![#FFE600](images/FFE600.png) 1, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 29 | [29](92d673e5ad.izumi.pgi.20-02-22.110005) | 
-| ICEPACK_1.2.1 | 92d673e5ad | nag | 2020-02-22 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 29 | [29](92d673e5ad.izumi.nag.20-02-22.110005) | 
-| ICEPACK_1.2.1 | 92d673e5ad | intel | 2020-02-22 | ![#FFE600](images/FFE600.png) 1, 1 | ![#AAAAAA](images/AAAAAA.png) 0, 29 | [29](92d673e5ad.izumi.intel.20-02-22.110005) | 
-| ICEPACK_1.2.1 | 92d673e5ad | gnu | 2020-02-22 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 29 | [29](92d673e5ad.izumi.gnu.20-02-22.110005) | 
-| ICEPACK_1.2.0 | 003b48a5e9 | pgi | 2020-02-15 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 3, 1 | [29](003b48a5e9.izumi.pgi.20-02-15.110004) | 
-| ICEPACK_1.2.0 | 003b48a5e9 | nag | 2020-02-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [29](003b48a5e9.izumi.nag.20-02-15.110004) | 
-| ICEPACK_1.2.0 | 003b48a5e9 | intel | 2020-02-15 | ![#FFE600](images/FFE600.png) 1, 1 | ![#FFE600](images/FFE600.png) 2, 2 | [29](003b48a5e9.izumi.intel.20-02-15.110004) | 
-| ICEPACK_1.2.0 | 003b48a5e9 | gnu | 2020-02-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [29](003b48a5e9.izumi.gnu.20-02-15.110004) | 
-| ICEPACK_1.2.0 | e23e302daf | pgi | 2020-02-08 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [29](e23e302daf.izumi.pgi.20-02-08.110004) | 
-| ICEPACK_1.2.0 | e23e302daf | nag | 2020-02-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](e23e302daf.izumi.nag.20-02-08.110004) | 
-| ICEPACK_1.2.0 | e23e302daf | intel | 2020-02-08 | ![#FFE600](images/FFE600.png) 1, 2 | ![#FFE600](images/FFE600.png) 0, 3 | [29](e23e302daf.izumi.intel.20-02-08.110004) | 
-| ICEPACK_1.2.0 | e23e302daf | gnu | 2020-02-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](e23e302daf.izumi.gnu.20-02-08.110004) | 
-| ICEPACK_1.2.0 | 82b56594cf | pgi | 2020-02-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](82b56594cf.izumi.pgi.20-02-01.110004) | 
-| ICEPACK_1.2.0 | 82b56594cf | nag | 2020-02-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](82b56594cf.izumi.nag.20-02-01.110004) | 
-| ICEPACK_1.2.0 | 82b56594cf | intel | 2020-02-01 | ![#F00000](images/F00000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 0 | [0](82b56594cf.izumi.intel.20-02-01.110004) | 
-| ICEPACK_1.2.0 | 82b56594cf | gnu | 2020-02-01 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 11 | [29](82b56594cf.izumi.gnu.20-02-01.110004) | 
-| ICEPACK_1.2.0 | 2fa887f644 | pgi | 2020-01-25 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [29](2fa887f644.izumi.pgi.20-01-25.110005) | 
-| ICEPACK_1.2.0 | 2fa887f644 | nag | 2020-01-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.izumi.nag.20-01-25.110005) | 
-| ICEPACK_1.2.0 | 2fa887f644 | intel | 2020-01-25 | ![#FFE600](images/FFE600.png) 1, 1 | ![#FFE600](images/FFE600.png) 0, 2 | [29](2fa887f644.izumi.intel.20-01-25.110005) | 
-| ICEPACK_1.2.0 | 2fa887f644 | gnu | 2020-01-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.izumi.gnu.20-01-25.110005) | 
-| ICEPACK_1.2.0 | 2fa887f644 | pgi | 2020-01-18 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 1, 0 | [29](2fa887f644.izumi.pgi.20-01-18.110005) | 
-| ICEPACK_1.2.0 | 2fa887f644 | nag | 2020-01-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.izumi.nag.20-01-18.110005) | 
-| ICEPACK_1.2.0 | 2fa887f644 | intel | 2020-01-18 | ![#FFE600](images/FFE600.png) 1, 1 | ![#FFE600](images/FFE600.png) 0, 2 | [29](2fa887f644.izumi.intel.20-01-18.110005) | 
-| ICEPACK_1.2.0 | 2fa887f644 | gnu | 2020-01-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.izumi.gnu.20-01-18.110005) | 
-| ICEPACK_1.2.0 | 2fa887f644 | pgi | 2020-01-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.izumi.pgi.20-01-12.162324) | 
-| ICEPACK_1.2.0 | 2fa887f644 | nag | 2020-01-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.izumi.nag.20-01-12.162324) | 
-| ICEPACK_1.2.0 | 2fa887f644 | intel | 2020-01-12 | ![#FFE600](images/FFE600.png) 1, 1 | ![#FFE600](images/FFE600.png) 0, 2 | [29](2fa887f644.izumi.intel.20-01-12.162324) | 
-| ICEPACK_1.2.0 | 2fa887f644 | gnu | 2020-01-12 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 11 | [29](2fa887f644.izumi.gnu.20-01-12.162324) | 
-| ICEPACK_1.2.0 | 2fa887f644 | pgi | 2020-01-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.izumi.pgi.20-01-04.110004) | 
-| ICEPACK_1.2.0 | 2fa887f644 | nag | 2020-01-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.izumi.nag.20-01-04.110004) | 
-| ICEPACK_1.2.0 | 2fa887f644 | intel | 2020-01-04 | ![#FFE600](images/FFE600.png) 1, 1 | ![#FFE600](images/FFE600.png) 0, 2 | [29](2fa887f644.izumi.intel.20-01-04.110004) | 
-| ICEPACK_1.2.0 | 2fa887f644 | gnu | 2020-01-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [29](2fa887f644.izumi.gnu.20-01-04.110004) | 
 
 #### gaffney
 
@@ -1127,50 +790,5 @@
 | ICEPACK_1.2.2 | b1e41d9f12 | pgi | 2020-07-05 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 1, 0 | [30](b1e41d9f12.gaffney.pgi.20-07-05.203635.0) | 
 | ICEPACK_1.2.2 | b1e41d9f12 | intel | 2020-07-05 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [30](b1e41d9f12.gaffney.intel.20-07-05.203635.0) | 
 | ICEPACK_1.2.2 | b1e41d9f12 | gnu | 2020-07-05 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](b1e41d9f12.gaffney.gnu.20-07-05.203635.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | pgi | 2020-06-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.gaffney.pgi.20-06-20.125531.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | intel | 2020-06-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.gaffney.intel.20-06-20.125531.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | gnu | 2020-06-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.gaffney.gnu.20-06-20.125531.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | pgi | 2020-06-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.gaffney.pgi.20-06-07.171532.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | intel | 2020-06-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.gaffney.intel.20-06-07.171532.0) | 
-| ICEPACK_1.2.2 | 2b27a78aae | gnu | 2020-06-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](2b27a78aae.gaffney.gnu.20-06-07.171532.0) | 
-| ICEPACK_1.2.1 | addc97e2e2 | pgi | 2020-05-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](addc97e2e2.gaffney.pgi.20-05-23.103955.0) | 
-| ICEPACK_1.2.1 | addc97e2e2 | intel | 2020-05-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](addc97e2e2.gaffney.intel.20-05-23.103955.0) | 
-| ICEPACK_1.2.1 | addc97e2e2 | gnu | 2020-05-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](addc97e2e2.gaffney.gnu.20-05-23.103955.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | pgi | 2020-04-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.gaffney.pgi.20-04-25.050634.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | intel | 2020-04-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.gaffney.intel.20-04-25.050634.0) | 
-| ICEPACK_1.2.1 | fcc2657879 | gnu | 2020-04-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](fcc2657879.gaffney.gnu.20-04-25.050634.0) | 
-| ICEPACK_1.2.1 | 6757006c25 | pgi | 2020-04-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](6757006c25.gaffney.pgi.20-04-11.095400.0) | 
-| ICEPACK_1.2.1 | 6757006c25 | intel | 2020-04-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](6757006c25.gaffney.intel.20-04-11.095400.0) | 
-| ICEPACK_1.2.1 | 6757006c25 | gnu | 2020-04-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [30](6757006c25.gaffney.gnu.20-04-11.095400.0) | 
-| ICEPACK_1.2.1 | 1ae0446044 | pgi | 2020-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](1ae0446044.gaffney.pgi.20-04-06.192310) | 
-| ICEPACK_1.2.1 | 1ae0446044 | intel | 2020-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 7, 1 | [30](1ae0446044.gaffney.intel.20-04-06.192310) | 
-| ICEPACK_1.2.1 | 1ae0446044 | gnu | 2020-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [30](1ae0446044.gaffney.gnu.20-04-06.192310) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | pgi | 2020-03-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](13c39cc3f6.gaffney.pgi.20-03-28.081138) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | intel | 2020-03-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](13c39cc3f6.gaffney.intel.20-03-28.081138) | 
-| ICEPACK_1.2.1 | 13c39cc3f6 | gnu | 2020-03-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](13c39cc3f6.gaffney.gnu.20-03-28.081138) | 
-| ICEPACK_1.2.1 | edb8c34593 | pgi | 2020-03-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.gaffney.pgi.20-03-14.065457) | 
-| ICEPACK_1.2.1 | edb8c34593 | intel | 2020-03-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.gaffney.intel.20-03-14.065457) | 
-| ICEPACK_1.2.1 | edb8c34593 | gnu | 2020-03-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](edb8c34593.gaffney.gnu.20-03-14.065457) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | pgi | 2020-03-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](6a6bb3fe62.gaffney.pgi.20-03-09.180506) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | intel | 2020-03-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](6a6bb3fe62.gaffney.intel.20-03-09.180506) | 
-| ICEPACK_1.2.1 | 6a6bb3fe62 | gnu | 2020-03-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](6a6bb3fe62.gaffney.gnu.20-03-09.180506) | 
-| ICEPACK_1.2.1 | 92d673e5ad | pgi | 2020-02-29 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](92d673e5ad.gaffney.pgi.20-02-29.124515) | 
-| ICEPACK_1.2.1 | 92d673e5ad | intel | 2020-02-29 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](92d673e5ad.gaffney.intel.20-02-29.124515) | 
-| ICEPACK_1.2.1 | 92d673e5ad | gnu | 2020-02-29 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](92d673e5ad.gaffney.gnu.20-02-29.124515) | 
-| ICEPACK_1.2.1 | 92d673e5ad | pgi | 2020-02-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 3, 0 | [29](92d673e5ad.gaffney.pgi.20-02-22.230321) | 
-| ICEPACK_1.2.1 | 92d673e5ad | intel | 2020-02-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 3, 0 | [29](92d673e5ad.gaffney.intel.20-02-22.230321) | 
-| ICEPACK_1.2.1 | 92d673e5ad | gnu | 2020-02-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 3, 0 | [29](92d673e5ad.gaffney.gnu.20-02-22.230321) | 
-| ICEPACK_1.2.0 | 003b48a5e9 | pgi | 2020-02-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [29](003b48a5e9.gaffney.pgi.20-02-15.143510) | 
-| ICEPACK_1.2.0 | 003b48a5e9 | intel | 2020-02-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [29](003b48a5e9.gaffney.intel.20-02-15.143510) | 
-| ICEPACK_1.2.0 | 003b48a5e9 | gnu | 2020-02-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [29](003b48a5e9.gaffney.gnu.20-02-15.143510) | 
-| ICEPACK_1.2.0 | 82b56594cf | pgi | 2020-02-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](82b56594cf.gaffney.pgi.20-02-01.142608) | 
-| ICEPACK_1.2.0 | 82b56594cf | intel | 2020-02-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](82b56594cf.gaffney.intel.20-02-01.142608) | 
-| ICEPACK_1.2.0 | 82b56594cf | gnu | 2020-02-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](82b56594cf.gaffney.gnu.20-02-01.142608) | 
-| ICEPACK_1.2.0 | 2fa887f644 | pgi | 2020-01-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.gaffney.pgi.20-01-18.022757) | 
-| ICEPACK_1.2.0 | 2fa887f644 | intel | 2020-01-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.gaffney.intel.20-01-18.022757) | 
-| ICEPACK_1.2.0 | 2fa887f644 | gnu | 2020-01-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.gaffney.gnu.20-01-18.022757) | 
-| ICEPACK_1.2.0 | 2fa887f644 | pgi | 2020-01-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.gaffney.pgi.20-01-04.031135) | 
-| ICEPACK_1.2.0 | 2fa887f644 | intel | 2020-01-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.gaffney.intel.20-01-04.031135) | 
-| ICEPACK_1.2.0 | 2fa887f644 | gnu | 2020-01-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](2fa887f644.gaffney.gnu.20-01-04.031135) | 
 
 
