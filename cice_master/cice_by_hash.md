@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | CICE_6.2.0 | 2021-06-13 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 6, 15 | [210](d6eb12508a.cheyenne.pgi.21-06-13.025007.0) | 
+| cheyenne | intel | CICE_6.2.0 | 2021-06-13 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 6, 15 | [210](d6eb12508a.cheyenne.intel.21-06-13.025007.0) | 
+| cheyenne | gnu | CICE_6.2.0 | 2021-06-13 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 6, 15 | [210](d6eb12508a.cheyenne.gnu.21-06-13.025007.0) | 
 | gaffney | intel | CICE_6.2.0 | 2021-06-12 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 6, 15 | [146](d6eb12508a.gaffney.intel.21-06-12.140022.0) | 
 | izumi | pgi | CICE_6.2.0 | 2021-06-12 | ![#F00000](images/F00000.png) 26, 0 | ![#FFE600](images/FFE600.png) 7, 18 | [78](d6eb12508a.izumi.pgi.21-06-12.120008.0) | 
 | izumi | nag | CICE_6.2.0 | 2021-06-12 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 6, 12 | [78](d6eb12508a.izumi.nag.21-06-12.120008.0) | 
