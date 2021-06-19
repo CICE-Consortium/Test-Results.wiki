@@ -504,6 +504,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.2.0 | ff88891900 | pgi | 2021-06-19 | ![#F00000](images/F00000.png) 26, 0 | ![#FFE600](images/FFE600.png) 6, 4 | [78](ff88891900.izumi.pgi.21-06-19.120010.0) | 
+| CICE_6.2.0 | ff88891900 | nag | 2021-06-19 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 4, 4 | [78](ff88891900.izumi.nag.21-06-19.120010.0) | 
+| CICE_6.2.0 | ff88891900 | intel | 2021-06-19 | ![#F00000](images/F00000.png) 37, 0 | ![#FFE600](images/FFE600.png) 3, 35 | [78](ff88891900.izumi.intel.21-06-19.120010.0) | 
+| CICE_6.2.0 | ff88891900 | gnu | 2021-06-19 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 5, 2 | [78](ff88891900.izumi.gnu.21-06-19.120010.0) | 
 | CICE_6.2.0 | d6eb12508a | pgi | 2021-06-12 | ![#F00000](images/F00000.png) 26, 0 | ![#FFE600](images/FFE600.png) 7, 18 | [78](d6eb12508a.izumi.pgi.21-06-12.120008.0) | 
 | CICE_6.2.0 | d6eb12508a | nag | 2021-06-12 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 6, 12 | [78](d6eb12508a.izumi.nag.21-06-12.120008.0) | 
 | CICE_6.2.0 | d6eb12508a | intel | 2021-06-12 | ![#F00000](images/F00000.png) 37, 0 | ![#FFE600](images/FFE600.png) 6, 39 | [78](d6eb12508a.izumi.intel.21-06-12.120008.0) | 
