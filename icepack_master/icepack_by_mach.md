@@ -460,6 +460,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.5 | 37f2a17b97 | pgi | 2021-06-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](37f2a17b97.izumi.pgi.21-06-19.100010.0) | 
+| ICEPACK_1.2.5 | 37f2a17b97 | nag | 2021-06-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](37f2a17b97.izumi.nag.21-06-19.100010.0) | 
+| ICEPACK_1.2.5 | 37f2a17b97 | intel | 2021-06-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](37f2a17b97.izumi.intel.21-06-19.100010.0) | 
+| ICEPACK_1.2.5 | 37f2a17b97 | gnu | 2021-06-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](37f2a17b97.izumi.gnu.21-06-19.100010.0) | 
 | ICEPACK_1.2.5 | 37f2a17b97 | pgi | 2021-06-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](37f2a17b97.izumi.pgi.21-06-12.100006.0) | 
 | ICEPACK_1.2.5 | 37f2a17b97 | nag | 2021-06-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](37f2a17b97.izumi.nag.21-06-12.100006.0) | 
 | ICEPACK_1.2.5 | 37f2a17b97 | intel | 2021-06-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](37f2a17b97.izumi.intel.21-06-12.100006.0) | 
