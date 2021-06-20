@@ -295,6 +295,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.5 | 37f2a17b97 | pgi | 2021-06-20 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [33](37f2a17b97.cheyenne.pgi.21-06-20.045004.0) | 
+| ICEPACK_1.2.5 | 37f2a17b97 | intel | 2021-06-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](37f2a17b97.cheyenne.intel.21-06-20.045004.0) | 
+| ICEPACK_1.2.5 | 37f2a17b97 | gnu | 2021-06-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](37f2a17b97.cheyenne.gnu.21-06-20.045004.0) | 
 | ICEPACK_1.2.5 | 37f2a17b97 | pgi | 2021-06-13 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [33](37f2a17b97.cheyenne.pgi.21-06-13.045003.0) | 
 | ICEPACK_1.2.5 | 37f2a17b97 | intel | 2021-06-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](37f2a17b97.cheyenne.intel.21-06-13.045003.0) | 
 | ICEPACK_1.2.5 | 37f2a17b97 | gnu | 2021-06-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](37f2a17b97.cheyenne.gnu.21-06-13.045003.0) | 
