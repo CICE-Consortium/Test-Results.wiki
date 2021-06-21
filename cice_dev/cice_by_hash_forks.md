@@ -1,3 +1,9 @@
+#### aeb9dcdcd379766b2f0d2a402993295ffb07c69e
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| badger | intel | CICE_6.2.0 | 2021-06-19 | ![#FFE600](images/FFE600.png) 4, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 79 | [79](aeb9dcdcd3.badger.intel.21-06-19.023244.0) |
+
 #### 0cd4402af2528228ea3aa33dc34e426e5a353474
 
 | machine | envname | version | date | test fail | comp fail | total |

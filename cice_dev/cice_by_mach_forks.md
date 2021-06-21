@@ -65,6 +65,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.2.0 | aeb9dcdcd3 | intel | 2021-06-19 | ![#FFE600](images/FFE600.png) 4, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 79 | [79](aeb9dcdcd3.badger.intel.21-06-19.023244.0) | 
 | CICE_6.1.4 | d627ea24f2 | intel | 2021-03-18 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [67](d627ea24f2.badger.intel.21-03-18.003159.0) | 
 | CICE_6.1.4 | 7ba26347b2 | intel | 2021-03-15 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 2, 0 | [2](7ba26347b2.badger.intel.21-03-15.174352.0) | 
 | CICE_6.1.4 | 5a0a559aaf | intel | 2021-03-13 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [67](5a0a559aaf.badger.intel.21-03-13.231354.0) | 
