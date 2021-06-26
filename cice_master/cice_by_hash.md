@@ -1,3 +1,12 @@
+#### 995f3af5361217f5f9ff843a459d294e103cc10e
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.2.0 | 2021-06-26 | ![#F00000](images/F00000.png) 26, 0 | ![#FFE600](images/FFE600.png) 5, 4 | [78](995f3af536.izumi.pgi.21-06-26.120010.0) | 
+| izumi | nag | CICE_6.2.0 | 2021-06-26 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 4, 4 | [78](995f3af536.izumi.nag.21-06-26.120010.0) | 
+| izumi | intel | CICE_6.2.0 | 2021-06-26 | ![#F00000](images/F00000.png) 37, 0 | ![#FFE600](images/FFE600.png) 4, 35 | [78](995f3af536.izumi.intel.21-06-26.120010.0) | 
+| izumi | gnu | CICE_6.2.0 | 2021-06-26 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 5, 2 | [78](995f3af536.izumi.gnu.21-06-26.120010.0) |
+
 #### ff88891900635764e936ba28508b57f09f1cb9b2
 
 | machine | envname | version | date | test fail | comp fail | total |
