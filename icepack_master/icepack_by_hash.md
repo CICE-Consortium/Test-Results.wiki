@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | pgi | ICEPACK_1.2.5 | 2021-06-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [34](a80472b547.gaffney.pgi.21-06-26.120017.0) | 
+| gaffney | intel | ICEPACK_1.2.5 | 2021-06-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [34](a80472b547.gaffney.intel.21-06-26.120017.0) | 
+| gaffney | gnu | ICEPACK_1.2.5 | 2021-06-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [34](a80472b547.gaffney.gnu.21-06-26.120017.0) | 
 | izumi | pgi | ICEPACK_1.2.5 | 2021-06-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [34](a80472b547.izumi.pgi.21-06-26.100007.0) | 
 | izumi | nag | ICEPACK_1.2.5 | 2021-06-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [34](a80472b547.izumi.nag.21-06-26.100007.0) | 
 | izumi | intel | ICEPACK_1.2.5 | 2021-06-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [34](a80472b547.izumi.intel.21-06-26.100007.0) | 
