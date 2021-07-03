@@ -466,6 +466,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.5 | a80472b547 | pgi | 2021-07-03 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [34](a80472b547.izumi.pgi.21-07-03.100007.0) | 
+| ICEPACK_1.2.5 | a80472b547 | nag | 2021-07-03 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [34](a80472b547.izumi.nag.21-07-03.100007.0) | 
+| ICEPACK_1.2.5 | a80472b547 | intel | 2021-07-03 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [34](a80472b547.izumi.intel.21-07-03.100007.0) | 
+| ICEPACK_1.2.5 | a80472b547 | gnu | 2021-07-03 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [34](a80472b547.izumi.gnu.21-07-03.100007.0) | 
 | ICEPACK_1.2.5 | a80472b547 | pgi | 2021-06-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [34](a80472b547.izumi.pgi.21-06-26.100007.0) | 
 | ICEPACK_1.2.5 | a80472b547 | nag | 2021-06-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [34](a80472b547.izumi.nag.21-06-26.100007.0) | 
 | ICEPACK_1.2.5 | a80472b547 | intel | 2021-06-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [34](a80472b547.izumi.intel.21-06-26.100007.0) | 
