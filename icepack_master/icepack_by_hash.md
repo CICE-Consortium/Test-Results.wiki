@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | ICEPACK_1.2.5 | 2021-07-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [34](a80472b547.cheyenne.pgi.21-07-04.045004.0) | 
+| cheyenne | intel | ICEPACK_1.2.5 | 2021-07-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [34](a80472b547.cheyenne.intel.21-07-04.045004.0) | 
+| cheyenne | gnu | ICEPACK_1.2.5 | 2021-07-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [34](a80472b547.cheyenne.gnu.21-07-04.045004.0) | 
 | gaffney | pgi | ICEPACK_1.2.5 | 2021-07-03 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [34](a80472b547.gaffney.pgi.21-07-03.120017.0) | 
 | gaffney | intel | ICEPACK_1.2.5 | 2021-07-03 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [34](a80472b547.gaffney.intel.21-07-03.120017.0) | 
 | gaffney | gnu | ICEPACK_1.2.5 | 2021-07-03 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [34](a80472b547.gaffney.gnu.21-07-03.120017.0) | 
