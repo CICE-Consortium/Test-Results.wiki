@@ -1,3 +1,11 @@
+#### a80472b547aa6d7a85f8ae5e1449273a323e0371
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.2.5 | 2021-07-08 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 14, 1 | [34](a80472b547.onyx.intel.21-07-08.175738.0) | 
+| onyx | gnu | ICEPACK_1.2.5 | 2021-07-08 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 24, 1 | [34](a80472b547.onyx.gnu.21-07-08.175738.0) | 
+| onyx | cray | ICEPACK_1.2.5 | 2021-07-08 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 16, 1 | [34](a80472b547.onyx.cray.21-07-08.175738.0) |
+
 #### 94bf11b34d54239b6b036140caeeeb4ebea88de9
 
 | machine | envname | version | date | test fail | comp fail | total |

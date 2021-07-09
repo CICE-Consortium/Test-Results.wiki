@@ -19,6 +19,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.5 | a80472b547 | intel | 2021-07-08 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 14, 1 | [34](a80472b547.onyx.intel.21-07-08.175738.0) | 
+| ICEPACK_1.2.5 | a80472b547 | gnu | 2021-07-08 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 24, 1 | [34](a80472b547.onyx.gnu.21-07-08.175738.0) | 
+| ICEPACK_1.2.5 | a80472b547 | cray | 2021-07-08 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 16, 1 | [34](a80472b547.onyx.cray.21-07-08.175738.0) | 
 | ICEPACK_1.2.5 | 5cf223287d | cray | 2021-04-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [3](5cf223287d.onyx.cray.21-04-19.192106.1) | 
 | ICEPACK_1.2.5 | 5cf223287d | cray | 2021-04-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [3](5cf223287d.onyx.cray.21-04-19.192106.0) |
 
