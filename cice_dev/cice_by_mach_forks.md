@@ -2,6 +2,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.2.0 | 85531cf8f8 | intel | 2021-07-09 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 84, 3 | [147](85531cf8f8.onyx.intel.21-07-09.220000.0) | 
+| CICE_6.2.0 | 85531cf8f8 | gnu | 2021-07-09 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 142, 3 | [147](85531cf8f8.onyx.gnu.21-07-09.220000.0) | 
+| CICE_6.2.0 | 85531cf8f8 | cray | 2021-07-09 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 92, 5 | [147](85531cf8f8.onyx.cray.21-07-09.220000.0) | 
 | CICE_6.2.0 | 85531cf8f8 | intel | 2021-07-08 | ![#FFE600](images/FFE600.png) 7, 0 | ![#F00000](images/F00000.png) 79, 8 | [147](85531cf8f8.onyx.intel.21-07-08.221152.0) | 
 | CICE_6.2.0 | 85531cf8f8 | gnu | 2021-07-08 | ![#FFE600](images/FFE600.png) 7, 0 | ![#F00000](images/F00000.png) 137, 8 | [147](85531cf8f8.onyx.gnu.21-07-08.221152.0) | 
 | CICE_6.2.0 | 85531cf8f8 | cray | 2021-07-08 | ![#FFE600](images/FFE600.png) 9, 0 | ![#F00000](images/F00000.png) 87, 10 | [147](85531cf8f8.onyx.cray.21-07-08.221152.0) |
