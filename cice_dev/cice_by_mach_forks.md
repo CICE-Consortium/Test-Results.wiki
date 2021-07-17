@@ -93,6 +93,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.2.0 | 1262455350 | pgi | 2021-07-16 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 189, 6 | [210](1262455350.cheyenne.pgi.21-07-16.235528.0) | 
 | CICE_6.2.0 | 1262455350 | gnu | 2021-07-16 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 18, 8 | [210](1262455350.cheyenne.gnu.21-07-16.230144.0) | 
 | CICE_6.2.0 | 85531cf8f8 | gnu | 2021-07-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 9, 1 | [212](85531cf8f8.cheyenne.gnu.21-07-15.163702.0) | 
 | CICE_6.2.0 | 1f2e09a1ea | intel | 2021-06-21 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 126, 3 | [213](1f2e09a1ea.cheyenne.intel.21-06-21.171246.0) | 
