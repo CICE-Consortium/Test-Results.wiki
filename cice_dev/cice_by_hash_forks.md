@@ -1,3 +1,9 @@
+#### 126245535038576bb68746004754915fe96ee06c
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | gnu | CICE_6.2.0 | 2021-07-16 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 18, 8 | [210](1262455350.cheyenne.gnu.21-07-16.230144.0) |
+
 #### 85531cf8f8ae93f628344df6ecfa4be12e9629d8
 
 | machine | envname | version | date | test fail | comp fail | total |
