@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | CICE_6.2.0 | 2021-07-24 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [212](36799ecff2.cheyenne.pgi.21-07-24.085007.0) | 
+| cheyenne | intel | CICE_6.2.0 | 2021-07-24 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [212](36799ecff2.cheyenne.intel.21-07-24.085007.0) | 
+| cheyenne | gnu | CICE_6.2.0 | 2021-07-24 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [212](36799ecff2.cheyenne.gnu.21-07-24.085007.0) | 
 | onyx | intel | CICE_6.2.0 | 2021-07-24 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 5, 2 | [148](36799ecff2.onyx.intel.21-07-24.070227.0) | 
 | onyx | gnu | CICE_6.2.0 | 2021-07-24 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 5, 2 | [148](36799ecff2.onyx.gnu.21-07-24.070227.0) | 
 | onyx | cray | CICE_6.2.0 | 2021-07-24 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 4, 4 | [148](36799ecff2.onyx.cray.21-07-24.070227.0) | 
