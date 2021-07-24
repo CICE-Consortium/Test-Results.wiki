@@ -766,6 +766,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.2.0 | 36799ecff2 | intel | 2021-07-24 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [148](36799ecff2.gaffney.intel.21-07-24.140014.0) | 
 | CICE_6.2.0 | 36799ecff2 | intel | 2021-07-17 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 11, 1 | [148](36799ecff2.gaffney.intel.21-07-17.140031.0) | 
 | CICE_6.2.0 | 85531cf8f8 | intel | 2021-07-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [147](85531cf8f8.gaffney.intel.21-07-10.140019.0) | 
 | CICE_6.2.0 | 85531cf8f8 | intel | 2021-07-03 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 5, 0 | [147](85531cf8f8.gaffney.intel.21-07-03.140026.0) | 
