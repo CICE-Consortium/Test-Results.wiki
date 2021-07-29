@@ -13,6 +13,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.5 | fe2192bfe1 | pgi | 2021-07-28 | ![#FFE600](images/FFE600.png) 1, 0 | ![#F00000](images/F00000.png) 14, 3 | [36](fe2192bfe1.gaffney.pgi.21-07-28.214654.0) | 
+| ICEPACK_1.2.5 | fe2192bfe1 | intel | 2021-07-28 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 8, 3 | [36](fe2192bfe1.gaffney.intel.21-07-28.214654.0) | 
+| ICEPACK_1.2.5 | fe2192bfe1 | gnu | 2021-07-28 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 1, 3 | [36](fe2192bfe1.gaffney.gnu.21-07-28.214654.0) | 
 | ICEPACK_1.2.5 | 5cf223287d | intel | 2021-04-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [3](5cf223287d.gaffney.intel.21-04-19.222224.0) |
 
 #### onyx

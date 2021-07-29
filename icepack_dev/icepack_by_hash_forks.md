@@ -1,3 +1,11 @@
+#### fe2192bfe1b5c260f7793203cd76ef22755dfd21
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | pgi | ICEPACK_1.2.5 | 2021-07-28 | ![#FFE600](images/FFE600.png) 1, 0 | ![#F00000](images/F00000.png) 14, 3 | [36](fe2192bfe1.gaffney.pgi.21-07-28.214654.0) | 
+| gaffney | intel | ICEPACK_1.2.5 | 2021-07-28 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 8, 3 | [36](fe2192bfe1.gaffney.intel.21-07-28.214654.0) | 
+| gaffney | gnu | ICEPACK_1.2.5 | 2021-07-28 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 1, 3 | [36](fe2192bfe1.gaffney.gnu.21-07-28.214654.0) |
+
 #### 64afb11673798c9c1235e86403b2bcecb79a7abd
 
 | machine | envname | version | date | test fail | comp fail | total |
