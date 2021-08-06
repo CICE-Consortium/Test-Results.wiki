@@ -90,6 +90,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.2.5 | 065425f318 | intel | 2021-08-05 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 4, 3 | [37](065425f318.badger.intel.21-08-05.222435.0) | 
 | ICEPACK_1.2.5 | 94bf11b34d | intel | 2021-05-28 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 4, 3 | [36](94bf11b34d.badger.intel.21-05-28.221914.0) | 
 | ICEPACK_1.2.5 | 94bf11b34d | intel | 2021-05-29 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 3, 0 | [4](94bf11b34d.badger.intel.21-05-29.120004.0) | 
 | ICEPACK_1.2.4 | 9c33551629 | intel | 2020-12-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [33](9c33551629.badger.intel.20-12-30.174250.0) | 
