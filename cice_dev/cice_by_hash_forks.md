@@ -1,3 +1,11 @@
+#### 83068c7a3802948d3d89e36b6c871aa155afb684
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | CICE_6.2.0 | 2021-08-13 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 7, 8 | [223](83068c7a38.cheyenne.pgi.21-08-13.162322.0) | 
+| cheyenne | intel | CICE_6.2.0 | 2021-08-13 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 7, 8 | [223](83068c7a38.cheyenne.intel.21-08-13.162322.0) | 
+| cheyenne | gnu | CICE_6.2.0 | 2021-08-13 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 7, 8 | [223](83068c7a38.cheyenne.gnu.21-08-13.162322.0) |
+
 #### 7b5c2b404addb356c75d87f7cb4ae2fa59bfc20b
 
 | machine | envname | version | date | test fail | comp fail | total |
