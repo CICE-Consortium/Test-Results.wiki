@@ -1,3 +1,11 @@
+#### 53ffce04d729a3e802b397340c4410126b5b0ac9
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | ICEPACK_1.2.5 | 2021-08-14 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 10, 3 | [37](53ffce04d7.cheyenne.pgi.21-08-14.085005.0) | 
+| cheyenne | intel | ICEPACK_1.2.5 | 2021-08-14 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 4, 3 | [37](53ffce04d7.cheyenne.intel.21-08-14.085005.0) | 
+| cheyenne | gnu | ICEPACK_1.2.5 | 2021-08-14 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [37](53ffce04d7.cheyenne.gnu.21-08-14.085005.0) |
+
 #### 583d9616729b82648ded244bdd78fc897c0cda72
 
 | machine | envname | version | date | test fail | comp fail | total |
