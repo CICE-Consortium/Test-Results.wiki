@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | ICEPACK_1.2.5 | 2021-08-28 | ![#F00000](images/F00000.png) 37, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 37 | [37](53ffce04d7.cheyenne.pgi.21-08-28.085006.0) | 
+| cheyenne | intel | ICEPACK_1.2.5 | 2021-08-28 | ![#F00000](images/F00000.png) 37, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 37 | [37](53ffce04d7.cheyenne.intel.21-08-28.085006.0) | 
+| cheyenne | gnu | ICEPACK_1.2.5 | 2021-08-28 | ![#F00000](images/F00000.png) 37, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 37 | [37](53ffce04d7.cheyenne.gnu.21-08-28.085006.0) | 
 | onyx | intel | ICEPACK_1.2.5 | 2021-08-21 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [37](53ffce04d7.onyx.intel.21-08-21.212840.0) | 
 | onyx | gnu | ICEPACK_1.2.5 | 2021-08-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](53ffce04d7.onyx.gnu.21-08-21.212840.0) | 
 | onyx | cray | ICEPACK_1.2.5 | 2021-08-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](53ffce04d7.onyx.cray.21-08-21.212840.0) | 
