@@ -1,3 +1,12 @@
+#### 53ffce04d729a3e802b397340c4410126b5b0ac9
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | ICEPACK_1.2.5 | 2021-08-30 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 10, 3 | [37](53ffce04d7.izumi.pgi.21-08-30.003542.0) | 
+| izumi | nag | ICEPACK_1.2.5 | 2021-08-30 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 37 | [37](53ffce04d7.izumi.nag.21-08-30.003542.0) | 
+| izumi | intel | ICEPACK_1.2.5 | 2021-08-30 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [37](53ffce04d7.izumi.intel.21-08-30.003542.0) | 
+| izumi | gnu | ICEPACK_1.2.5 | 2021-08-30 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [37](53ffce04d7.izumi.gnu.21-08-30.003542.0) |
+
 #### 065425f3187c87db2408e04befa327bcce722b60
 
 | machine | envname | version | date | test fail | comp fail | total |
