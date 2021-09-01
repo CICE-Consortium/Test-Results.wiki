@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| compy | intel | CICE_6.3.0 | 2021-09-01 | ![#FFE600](images/FFE600.png) 7, 0 | ![#F00000](images/F00000.png) 74, 36 | [151](6e8972816c.compy.intel.21-09-01.221812.0) | 
 | conda | macos | CICE_6.3.0 | 2021-09-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [6](6e8972816c.conda.macos.21-09-01.221116.0) |
 
 #### cb7d616aba3631280a9593749e47d3c039a9e219
