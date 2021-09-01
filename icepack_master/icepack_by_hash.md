@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | ICEPACK_1.3.0 | 2021-09-01 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [22](34c8e688bf.conda.macos.21-09-01.222317.0) | 
 | koehr | pgi | ICEPACK_1.3.0 | 2021-09-01 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 37 | [37](34c8e688bf.koehr.pgi.21-09-01.204150.0) | 
 | koehr | intel | ICEPACK_1.3.0 | 2021-09-01 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 37 | [37](34c8e688bf.koehr.intel.21-09-01.204150.0) | 
 | koehr | gnu | ICEPACK_1.3.0 | 2021-09-01 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 37 | [37](34c8e688bf.koehr.gnu.21-09-01.204150.0) | 
