@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | ICEPACK_1.3.0 | 2021-09-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [20](34c8e688bf.conda.macos.21-09-01.205744.0) | 
 | onyx | intel | ICEPACK_1.3.0 | 2021-08-31 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](34c8e688bf.onyx.intel.21-08-31.230635.0) | 
 | onyx | gnu | ICEPACK_1.3.0 | 2021-08-31 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](34c8e688bf.onyx.gnu.21-08-31.230635.0) | 
 | onyx | cray | ICEPACK_1.3.0 | 2021-08-31 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](34c8e688bf.onyx.cray.21-08-31.230635.0) |
