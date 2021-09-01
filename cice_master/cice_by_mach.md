@@ -50,6 +50,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.3.0 | 6e8972816c | intel | 2021-09-01 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 76, 34 | [151](6e8972816c.hera.intel.21-09-01.223732.0) | 
 | CICE_6.2.0 | 9b511797f8 | intel | 2021-04-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [122](9b511797f8.hera.intel.21-04-07.212504.0) | 
 | CICE_6.2.0 | 9b511797f8 | intel | 2021-04-07 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 3, 39 | [122](9b511797f8.hera.intel.21-04-07.161905.0) | 
 | CICE_6.1.4 | d627ea24f2 | intel | 2021-03-18 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 93, 1 | [94](d627ea24f2.hera.intel.21-03-18.152718.0) | 
