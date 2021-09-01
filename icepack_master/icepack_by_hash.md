@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| compy | intel | ICEPACK_1.3.0 | 2021-09-01 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 4, 4 | [37](34c8e688bf.compy.intel.21-09-01.210110.0) | 
 | gaffney | pgi | ICEPACK_1.3.0 | 2021-09-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](34c8e688bf.gaffney.pgi.21-09-01.203512.0) | 
 | gaffney | intel | ICEPACK_1.3.0 | 2021-09-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](34c8e688bf.gaffney.intel.21-09-01.203512.0) | 
 | gaffney | gnu | ICEPACK_1.3.0 | 2021-09-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](34c8e688bf.gaffney.gnu.21-09-01.203512.0) | 
