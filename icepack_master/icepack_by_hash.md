@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | ICEPACK_1.3.0 | 2021-09-01 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 10, 3 | [37](34c8e688bf.izumi.pgi.21-09-01.203614.0) | 
+| izumi | nag | ICEPACK_1.3.0 | 2021-09-01 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 37 | [37](34c8e688bf.izumi.nag.21-09-01.203614.0) | 
+| izumi | intel | ICEPACK_1.3.0 | 2021-09-01 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [37](34c8e688bf.izumi.intel.21-09-01.203614.0) | 
+| izumi | gnu | ICEPACK_1.3.0 | 2021-09-01 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [37](34c8e688bf.izumi.gnu.21-09-01.203614.0) | 
 | cori | intel | ICEPACK_1.3.0 | 2021-09-01 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 6, 4 | [37](34c8e688bf.cori.intel.21-09-01.210202.0) | 
 | conda | macos | ICEPACK_1.3.0 | 2021-09-01 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [22](34c8e688bf.conda.macos.21-09-01.222317.0) | 
 | koehr | pgi | ICEPACK_1.3.0 | 2021-09-01 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 37 | [37](34c8e688bf.koehr.pgi.21-09-01.204150.0) | 
