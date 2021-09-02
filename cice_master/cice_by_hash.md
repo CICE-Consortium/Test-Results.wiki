@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| compy | intel | CICE_6.3.0 | 2021-09-01 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [151](6e8972816c.compy.intel.21-09-01.235539.0) | 
 | izumi | pgi | CICE_6.3.0 | 2021-09-01 | ![#F00000](images/F00000.png) 26, 0 | ![#F00000](images/F00000.png) 48, 17 | [78](6e8972816c.izumi.pgi.21-09-01.222808.0) | 
 | izumi | nag | CICE_6.3.0 | 2021-09-01 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 7, 9 | [78](6e8972816c.izumi.nag.21-09-01.222808.0) | 
 | izumi | intel | CICE_6.3.0 | 2021-09-01 | ![#F00000](images/F00000.png) 37, 0 | ![#FFE600](images/FFE600.png) 5, 37 | [78](6e8972816c.izumi.intel.21-09-01.222808.0) | 
