@@ -10,9 +10,6 @@
 | onyx | intel | CICE_6.3.0 | 2021-09-01 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 5, 2 | [151](6e8972816c.onyx.intel.21-09-01.221849.1) | 
 | onyx | gnu | CICE_6.3.0 | 2021-09-01 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 5, 2 | [151](6e8972816c.onyx.gnu.21-09-01.221849.1) | 
 | onyx | cray | CICE_6.3.0 | 2021-09-01 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 4, 4 | [151](6e8972816c.onyx.cray.21-09-01.221849.1) | 
-| onyx | intel | CICE_6.3.0 | 2021-09-01 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 5, 2 | [151](6e8972816c.onyx.intel.21-09-01.221849.0) | 
-| onyx | gnu | CICE_6.3.0 | 2021-09-01 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 5, 2 | [151](6e8972816c.onyx.gnu.21-09-01.221849.0) | 
-| onyx | cray | CICE_6.3.0 | 2021-09-01 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 4, 4 | [151](6e8972816c.onyx.cray.21-09-01.221849.0) | 
 | compy | intel | CICE_6.3.0 | 2021-09-01 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [151](6e8972816c.compy.intel.21-09-01.235539.0) | 
 | izumi | pgi | CICE_6.3.0 | 2021-09-01 | ![#F00000](images/F00000.png) 26, 0 | ![#F00000](images/F00000.png) 48, 17 | [78](6e8972816c.izumi.pgi.21-09-01.222808.0) | 
 | izumi | nag | CICE_6.3.0 | 2021-09-01 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 7, 9 | [78](6e8972816c.izumi.nag.21-09-01.222808.0) | 
@@ -48,9 +45,9 @@
   - intel19 : ifort 19.0.3.199 20190206, mpt2.20, netcdf4.4.2
   - intel20 : ifort 19.1.1.217 20200306, mpt2.19, netcdf4.4.2
 - onyx : Cray XC40/50 Xeon E5-2699v4 Broadwell
-  - cray : Cray cce/8.6.4, cray-mpich/7.6.3, netcdf/4.4.1.1.3
-  - gnu : GNU Fortran (GCC) 7.2.0 20170814, cray-mpich/7.6.2, netcdf/4.4.1.1.3
-  - intel : ifort 17.0.1 20161005, cray-mpich/7.6.2, netcdf/4.4.1.1.3
+  - cray : Cray cce/11.0.2, cray-mpich/7.7.16, netcdf/4.7.4.0
+  - gnu : GNU Fortran (GCC) 10.2.0, cray-mpich/7.7.16, netcdf/4.7.4.0
+  - intel : ifort 19.1.3.304, cray-mpich/7.7.16, netcdf/4.7.4.0
 - orion : Dell EMC PowerEdge C6420 Xeon Gold 6148
   - intel : ifort 19.1.0.166 20191121, intelmpi 2019 Update 6 Build 20191024, netcdf/4.7.2
 
