@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| mustang | intel20 | CICE_6.3.0 | 2021-09-03 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 5 | [5](6e8972816c.mustang.intel20.21-09-03.142119.0) | 
+| mustang | intel19 | CICE_6.3.0 | 2021-09-03 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 5 | [5](6e8972816c.mustang.intel19.21-09-03.142119.0) | 
+| mustang | intel18 | CICE_6.3.0 | 2021-09-03 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [5](6e8972816c.mustang.intel18.21-09-03.142119.0) | 
 | cheyenne | pgi | CICE_6.3.0 | 2021-09-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [223](6e8972816c.cheyenne.pgi.21-09-04.085009.0) | 
 | cheyenne | intel | CICE_6.3.0 | 2021-09-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [223](6e8972816c.cheyenne.intel.21-09-04.085009.0) | 
 | cheyenne | gnu | CICE_6.3.0 | 2021-09-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [223](6e8972816c.cheyenne.gnu.21-09-04.085009.0) | 
