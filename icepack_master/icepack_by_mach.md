@@ -329,6 +329,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.0 | 34c8e688bf | pgi | 2021-09-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](34c8e688bf.cheyenne.pgi.21-09-11.085004.0) | 
+| ICEPACK_1.3.0 | 34c8e688bf | intel | 2021-09-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](34c8e688bf.cheyenne.intel.21-09-11.085004.0) | 
+| ICEPACK_1.3.0 | 34c8e688bf | gnu | 2021-09-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](34c8e688bf.cheyenne.gnu.21-09-11.085004.0) | 
 | ICEPACK_1.3.0 | 34c8e688bf | pgi | 2021-09-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](34c8e688bf.cheyenne.pgi.21-09-04.085005.0) | 
 | ICEPACK_1.3.0 | 34c8e688bf | intel | 2021-09-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](34c8e688bf.cheyenne.intel.21-09-04.085005.0) | 
 | ICEPACK_1.3.0 | 34c8e688bf | gnu | 2021-09-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](34c8e688bf.cheyenne.gnu.21-09-04.085005.0) | 
