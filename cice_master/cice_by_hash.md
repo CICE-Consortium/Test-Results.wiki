@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.3.0 | 2021-09-25 | ![#F00000](images/F00000.png) 26, 0 | ![#FFE600](images/FFE600.png) 5, 10 | [78](8c63ea0fac.izumi.pgi.21-09-25.120009.0) | 
+| izumi | nag | CICE_6.3.0 | 2021-09-25 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 5, 4 | [78](8c63ea0fac.izumi.nag.21-09-25.120009.0) | 
+| izumi | intel | CICE_6.3.0 | 2021-09-25 | ![#F00000](images/F00000.png) 37, 0 | ![#FFE600](images/FFE600.png) 4, 38 | [78](8c63ea0fac.izumi.intel.21-09-25.120009.0) | 
+| izumi | gnu | CICE_6.3.0 | 2021-09-25 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 5, 6 | [78](8c63ea0fac.izumi.gnu.21-09-25.120009.0) | 
 | onyx | intel | CICE_6.3.0 | 2021-09-19 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 11, 2 | [151](8c63ea0fac.onyx.intel.21-09-19.172446.0) | 
 | onyx | gnu | CICE_6.3.0 | 2021-09-19 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 11, 3 | [151](8c63ea0fac.onyx.gnu.21-09-19.172446.0) | 
 | onyx | cray | CICE_6.3.0 | 2021-09-19 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 10, 4 | [151](8c63ea0fac.onyx.cray.21-09-19.172446.0) | 
