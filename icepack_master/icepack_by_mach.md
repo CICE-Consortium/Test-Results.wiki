@@ -557,6 +557,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.0 | f6458558b8 | pgi | 2021-10-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](f6458558b8.izumi.pgi.21-10-02.100007.0) | 
+| ICEPACK_1.3.0 | f6458558b8 | nag | 2021-10-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](f6458558b8.izumi.nag.21-10-02.100007.0) | 
+| ICEPACK_1.3.0 | f6458558b8 | intel | 2021-10-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](f6458558b8.izumi.intel.21-10-02.100007.0) | 
+| ICEPACK_1.3.0 | f6458558b8 | gnu | 2021-10-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](f6458558b8.izumi.gnu.21-10-02.100007.0) | 
 | ICEPACK_1.3.0 | f6458558b8 | pgi | 2021-09-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](f6458558b8.izumi.pgi.21-09-25.100008.0) | 
 | ICEPACK_1.3.0 | f6458558b8 | nag | 2021-09-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](f6458558b8.izumi.nag.21-09-25.100008.0) | 
 | ICEPACK_1.3.0 | f6458558b8 | intel | 2021-09-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](f6458558b8.izumi.intel.21-09-25.100008.0) | 
