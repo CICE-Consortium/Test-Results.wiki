@@ -1,6 +1,6 @@
 # Welcome to the Test-Results wiki!
 
-##### Test results are grouped by project (CICE and Icepack).  We have also split the results by repository (Releases, Master, and Development).  There is a page for the "Legend and Notes" on the sidebar or click [here](legend).
+##### Test results are grouped by project (CICE and Icepack).  We have also split the results by repository (Releases, Main, and Development).  There is a page for the "Legend and Notes" on the sidebar or click [here](legend).
 
 ------
 
@@ -17,7 +17,7 @@
   - [[CICE6.0.1|CICE6.0.1]]
   - [[CICE6.0.0|CICE6.0.0]]
 
-- ### Master
+- ### Main
   - [[by hash|cice_by_hash]]
   - [[by machine|cice_by_mach]]
 - ### Development
@@ -39,7 +39,7 @@
   - [[Icepack1.1.1|icepack1.1.1]]
   - [[Icepack1.1.0|icepack1.1.0]]
   - [[Icepack1.0.0|icepack1.0.0]]
-- ### Master
+- ### Main
   - [[by hash|icepack_by_hash]]
   - [[by machine|icepack_by_mach]]
 - ### Development
