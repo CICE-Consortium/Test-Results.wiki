@@ -609,6 +609,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.3.0 | 9e4d244d7f | pgi | 2021-10-09 | ![#F00000](images/F00000.png) 26, 0 | ![#F00000](images/F00000.png) 57, 13 | [78](9e4d244d7f.izumi.pgi.21-10-09.120009.0) | 
+| CICE_6.3.0 | 9e4d244d7f | nag | 2021-10-09 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 55, 15 | [78](9e4d244d7f.izumi.nag.21-10-09.120009.0) | 
+| CICE_6.3.0 | 9e4d244d7f | intel | 2021-10-09 | ![#F00000](images/F00000.png) 37, 0 | ![#F00000](images/F00000.png) 30, 41 | [78](9e4d244d7f.izumi.intel.21-10-09.120009.0) | 
+| CICE_6.3.0 | 9e4d244d7f | gnu | 2021-10-09 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 61, 9 | [78](9e4d244d7f.izumi.gnu.21-10-09.120009.0) | 
 | CICE_6.3.0 | 6c4160e77e | pgi | 2021-10-02 | ![#F00000](images/F00000.png) 26, 0 | ![#FFE600](images/FFE600.png) 5, 11 | [78](6c4160e77e.izumi.pgi.21-10-02.120009.0) | 
 | CICE_6.3.0 | 6c4160e77e | nag | 2021-10-02 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 5, 12 | [78](6c4160e77e.izumi.nag.21-10-02.120009.0) | 
 | CICE_6.3.0 | 6c4160e77e | intel | 2021-10-02 | ![#F00000](images/F00000.png) 37, 0 | ![#FFE600](images/FFE600.png) 3, 40 | [78](6c4160e77e.izumi.intel.21-10-02.120009.0) | 
