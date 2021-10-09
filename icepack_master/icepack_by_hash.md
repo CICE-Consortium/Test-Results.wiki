@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.3.0 | 2021-10-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.onyx.intel.21-10-09.103243.0) | 
+| onyx | gnu | ICEPACK_1.3.0 | 2021-10-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.onyx.gnu.21-10-09.103243.0) | 
+| onyx | cray | ICEPACK_1.3.0 | 2021-10-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.onyx.cray.21-10-09.103243.0) | 
 | cheyenne | pgi | ICEPACK_1.3.0 | 2021-10-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](27b872c888.cheyenne.pgi.21-10-09.085005.0) | 
 | cheyenne | intel | ICEPACK_1.3.0 | 2021-10-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](27b872c888.cheyenne.intel.21-10-09.085005.0) | 
 | cheyenne | gnu | ICEPACK_1.3.0 | 2021-10-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](27b872c888.cheyenne.gnu.21-10-09.085005.0) |
