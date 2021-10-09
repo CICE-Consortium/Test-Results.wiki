@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | ICEPACK_1.3.0 | 2021-10-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.izumi.pgi.21-10-09.100007.0) | 
+| izumi | nag | ICEPACK_1.3.0 | 2021-10-09 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [37](27b872c888.izumi.nag.21-10-09.100007.0) | 
+| izumi | intel | ICEPACK_1.3.0 | 2021-10-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.izumi.intel.21-10-09.100007.0) | 
+| izumi | gnu | ICEPACK_1.3.0 | 2021-10-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.izumi.gnu.21-10-09.100007.0) | 
 | onyx | intel | ICEPACK_1.3.0 | 2021-10-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.onyx.intel.21-10-09.103243.0) | 
 | onyx | gnu | ICEPACK_1.3.0 | 2021-10-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.onyx.gnu.21-10-09.103243.0) | 
 | onyx | cray | ICEPACK_1.3.0 | 2021-10-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.onyx.cray.21-10-09.103243.0) | 
