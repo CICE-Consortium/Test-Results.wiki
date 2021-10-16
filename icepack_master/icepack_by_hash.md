@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.3.0 | 2021-10-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.onyx.intel.21-10-16.050200.0) | 
+| onyx | gnu | ICEPACK_1.3.0 | 2021-10-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.onyx.gnu.21-10-16.050200.0) | 
+| onyx | cray | ICEPACK_1.3.0 | 2021-10-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.onyx.cray.21-10-16.050200.0) | 
 | gaffney | pgi | ICEPACK_1.3.0 | 2021-10-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.gaffney.pgi.21-10-09.120017.0) | 
 | gaffney | intel | ICEPACK_1.3.0 | 2021-10-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.gaffney.intel.21-10-09.120017.0) | 
 | gaffney | gnu | ICEPACK_1.3.0 | 2021-10-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.gaffney.gnu.21-10-09.120017.0) | 
