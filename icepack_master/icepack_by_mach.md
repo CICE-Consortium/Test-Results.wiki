@@ -48,6 +48,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.0 | 27b872c888 | intel | 2021-10-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.onyx.intel.21-10-30.060731.0) | 
+| ICEPACK_1.3.0 | 27b872c888 | gnu | 2021-10-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.onyx.gnu.21-10-30.060731.0) | 
+| ICEPACK_1.3.0 | 27b872c888 | cray | 2021-10-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.onyx.cray.21-10-30.060731.0) | 
 | ICEPACK_1.3.0 | 27b872c888 | intel | 2021-10-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.onyx.intel.21-10-23.050211.0) | 
 | ICEPACK_1.3.0 | 27b872c888 | gnu | 2021-10-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.onyx.gnu.21-10-23.050211.0) | 
 | ICEPACK_1.3.0 | 27b872c888 | cray | 2021-10-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.onyx.cray.21-10-23.050211.0) | 
