@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | ICEPACK_1.3.0 | 2021-11-01 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](27b872c888.cheyenne.pgi.21-11-01.192339.0) | 
+| cheyenne | intel | ICEPACK_1.3.0 | 2021-11-01 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](27b872c888.cheyenne.intel.21-11-01.192339.0) | 
+| cheyenne | gnu | ICEPACK_1.3.0 | 2021-11-01 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](27b872c888.cheyenne.gnu.21-11-01.192339.0) | 
 | gaffney | pgi | ICEPACK_1.3.0 | 2021-10-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.gaffney.pgi.21-10-30.120009.0) | 
 | gaffney | intel | ICEPACK_1.3.0 | 2021-10-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.gaffney.intel.21-10-30.120009.0) | 
 | gaffney | gnu | ICEPACK_1.3.0 | 2021-10-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](27b872c888.gaffney.gnu.21-10-30.120009.0) | 
