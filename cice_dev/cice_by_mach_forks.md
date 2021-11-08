@@ -99,6 +99,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.3.0 | 4cd4039ab1 | gnu | 2021-11-08 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 5, 1 | [232](4cd4039ab1.cheyenne.gnu.21-11-08.155100.0) | 
 | CICE_6.3.0 | 4cd4039ab1 | pgi | 2021-11-08 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 48, 2 | [232](4cd4039ab1.cheyenne.pgi.21-11-08.053200.0) | 
 | CICE_6.3.0 | 4cd4039ab1 | intel | 2021-11-08 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 5, 1 | [232](4cd4039ab1.cheyenne.intel.21-11-08.053200.0) | 
 | CICE_6.3.0 | 4cd4039ab1 | gnu | 2021-11-08 | ![#F00000](images/F00000.png) 68, 0 | ![#FFE600](images/FFE600.png) 0, 68 | [232](4cd4039ab1.cheyenne.gnu.21-11-08.053200.0) | 
