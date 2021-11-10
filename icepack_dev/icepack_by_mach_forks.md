@@ -40,6 +40,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.0 | 8da18e20e7 | gnu | 2021-11-10 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](8da18e20e7.cheyenne.gnu.21-11-10.193841.0) | 
 | ICEPACK_1.2.5 | 64afb11673 | pgi | 2021-07-21 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [36](64afb11673.cheyenne.pgi.21-07-21.200256.0) | 
 | ICEPACK_1.2.5 | 64afb11673 | intel | 2021-07-21 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [36](64afb11673.cheyenne.intel.21-07-21.200256.0) | 
 | ICEPACK_1.2.5 | 64afb11673 | gnu | 2021-07-21 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [36](64afb11673.cheyenne.gnu.21-07-21.200256.0) | 
