@@ -266,3 +266,4 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.3.0 | 47c2d97f3b | gnu | 2021-11-18 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 69 | [69](47c2d97f3b.izumi.gnu.21-11-18.181007.0) | 
