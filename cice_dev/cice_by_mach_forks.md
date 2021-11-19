@@ -99,6 +99,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.3.0 | f91adf0837 | gnu | 2021-11-19 | ![#FFE600](images/FFE600.png) 1, 0 | ![#00C000](images/00C000.png) 0, 0 | [26](f91adf0837.cheyenne.gnu.21-11-19.034552.0) | 
 | CICE_6.3.0 | f91adf0837 | gnu | 2021-11-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 5, 3 | [232](f91adf0837.cheyenne.gnu.21-11-19.011130.0) | 
 | CICE_6.3.0 | 256c3dc819 | gnu | 2021-11-18 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [243](256c3dc819.cheyenne.gnu.21-11-18.174220.0) | 
 | CICE_6.3.0 | dc1269bcc1 | intel | 2021-11-18 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [227](dc1269bcc1.cheyenne.intel.21-11-18.025523.0) | 
