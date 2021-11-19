@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | CICE_6.3.0 | 2021-11-19 | ![#FFE600](images/FFE600.png) 1, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 26 | [26](f91adf0837.cheyenne.pgi.21-11-19.061036.0) | 
+| cheyenne | intel | CICE_6.3.0 | 2021-11-19 | ![#FFE600](images/FFE600.png) 1, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 26 | [26](f91adf0837.cheyenne.intel.21-11-19.061036.0) | 
 | cheyenne | gnu | CICE_6.3.0 | 2021-11-19 | ![#FFE600](images/FFE600.png) 1, 0 | ![#00C000](images/00C000.png) 0, 0 | [26](f91adf0837.cheyenne.gnu.21-11-19.034552.0) | 
 | cheyenne | gnu | CICE_6.3.0 | 2021-11-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 5, 3 | [232](f91adf0837.cheyenne.gnu.21-11-19.011130.0) |
 
