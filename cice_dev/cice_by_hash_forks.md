@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | CICE_6.3.0 | 2021-11-18 | ![#FFE600](images/FFE600.png) 2, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 69 | [69](47c2d97f3b.izumi.nag.21-11-18.191510.0) | 
 | izumi | gnu | CICE_6.3.0 | 2021-11-18 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 69 | [69](47c2d97f3b.izumi.gnu.21-11-18.181007.0) |
 
 #### f91adf0837c33d6b4805d97e41f407214eb42aaf
