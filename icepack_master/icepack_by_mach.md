@@ -904,6 +904,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.0 | 152bd701e0 | pgi | 2021-11-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](152bd701e0.gaffney.pgi.21-11-20.120014.0) | 
+| ICEPACK_1.3.0 | 152bd701e0 | intel | 2021-11-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](152bd701e0.gaffney.intel.21-11-20.120014.0) | 
+| ICEPACK_1.3.0 | 152bd701e0 | gnu | 2021-11-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](152bd701e0.gaffney.gnu.21-11-20.120014.0) | 
 | ICEPACK_1.3.0 | 152bd701e0 | pgi | 2021-11-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](152bd701e0.gaffney.pgi.21-11-13.120022.0) | 
 | ICEPACK_1.3.0 | 152bd701e0 | intel | 2021-11-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](152bd701e0.gaffney.intel.21-11-13.120022.0) | 
 | ICEPACK_1.3.0 | 152bd701e0 | gnu | 2021-11-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](152bd701e0.gaffney.gnu.21-11-13.120022.0) | 
