@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.3.0 | 2021-11-20 | ![#F00000](images/F00000.png) 25, 0 | ![#FFE600](images/FFE600.png) 1, 11 | [78](2ccb8f2fcf.izumi.pgi.21-11-20.130009.0) | 
+| izumi | nag | CICE_6.3.0 | 2021-11-20 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 3, 13 | [78](2ccb8f2fcf.izumi.nag.21-11-20.130009.0) | 
+| izumi | intel | CICE_6.3.0 | 2021-11-20 | ![#F00000](images/F00000.png) 35, 0 | ![#FFE600](images/FFE600.png) 1, 39 | [78](2ccb8f2fcf.izumi.intel.21-11-20.130009.0) | 
+| izumi | gnu | CICE_6.3.0 | 2021-11-20 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 1, 6 | [78](2ccb8f2fcf.izumi.gnu.21-11-20.130009.0) | 
 | gaffney | intel | CICE_6.3.0 | 2021-11-20 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [152](2ccb8f2fcf.gaffney.intel.21-11-20.140019.0) |
 
 #### aaf392b9094af918a38136aed62186b5848c1c1d
