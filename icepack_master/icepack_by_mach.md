@@ -608,6 +608,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.0 | 152bd701e0 | pgi | 2021-11-27 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](152bd701e0.izumi.pgi.21-11-27.110006.0) | 
+| ICEPACK_1.3.0 | 152bd701e0 | nag | 2021-11-27 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](152bd701e0.izumi.nag.21-11-27.110006.0) | 
+| ICEPACK_1.3.0 | 152bd701e0 | intel | 2021-11-27 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](152bd701e0.izumi.intel.21-11-27.110006.0) | 
+| ICEPACK_1.3.0 | 152bd701e0 | gnu | 2021-11-27 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](152bd701e0.izumi.gnu.21-11-27.110006.0) | 
 | ICEPACK_1.3.0 | 152bd701e0 | pgi | 2021-11-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](152bd701e0.izumi.pgi.21-11-20.110007.0) | 
 | ICEPACK_1.3.0 | 152bd701e0 | nag | 2021-11-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](152bd701e0.izumi.nag.21-11-20.110007.0) | 
 | ICEPACK_1.3.0 | 152bd701e0 | intel | 2021-11-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](152bd701e0.izumi.intel.21-11-20.110007.0) | 
