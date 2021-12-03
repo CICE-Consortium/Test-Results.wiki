@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | CICE_6.3.0 | 2021-12-03 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 50, 1 | [232](f128adee50.cheyenne.pgi.21-12-03.082526.0) | 
+| cheyenne | intel | CICE_6.3.0 | 2021-12-03 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 7, 5 | [232](f128adee50.cheyenne.intel.21-12-03.082526.0) | 
+| cheyenne | gnu | CICE_6.3.0 | 2021-12-03 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 7, 1 | [232](f128adee50.cheyenne.gnu.21-12-03.082526.0) | 
 | cheyenne | pgi | CICE_6.3.0 | 2021-12-03 | ![#F00000](images/F00000.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 25 | [28](f128adee50.cheyenne.pgi.21-12-03.080049.0) | 
 | cheyenne | intel | CICE_6.3.0 | 2021-12-03 | ![#F00000](images/F00000.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 25 | [28](f128adee50.cheyenne.intel.21-12-03.080049.0) | 
 | cheyenne | gnu | CICE_6.3.0 | 2021-12-03 | ![#F00000](images/F00000.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 25 | [28](f128adee50.cheyenne.gnu.21-12-03.080049.0) |
