@@ -981,6 +981,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.3.0 | 2b851261b5 | intel | 2021-12-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [152](2b851261b5.gaffney.intel.21-12-04.140036.0) | 
 | CICE_6.3.0 | 162aee96bc | intel | 2021-11-27 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [152](162aee96bc.gaffney.intel.21-11-27.140017.0) | 
 | CICE_6.3.0 | 2ccb8f2fcf | intel | 2021-11-20 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [152](2ccb8f2fcf.gaffney.intel.21-11-20.140019.0) | 
 | CICE_6.3.0 | aaf392b909 | intel | 2021-11-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [152](aaf392b909.gaffney.intel.21-11-13.140017.0) | 
