@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | ICEPACK_1.3.0 | 2021-12-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](b7148ee968.izumi.pgi.21-12-04.110007.0) | 
+| izumi | nag | ICEPACK_1.3.0 | 2021-12-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](b7148ee968.izumi.nag.21-12-04.110007.0) | 
+| izumi | intel | ICEPACK_1.3.0 | 2021-12-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](b7148ee968.izumi.intel.21-12-04.110007.0) | 
+| izumi | gnu | ICEPACK_1.3.0 | 2021-12-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](b7148ee968.izumi.gnu.21-12-04.110007.0) | 
 | gaffney | pgi | ICEPACK_1.3.0 | 2021-12-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](b7148ee968.gaffney.pgi.21-12-04.120014.0) | 
 | gaffney | intel | ICEPACK_1.3.0 | 2021-12-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](b7148ee968.gaffney.intel.21-12-04.120014.0) | 
 | gaffney | gnu | ICEPACK_1.3.0 | 2021-12-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](b7148ee968.gaffney.gnu.21-12-04.120014.0) | 
