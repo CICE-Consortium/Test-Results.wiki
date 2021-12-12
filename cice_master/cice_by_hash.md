@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.3.0 | 2021-12-12 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 5, 3 | [152](4c9024c4b5.onyx.intel.21-12-12.052745.0) | 
+| onyx | gnu | CICE_6.3.0 | 2021-12-12 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 5, 2 | [152](4c9024c4b5.onyx.gnu.21-12-12.052745.0) | 
+| onyx | cray | CICE_6.3.0 | 2021-12-12 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 4, 4 | [152](4c9024c4b5.onyx.cray.21-12-12.052745.0) | 
 | cheyenne | pgi | CICE_6.3.0 | 2021-12-11 | ![#FFA500](images/FFA500.png) 25, 0 | ![#FFE600](images/FFE600.png) 0, 25 | [227](4c9024c4b5.cheyenne.pgi.21-12-11.095010.0) | 
 | cheyenne | intel | CICE_6.3.0 | 2021-12-11 | ![#FFA500](images/FFA500.png) 28, 0 | ![#FFE600](images/FFE600.png) 0, 29 | [227](4c9024c4b5.cheyenne.intel.21-12-11.095010.0) | 
 | cheyenne | gnu | CICE_6.3.0 | 2021-12-11 | ![#FFA500](images/FFA500.png) 24, 0 | ![#FFE600](images/FFE600.png) 0, 25 | [227](4c9024c4b5.cheyenne.gnu.21-12-11.095010.0) | 
