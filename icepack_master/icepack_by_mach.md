@@ -626,6 +626,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.0 | 5281c3e1af | pgi | 2021-12-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](5281c3e1af.izumi.pgi.21-12-18.110004.0) | 
+| ICEPACK_1.3.0 | 5281c3e1af | nag | 2021-12-18 | ![#F00000](images/F00000.png) 37, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 37 | [37](5281c3e1af.izumi.nag.21-12-18.110004.0) | 
+| ICEPACK_1.3.0 | 5281c3e1af | intel | 2021-12-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](5281c3e1af.izumi.intel.21-12-18.110004.0) | 
+| ICEPACK_1.3.0 | 5281c3e1af | gnu | 2021-12-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](5281c3e1af.izumi.gnu.21-12-18.110004.0) | 
 | ICEPACK_1.3.0 | 5281c3e1af | pgi | 2021-12-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](5281c3e1af.izumi.pgi.21-12-11.110005.0) | 
 | ICEPACK_1.3.0 | 5281c3e1af | nag | 2021-12-11 | ![#F00000](images/F00000.png) 37, 0 | ![#F00000](images/F00000.png) 20, 17 | [37](5281c3e1af.izumi.nag.21-12-11.110005.0) | 
 | ICEPACK_1.3.0 | 5281c3e1af | intel | 2021-12-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](5281c3e1af.izumi.intel.21-12-11.110005.0) | 
