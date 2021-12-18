@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.3.0 | 2021-12-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](5281c3e1af.onyx.intel.21-12-18.060143.0) | 
+| onyx | gnu | ICEPACK_1.3.0 | 2021-12-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](5281c3e1af.onyx.gnu.21-12-18.060143.0) | 
+| onyx | cray | ICEPACK_1.3.0 | 2021-12-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](5281c3e1af.onyx.cray.21-12-18.060143.0) | 
 | onyx | intel | ICEPACK_1.3.0 | 2021-12-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](5281c3e1af.onyx.intel.21-12-12.051657.0) | 
 | onyx | gnu | ICEPACK_1.3.0 | 2021-12-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](5281c3e1af.onyx.gnu.21-12-12.051657.0) | 
 | onyx | cray | ICEPACK_1.3.0 | 2021-12-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](5281c3e1af.onyx.cray.21-12-12.051657.0) | 
