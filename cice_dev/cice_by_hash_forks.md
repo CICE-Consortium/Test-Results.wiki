@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | CICE_6.3.0 | 2021-12-26 | ![#F00000](images/F00000.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [28](bd59fb041b.cheyenne.intel.21-12-26.002339.0) | 
 | cheyenne | intel | CICE_6.3.0 | 2021-12-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 5 | [232](bd59fb041b.cheyenne.intel.21-12-26.003237.0) |
 
 #### 3bf12b835646d997c33462ed0de2fe57b6b5a6d2
