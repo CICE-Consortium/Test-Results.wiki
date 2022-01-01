@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | ICEPACK_1.3.0 | 2022-01-01 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](19d97451df.cheyenne.pgi.22-01-01.095006.0) | 
+| cheyenne | intel | ICEPACK_1.3.0 | 2022-01-01 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](19d97451df.cheyenne.intel.22-01-01.095006.0) | 
+| cheyenne | gnu | ICEPACK_1.3.0 | 2022-01-01 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](19d97451df.cheyenne.gnu.22-01-01.095006.0) | 
 | onyx | intel | ICEPACK_1.3.0 | 2021-12-26 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [37](19d97451df.onyx.intel.21-12-26.190144.0) | 
 | onyx | gnu | ICEPACK_1.3.0 | 2021-12-26 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [37](19d97451df.onyx.gnu.21-12-26.190144.0) | 
 | onyx | cray | ICEPACK_1.3.0 | 2021-12-26 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](19d97451df.onyx.cray.21-12-26.190144.0) | 
