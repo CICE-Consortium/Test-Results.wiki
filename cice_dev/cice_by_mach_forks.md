@@ -1,3 +1,12 @@
+#### narwhal
+
+| version | hash | envname | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.3.0 | 3525b14d30 | intel | 2022-01-01 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 0, 9 | [152](3525b14d30.narwhal.intel.22-01-01.184500.0) | 
+| CICE_6.3.0 | 3525b14d30 | gnu | 2022-01-01 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [152](3525b14d30.narwhal.gnu.22-01-01.184500.0) | 
+| CICE_6.3.0 | 3525b14d30 | cray | 2022-01-01 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [152](3525b14d30.narwhal.cray.22-01-01.184500.0) | 
+| CICE_6.3.0 | 3525b14d30 | aocc | 2022-01-01 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 8 | [152](3525b14d30.narwhal.aocc.22-01-01.184500.0) |
+
 #### gaffney
 
 | version | hash | envname | date | test fail | comp fail | total |
