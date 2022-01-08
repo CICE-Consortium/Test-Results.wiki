@@ -1,3 +1,9 @@
+#### 05f2b5b191f34dbcdbea55ed5285a6afed93a66b
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | CICE_6.3.0 | 2022-01-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [152](05f2b5b191.gaffney.intel.22-01-08.140055.0) |
+
 #### 9fb518e96a8bbd578f10089ba31ecf567737df34
 
 | machine | envname | version | date | test fail | comp fail | total |
