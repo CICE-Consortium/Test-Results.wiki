@@ -1,3 +1,12 @@
+#### narwhal
+
+| version | hash | envname | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.3.0 | 05f2b5b191 | intel | 2022-01-10 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 5, 147 | [152](05f2b5b191.narwhal.intel.22-01-10.170509.0) | 
+| CICE_6.3.0 | 05f2b5b191 | gnu | 2022-01-10 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 5, 147 | [152](05f2b5b191.narwhal.gnu.22-01-10.170509.0) | 
+| CICE_6.3.0 | 05f2b5b191 | cray | 2022-01-10 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 5, 147 | [152](05f2b5b191.narwhal.cray.22-01-10.170509.0) | 
+| CICE_6.3.0 | 05f2b5b191 | aocc | 2022-01-10 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 7, 145 | [152](05f2b5b191.narwhal.aocc.22-01-10.170509.0) |
+
 * [badger](#badger)
 * [cheyenne](#cheyenne)
 * [compy](#compy)
