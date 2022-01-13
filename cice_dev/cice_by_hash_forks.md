@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | CICE_6.3.0 | 2022-01-13 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 6 | [6](6bb8e22efa.conda.macos.22-01-13.231649.0) | 
 | izumi | pgi | CICE_6.3.0 | 2022-01-13 | ![#F00000](images/F00000.png) 25, 0 | ![#FFE600](images/FFE600.png) 1, 12 | [78](6bb8e22efa.izumi.pgi.22-01-13.181655.0) | 
 | izumi | nag | CICE_6.3.0 | 2022-01-13 | ![#F00000](images/F00000.png) 55, 0 | ![#FFE600](images/FFE600.png) 3, 55 | [67](6bb8e22efa.izumi.nag.22-01-13.181655.0) | 
 | izumi | intel | CICE_6.3.0 | 2022-01-13 | ![#F00000](images/F00000.png) 50, 0 | ![#FFE600](images/FFE600.png) 1, 51 | [67](6bb8e22efa.izumi.intel.22-01-13.181655.0) | 

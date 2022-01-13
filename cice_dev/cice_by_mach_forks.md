@@ -79,6 +79,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.3.0 | 6bb8e22efa | macos | 2022-01-13 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 6 | [6](6bb8e22efa.conda.macos.22-01-13.231649.0) | 
 
 #### cori
 
