@@ -19,6 +19,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.3.0 | 6bb8e22efa | intel | 2022-01-13 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 74 | [215](6bb8e22efa.gaffney.intel.22-01-13.204450.0) | 
 | CICE_6.2.0 | 45183f5c83 | intel | 2021-07-28 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 89, 3 | [149](45183f5c83.gaffney.intel.21-07-28.215243.0) |
 
 #### onyx
