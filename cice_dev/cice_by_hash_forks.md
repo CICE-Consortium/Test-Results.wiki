@@ -16,6 +16,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| mustang | intel20 | CICE_6.3.0 | 2022-01-14 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 215 | [215](6bb8e22efa.mustang.intel20.22-01-14.171746.0) | 
+| mustang | intel19 | CICE_6.3.0 | 2022-01-14 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 215 | [215](6bb8e22efa.mustang.intel19.22-01-14.171746.0) | 
+| mustang | intel18 | CICE_6.3.0 | 2022-01-14 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 215 | [215](6bb8e22efa.mustang.intel18.22-01-14.171746.0) | 
 | gaffney | intel | CICE_6.3.0 | 2022-01-13 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 74 | [215](6bb8e22efa.gaffney.intel.22-01-13.204450.0) | 
 | conda | macos | CICE_6.3.0 | 2022-01-13 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 6 | [6](6bb8e22efa.conda.macos.22-01-13.231649.0) | 
 | izumi | pgi | CICE_6.3.0 | 2022-01-13 | ![#F00000](images/F00000.png) 25, 0 | ![#FFE600](images/FFE600.png) 1, 12 | [78](6bb8e22efa.izumi.pgi.22-01-13.181655.0) | 

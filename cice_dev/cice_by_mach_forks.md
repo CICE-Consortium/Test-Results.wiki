@@ -68,6 +68,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.3.0 | 6bb8e22efa | intel20 | 2022-01-14 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 215 | [215](6bb8e22efa.mustang.intel20.22-01-14.171746.0) | 
+| CICE_6.3.0 | 6bb8e22efa | intel19 | 2022-01-14 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 215 | [215](6bb8e22efa.mustang.intel19.22-01-14.171746.0) | 
+| CICE_6.3.0 | 6bb8e22efa | intel18 | 2022-01-14 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 215 | [215](6bb8e22efa.mustang.intel18.22-01-14.171746.0) | 
 
 #### orion
 
