@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.3.0 | 2022-01-15 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 5, 2 | [152](05f2b5b191.onyx.intel.22-01-15.080212.0) | 
+| onyx | gnu | CICE_6.3.0 | 2022-01-15 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 5, 2 | [152](05f2b5b191.onyx.gnu.22-01-15.080212.0) | 
+| onyx | cray | CICE_6.3.0 | 2022-01-15 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 4, 4 | [152](05f2b5b191.onyx.cray.22-01-15.080212.0) | 
 | onyx | intel | CICE_6.3.0 | 2022-01-10 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 5, 3 | [152](05f2b5b191.onyx.intel.22-01-10.231440.0) | 
 | onyx | gnu | CICE_6.3.0 | 2022-01-10 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 5, 14 | [152](05f2b5b191.onyx.gnu.22-01-10.231440.0) | 
 | onyx | cray | CICE_6.3.0 | 2022-01-10 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 4, 4 | [152](05f2b5b191.onyx.cray.22-01-10.231440.0) | 
