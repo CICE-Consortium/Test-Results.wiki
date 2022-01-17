@@ -93,6 +93,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.3.0 | d56737c27d | intel | 2022-01-14 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 126, 78 | [215](d56737c27d.cori.intel.22-01-14.033442.0) | 
 
 #### gordon
 
