@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.3.0 | 2022-01-24 | ![#F00000](images/F00000.png) 25, 0 | ![#FFE600](images/FFE600.png) 1, 5 | [78](05f2b5b191.izumi.pgi.22-01-24.195321.0) | 
+| izumi | nag | CICE_6.3.0 | 2022-01-24 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 3, 2 | [78](05f2b5b191.izumi.nag.22-01-24.195321.0) | 
+| izumi | intel | CICE_6.3.0 | 2022-01-24 | ![#F00000](images/F00000.png) 35, 0 | ![#FFE600](images/FFE600.png) 0, 35 | [78](05f2b5b191.izumi.intel.22-01-24.195321.0) | 
+| izumi | gnu | CICE_6.3.0 | 2022-01-24 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 1, 2 | [78](05f2b5b191.izumi.gnu.22-01-24.195321.0) | 
 | gaffney | intel | CICE_6.3.0 | 2022-01-22 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [152](05f2b5b191.gaffney.intel.22-01-22.140458.0) | 
 | narwhal | intel | CICE_6.3.0 | 2022-01-23 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 0, 9 | [152](05f2b5b191.narwhal.intel.22-01-23.080315.0) | 
 | narwhal | gnu | CICE_6.3.0 | 2022-01-23 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [152](05f2b5b191.narwhal.gnu.22-01-23.080315.0) | 
