@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | CICE_6.3.0 | 2022-02-05 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [152](05f2b5b191.gaffney.intel.22-02-05.140127.0) | 
 | narwhal | intel | CICE_6.3.0 | 2022-01-30 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 0, 9 | [152](05f2b5b191.narwhal.intel.22-01-30.000027.0) | 
 | narwhal | gnu | CICE_6.3.0 | 2022-01-30 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [152](05f2b5b191.narwhal.gnu.22-01-30.000027.0) | 
 | narwhal | cray | CICE_6.3.0 | 2022-01-30 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [152](05f2b5b191.narwhal.cray.22-01-30.000027.0) | 
