@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | ICEPACK_1.3.0 | 2022-02-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](19d97451df.izumi.pgi.22-02-19.110006.0) | 
+| izumi | nag | ICEPACK_1.3.0 | 2022-02-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](19d97451df.izumi.nag.22-02-19.110006.0) | 
+| izumi | intel | ICEPACK_1.3.0 | 2022-02-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](19d97451df.izumi.intel.22-02-19.110006.0) | 
+| izumi | gnu | ICEPACK_1.3.0 | 2022-02-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [37](19d97451df.izumi.gnu.22-02-19.110006.0) | 
 | cheyenne | pgi | ICEPACK_1.3.0 | 2022-02-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](19d97451df.cheyenne.pgi.22-02-19.095005.0) | 
 | cheyenne | intel | ICEPACK_1.3.0 | 2022-02-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](19d97451df.cheyenne.intel.22-02-19.095005.0) | 
 | cheyenne | gnu | ICEPACK_1.3.0 | 2022-02-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](19d97451df.cheyenne.gnu.22-02-19.095005.0) | 
