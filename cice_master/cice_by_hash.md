@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | CICE_6.3.0 | 2022-02-20 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 63 | [290](d1e972a73b.cheyenne.pgi.22-02-20.032012.0) | 
+| cheyenne | intel | CICE_6.3.0 | 2022-02-20 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 63 | [290](d1e972a73b.cheyenne.intel.22-02-20.032012.0) | 
+| cheyenne | gnu | CICE_6.3.0 | 2022-02-20 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 63 | [290](d1e972a73b.cheyenne.gnu.22-02-20.032012.0) | 
 | narwhal | intel | CICE_6.3.0 | 2022-02-20 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 64 | [215](d1e972a73b.narwhal.intel.22-02-20.083756.0) | 
 | narwhal | gnu | CICE_6.3.0 | 2022-02-20 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 64 | [215](d1e972a73b.narwhal.gnu.22-02-20.083756.0) | 
 | narwhal | cray | CICE_6.3.0 | 2022-02-20 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 64 | [215](d1e972a73b.narwhal.cray.22-02-20.083756.0) | 
