@@ -23,6 +23,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.1 | 76ecd418d2 | intel | 2022-02-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.compy.intel.22-02-25.013621.0) | 
 | ICEPACK_1.3.0 | 34c8e688bf | intel | 2021-09-01 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 4, 4 | [37](34c8e688bf.compy.intel.21-09-01.210110.0) | 
 | ICEPACK_1.2.5 | 5cf223287d | intel | 2021-04-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 33 | [33](5cf223287d.compy.intel.21-04-07.031405.0) |
 
