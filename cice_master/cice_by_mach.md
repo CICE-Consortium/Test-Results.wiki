@@ -68,6 +68,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.3.1 | 8c23df8f3b | intel20 | 2022-02-25 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 7, 208 | [215](8c23df8f3b.mustang.intel20.22-02-25.014236.0) | 
+| CICE_6.3.1 | 8c23df8f3b | intel19 | 2022-02-25 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 7, 208 | [215](8c23df8f3b.mustang.intel19.22-02-25.014236.0) | 
+| CICE_6.3.1 | 8c23df8f3b | intel18 | 2022-02-25 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 7, 208 | [215](8c23df8f3b.mustang.intel18.22-02-25.014236.0) | 
 | CICE_6.3.0 | 6e8972816c | intel20 | 2021-09-03 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 5 | [5](6e8972816c.mustang.intel20.21-09-03.142119.0) | 
 | CICE_6.3.0 | 6e8972816c | intel19 | 2021-09-03 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 5 | [5](6e8972816c.mustang.intel19.21-09-03.142119.0) | 
 | CICE_6.3.0 | 6e8972816c | intel18 | 2021-09-03 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [5](6e8972816c.mustang.intel18.21-09-03.142119.0) | 
