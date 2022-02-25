@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| compy | intel | CICE_6.3.1 | 2022-02-25 | ![#FFE600](images/FFE600.png) 6, 0 | ![#F00000](images/F00000.png) 125, 18 | [153](8c23df8f3b.compy.intel.22-02-25.035031.0) | 
 | orion | intel | CICE_6.3.1 | 2022-02-25 | ![#F00000](images/F00000.png) 136, 0 | ![#FFE600](images/FFE600.png) 7, 207 | [215](8c23df8f3b.orion.intel.22-02-25.011742.0) | 
 | mustang | intel20 | CICE_6.3.1 | 2022-02-25 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 7, 208 | [215](8c23df8f3b.mustang.intel20.22-02-25.014236.0) | 
 | mustang | intel19 | CICE_6.3.1 | 2022-02-25 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 7, 208 | [215](8c23df8f3b.mustang.intel19.22-02-25.014236.0) | 
