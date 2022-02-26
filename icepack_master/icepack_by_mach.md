@@ -254,6 +254,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.1 | 76ecd418d2 | pgi | 2022-02-26 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](76ecd418d2.cheyenne.pgi.22-02-26.095007.0) | 
+| ICEPACK_1.3.1 | 76ecd418d2 | intel | 2022-02-26 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](76ecd418d2.cheyenne.intel.22-02-26.095007.0) | 
+| ICEPACK_1.3.1 | 76ecd418d2 | gnu | 2022-02-26 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](76ecd418d2.cheyenne.gnu.22-02-26.095007.0) | 
 | ICEPACK_1.3.0 | 19d97451df | pgi | 2022-02-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](19d97451df.cheyenne.pgi.22-02-19.095005.0) | 
 | ICEPACK_1.3.0 | 19d97451df | intel | 2022-02-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](19d97451df.cheyenne.intel.22-02-19.095005.0) | 
 | ICEPACK_1.3.0 | 19d97451df | gnu | 2022-02-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](19d97451df.cheyenne.gnu.22-02-19.095005.0) | 
