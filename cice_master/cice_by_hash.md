@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hera | intel | CICE_6.3.1 | 2022-02-28 | ![#FFE600](images/FFE600.png) 5, 0 | ![#F00000](images/F00000.png) 127, 78 | [215](8d7314f28b.hera.intel.22-02-28.200709.0) | 
 | conda | macos | CICE_6.3.1 | 2022-02-28 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](8d7314f28b.conda.macos.22-02-28.165010.0) | 
 | narwhal | intel | CICE_6.3.1 | 2022-02-26 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 4, 2 | [215](8d7314f28b.narwhal.intel.22-02-26.144758.0) | 
 | narwhal | gnu | CICE_6.3.1 | 2022-02-26 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 4, 2 | [215](8d7314f28b.narwhal.gnu.22-02-26.144758.0) | 
