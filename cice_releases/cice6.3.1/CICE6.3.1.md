@@ -8,6 +8,7 @@
 | compy | intel | CICE_6.3.1 | 2022-02-25 | ![#FFE600](images/FFE600.png) 6, 0 | ![#F00000](images/F00000.png) 125, 18 | [153](8c23df8f3b.compy.intel.22-02-25.035031.0) | 
 | conda | macos | CICE_6.3.1 | 2022-02-28 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](8d7314f28b.conda.macos.22-02-28.165010.0) | 
 | cori | intel | CICE_6.3.1 | 2022-02-24 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 129, 16 | [153](8c23df8f3b.cori.intel.22-02-24.164005.0) | 
+| hera | intel | CICE_6.3.1 | 2022-02-28 | ![#FFE600](images/FFE600.png) 5, 0 | ![#F00000](images/F00000.png) 127, 78 | [215](8d7314f28b.hera.intel.22-02-28.200709.0) | 
 | izumi | pgi | CICE_6.3.1 | 2022-02-26 | ![#F00000](images/F00000.png) 25, 0 | ![#FFE600](images/FFE600.png) 3, 5 | [78](8d7314f28b.izumi.pgi.22-02-26.130008.0) | 
 | izumi | nag | CICE_6.3.1 | 2022-02-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 5, 0 | [78](8d7314f28b.izumi.nag.22-02-26.130008.0) | 
 | izumi | intel | CICE_6.3.1 | 2022-02-26 | ![#F00000](images/F00000.png) 35, 0 | ![#FFE600](images/FFE600.png) 2, 35 | [78](8d7314f28b.izumi.intel.22-02-26.130008.0) | 
