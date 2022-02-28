@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | ICEPACK_1.3.1 | 2022-02-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [22](76ecd418d2.conda.macos.22-02-28.162322.0) | 
 | izumi | pgi | ICEPACK_1.3.1 | 2022-02-26 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.izumi.pgi.22-02-26.110006.0) | 
 | izumi | nag | ICEPACK_1.3.1 | 2022-02-26 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.izumi.nag.22-02-26.110006.0) | 
 | izumi | intel | ICEPACK_1.3.1 | 2022-02-26 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.izumi.intel.22-02-26.110006.0) | 
