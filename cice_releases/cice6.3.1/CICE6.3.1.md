@@ -1,13 +1,25 @@
-#### 8c23df8f3b4bbb1c885bcbc1d295cd671ebd9446
+#### 8d7314f28be75ea646f279fa17252b01117a16e3
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | CICE_6.3.1 | 2022-02-26 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 10, 1 | [290](8d7314f28b.cheyenne.pgi.22-02-26.095011.0) | 
+| cheyenne | intel | CICE_6.3.1 | 2022-02-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 1 | [290](8d7314f28b.cheyenne.intel.22-02-26.095011.0) | 
+| cheyenne | gnu | CICE_6.3.1 | 2022-02-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 1 | [290](8d7314f28b.cheyenne.gnu.22-02-26.095011.0) |
 | compy | intel | CICE_6.3.1 | 2022-02-25 | ![#FFE600](images/FFE600.png) 6, 0 | ![#F00000](images/F00000.png) 125, 18 | [153](8c23df8f3b.compy.intel.22-02-25.035031.0) | 
-| orion | intel | CICE_6.3.1 | 2022-02-25 | ![#F00000](images/F00000.png) 136, 0 | ![#FFE600](images/FFE600.png) 7, 207 | [215](8c23df8f3b.orion.intel.22-02-25.011742.0) | 
+| conda | macos | CICE_6.3.1 | 2022-02-28 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](8d7314f28b.conda.macos.22-02-28.165010.0) | 
+| izumi | pgi | CICE_6.3.1 | 2022-02-26 | ![#F00000](images/F00000.png) 25, 0 | ![#FFE600](images/FFE600.png) 3, 5 | [78](8d7314f28b.izumi.pgi.22-02-26.130008.0) | 
+| izumi | nag | CICE_6.3.1 | 2022-02-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 5, 0 | [78](8d7314f28b.izumi.nag.22-02-26.130008.0) | 
+| izumi | intel | CICE_6.3.1 | 2022-02-26 | ![#F00000](images/F00000.png) 35, 0 | ![#FFE600](images/FFE600.png) 2, 35 | [78](8d7314f28b.izumi.intel.22-02-26.130008.0) | 
+| izumi | gnu | CICE_6.3.1 | 2022-02-26 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 2, 2 | [78](8d7314f28b.izumi.gnu.22-02-26.130008.0) | 
+| koehr | intel | CICE_6.3.1 | 2022-02-24 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 7, 208 | [215](8c23df8f3b.koehr.intel.22-02-24.163932.0) |
 | mustang | intel20 | CICE_6.3.1 | 2022-02-25 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 7, 208 | [215](8c23df8f3b.mustang.intel20.22-02-25.014236.0) | 
 | mustang | intel19 | CICE_6.3.1 | 2022-02-25 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 7, 208 | [215](8c23df8f3b.mustang.intel19.22-02-25.014236.0) | 
 | mustang | intel18 | CICE_6.3.1 | 2022-02-25 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 7, 208 | [215](8c23df8f3b.mustang.intel18.22-02-25.014236.0) |
-| koehr | intel | CICE_6.3.1 | 2022-02-24 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 7, 208 | [215](8c23df8f3b.koehr.intel.22-02-24.163932.0) |
+| narwhal | intel | CICE_6.3.1 | 2022-02-26 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 4, 2 | [215](8d7314f28b.narwhal.intel.22-02-26.144758.0) | 
+| narwhal | gnu | CICE_6.3.1 | 2022-02-26 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 4, 2 | [215](8d7314f28b.narwhal.gnu.22-02-26.144758.0) | 
+| narwhal | cray | CICE_6.3.1 | 2022-02-26 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 12, 3 | [215](8d7314f28b.narwhal.cray.22-02-26.144758.0) | 
+| narwhal | aocc | CICE_6.3.1 | 2022-02-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 4, 0 | [215](8d7314f28b.narwhal.aocc.22-02-26.144758.0) | 
+| orion | intel | CICE_6.3.1 | 2022-02-25 | ![#F00000](images/F00000.png) 136, 0 | ![#FFE600](images/FFE600.png) 7, 207 | [215](8c23df8f3b.orion.intel.22-02-25.011742.0) | 
 
 
 - cheyenne : SGI ICE XA Xeon E5-2697V4 Broadwell
