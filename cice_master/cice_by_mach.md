@@ -317,6 +317,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.3.1 | 8d7314f28b | intel | 2022-03-10 | ![#F00000](images/F00000.png) 186, 0 | ![#FFE600](images/FFE600.png) 4, 211 | [215](8d7314f28b.koehr.intel.22-03-10.205750.0) | 
 | CICE_6.3.0 | 6e8972816c | intel | 2021-09-01 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 7, 144 | [151](6e8972816c.koehr.intel.21-09-01.222100.0) | 
 
 #### cheyenne

@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | intel | CICE_6.3.1 | 2022-03-10 | ![#F00000](images/F00000.png) 186, 0 | ![#FFE600](images/FFE600.png) 4, 211 | [215](8d7314f28b.koehr.intel.22-03-10.205750.0) | 
 | izumi | pgi | CICE_6.3.1 | 2022-03-05 | ![#F00000](images/F00000.png) 25, 0 | ![#FFE600](images/FFE600.png) 1, 5 | [78](8d7314f28b.izumi.pgi.22-03-05.130010.0) | 
 | izumi | nag | CICE_6.3.1 | 2022-03-05 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 3, 0 | [78](8d7314f28b.izumi.nag.22-03-05.130010.0) | 
 | izumi | intel | CICE_6.3.1 | 2022-03-05 | ![#F00000](images/F00000.png) 35, 0 | ![#FFE600](images/FFE600.png) 0, 35 | [78](8d7314f28b.izumi.intel.22-03-05.130010.0) | 
