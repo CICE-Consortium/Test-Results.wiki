@@ -122,6 +122,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.3.1 | c5d3a71e0f | pgi | 2022-03-14 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 41 | [471](c5d3a71e0f.cheyenne.pgi.22-03-14.212559.0) | 
+| CICE_6.3.1 | c5d3a71e0f | intel | 2022-03-14 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 41 | [471](c5d3a71e0f.cheyenne.intel.22-03-14.212559.0) | 
+| CICE_6.3.1 | c5d3a71e0f | gnu | 2022-03-14 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 41 | [471](c5d3a71e0f.cheyenne.gnu.22-03-14.212559.0) | 
 | CICE_6.3.1 | 090aa9280b | pgi | 2022-03-09 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 89, 159 | [433](090aa9280b.cheyenne.pgi.22-03-09.210830.0) | 
 | CICE_6.3.1 | 090aa9280b | intel | 2022-03-09 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 51, 159 | [433](090aa9280b.cheyenne.intel.22-03-09.210830.0) | 
 | CICE_6.3.1 | 090aa9280b | gnu | 2022-03-09 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 51, 159 | [433](090aa9280b.cheyenne.gnu.22-03-09.210830.0) | 
