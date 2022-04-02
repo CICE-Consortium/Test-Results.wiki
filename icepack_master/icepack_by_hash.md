@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.3.1 | 2022-04-02 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [37](76ecd418d2.onyx.intel.22-04-02.050052.0) | 
+| onyx | gnu | ICEPACK_1.3.1 | 2022-04-02 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [37](76ecd418d2.onyx.gnu.22-04-02.050052.0) | 
+| onyx | cray | ICEPACK_1.3.1 | 2022-04-02 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [37](76ecd418d2.onyx.cray.22-04-02.050052.0) | 
 | onyx | intel | ICEPACK_1.3.1 | 2022-03-27 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [37](76ecd418d2.onyx.intel.22-03-27.182025.0) | 
 | onyx | gnu | ICEPACK_1.3.1 | 2022-03-27 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [37](76ecd418d2.onyx.gnu.22-03-27.182025.0) | 
 | onyx | cray | ICEPACK_1.3.1 | 2022-03-27 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [37](76ecd418d2.onyx.cray.22-03-27.182025.0) | 
