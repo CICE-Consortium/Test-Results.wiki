@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| orion | intel | CICE_6.3.1 | 2022-04-14 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 10 | [369](6ff1a713a5.orion.intel.22-04-14.030817.0) | 
 | cori | intel | CICE_6.3.1 | 2022-04-11 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 32, 213 | [369](6ff1a713a5.cori.intel.22-04-11.160744.0) | 
 | narwhal | intel | CICE_6.3.1 | 2022-04-12 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 10, 359 | [369](6ff1a713a5.narwhal.intel.22-04-12.230014.0) | 
 | narwhal | gnu | CICE_6.3.1 | 2022-04-12 | ![#FFE600](images/FFE600.png) 8, 0 | ![#FFE600](images/FFE600.png) 10, 359 | [369](6ff1a713a5.narwhal.gnu.22-04-12.230014.0) | 

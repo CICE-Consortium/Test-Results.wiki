@@ -101,6 +101,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.3.1 | 6ff1a713a5 | intel | 2022-04-14 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 10 | [369](6ff1a713a5.orion.intel.22-04-14.030817.0) | 
 
 #### hera
 
