@@ -1,3 +1,9 @@
+#### a3592a7c7d1290da6af3050a78af0a7a77500dce
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hera | intel | CICE_6.3.1 | 2022-04-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 1, 5 | [369](a3592a7c7d.hera.intel.22-04-15.205644.0) |
+
 #### 6ff1a713a55889713077b5125245756f49e74b85
 
 | machine | envname | version | date | test fail | comp fail | total |
