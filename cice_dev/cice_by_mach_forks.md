@@ -17,6 +17,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.3.1 | a3592a7c7d | intel | 2022-04-16 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 40, 167 | [369](a3592a7c7d.koehr.intel.22-04-16.163318.0) | 
 | CICE_6.3.1 | 8c23df8f3b | intel | 2022-02-24 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 7, 208 | [215](8c23df8f3b.koehr.intel.22-02-24.163932.0) |
 
 #### narwhal
