@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.3.1 | 2022-04-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.onyx.intel.22-04-23.100253.0) | 
+| onyx | gnu | ICEPACK_1.3.1 | 2022-04-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.onyx.gnu.22-04-23.100253.0) | 
+| onyx | cray | ICEPACK_1.3.1 | 2022-04-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.onyx.cray.22-04-23.100253.0) | 
 | koehr | pgi | ICEPACK_1.3.1 | 2022-04-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.koehr.pgi.22-04-23.110005.0) | 
 | koehr | intel | ICEPACK_1.3.1 | 2022-04-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.koehr.intel.22-04-23.110005.0) | 
 | koehr | gnu | ICEPACK_1.3.1 | 2022-04-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.koehr.gnu.22-04-23.110005.0) | 
