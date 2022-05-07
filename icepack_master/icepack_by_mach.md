@@ -514,6 +514,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.1 | 76ecd418d2 | pgi | 2022-05-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.izumi.pgi.22-05-07.100006.0) | 
+| ICEPACK_1.3.1 | 76ecd418d2 | nag | 2022-05-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.izumi.nag.22-05-07.100006.0) | 
+| ICEPACK_1.3.1 | 76ecd418d2 | intel | 2022-05-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.izumi.intel.22-05-07.100006.0) | 
+| ICEPACK_1.3.1 | 76ecd418d2 | gnu | 2022-05-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.izumi.gnu.22-05-07.100006.0) | 
 | ICEPACK_1.3.1 | 76ecd418d2 | pgi | 2022-04-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.izumi.pgi.22-04-30.100006.0) | 
 | ICEPACK_1.3.1 | 76ecd418d2 | nag | 2022-04-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.izumi.nag.22-04-30.100006.0) | 
 | ICEPACK_1.3.1 | 76ecd418d2 | intel | 2022-04-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.izumi.intel.22-04-30.100006.0) | 
