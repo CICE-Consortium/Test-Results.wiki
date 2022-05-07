@@ -338,6 +338,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.3.1 | 8d7314f28b | intel | 2022-05-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [215](8d7314f28b.koehr.intel.22-05-07.130010.0) | 
 | CICE_6.3.1 | 8d7314f28b | intel | 2022-04-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [215](8d7314f28b.koehr.intel.22-04-30.130010.0) | 
 | CICE_6.3.1 | 8d7314f28b | intel | 2022-04-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [215](8d7314f28b.koehr.intel.22-04-16.130011.0) | 
 | CICE_6.3.1 | 8d7314f28b | intel | 2022-04-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [215](8d7314f28b.koehr.intel.22-04-02.130013.0) | 

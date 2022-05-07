@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | intel | CICE_6.3.1 | 2022-05-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [215](8d7314f28b.koehr.intel.22-05-07.130010.0) | 
 | onyx | intel | CICE_6.3.1 | 2022-04-30 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 5, 6 | [215](8d7314f28b.onyx.intel.22-04-30.180256.0) | 
 | onyx | gnu | CICE_6.3.1 | 2022-04-30 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 5, 3 | [215](8d7314f28b.onyx.gnu.22-04-30.180256.0) | 
 | onyx | cray | CICE_6.3.1 | 2022-04-30 | ![#FFE600](images/FFE600.png) 12, 0 | ![#FFE600](images/FFE600.png) 4, 12 | [215](8d7314f28b.onyx.cray.22-04-30.180256.0) | 
