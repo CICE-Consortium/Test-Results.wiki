@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hera | intel | CICE_6.3.1 | 2022-05-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [369](078aab4844.hera.intel.22-05-10.203559.0) | 
 | narwhal | intel | CICE_6.3.1 | 2022-05-10 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 10, 359 | [369](078aab4844.narwhal.intel.22-05-10.202605.0) | 
 | narwhal | gnu | CICE_6.3.1 | 2022-05-10 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 10, 359 | [369](078aab4844.narwhal.gnu.22-05-10.202605.0) | 
 | narwhal | cray | CICE_6.3.1 | 2022-05-10 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 12, 357 | [369](078aab4844.narwhal.cray.22-05-10.202605.0) | 
