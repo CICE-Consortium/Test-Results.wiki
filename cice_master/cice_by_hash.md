@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| orion | intel | CICE_6.3.1 | 2022-05-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [369](078aab4844.orion.intel.22-05-10.203433.0) | 
 | onyx | intel | CICE_6.3.1 | 2022-05-10 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFA500](images/FFA500.png) 44, 171 | [369](078aab4844.onyx.intel.22-05-10.171924.0) | 
 | onyx | gnu | CICE_6.3.1 | 2022-05-10 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 45, 169 | [369](078aab4844.onyx.gnu.22-05-10.171924.0) | 
 | onyx | cray | CICE_6.3.1 | 2022-05-10 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFA500](images/FFA500.png) 55, 172 | [369](078aab4844.onyx.cray.22-05-10.171924.0) |
