@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| mustang | intel20 | CICE_6.3.1 | 2022-05-10 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 40, 167 | [369](078aab4844.mustang.intel20.22-05-10.203212.0) | 
+| mustang | intel19 | CICE_6.3.1 | 2022-05-10 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 40, 167 | [369](078aab4844.mustang.intel19.22-05-10.203212.0) | 
+| mustang | intel18 | CICE_6.3.1 | 2022-05-10 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 40, 167 | [369](078aab4844.mustang.intel18.22-05-10.203212.0) | 
 | compy | intel | CICE_6.3.1 | 2022-05-10 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 27, 217 | [369](078aab4844.compy.intel.22-05-10.203903.0) | 
 | hera | intel | CICE_6.3.1 | 2022-05-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [369](078aab4844.hera.intel.22-05-10.203559.0) | 
 | narwhal | intel | CICE_6.3.1 | 2022-05-10 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 10, 359 | [369](078aab4844.narwhal.intel.22-05-10.202605.0) | 
