@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | intel | CICE_6.3.1 | 2022-05-14 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [369](078aab4844.koehr.intel.22-05-14.130013.0) | 
 | narwhal | intel | CICE_6.3.1 | 2022-05-14 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [369](078aab4844.narwhal.intel.22-05-14.101549.0) | 
 | narwhal | gnu | CICE_6.3.1 | 2022-05-14 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [369](078aab4844.narwhal.gnu.22-05-14.101549.0) | 
 | narwhal | cray | CICE_6.3.1 | 2022-05-14 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 2, 3 | [369](078aab4844.narwhal.cray.22-05-14.101549.0) | 
