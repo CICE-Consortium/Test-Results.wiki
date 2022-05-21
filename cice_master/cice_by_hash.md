@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| narwhal | intel | CICE_6.3.1 | 2022-05-21 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 10 | [371](be8709bd73.narwhal.intel.22-05-21.125740.0) | 
+| narwhal | gnu | CICE_6.3.1 | 2022-05-21 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 10 | [371](be8709bd73.narwhal.gnu.22-05-21.125740.0) | 
+| narwhal | cray | CICE_6.3.1 | 2022-05-21 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 2, 12 | [371](be8709bd73.narwhal.cray.22-05-21.125740.0) | 
+| narwhal | aocc | CICE_6.3.1 | 2022-05-21 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 8 | [371](be8709bd73.narwhal.aocc.22-05-21.125740.0) | 
 | izumi | pgi | CICE_6.3.1 | 2022-05-21 | ![#F00000](images/F00000.png) 27, 0 | ![#FFE600](images/FFE600.png) 1, 9 | [85](be8709bd73.izumi.pgi.22-05-21.120008.0) | 
 | izumi | nag | CICE_6.3.1 | 2022-05-21 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 9, 2 | [85](be8709bd73.izumi.nag.22-05-21.120008.0) | 
 | izumi | intel | CICE_6.3.1 | 2022-05-21 | ![#F00000](images/F00000.png) 35, 0 | ![#FFE600](images/FFE600.png) 0, 37 | [85](be8709bd73.izumi.intel.22-05-21.120008.0) | 
