@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.3.1 | 2022-06-04 | ![#F00000](images/F00000.png) 26, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [85](7705e139b0.izumi.pgi.22-06-04.120008.0) | 
+| izumi | nag | CICE_6.3.1 | 2022-06-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 9, 6 | [85](7705e139b0.izumi.nag.22-06-04.120008.0) | 
+| izumi | intel | CICE_6.3.1 | 2022-06-04 | ![#F00000](images/F00000.png) 35, 0 | ![#FFE600](images/FFE600.png) 1, 37 | [85](7705e139b0.izumi.intel.22-06-04.120008.0) | 
+| izumi | gnu | CICE_6.3.1 | 2022-06-04 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 1, 4 | [85](7705e139b0.izumi.gnu.22-06-04.120008.0) | 
 | koehr | intel | CICE_6.3.1 | 2022-06-04 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [371](7705e139b0.koehr.intel.22-06-04.130011.0) | 
 | narwhal | intel | CICE_6.3.1 | 2022-06-04 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [371](7705e139b0.narwhal.intel.22-06-04.100126.0) | 
 | narwhal | gnu | CICE_6.3.1 | 2022-06-04 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [371](7705e139b0.narwhal.gnu.22-06-04.100126.0) | 
