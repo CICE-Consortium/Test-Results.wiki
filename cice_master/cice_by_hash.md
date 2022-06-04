@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| narwhal | intel | CICE_6.3.1 | 2022-06-04 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [371](7705e139b0.narwhal.intel.22-06-04.100126.0) | 
+| narwhal | gnu | CICE_6.3.1 | 2022-06-04 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [371](7705e139b0.narwhal.gnu.22-06-04.100126.0) | 
+| narwhal | cray | CICE_6.3.1 | 2022-06-04 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 2, 5 | [371](7705e139b0.narwhal.cray.22-06-04.100126.0) | 
+| narwhal | aocc | CICE_6.3.1 | 2022-06-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [371](7705e139b0.narwhal.aocc.22-06-04.100126.0) | 
 | cheyenne | pgi | CICE_6.3.1 | 2022-06-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [452](7705e139b0.cheyenne.pgi.22-06-04.085010.0) | 
 | cheyenne | intel | CICE_6.3.1 | 2022-06-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](7705e139b0.cheyenne.intel.22-06-04.085010.0) | 
 | cheyenne | gnu | CICE_6.3.1 | 2022-06-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](7705e139b0.cheyenne.gnu.22-06-04.085010.0) | 
