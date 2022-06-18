@@ -46,6 +46,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.1 | 76ecd418d2 | intel | 2022-06-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.onyx.intel.22-06-18.050916.1) | 
+| ICEPACK_1.3.1 | 76ecd418d2 | gnu | 2022-06-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.onyx.gnu.22-06-18.050916.1) | 
+| ICEPACK_1.3.1 | 76ecd418d2 | cray | 2022-06-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.onyx.cray.22-06-18.050916.1) | 
 | ICEPACK_1.3.1 | 76ecd418d2 | intel | 2022-06-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.onyx.intel.22-06-18.050916.0) | 
 | ICEPACK_1.3.1 | 76ecd418d2 | gnu | 2022-06-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.onyx.gnu.22-06-18.050916.0) | 
 | ICEPACK_1.3.1 | 76ecd418d2 | cray | 2022-06-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](76ecd418d2.onyx.cray.22-06-18.050916.0) | 
