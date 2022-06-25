@@ -20,6 +20,10 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.3.1 | 471c010e4b | intel | 2022-06-25 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [371](471c010e4b.narwhal.intel.22-06-25.100050.0) | 
+| CICE_6.3.1 | 471c010e4b | gnu | 2022-06-25 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [371](471c010e4b.narwhal.gnu.22-06-25.100050.0) | 
+| CICE_6.3.1 | 471c010e4b | cray | 2022-06-25 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 10, 3 | [371](471c010e4b.narwhal.cray.22-06-25.100050.0) | 
+| CICE_6.3.1 | 471c010e4b | aocc | 2022-06-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [371](471c010e4b.narwhal.aocc.22-06-25.100050.0) | 
 | CICE_6.3.1 | 7705e139b0 | intel | 2022-06-18 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [371](7705e139b0.narwhal.intel.22-06-18.100105.0) | 
 | CICE_6.3.1 | 7705e139b0 | gnu | 2022-06-18 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [371](7705e139b0.narwhal.gnu.22-06-18.100105.0) | 
 | CICE_6.3.1 | 7705e139b0 | cray | 2022-06-18 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 1, 3 | [371](7705e139b0.narwhal.cray.22-06-18.100105.0) | 
