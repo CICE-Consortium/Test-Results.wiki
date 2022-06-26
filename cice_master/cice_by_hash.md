@@ -13,9 +13,6 @@
 | cheyenne | pgi | CICE_6.3.1 | 2022-06-25 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [452](471c010e4b.cheyenne.pgi.22-06-25.085008.0) | 
 | cheyenne | intel | CICE_6.3.1 | 2022-06-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](471c010e4b.cheyenne.intel.22-06-25.085008.0) | 
 | cheyenne | gnu | CICE_6.3.1 | 2022-06-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](471c010e4b.cheyenne.gnu.22-06-25.085008.0) | 
-| onyx | intel | CICE_6.3.1 | 2022-06-25 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 10, 8 | [371](471c010e4b.onyx.intel.22-06-25.070047.1) | 
-| onyx | gnu | CICE_6.3.1 | 2022-06-25 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 10, 5 | [371](471c010e4b.onyx.gnu.22-06-25.070047.1) | 
-| onyx | cray | CICE_6.3.1 | 2022-06-25 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 19, 10 | [371](471c010e4b.onyx.cray.22-06-25.070047.1) | 
 | onyx | intel | CICE_6.3.1 | 2022-06-25 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 10, 8 | [371](471c010e4b.onyx.intel.22-06-25.070047.0) | 
 | onyx | gnu | CICE_6.3.1 | 2022-06-25 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 10, 5 | [371](471c010e4b.onyx.gnu.22-06-25.070047.0) | 
 | onyx | cray | CICE_6.3.1 | 2022-06-25 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 19, 10 | [371](471c010e4b.onyx.cray.22-06-25.070047.0) |
@@ -35,9 +32,6 @@
 | narwhal | gnu | CICE_6.3.1 | 2022-06-18 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [371](7705e139b0.narwhal.gnu.22-06-18.100105.0) | 
 | narwhal | cray | CICE_6.3.1 | 2022-06-18 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 1, 3 | [371](7705e139b0.narwhal.cray.22-06-18.100105.0) | 
 | narwhal | aocc | CICE_6.3.1 | 2022-06-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [371](7705e139b0.narwhal.aocc.22-06-18.100105.0) | 
-| onyx | intel | CICE_6.3.1 | 2022-06-18 | ![#FFE600](images/FFE600.png) 8, 0 | ![#FFE600](images/FFE600.png) 10, 12 | [371](7705e139b0.onyx.intel.22-06-18.070100.1) | 
-| onyx | gnu | CICE_6.3.1 | 2022-06-18 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 10, 10 | [371](7705e139b0.onyx.gnu.22-06-18.070100.1) | 
-| onyx | cray | CICE_6.3.1 | 2022-06-18 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 9, 10 | [371](7705e139b0.onyx.cray.22-06-18.070100.1) | 
 | onyx | intel | CICE_6.3.1 | 2022-06-18 | ![#FFE600](images/FFE600.png) 8, 0 | ![#FFE600](images/FFE600.png) 10, 12 | [371](7705e139b0.onyx.intel.22-06-18.070100.0) | 
 | onyx | gnu | CICE_6.3.1 | 2022-06-18 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 10, 10 | [371](7705e139b0.onyx.gnu.22-06-18.070100.0) | 
 | onyx | cray | CICE_6.3.1 | 2022-06-18 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 9, 10 | [371](7705e139b0.onyx.cray.22-06-18.070100.0) | 
@@ -52,9 +46,6 @@
 | narwhal | gnu | CICE_6.3.1 | 2022-06-11 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [371](7705e139b0.narwhal.gnu.22-06-11.103524.0) | 
 | narwhal | cray | CICE_6.3.1 | 2022-06-11 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 3, 4 | [371](7705e139b0.narwhal.cray.22-06-11.103524.0) | 
 | narwhal | aocc | CICE_6.3.1 | 2022-06-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [371](7705e139b0.narwhal.aocc.22-06-11.103524.0) | 
-| onyx | intel | CICE_6.3.1 | 2022-06-11 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 10, 10 | [371](7705e139b0.onyx.intel.22-06-11.070046.1) | 
-| onyx | gnu | CICE_6.3.1 | 2022-06-11 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 10, 7 | [371](7705e139b0.onyx.gnu.22-06-11.070046.1) | 
-| onyx | cray | CICE_6.3.1 | 2022-06-11 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 10, 12 | [371](7705e139b0.onyx.cray.22-06-11.070046.1) | 
 | onyx | intel | CICE_6.3.1 | 2022-06-11 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 10, 10 | [371](7705e139b0.onyx.intel.22-06-11.070046.0) | 
 | onyx | gnu | CICE_6.3.1 | 2022-06-11 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 10, 7 | [371](7705e139b0.onyx.gnu.22-06-11.070046.0) | 
 | onyx | cray | CICE_6.3.1 | 2022-06-11 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 10, 12 | [371](7705e139b0.onyx.cray.22-06-11.070046.0) | 
@@ -73,17 +64,11 @@
 | onyx | intel | CICE_6.3.1 | 2022-06-04 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 10, 8 | [371](7705e139b0.onyx.intel.22-06-04.070033.1) | 
 | onyx | gnu | CICE_6.3.1 | 2022-06-04 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 10, 6 | [371](7705e139b0.onyx.gnu.22-06-04.070033.1) | 
 | onyx | cray | CICE_6.3.1 | 2022-06-04 | ![#FFE600](images/FFE600.png) 12, 0 | ![#FFE600](images/FFE600.png) 9, 12 | [371](7705e139b0.onyx.cray.22-06-04.070033.1) | 
-| onyx | intel | CICE_6.3.1 | 2022-06-04 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 10, 8 | [371](7705e139b0.onyx.intel.22-06-04.070033.0) | 
-| onyx | gnu | CICE_6.3.1 | 2022-06-04 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 10, 6 | [371](7705e139b0.onyx.gnu.22-06-04.070033.0) | 
-| onyx | cray | CICE_6.3.1 | 2022-06-04 | ![#FFE600](images/FFE600.png) 12, 0 | ![#FFE600](images/FFE600.png) 9, 12 | [371](7705e139b0.onyx.cray.22-06-04.070033.0) |
 
 #### 317b8623c36c85650233b8987222a6625aaa26f5
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
-| onyx | intel | CICE_6.3.1 | 2022-05-28 | ![#FFE600](images/FFE600.png) 8, 0 | ![#FFE600](images/FFE600.png) 10, 11 | [371](317b8623c3.onyx.intel.22-05-28.214547.1) | 
-| onyx | gnu | CICE_6.3.1 | 2022-05-28 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 10, 18 | [371](317b8623c3.onyx.gnu.22-05-28.214547.1) | 
-| onyx | cray | CICE_6.3.1 | 2022-05-28 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 10, 10 | [371](317b8623c3.onyx.cray.22-05-28.214547.1) | 
 | onyx | intel | CICE_6.3.1 | 2022-05-28 | ![#FFE600](images/FFE600.png) 8, 0 | ![#FFE600](images/FFE600.png) 10, 11 | [371](317b8623c3.onyx.intel.22-05-28.214547.0) | 
 | onyx | gnu | CICE_6.3.1 | 2022-05-28 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 10, 18 | [371](317b8623c3.onyx.gnu.22-05-28.214547.0) | 
 | onyx | cray | CICE_6.3.1 | 2022-05-28 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 10, 10 | [371](317b8623c3.onyx.cray.22-05-28.214547.0) | 
