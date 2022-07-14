@@ -1,3 +1,9 @@
+#### 7705e139b04444bd18a9df5cb4718c8ad097d2a8
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| ppp6 | intel | CICE_6.3.1 | 2022-07-05 | ![#FFE600](images/FFE600.png) 1, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 56 | [56](7705e139b0.ppp6.intel.22-07-05.214859.0) |
+
 #### 7d89041e5381de5239ac8ee9ab47465c1f810f1e
 
 | machine | envname | version | date | test fail | comp fail | total |
