@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.3.1 | 2022-07-23 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 11, 10 | [372](21bd95be4f.onyx.intel.22-07-23.070038.0) | 
+| onyx | gnu | CICE_6.3.1 | 2022-07-23 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 11, 2 | [372](21bd95be4f.onyx.gnu.22-07-23.070038.0) | 
+| onyx | cray | CICE_6.3.1 | 2022-07-23 | ![#FFE600](images/FFE600.png) 13, 0 | ![#FFE600](images/FFE600.png) 10, 13 | [372](21bd95be4f.onyx.cray.22-07-23.070038.0) | 
 | narwhal | intel | CICE_6.3.1 | 2022-07-16 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 1, 2 | [372](21bd95be4f.narwhal.intel.22-07-16.104900.0) | 
 | narwhal | gnu | CICE_6.3.1 | 2022-07-16 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 1, 2 | [372](21bd95be4f.narwhal.gnu.22-07-16.104900.0) | 
 | narwhal | cray | CICE_6.3.1 | 2022-07-16 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 1, 4 | [372](21bd95be4f.narwhal.cray.22-07-16.104900.0) | 
