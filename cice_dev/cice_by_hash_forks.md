@@ -1,3 +1,9 @@
+#### 7b5538dd9a14a4707aa4cb2f6e0cae4ae79d116e
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| badger | intel | CICE_6.3.1 | 2022-07-28 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 8, 38 | [87](7b5538dd9a.badger.intel.22-07-28.174752.0) |
+
 #### 7705e139b04444bd18a9df5cb4718c8ad097d2a8
 
 | machine | envname | version | date | test fail | comp fail | total |
