@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.3.1 | 2022-08-03 | ![#F00000](images/F00000.png) 26, 0 | ![#FFA500](images/FFA500.png) 10, 5 | [86](26db2c3564.izumi.pgi.22-08-03.191800.0) | 
+| izumi | nag | CICE_6.3.1 | 2022-08-03 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 20, 0 | [86](26db2c3564.izumi.nag.22-08-03.191800.0) | 
+| izumi | intel | CICE_6.3.1 | 2022-08-03 | ![#F00000](images/F00000.png) 35, 0 | ![#FFA500](images/FFA500.png) 12, 35 | [86](26db2c3564.izumi.intel.22-08-03.191800.0) | 
+| izumi | gnu | CICE_6.3.1 | 2022-08-03 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 10, 2 | [86](26db2c3564.izumi.gnu.22-08-03.191800.0) | 
 | orion | intel | CICE_6.3.1 | 2022-08-03 | ![#FFE600](images/FFE600.png) 5, 0 | ![#F00000](images/F00000.png) 127, 13 | [372](26db2c3564.orion.intel.22-08-03.210908.0) | 
 | compy | intel | CICE_6.3.1 | 2022-08-03 | ![#FFE600](images/FFE600.png) 13, 0 | ![#F00000](images/F00000.png) 126, 22 | [372](26db2c3564.compy.intel.22-08-03.195603.0) | 
 | hera | intel | CICE_6.3.1 | 2022-08-03 | ![#FFE600](images/FFE600.png) 5, 0 | ![#F00000](images/F00000.png) 127, 13 | [372](26db2c3564.hera.intel.22-08-03.195756.0) | 
