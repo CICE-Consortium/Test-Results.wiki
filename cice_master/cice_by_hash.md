@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| narwhal | intel | CICE_6.3.1 | 2022-08-02 | ![#FFE600](images/FFE600.png) 7, 0 | ![#F00000](images/F00000.png) 130, 7 | [372](26db2c3564.narwhal.intel.22-08-02.181148.0) | 
+| narwhal | gnu | CICE_6.3.1 | 2022-08-02 | ![#FFE600](images/FFE600.png) 7, 0 | ![#F00000](images/F00000.png) 130, 7 | [372](26db2c3564.narwhal.gnu.22-08-02.181148.0) | 
+| narwhal | cray | CICE_6.3.1 | 2022-08-02 | ![#FFE600](images/FFE600.png) 8, 0 | ![#F00000](images/F00000.png) 128, 8 | [372](26db2c3564.narwhal.cray.22-08-02.181148.0) | 
+| narwhal | aocc | CICE_6.3.1 | 2022-08-02 | ![#FFE600](images/FFE600.png) 7, 0 | ![#F00000](images/F00000.png) 128, 7 | [372](26db2c3564.narwhal.aocc.22-08-02.181148.0) | 
 | onyx | intel | CICE_6.3.1 | 2022-08-02 | ![#FFE600](images/FFE600.png) 13, 0 | ![#F00000](images/F00000.png) 138, 13 | [372](26db2c3564.onyx.intel.22-08-02.221415.0) | 
 | onyx | gnu | CICE_6.3.1 | 2022-08-02 | ![#FFE600](images/FFE600.png) 9, 0 | ![#F00000](images/F00000.png) 140, 9 | [372](26db2c3564.onyx.gnu.22-08-02.221415.0) | 
 | onyx | cray | CICE_6.3.1 | 2022-08-02 | ![#FFE600](images/FFE600.png) 17, 0 | ![#F00000](images/F00000.png) 138, 17 | [372](26db2c3564.onyx.cray.22-08-02.221415.0) | 
