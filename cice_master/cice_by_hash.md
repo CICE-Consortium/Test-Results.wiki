@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | CICE_6.3.1 | 2022-08-03 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [6](26db2c3564.conda.macos.22-08-03.204252.0) | 
 | koehr | intel | CICE_6.3.1 | 2022-08-03 | ![#FFE600](images/FFE600.png) 5, 0 | ![#F00000](images/F00000.png) 129, 9 | [372](26db2c3564.koehr.intel.22-08-03.200156.0) | 
 | narwhal | intel | CICE_6.3.1 | 2022-08-02 | ![#FFE600](images/FFE600.png) 7, 0 | ![#F00000](images/F00000.png) 130, 7 | [372](26db2c3564.narwhal.intel.22-08-02.181148.0) | 
 | narwhal | gnu | CICE_6.3.1 | 2022-08-02 | ![#FFE600](images/FFE600.png) 7, 0 | ![#F00000](images/F00000.png) 130, 7 | [372](26db2c3564.narwhal.gnu.22-08-02.181148.0) | 
