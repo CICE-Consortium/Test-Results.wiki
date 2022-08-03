@@ -18,6 +18,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.3.1 | 66ec2d1789 | gnu | 2022-08-02 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 11 | [71](66ec2d1789.ppp6.gnu.22-08-02.165521.0) | 
 | CICE_6.3.1 | 7705e139b0 | intel | 2022-07-05 | ![#FFE600](images/FFE600.png) 1, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 56 | [56](7705e139b0.ppp6.intel.22-07-05.214859.0) |
 
 #### koehr

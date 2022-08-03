@@ -1,3 +1,9 @@
+#### 66ec2d17895a967f29d7449ad908d2c01e641372
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| ppp6 | gnu | CICE_6.3.1 | 2022-08-02 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 11 | [71](66ec2d1789.ppp6.gnu.22-08-02.165521.0) |
+
 #### 063a7f2151ec20571d641af0552f4ea182acb9b6
 
 | machine | envname | version | date | test fail | comp fail | total |
