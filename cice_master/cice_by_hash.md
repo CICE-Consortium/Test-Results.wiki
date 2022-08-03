@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| orion | intel | CICE_6.3.1 | 2022-08-03 | ![#FFE600](images/FFE600.png) 5, 0 | ![#F00000](images/F00000.png) 127, 13 | [372](26db2c3564.orion.intel.22-08-03.210908.0) | 
 | compy | intel | CICE_6.3.1 | 2022-08-03 | ![#FFE600](images/FFE600.png) 13, 0 | ![#F00000](images/F00000.png) 126, 22 | [372](26db2c3564.compy.intel.22-08-03.195603.0) | 
 | hera | intel | CICE_6.3.1 | 2022-08-03 | ![#FFE600](images/FFE600.png) 5, 0 | ![#F00000](images/F00000.png) 127, 13 | [372](26db2c3564.hera.intel.22-08-03.195756.0) | 
 | conda | macos | CICE_6.3.1 | 2022-08-03 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [6](26db2c3564.conda.macos.22-08-03.204252.0) | 
