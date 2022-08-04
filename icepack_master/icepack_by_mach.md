@@ -376,6 +376,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.2 | 4fea17c15f | pgi | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](4fea17c15f.cheyenne.pgi.22-08-04.153638.0) | 
+| ICEPACK_1.3.2 | 4fea17c15f | intel | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](4fea17c15f.cheyenne.intel.22-08-04.153638.0) | 
+| ICEPACK_1.3.2 | 4fea17c15f | gnu | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](4fea17c15f.cheyenne.gnu.22-08-04.153638.0) | 
 | ICEPACK_1.3.1 | 3cb1746a20 | pgi | 2022-07-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 4, 1 | [38](3cb1746a20.cheyenne.pgi.22-07-31.162833.0) | 
 | ICEPACK_1.3.1 | 3cb1746a20 | intel | 2022-07-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 4, 1 | [38](3cb1746a20.cheyenne.intel.22-07-31.162833.0) | 
 | ICEPACK_1.3.1 | 3cb1746a20 | gnu | 2022-07-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 4, 1 | [38](3cb1746a20.cheyenne.gnu.22-07-31.162833.0) | 
