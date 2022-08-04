@@ -1,3 +1,9 @@
+#### 4fea17c15fb63e1424cd71c0ef4365e2135d32db
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | ICEPACK_1.3.2 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [21](4fea17c15f.conda.macos.22-08-04.154204.0) |
+
 #### fb27afa62efd1462f35c929e464500332ff49f27
 
 | machine | envname | version | date | test fail | comp fail | total |
