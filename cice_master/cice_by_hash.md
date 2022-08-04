@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| orion | intel | CICE_6.4.0 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 47, 5 | [372](5a1701c005.orion.intel.22-08-04.204355.0) | 
 | conda | macos | CICE_6.4.0 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [6](5a1701c005.conda.macos.22-08-04.204111.0) |
 
 #### 26db2c3564cab0098e8536922a37a38beeb9ad66
