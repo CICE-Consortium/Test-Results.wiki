@@ -1,3 +1,9 @@
+#### 5a1701c005a71e1537eafc16e0aeef9e0caebc72
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | CICE_6.4.0 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [6](5a1701c005.conda.macos.22-08-04.204111.0) |
+
 #### 26db2c3564cab0098e8536922a37a38beeb9ad66
 
 | machine | envname | version | date | test fail | comp fail | total |
