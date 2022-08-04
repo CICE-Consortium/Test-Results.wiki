@@ -302,6 +302,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.2 | 4fea17c15f | pgi | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](4fea17c15f.koehr.pgi.22-08-04.154048.0) | 
+| ICEPACK_1.3.2 | 4fea17c15f | intel | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](4fea17c15f.koehr.intel.22-08-04.154048.0) | 
+| ICEPACK_1.3.2 | 4fea17c15f | gnu | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](4fea17c15f.koehr.gnu.22-08-04.154048.0) | 
 | ICEPACK_1.3.1 | fb27afa62e | pgi | 2022-08-03 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 4, 0 | [36](fb27afa62e.koehr.pgi.22-08-03.200115.0) | 
 | ICEPACK_1.3.1 | fb27afa62e | intel | 2022-08-03 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 4, 0 | [36](fb27afa62e.koehr.intel.22-08-03.200115.0) | 
 | ICEPACK_1.3.1 | fb27afa62e | gnu | 2022-08-03 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 4, 0 | [36](fb27afa62e.koehr.gnu.22-08-03.200115.0) | 
