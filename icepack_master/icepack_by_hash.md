@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| compy | intel | ICEPACK_1.3.2 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 4, 0 | [36](4fea17c15f.compy.intel.22-08-04.153814.1) | 
 | compy | intel | ICEPACK_1.3.2 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 4, 0 | [36](4fea17c15f.compy.intel.22-08-04.153814.0) | 
 | conda | macos | ICEPACK_1.3.2 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [21](4fea17c15f.conda.macos.22-08-04.154204.0) |
 
