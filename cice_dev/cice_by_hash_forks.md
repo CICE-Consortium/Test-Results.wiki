@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| ppp6 | gnu | CICE_6.3.1 | 2022-08-02 | ![#FFA500](images/FFA500.png) 11, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 71 | [71](66ec2d1789.ppp6.gnu.22-08-02.150321.0) | 
 | ppp6 | gnu | CICE_6.3.1 | 2022-08-02 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 11 | [71](66ec2d1789.ppp6.gnu.22-08-02.165521.0) |
 
 #### 063a7f2151ec20571d641af0552f4ea182acb9b6
