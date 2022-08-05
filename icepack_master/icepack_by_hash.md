@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | ICEPACK_1.3.2 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 4, 0 | [36](4fea17c15f.cori.intel.22-08-04.153952.0) | 
 | onyx | intel | ICEPACK_1.3.2 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](4fea17c15f.onyx.intel.22-08-04.181424.0) | 
 | onyx | gnu | ICEPACK_1.3.2 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](4fea17c15f.onyx.gnu.22-08-04.181424.0) | 
 | onyx | cray | ICEPACK_1.3.2 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](4fea17c15f.onyx.cray.22-08-04.181424.0) | 
