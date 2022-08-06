@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | CICE_6.4.0 | 2022-08-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 47, 10 | [372](5a1701c005.cori.intel.22-08-04.204800.0) | 
 | cheyenne | pgi | CICE_6.4.0 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 45, 8 | [453](5a1701c005.cheyenne.pgi.22-08-04.204330.0) |
 | cheyenne | intel | CICE_6.4.0 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 47, 5 | [453](5a1701c005.cheyenne.intel.22-08-04.204330.0) |
 | cheyenne | gnu | CICE_6.4.0 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 47, 5 | [453](5a1701c005.cheyenne.gnu.22-08-04.204330.0) |
@@ -13,6 +14,9 @@
 | izumi | intel | CICE_6.4.0 | 2022-08-04 | ![#F00000](images/F00000.png) 35, 0 | ![#FFE600](images/FFE600.png) 1, 35 | [86](5a1701c005.izumi.intel.22-08-04.204317.0) |
 | izumi | gnu | CICE_6.4.0 | 2022-08-04 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [86](5a1701c005.izumi.gnu.22-08-04.204317.0) |
 | koehr | intel | CICE_6.4.0 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 47, 5 | [372](5a1701c005.koehr.intel.22-08-04.204218.0) |
+| mustang | intel20 | CICE_6.4.0 | 2022-08-05 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 47, 5 | [372](5a1701c005.mustang.intel20.22-08-05.082655.0) | 
+| mustang | intel19 | CICE_6.4.0 | 2022-08-05 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 47, 5 | [372](5a1701c005.mustang.intel19.22-08-05.082655.0) | 
+| mustang | intel18 | CICE_6.4.0 | 2022-08-05 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 47, 5 | [372](5a1701c005.mustang.intel18.22-08-05.082655.0) | 
 | narwhal | intel | CICE_6.4.0 | 2022-08-04 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 47, 7 | [372](5a1701c005.narwhal.intel.22-08-04.211052.0) |
 | narwhal | gnu | CICE_6.4.0 | 2022-08-04 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 47, 7 | [372](5a1701c005.narwhal.gnu.22-08-04.211052.0) |
 | narwhal | cray | CICE_6.4.0 | 2022-08-04 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFA500](images/FFA500.png) 46, 8 | [372](5a1701c005.narwhal.cray.22-08-04.211052.0) |
