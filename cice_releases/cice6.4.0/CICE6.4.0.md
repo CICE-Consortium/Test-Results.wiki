@@ -2,12 +2,12 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
-| cori | intel | CICE_6.4.0 | 2022-08-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 47, 10 | [372](5a1701c005.cori.intel.22-08-04.204800.0) | 
 | cheyenne | pgi | CICE_6.4.0 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 45, 8 | [453](5a1701c005.cheyenne.pgi.22-08-04.204330.0) |
 | cheyenne | intel | CICE_6.4.0 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 47, 5 | [453](5a1701c005.cheyenne.intel.22-08-04.204330.0) |
 | cheyenne | gnu | CICE_6.4.0 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 47, 5 | [453](5a1701c005.cheyenne.gnu.22-08-04.204330.0) |
 | compy | intel | CICE_6.4.0 | 2022-08-04 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFA500](images/FFA500.png) 48, 14 | [372](5a1701c005.compy.intel.22-08-04.204319.0) |
 | conda | macos | CICE_6.4.0 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [6](5a1701c005.conda.macos.22-08-04.204111.0) |
+| cori | intel | CICE_6.4.0 | 2022-08-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 47, 10 | [372](5a1701c005.cori.intel.22-08-04.204800.0) | 
 | hera | intel | CICE_6.4.0 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 47, 5 | [372](5a1701c005.hera.intel.22-08-04.204646.0) |
 | izumi | pgi | CICE_6.4.0 | 2022-08-04 | ![#F00000](images/F00000.png) 26, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [86](5a1701c005.izumi.pgi.22-08-04.204317.0) |
 | izumi | nag | CICE_6.4.0 | 2022-08-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 9, 0 | [86](5a1701c005.izumi.nag.22-08-04.204317.0) |
