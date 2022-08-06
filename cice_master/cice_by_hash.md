@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| mustang | intel20 | CICE_6.4.0 | 2022-08-05 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 47, 5 | [372](5a1701c005.mustang.intel20.22-08-05.082655.0) | 
+| mustang | intel19 | CICE_6.4.0 | 2022-08-05 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 47, 5 | [372](5a1701c005.mustang.intel19.22-08-05.082655.0) | 
+| mustang | intel18 | CICE_6.4.0 | 2022-08-05 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 47, 5 | [372](5a1701c005.mustang.intel18.22-08-05.082655.0) | 
 | narwhal | intel | CICE_6.4.0 | 2022-08-04 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 47, 7 | [372](5a1701c005.narwhal.intel.22-08-04.211052.0) | 
 | narwhal | gnu | CICE_6.4.0 | 2022-08-04 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 47, 7 | [372](5a1701c005.narwhal.gnu.22-08-04.211052.0) | 
 | narwhal | cray | CICE_6.4.0 | 2022-08-04 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFA500](images/FFA500.png) 46, 8 | [372](5a1701c005.narwhal.cray.22-08-04.211052.0) | 
