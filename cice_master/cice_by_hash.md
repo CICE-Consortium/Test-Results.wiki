@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | CICE_6.4.0 | 2022-08-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 47, 10 | [372](5a1701c005.cori.intel.22-08-04.204800.0) | 
 | mustang | intel20 | CICE_6.4.0 | 2022-08-05 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 47, 5 | [372](5a1701c005.mustang.intel20.22-08-05.082655.0) | 
 | mustang | intel19 | CICE_6.4.0 | 2022-08-05 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 47, 5 | [372](5a1701c005.mustang.intel19.22-08-05.082655.0) | 
 | mustang | intel18 | CICE_6.4.0 | 2022-08-05 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 47, 5 | [372](5a1701c005.mustang.intel18.22-08-05.082655.0) | 
