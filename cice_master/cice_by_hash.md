@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.4.0 | 2022-08-06 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 11, 6 | [372](5a1701c005.onyx.intel.22-08-06.070057.0) | 
+| onyx | gnu | CICE_6.4.0 | 2022-08-06 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 11, 2 | [372](5a1701c005.onyx.gnu.22-08-06.070057.0) | 
+| onyx | cray | CICE_6.4.0 | 2022-08-06 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 10, 10 | [372](5a1701c005.onyx.cray.22-08-06.070057.0) | 
 | cori | intel | CICE_6.4.0 | 2022-08-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 47, 10 | [372](5a1701c005.cori.intel.22-08-04.204800.0) | 
 | mustang | intel20 | CICE_6.4.0 | 2022-08-05 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 47, 5 | [372](5a1701c005.mustang.intel20.22-08-05.082655.0) | 
 | mustang | intel19 | CICE_6.4.0 | 2022-08-05 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 47, 5 | [372](5a1701c005.mustang.intel19.22-08-05.082655.0) | 
