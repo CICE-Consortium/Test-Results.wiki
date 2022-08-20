@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | ICEPACK_1.3.2 | 2022-08-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](e82e3d105b.cheyenne.pgi.22-08-20.085005.0) | 
+| cheyenne | intel | ICEPACK_1.3.2 | 2022-08-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](e82e3d105b.cheyenne.intel.22-08-20.085005.0) | 
+| cheyenne | gnu | ICEPACK_1.3.2 | 2022-08-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](e82e3d105b.cheyenne.gnu.22-08-20.085005.0) | 
 | onyx | intel | ICEPACK_1.3.2 | 2022-08-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](e82e3d105b.onyx.intel.22-08-20.072107.0) | 
 | onyx | gnu | ICEPACK_1.3.2 | 2022-08-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](e82e3d105b.onyx.gnu.22-08-20.072107.0) | 
 | onyx | cray | ICEPACK_1.3.2 | 2022-08-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](e82e3d105b.onyx.cray.22-08-20.072107.0) |
