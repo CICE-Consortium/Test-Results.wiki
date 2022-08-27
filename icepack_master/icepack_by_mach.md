@@ -681,6 +681,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.2 | 4c7b9b52ce | pgi | 2022-08-27 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 8 | [36](4c7b9b52ce.izumi.pgi.22-08-27.100006.0) | 
+| ICEPACK_1.3.2 | 4c7b9b52ce | nag | 2022-08-27 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [36](4c7b9b52ce.izumi.nag.22-08-27.100006.0) | 
+| ICEPACK_1.3.2 | 4c7b9b52ce | intel | 2022-08-27 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 8 | [36](4c7b9b52ce.izumi.intel.22-08-27.100006.0) | 
+| ICEPACK_1.3.2 | 4c7b9b52ce | gnu | 2022-08-27 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [36](4c7b9b52ce.izumi.gnu.22-08-27.100006.0) | 
 | ICEPACK_1.3.2 | e82e3d105b | pgi | 2022-08-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](e82e3d105b.izumi.pgi.22-08-20.100006.0) | 
 | ICEPACK_1.3.2 | e82e3d105b | nag | 2022-08-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](e82e3d105b.izumi.nag.22-08-20.100006.0) | 
 | ICEPACK_1.3.2 | e82e3d105b | intel | 2022-08-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](e82e3d105b.izumi.intel.22-08-20.100006.0) | 
