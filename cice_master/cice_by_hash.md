@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.4.0 | 2022-09-18 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 11, 7 | [381](007fbff9b1.onyx.intel.22-09-18.033325.0) | 
+| onyx | gnu | CICE_6.4.0 | 2022-09-18 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 11, 4 | [381](007fbff9b1.onyx.gnu.22-09-18.033325.0) | 
+| onyx | cray | CICE_6.4.0 | 2022-09-18 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 10, 11 | [381](007fbff9b1.onyx.cray.22-09-18.033325.0) | 
 | izumi | pgi | CICE_6.4.0 | 2022-09-17 | ![#F00000](images/F00000.png) 26, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [86](007fbff9b1.izumi.pgi.22-09-17.120009.0) | 
 | izumi | nag | CICE_6.4.0 | 2022-09-17 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 9, 0 | [86](007fbff9b1.izumi.nag.22-09-17.120009.0) | 
 | izumi | intel | CICE_6.4.0 | 2022-09-17 | ![#F00000](images/F00000.png) 35, 0 | ![#FFE600](images/FFE600.png) 1, 35 | [86](007fbff9b1.izumi.intel.22-09-17.120009.0) | 
