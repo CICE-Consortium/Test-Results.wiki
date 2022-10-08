@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | ICEPACK_1.3.2 | 2022-10-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](124f03a7e7.izumi.pgi.22-10-08.100007.0) | 
+| izumi | nag | ICEPACK_1.3.2 | 2022-10-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](124f03a7e7.izumi.nag.22-10-08.100007.0) | 
+| izumi | intel | ICEPACK_1.3.2 | 2022-10-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](124f03a7e7.izumi.intel.22-10-08.100007.0) | 
+| izumi | gnu | ICEPACK_1.3.2 | 2022-10-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](124f03a7e7.izumi.gnu.22-10-08.100007.0) | 
 | koehr | pgi | ICEPACK_1.3.2 | 2022-10-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](124f03a7e7.koehr.pgi.22-10-08.110007.0) | 
 | koehr | intel | ICEPACK_1.3.2 | 2022-10-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](124f03a7e7.koehr.intel.22-10-08.110007.0) | 
 | koehr | gnu | ICEPACK_1.3.2 | 2022-10-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](124f03a7e7.koehr.gnu.22-10-08.110007.0) | 
