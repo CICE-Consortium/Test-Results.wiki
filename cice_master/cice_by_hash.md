@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | intel | CICE_6.4.0 | 2022-10-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [382](422117fc5d.koehr.intel.22-10-08.130012.0) | 
 | cheyenne | pgi | CICE_6.4.0 | 2022-10-08 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [463](422117fc5d.cheyenne.pgi.22-10-08.085008.0) | 
 | cheyenne | intel | CICE_6.4.0 | 2022-10-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [463](422117fc5d.cheyenne.intel.22-10-08.085008.0) | 
 | cheyenne | gnu | CICE_6.4.0 | 2022-10-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [463](422117fc5d.cheyenne.gnu.22-10-08.085008.0) |
