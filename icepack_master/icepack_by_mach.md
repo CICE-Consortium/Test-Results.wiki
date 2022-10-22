@@ -333,6 +333,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.2 | b77d51c3ae | pgi | 2022-10-22 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](b77d51c3ae.koehr.pgi.22-10-22.110007.0) | 
+| ICEPACK_1.3.2 | b77d51c3ae | intel | 2022-10-22 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](b77d51c3ae.koehr.intel.22-10-22.110007.0) | 
+| ICEPACK_1.3.2 | b77d51c3ae | gnu | 2022-10-22 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](b77d51c3ae.koehr.gnu.22-10-22.110007.0) | 
 | ICEPACK_1.3.2 | 3fb5f0ec5e | pgi | 2022-10-15 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](3fb5f0ec5e.koehr.pgi.22-10-15.110006.0) | 
 | ICEPACK_1.3.2 | 3fb5f0ec5e | intel | 2022-10-15 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](3fb5f0ec5e.koehr.intel.22-10-15.110006.0) | 
 | ICEPACK_1.3.2 | 3fb5f0ec5e | gnu | 2022-10-15 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](3fb5f0ec5e.koehr.gnu.22-10-15.110006.0) | 
