@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.4.0 | 2022-10-29 | ![#FFE600](images/FFE600.png) 8, 0 | ![#FFE600](images/FFE600.png) 1, 11 | [376](db2d7a9f92.onyx.intel.22-10-29.070228.0) | 
+| onyx | gnu | CICE_6.4.0 | 2022-10-29 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [376](db2d7a9f92.onyx.gnu.22-10-29.070228.0) | 
+| onyx | cray | CICE_6.4.0 | 2022-10-29 | ![#FFE600](images/FFE600.png) 11, 0 | ![#FFE600](images/FFE600.png) 0, 11 | [376](db2d7a9f92.onyx.cray.22-10-29.070228.0) | 
 | narwhal | intelhpcx | CICE_6.4.0 | 2022-10-27 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 11, 365 | [376](db2d7a9f92.narwhal.intelhpcx.22-10-27.191705.0) | 
 | narwhal | intel | CICE_6.4.0 | 2022-10-27 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 13, 363 | [376](db2d7a9f92.narwhal.intel.22-10-27.191705.0) | 
 | narwhal | gnu | CICE_6.4.0 | 2022-10-27 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 297, 12 | [376](db2d7a9f92.narwhal.gnu.22-10-27.191705.0) | 
