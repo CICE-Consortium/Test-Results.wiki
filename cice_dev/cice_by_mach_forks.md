@@ -1,3 +1,10 @@
+#### gust
+
+| version | hash | envname | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.0 | db2d7a9f92 | intel | 2022-10-29 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 13, 358 | [376](db2d7a9f92.gust.intel.22-10-29.041715.0) | 
+| CICE_6.4.0 | db2d7a9f92 | cray | 2022-10-29 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 13, 358 | [376](db2d7a9f92.gust.cray.22-10-29.041715.0) |
+
 * [badger](#badger)
 * [cheyenne](#cheyenne)
 * [compy](#compy)

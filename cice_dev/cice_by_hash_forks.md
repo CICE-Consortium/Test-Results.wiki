@@ -1,3 +1,10 @@
+#### db2d7a9f92ba8e7d53c3e85d67623b787fba09c5
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gust | intel | CICE_6.4.0 | 2022-10-29 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 13, 358 | [376](db2d7a9f92.gust.intel.22-10-29.041715.0) | 
+| gust | cray | CICE_6.4.0 | 2022-10-29 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 13, 358 | [376](db2d7a9f92.gust.cray.22-10-29.041715.0) |
+
 #### 218c05125c9632886db26abeb0d4ec7ded72a6ef
 
 | machine | envname | version | date | test fail | comp fail | total |
