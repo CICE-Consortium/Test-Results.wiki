@@ -159,6 +159,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.0 | 4935c98e1f | pgi | 2022-11-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](4935c98e1f.cheyenne.pgi.22-11-11.193613.0) | 
+| CICE_6.4.0 | 4935c98e1f | intel | 2022-11-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](4935c98e1f.cheyenne.intel.22-11-11.193613.0) | 
+| CICE_6.4.0 | 4935c98e1f | gnu | 2022-11-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](4935c98e1f.cheyenne.gnu.22-11-11.193613.0) | 
 | CICE_6.4.0 | db254c11ba | pgi | 2022-11-05 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [457](db254c11ba.cheyenne.pgi.22-11-05.050637.0) | 
 | CICE_6.4.0 | db254c11ba | intel | 2022-11-05 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [457](db254c11ba.cheyenne.intel.22-11-05.050637.0) | 
 | CICE_6.4.0 | db254c11ba | gnu | 2022-11-05 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [457](db254c11ba.cheyenne.gnu.22-11-05.050637.0) | 
