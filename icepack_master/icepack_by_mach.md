@@ -49,6 +49,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.2 | b77d51c3ae | intel | 2022-11-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](b77d51c3ae.onyx.intel.22-11-12.060857.0) | 
+| ICEPACK_1.3.2 | b77d51c3ae | gnu | 2022-11-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](b77d51c3ae.onyx.gnu.22-11-12.060857.0) | 
+| ICEPACK_1.3.2 | b77d51c3ae | cray | 2022-11-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](b77d51c3ae.onyx.cray.22-11-12.060857.0) | 
 | ICEPACK_1.3.2 | b77d51c3ae | intel | 2022-11-05 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](b77d51c3ae.onyx.intel.22-11-05.144237.0) | 
 | ICEPACK_1.3.2 | b77d51c3ae | gnu | 2022-11-05 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](b77d51c3ae.onyx.gnu.22-11-05.144237.0) | 
 | ICEPACK_1.3.2 | b77d51c3ae | cray | 2022-11-05 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](b77d51c3ae.onyx.cray.22-11-05.144237.0) | 
