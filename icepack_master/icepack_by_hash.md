@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | ICEPACK_1.3.2 | 2022-11-12 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [40](b77d51c3ae.cheyenne.pgi.22-11-12.095005.0) | 
+| cheyenne | intel | ICEPACK_1.3.2 | 2022-11-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](b77d51c3ae.cheyenne.intel.22-11-12.095005.0) | 
+| cheyenne | gnu | ICEPACK_1.3.2 | 2022-11-12 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [40](b77d51c3ae.cheyenne.gnu.22-11-12.095005.0) | 
 | onyx | intel | ICEPACK_1.3.2 | 2022-11-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](b77d51c3ae.onyx.intel.22-11-12.060857.0) | 
 | onyx | gnu | ICEPACK_1.3.2 | 2022-11-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](b77d51c3ae.onyx.gnu.22-11-12.060857.0) | 
 | onyx | cray | ICEPACK_1.3.2 | 2022-11-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](b77d51c3ae.onyx.cray.22-11-12.060857.0) | 
