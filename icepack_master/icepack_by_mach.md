@@ -458,6 +458,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.2 | ef0efc7866 | intel | 2022-11-15 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](ef0efc7866.cheyenne.intel.22-11-15.203413.0) | 
 | ICEPACK_1.3.2 | b77d51c3ae | pgi | 2022-11-12 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [40](b77d51c3ae.cheyenne.pgi.22-11-12.095005.0) | 
 | ICEPACK_1.3.2 | b77d51c3ae | intel | 2022-11-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](b77d51c3ae.cheyenne.intel.22-11-12.095005.0) | 
 | ICEPACK_1.3.2 | b77d51c3ae | gnu | 2022-11-12 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [40](b77d51c3ae.cheyenne.gnu.22-11-12.095005.0) | 
