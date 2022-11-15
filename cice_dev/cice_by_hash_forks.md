@@ -1,3 +1,9 @@
+#### a28d12c14b9e8231f2edee093c009c215cda908d
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | CICE_6.4.0 | 2022-11-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 25 | [481](a28d12c14b.cheyenne.intel.22-11-15.173951.0) |
+
 #### 4935c98e1ff45eb1b7850cea5639028ef636c60d
 
 | machine | envname | version | date | test fail | comp fail | total |

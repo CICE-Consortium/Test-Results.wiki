@@ -159,6 +159,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.0 | a28d12c14b | intel | 2022-11-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 25 | [481](a28d12c14b.cheyenne.intel.22-11-15.173951.0) | 
 | CICE_6.4.0 | 4935c98e1f | pgi | 2022-11-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](4935c98e1f.cheyenne.pgi.22-11-11.193613.0) | 
 | CICE_6.4.0 | 4935c98e1f | intel | 2022-11-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](4935c98e1f.cheyenne.intel.22-11-11.193613.0) | 
 | CICE_6.4.0 | 4935c98e1f | gnu | 2022-11-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](4935c98e1f.cheyenne.gnu.22-11-11.193613.0) | 
