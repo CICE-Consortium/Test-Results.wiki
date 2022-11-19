@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | ICEPACK_1.3.2 | 2022-11-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [38](493373809c.cheyenne.pgi.22-11-19.095005.0) | 
+| cheyenne | intel | ICEPACK_1.3.2 | 2022-11-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](493373809c.cheyenne.intel.22-11-19.095005.0) | 
+| cheyenne | gnu | ICEPACK_1.3.2 | 2022-11-19 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [38](493373809c.cheyenne.gnu.22-11-19.095005.0) | 
 | koehr | pgi | ICEPACK_1.3.2 | 2022-11-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](493373809c.koehr.pgi.22-11-19.110029.0) | 
 | koehr | intel | ICEPACK_1.3.2 | 2022-11-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](493373809c.koehr.intel.22-11-19.110029.0) | 
 | koehr | gnu | ICEPACK_1.3.2 | 2022-11-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](493373809c.koehr.gnu.22-11-19.110029.0) | 
