@@ -9,9 +9,6 @@
 | cheyenne | pgi | CICE_6.4.0 | 2022-11-19 | ![#FFE600](images/FFE600.png) 8, 0 | ![#FFE600](images/FFE600.png) 7, 33 | [481](ed4855e6c2.cheyenne.pgi.22-11-19.095009.0) | 
 | cheyenne | intel | CICE_6.4.0 | 2022-11-19 | ![#FFE600](images/FFE600.png) 8, 0 | ![#FFE600](images/FFE600.png) 7, 32 | [481](ed4855e6c2.cheyenne.intel.22-11-19.095009.0) | 
 | cheyenne | gnu | CICE_6.4.0 | 2022-11-19 | ![#FFE600](images/FFE600.png) 8, 0 | ![#FFE600](images/FFE600.png) 7, 33 | [481](ed4855e6c2.cheyenne.gnu.22-11-19.095009.0) | 
-| onyx | intel | CICE_6.4.0 | 2022-11-19 | ![#FFE600](images/FFE600.png) 22, 0 | ![#FFE600](images/FFE600.png) 7, 47 | [400](ed4855e6c2.onyx.intel.22-11-19.080056.0) | 
-| onyx | gnu | CICE_6.4.0 | 2022-11-19 | ![#FFE600](images/FFE600.png) 11, 0 | ![#FFE600](images/FFE600.png) 7, 35 | [400](ed4855e6c2.onyx.gnu.22-11-19.080056.0) | 
-| onyx | cray | CICE_6.4.0 | 2022-11-19 | ![#FFE600](images/FFE600.png) 22, 0 | ![#FFE600](images/FFE600.png) 7, 47 | [400](ed4855e6c2.onyx.cray.22-11-19.080056.0) |
 
 #### 99daf6942b78a57275261a1299ed4e3988708788
 
