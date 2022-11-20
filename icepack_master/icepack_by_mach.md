@@ -464,6 +464,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.2 | cabfe0f111 | pgi | 2022-11-20 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [38](cabfe0f111.cheyenne.pgi.22-11-20.182556.1) | 
+| ICEPACK_1.3.2 | cabfe0f111 | intel | 2022-11-20 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [38](cabfe0f111.cheyenne.intel.22-11-20.182556.1) | 
+| ICEPACK_1.3.2 | cabfe0f111 | gnu | 2022-11-20 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [38](cabfe0f111.cheyenne.gnu.22-11-20.182556.1) | 
 | ICEPACK_1.3.2 | cabfe0f111 | pgi | 2022-11-20 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [38](cabfe0f111.cheyenne.pgi.22-11-20.182556.0) | 
 | ICEPACK_1.3.2 | cabfe0f111 | intel | 2022-11-20 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [38](cabfe0f111.cheyenne.intel.22-11-20.182556.0) | 
 | ICEPACK_1.3.2 | cabfe0f111 | gnu | 2022-11-20 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [38](cabfe0f111.cheyenne.gnu.22-11-20.182556.0) | 
