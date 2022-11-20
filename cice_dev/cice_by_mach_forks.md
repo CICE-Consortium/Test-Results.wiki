@@ -159,6 +159,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.0 | ed4855e6c2 | gnu | 2022-11-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [472](ed4855e6c2.cheyenne.gnu.22-11-20.004320.0) | 
 | CICE_6.4.0 | c176d3aa6d | pgi | 2022-11-17 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 25 | [481](c176d3aa6d.cheyenne.pgi.22-11-17.165014.0) | 
 | CICE_6.4.0 | c176d3aa6d | intel | 2022-11-17 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 24 | [481](c176d3aa6d.cheyenne.intel.22-11-17.165014.0) | 
 | CICE_6.4.0 | c176d3aa6d | gnu | 2022-11-17 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 25 | [481](c176d3aa6d.cheyenne.gnu.22-11-17.165014.0) | 
