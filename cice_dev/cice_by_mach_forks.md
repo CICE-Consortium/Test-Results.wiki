@@ -159,6 +159,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.0 | d14a3a79b2 | pgi | 2022-11-21 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 399, 0 | [472](d14a3a79b2.cheyenne.pgi.22-11-21.030208.0) | 
+| CICE_6.4.0 | d14a3a79b2 | intel | 2022-11-21 | ![#FFE600](images/FFE600.png) 1, 0 | ![#F00000](images/F00000.png) 396, 3 | [472](d14a3a79b2.cheyenne.intel.22-11-21.030208.0) | 
+| CICE_6.4.0 | d14a3a79b2 | gnu | 2022-11-21 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 399, 0 | [472](d14a3a79b2.cheyenne.gnu.22-11-21.030208.0) | 
 | CICE_6.4.0 | d735df9d9b | pgi | 2022-11-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [472](d735df9d9b.cheyenne.pgi.22-11-20.035820.0) | 
 | CICE_6.4.0 | d735df9d9b | intel | 2022-11-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [472](d735df9d9b.cheyenne.intel.22-11-20.035820.0) | 
 | CICE_6.4.0 | ed4855e6c2 | gnu | 2022-11-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [472](ed4855e6c2.cheyenne.gnu.22-11-20.004320.0) | 
