@@ -348,6 +348,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.2 | cabfe0f111 | pgi | 2022-11-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [36](cabfe0f111.koehr.pgi.22-11-26.110007.0) | 
+| ICEPACK_1.3.2 | cabfe0f111 | intel | 2022-11-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [36](cabfe0f111.koehr.intel.22-11-26.110007.0) | 
+| ICEPACK_1.3.2 | cabfe0f111 | gnu | 2022-11-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [36](cabfe0f111.koehr.gnu.22-11-26.110007.0) | 
 | ICEPACK_1.3.2 | 493373809c | pgi | 2022-11-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](493373809c.koehr.pgi.22-11-19.110029.0) | 
 | ICEPACK_1.3.2 | 493373809c | intel | 2022-11-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](493373809c.koehr.intel.22-11-19.110029.0) | 
 | ICEPACK_1.3.2 | 493373809c | gnu | 2022-11-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](493373809c.koehr.gnu.22-11-19.110029.0) | 

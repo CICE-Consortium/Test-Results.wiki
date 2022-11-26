@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | pgi | ICEPACK_1.3.2 | 2022-11-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [36](cabfe0f111.koehr.pgi.22-11-26.110007.0) | 
+| koehr | intel | ICEPACK_1.3.2 | 2022-11-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [36](cabfe0f111.koehr.intel.22-11-26.110007.0) | 
+| koehr | gnu | ICEPACK_1.3.2 | 2022-11-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [36](cabfe0f111.koehr.gnu.22-11-26.110007.0) | 
 | onyx | intel | ICEPACK_1.3.2 | 2022-11-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [36](cabfe0f111.onyx.intel.22-11-26.062206.0) | 
 | onyx | gnu | ICEPACK_1.3.2 | 2022-11-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [36](cabfe0f111.onyx.gnu.22-11-26.062206.0) | 
 | onyx | cray | ICEPACK_1.3.2 | 2022-11-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [36](cabfe0f111.onyx.cray.22-11-26.062206.0) | 
