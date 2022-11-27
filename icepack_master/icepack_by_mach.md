@@ -799,6 +799,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.2 | cabfe0f111 | pgi | 2022-11-26 | ![#F00000](images/F00000.png) 34, 0 | ![#FFE600](images/FFE600.png) 0, 34 | [36](cabfe0f111.izumi.pgi.22-11-26.110007.0) | 
+| ICEPACK_1.3.2 | cabfe0f111 | nag | 2022-11-26 | ![#F00000](images/F00000.png) 34, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 36 | [36](cabfe0f111.izumi.nag.22-11-26.110007.0) | 
+| ICEPACK_1.3.2 | cabfe0f111 | intel | 2022-11-26 | ![#F00000](images/F00000.png) 34, 0 | ![#FFE600](images/FFE600.png) 0, 34 | [36](cabfe0f111.izumi.intel.22-11-26.110007.0) | 
+| ICEPACK_1.3.2 | cabfe0f111 | gnu | 2022-11-26 | ![#F00000](images/F00000.png) 34, 0 | ![#FFE600](images/FFE600.png) 0, 34 | [36](cabfe0f111.izumi.gnu.22-11-26.110007.0) | 
 | ICEPACK_1.3.2 | 493373809c | pgi | 2022-11-19 | ![#F00000](images/F00000.png) 34, 0 | ![#FFE600](images/FFE600.png) 0, 34 | [36](493373809c.izumi.pgi.22-11-19.110008.0) | 
 | ICEPACK_1.3.2 | 493373809c | nag | 2022-11-19 | ![#F00000](images/F00000.png) 34, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 36 | [36](493373809c.izumi.nag.22-11-19.110008.0) | 
 | ICEPACK_1.3.2 | 493373809c | intel | 2022-11-19 | ![#F00000](images/F00000.png) 34, 0 | ![#FFE600](images/FFE600.png) 0, 34 | [36](493373809c.izumi.intel.22-11-19.110008.0) | 
