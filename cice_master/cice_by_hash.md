@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.4.0 | 2022-11-26 | ![#F00000](images/F00000.png) 71, 0 | ![#FFE600](images/FFE600.png) 0, 71 | [86](cb58257857.izumi.pgi.22-11-26.130010.0) | 
+| izumi | nag | CICE_6.4.0 | 2022-11-26 | ![#F00000](images/F00000.png) 71, 0 | ![#FFE600](images/FFE600.png) 3, 71 | [86](cb58257857.izumi.nag.22-11-26.130010.0) | 
+| izumi | intel | CICE_6.4.0 | 2022-11-26 | ![#F00000](images/F00000.png) 72, 0 | ![#FFE600](images/FFE600.png) 0, 72 | [86](cb58257857.izumi.intel.22-11-26.130010.0) | 
+| izumi | gnu | CICE_6.4.0 | 2022-11-26 | ![#F00000](images/F00000.png) 71, 0 | ![#FFE600](images/FFE600.png) 0, 71 | [86](cb58257857.izumi.gnu.22-11-26.130010.0) | 
 | cheyenne | pgi | CICE_6.4.0 | 2022-11-26 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [472](cb58257857.cheyenne.pgi.22-11-26.095037.0) | 
 | cheyenne | intel | CICE_6.4.0 | 2022-11-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [472](cb58257857.cheyenne.intel.22-11-26.095037.0) | 
 | cheyenne | gnu | CICE_6.4.0 | 2022-11-26 | ![#FFE600](images/FFE600.png) 8, 0 | ![#FFE600](images/FFE600.png) 0, 8 | [472](cb58257857.cheyenne.gnu.22-11-26.095037.0) | 
