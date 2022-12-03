@@ -49,6 +49,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.2 | 5999551399 | intel | 2022-12-03 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [36](5999551399.onyx.intel.22-12-03.070141.0) | 
+| ICEPACK_1.3.2 | 5999551399 | gnu | 2022-12-03 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [36](5999551399.onyx.gnu.22-12-03.070141.0) | 
+| ICEPACK_1.3.2 | 5999551399 | cray | 2022-12-03 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [36](5999551399.onyx.cray.22-12-03.070141.0) | 
 | ICEPACK_1.3.2 | cabfe0f111 | intel | 2022-11-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [36](cabfe0f111.onyx.intel.22-11-26.062206.0) | 
 | ICEPACK_1.3.2 | cabfe0f111 | gnu | 2022-11-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [36](cabfe0f111.onyx.gnu.22-11-26.062206.0) | 
 | ICEPACK_1.3.2 | cabfe0f111 | cray | 2022-11-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [36](cabfe0f111.onyx.cray.22-11-26.062206.0) | 
