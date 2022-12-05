@@ -1,3 +1,9 @@
+#### f19faa770d7e06903bbae621687adadc0bce42ba
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | gnu | CICE_6.4.0 | 2022-12-05 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [87](f19faa770d.cheyenne.gnu.22-12-05.193822.0) |
+
 #### 8a45b97c1d4bb49fe7cdad98ecb7ea39dbc4b30c
 
 | machine | envname | version | date | test fail | comp fail | total |
