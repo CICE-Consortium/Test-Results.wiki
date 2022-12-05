@@ -17,6 +17,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.2 | b3b48bf7a7 | pgi | 2022-12-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](b3b48bf7a7.cheyenne.pgi.22-12-02.224956.0) | 
 | ICEPACK_1.3.2 | b3b48bf7a7 | pgi | 2022-12-02 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [24](b3b48bf7a7.cheyenne.pgi.22-12-02.204539.0) | 
 | ICEPACK_1.3.2 | b3b48bf7a7 | intel | 2022-12-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](b3b48bf7a7.cheyenne.intel.22-12-02.204539.0) | 
 | ICEPACK_1.3.2 | bec84e451c | pgi | 2022-11-30 | ![#00C000](images/00C000.png) 0, 18 | ![#FFE600](images/FFE600.png) 2, 0 | [38](bec84e451c.cheyenne.pgi.22-11-30.011031.0) | 
