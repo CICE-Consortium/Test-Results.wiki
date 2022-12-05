@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | gnu | ICEPACK_1.3.2 | 2022-12-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](b3b48bf7a7.cheyenne.gnu.22-12-02.233045.0) | 
 | cheyenne | pgi | ICEPACK_1.3.2 | 2022-12-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](b3b48bf7a7.cheyenne.pgi.22-12-02.224956.0) | 
 | cheyenne | pgi | ICEPACK_1.3.2 | 2022-12-02 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [24](b3b48bf7a7.cheyenne.pgi.22-12-02.204539.0) | 
 | cheyenne | intel | ICEPACK_1.3.2 | 2022-12-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [36](b3b48bf7a7.cheyenne.intel.22-12-02.204539.0) |
