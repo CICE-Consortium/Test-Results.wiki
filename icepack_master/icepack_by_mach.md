@@ -352,6 +352,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.2 | 8637a2d287 | pgi | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [37](8637a2d287.koehr.pgi.22-12-07.041320.0) | 
+| ICEPACK_1.3.2 | 8637a2d287 | intel | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [37](8637a2d287.koehr.intel.22-12-07.041320.0) | 
+| ICEPACK_1.3.2 | 8637a2d287 | gnu | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [37](8637a2d287.koehr.gnu.22-12-07.041320.0) | 
 | ICEPACK_1.3.2 | 5999551399 | pgi | 2022-12-03 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [36](5999551399.koehr.pgi.22-12-03.110018.0) | 
 | ICEPACK_1.3.2 | 5999551399 | intel | 2022-12-03 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [36](5999551399.koehr.intel.22-12-03.110018.0) | 
 | ICEPACK_1.3.2 | 5999551399 | gnu | 2022-12-03 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [36](5999551399.koehr.gnu.22-12-03.110018.0) | 
