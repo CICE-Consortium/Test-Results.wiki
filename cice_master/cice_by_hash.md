@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.4.0 | 2022-12-07 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFA500](images/FFA500.png) 52, 8 | [392](48cf07a336.onyx.intel.22-12-07.041844.0) | 
+| onyx | gnu | CICE_6.4.0 | 2022-12-07 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFA500](images/FFA500.png) 51, 25 | [392](48cf07a336.onyx.gnu.22-12-07.041844.0) | 
+| onyx | cray | CICE_6.4.0 | 2022-12-07 | ![#FFE600](images/FFE600.png) 12, 0 | ![#FFA500](images/FFA500.png) 53, 13 | [392](48cf07a336.onyx.cray.22-12-07.041844.0) | 
 | compy | intel | CICE_6.4.0 | 2022-12-07 | ![#FFE600](images/FFE600.png) 10, 0 | ![#F00000](images/F00000.png) 296, 50 | [392](48cf07a336.compy.intel.22-12-07.042100.0) | 
 | koehr | intel | CICE_6.4.0 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 53, 1 | [392](48cf07a336.koehr.intel.22-12-07.041334.0) | 
 | gaffney | intel | CICE_6.4.0 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 13, 325 | [338](48cf07a336.gaffney.intel.22-12-07.041426.0) | 
