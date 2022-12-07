@@ -1,3 +1,10 @@
+#### gust
+
+| version | hash | envname | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.0 | 48cf07a336 | intel | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 13, 379 | [392](48cf07a336.gust.intel.22-12-07.043127.0) | 
+| CICE_6.4.0 | 48cf07a336 | cray | 2022-12-07 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 13, 379 | [392](48cf07a336.gust.cray.22-12-07.043127.0) |
+
 
 * [badger](#badger)
 * [cheyenne](#cheyenne)
