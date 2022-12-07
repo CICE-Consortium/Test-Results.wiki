@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | pgi | ICEPACK_1.3.2 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 37 | [37](8637a2d287.gaffney.pgi.22-12-07.041409.0) | 
+| gaffney | intel | ICEPACK_1.3.2 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 37 | [37](8637a2d287.gaffney.intel.22-12-07.041409.0) | 
+| gaffney | gnu | ICEPACK_1.3.2 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 37 | [37](8637a2d287.gaffney.gnu.22-12-07.041409.0) | 
 | koehr | pgi | ICEPACK_1.3.2 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [37](8637a2d287.koehr.pgi.22-12-07.041320.0) | 
 | koehr | intel | ICEPACK_1.3.2 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [37](8637a2d287.koehr.intel.22-12-07.041320.0) | 
 | koehr | gnu | ICEPACK_1.3.2 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [37](8637a2d287.koehr.gnu.22-12-07.041320.0) | 
