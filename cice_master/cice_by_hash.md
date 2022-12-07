@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | CICE_6.4.0 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 53, 1 | [473](48cf07a336.cheyenne.pgi.22-12-07.040420.0) | 
+| cheyenne | intel | CICE_6.4.0 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 53, 1 | [473](48cf07a336.cheyenne.intel.22-12-07.040420.0) | 
+| cheyenne | gnu | CICE_6.4.0 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 53, 1 | [473](48cf07a336.cheyenne.gnu.22-12-07.040420.0) | 
 | gust | intel | CICE_6.4.0 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 13, 379 | [392](48cf07a336.gust.intel.22-12-07.043127.0) | 
 | gust | cray | CICE_6.4.0 | 2022-12-07 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 13, 379 | [392](48cf07a336.gust.cray.22-12-07.043127.0) | 
 | onyx | intel | CICE_6.4.0 | 2022-12-07 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFA500](images/FFA500.png) 52, 8 | [392](48cf07a336.onyx.intel.22-12-07.041844.0) | 
