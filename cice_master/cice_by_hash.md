@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | CICE_6.4.0 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 13, 325 | [338](48cf07a336.gaffney.intel.22-12-07.041426.0) | 
 | hera | intel | CICE_6.4.0 | 2022-12-07 | ![#FFE600](images/FFE600.png) 1, 0 | ![#F00000](images/F00000.png) 300, 46 | [392](48cf07a336.hera.intel.22-12-07.041633.0) |
 
 #### b16d7fdaa081ec231b166ffb443a99dfb754b42a
