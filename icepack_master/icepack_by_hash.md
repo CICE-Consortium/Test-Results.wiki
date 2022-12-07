@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cori | intel | ICEPACK_1.3.2 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 1, 11 | [37](8637a2d287.cori.intel.22-12-07.041731.0) | 
 | gaffney | pgi | ICEPACK_1.3.2 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 37 | [37](8637a2d287.gaffney.pgi.22-12-07.041409.0) | 
 | gaffney | intel | ICEPACK_1.3.2 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 37 | [37](8637a2d287.gaffney.intel.22-12-07.041409.0) | 
 | gaffney | gnu | ICEPACK_1.3.2 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 37 | [37](8637a2d287.gaffney.gnu.22-12-07.041409.0) | 
