@@ -1,3 +1,9 @@
+#### 8f96707a90132ca119d81ed84e5a62ca0ff3ed96
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | ICEPACK_1.3.3 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [28](8f96707a90.conda.macos.22-12-07.234612.0) |
+
 #### 8637a2d287f078c267f7912753919e54f188c434
 
 | machine | envname | version | date | test fail | comp fail | total |
