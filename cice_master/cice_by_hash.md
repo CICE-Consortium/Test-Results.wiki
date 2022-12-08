@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | CICE_6.4.1 | 2022-12-07 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [473](f813294108.cheyenne.pgi.22-12-07.234410.0) | 
+| cheyenne | intel | CICE_6.4.1 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [473](f813294108.cheyenne.intel.22-12-07.234410.0) | 
+| cheyenne | gnu | CICE_6.4.1 | 2022-12-07 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [473](f813294108.cheyenne.gnu.22-12-07.234410.0) | 
 | orion | intel | CICE_6.4.1 | 2022-12-08 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 301, 45 | [392](f813294108.orion.intel.22-12-08.005258.0) | 
 | conda | macos | CICE_6.4.1 | 2022-12-08 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](f813294108.conda.macos.22-12-08.003856.0) |
 
