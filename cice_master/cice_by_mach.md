@@ -27,6 +27,11 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.0 | 48cf07a336 | intelhpcx | 2022-12-07 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 59, 27 | [392](48cf07a336.narwhal.intelhpcx.22-12-07.041153.0) | 
+| CICE_6.4.0 | 48cf07a336 | intel | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 59, 25 | [392](48cf07a336.narwhal.intel.22-12-07.041153.0) | 
+| CICE_6.4.0 | 48cf07a336 | gnu | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 59, 25 | [392](48cf07a336.narwhal.gnu.22-12-07.041153.0) | 
+| CICE_6.4.0 | 48cf07a336 | cray | 2022-12-07 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFA500](images/FFA500.png) 61, 30 | [392](48cf07a336.narwhal.cray.22-12-07.041153.0) | 
+| CICE_6.4.0 | 48cf07a336 | aocc | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 59, 25 | [392](48cf07a336.narwhal.aocc.22-12-07.041153.0) | 
 | CICE_6.4.0 | db2d7a9f92 | intelhpcx | 2022-10-27 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 11, 365 | [376](db2d7a9f92.narwhal.intelhpcx.22-10-27.191705.0) | 
 | CICE_6.4.0 | db2d7a9f92 | intel | 2022-10-27 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 13, 363 | [376](db2d7a9f92.narwhal.intel.22-10-27.191705.0) | 
 | CICE_6.4.0 | db2d7a9f92 | gnu | 2022-10-27 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 297, 12 | [376](db2d7a9f92.narwhal.gnu.22-10-27.191705.0) | 
