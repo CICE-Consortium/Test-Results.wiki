@@ -491,6 +491,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.3 | 8f96707a90 | pgi | 2022-12-14 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 13 | [37](8f96707a90.cheyenne.pgi.22-12-14.182032.0) | 
+| ICEPACK_1.3.3 | 8f96707a90 | intel | 2022-12-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](8f96707a90.cheyenne.intel.22-12-14.182032.0) | 
+| ICEPACK_1.3.3 | 8f96707a90 | gnu | 2022-12-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](8f96707a90.cheyenne.gnu.22-12-14.182032.0) | 
 | ICEPACK_1.3.3 | 8f96707a90 | pgi | 2022-12-10 | ![#F00000](images/F00000.png) 13, 0 | ![#FFE600](images/FFE600.png) 0, 13 | [39](8f96707a90.cheyenne.pgi.22-12-10.095008.0) | 
 | ICEPACK_1.3.3 | 8f96707a90 | intel | 2022-12-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](8f96707a90.cheyenne.intel.22-12-10.095008.0) | 
 | ICEPACK_1.3.3 | 8f96707a90 | gnu | 2022-12-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](8f96707a90.cheyenne.gnu.22-12-10.095008.0) | 
