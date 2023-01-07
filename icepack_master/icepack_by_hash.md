@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.3.3 | 2023-01-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](3a4d02e6e2.onyx.intel.23-01-07.060025.0) | 
+| onyx | gnu | ICEPACK_1.3.3 | 2023-01-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](3a4d02e6e2.onyx.gnu.23-01-07.060025.0) | 
+| onyx | cray | ICEPACK_1.3.3 | 2023-01-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [37](3a4d02e6e2.onyx.cray.23-01-07.060025.0) | 
 | izumi | pgi | ICEPACK_1.3.3 | 2022-12-31 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](3a4d02e6e2.izumi.pgi.22-12-31.110006.0) | 
 | izumi | nag | ICEPACK_1.3.3 | 2022-12-31 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](3a4d02e6e2.izumi.nag.22-12-31.110006.0) | 
 | izumi | intel | ICEPACK_1.3.3 | 2022-12-31 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](3a4d02e6e2.izumi.intel.22-12-31.110006.0) | 
