@@ -40,13 +40,6 @@
 | ICEPACK_1.3.1 | 19d97451df | pgi | 2022-02-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [3](19d97451df.cheyenne.pgi.22-02-21.032306.0) | 
 | ICEPACK_1.3.1 | 19d97451df | intel | 2022-02-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [3](19d97451df.cheyenne.intel.22-02-21.032306.0) | 
 | ICEPACK_1.3.1 | 19d97451df | gnu | 2022-02-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [3](19d97451df.cheyenne.gnu.22-02-21.032306.0) | 
-| ICEPACK_1.3.0 | 3266c65a65 | pgi | 2021-12-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](3266c65a65.cheyenne.pgi.21-12-22.051909.0) | 
-| ICEPACK_1.3.0 | 3266c65a65 | intel | 2021-12-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](3266c65a65.cheyenne.intel.21-12-22.051909.0) | 
-| ICEPACK_1.3.0 | 3266c65a65 | gnu | 2021-12-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](3266c65a65.cheyenne.gnu.21-12-22.051909.0) | 
-| ICEPACK_1.3.0 | 5281c3e1af | pgi | 2021-12-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](5281c3e1af.cheyenne.pgi.21-12-22.031021.0) | 
-| ICEPACK_1.3.0 | 5281c3e1af | intel | 2021-12-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](5281c3e1af.cheyenne.intel.21-12-22.031021.0) | 
-| ICEPACK_1.3.0 | 5281c3e1af | gnu | 2021-12-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](5281c3e1af.cheyenne.gnu.21-12-22.031021.0) | 
-| ICEPACK_1.3.0 | 8da18e20e7 | gnu | 2021-11-10 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](8da18e20e7.cheyenne.gnu.21-11-10.193841.0) | 
 
 #### badger
 
@@ -67,7 +60,3 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
-| ICEPACK_1.3.0 | 3266c65a65 | pgi | 2021-12-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](3266c65a65.izumi.pgi.21-12-21.203605.0) | 
-| ICEPACK_1.3.0 | 3266c65a65 | nag | 2021-12-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](3266c65a65.izumi.nag.21-12-21.203605.0) | 
-| ICEPACK_1.3.0 | 3266c65a65 | intel | 2021-12-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](3266c65a65.izumi.intel.21-12-21.203605.0) | 
-| ICEPACK_1.3.0 | 3266c65a65 | gnu | 2021-12-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](3266c65a65.izumi.gnu.21-12-21.203605.0) | 

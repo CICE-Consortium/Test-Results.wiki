@@ -75,22 +75,3 @@
 | cheyenne | intel | ICEPACK_1.3.1 | 2022-02-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [3](19d97451df.cheyenne.intel.22-02-21.032306.0) | 
 | cheyenne | gnu | ICEPACK_1.3.1 | 2022-02-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [3](19d97451df.cheyenne.gnu.22-02-21.032306.0) |
 
-#### 3266c65a651e0ece6184a099fe4388b48d24f6c9
-
-| machine | envname | version | date | test fail | comp fail | total |
-| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
-| cheyenne | pgi | ICEPACK_1.3.0 | 2021-12-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](3266c65a65.cheyenne.pgi.21-12-22.051909.0) | 
-| cheyenne | intel | ICEPACK_1.3.0 | 2021-12-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](3266c65a65.cheyenne.intel.21-12-22.051909.0) | 
-| cheyenne | gnu | ICEPACK_1.3.0 | 2021-12-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](3266c65a65.cheyenne.gnu.21-12-22.051909.0) | 
-| izumi | pgi | ICEPACK_1.3.0 | 2021-12-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](3266c65a65.izumi.pgi.21-12-21.203605.0) | 
-| izumi | nag | ICEPACK_1.3.0 | 2021-12-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](3266c65a65.izumi.nag.21-12-21.203605.0) | 
-| izumi | intel | ICEPACK_1.3.0 | 2021-12-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](3266c65a65.izumi.intel.21-12-21.203605.0) | 
-| izumi | gnu | ICEPACK_1.3.0 | 2021-12-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](3266c65a65.izumi.gnu.21-12-21.203605.0) |
-
-#### 8da18e20e7a278f8f70f92d50c5d4f7b1b1cc478
-
-| machine | envname | version | date | test fail | comp fail | total |
-| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
-| cheyenne | gnu | ICEPACK_1.3.0 | 2021-11-10 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [39](8da18e20e7.cheyenne.gnu.21-11-10.193841.0) |
-
-
