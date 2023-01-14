@@ -548,6 +548,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.3 | 3a4d02e6e2 | nag | 2023-01-14 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [37](3a4d02e6e2.izumi.nag.23-01-14.110006.0) | 
+| ICEPACK_1.3.3 | 3a4d02e6e2 | intel | 2023-01-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](3a4d02e6e2.izumi.intel.23-01-14.110006.0) | 
+| ICEPACK_1.3.3 | 3a4d02e6e2 | gnu | 2023-01-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](3a4d02e6e2.izumi.gnu.23-01-14.110006.0) | 
 | ICEPACK_1.3.3 | 3a4d02e6e2 | pgi | 2023-01-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](3a4d02e6e2.izumi.pgi.23-01-07.110007.0) | 
 | ICEPACK_1.3.3 | 3a4d02e6e2 | nag | 2023-01-07 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [37](3a4d02e6e2.izumi.nag.23-01-07.110007.0) | 
 | ICEPACK_1.3.3 | 3a4d02e6e2 | intel | 2023-01-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [37](3a4d02e6e2.izumi.intel.23-01-07.110007.0) | 
