@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.4.1 | 2023-01-28 | ![#F00000](images/F00000.png) 75, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 75 | [75](28fdbebf4a.izumi.pgi.23-01-28.130009.0) | 
+| izumi | nag | CICE_6.4.1 | 2023-01-28 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 10, 19 | [86](28fdbebf4a.izumi.nag.23-01-28.130009.0) | 
+| izumi | intel | CICE_6.4.1 | 2023-01-28 | ![#F00000](images/F00000.png) 35, 0 | ![#FFE600](images/FFE600.png) 4, 46 | [86](28fdbebf4a.izumi.intel.23-01-28.130009.0) | 
+| izumi | gnu | CICE_6.4.1 | 2023-01-28 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 3, 23 | [86](28fdbebf4a.izumi.gnu.23-01-28.130009.0) | 
 | gaffney | intel | CICE_6.4.1 | 2023-01-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [338](28fdbebf4a.gaffney.intel.23-01-28.140113.0) | 
 | onyx | intel | CICE_6.4.1 | 2023-01-28 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [392](28fdbebf4a.onyx.intel.23-01-28.080038.0) | 
 | onyx | gnu | CICE_6.4.1 | 2023-01-28 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [392](28fdbebf4a.onyx.gnu.23-01-28.080038.0) | 
