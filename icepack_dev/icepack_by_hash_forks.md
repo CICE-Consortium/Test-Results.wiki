@@ -1,6 +1,7 @@
 #### 67c874194a4acdaf09fc756cd679f579fa53060d
 
-| cheyenne | pgi | ICEPACK_1.3.3 | 2023-02-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](03e7e57ce7.cheyenne.pgi.23-02-14.175006.0) | 
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ || cheyenne | pgi | ICEPACK_1.3.3 | 2023-02-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](03e7e57ce7.cheyenne.pgi.23-02-14.175006.0) | 
 | cheyenne | intel | ICEPACK_1.3.3 | 2023-02-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](03e7e57ce7.cheyenne.intel.23-02-14.175006.0) | 
 | cheyenne | gnu | ICEPACK_1.3.3 | 2023-02-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [39](03e7e57ce7.cheyenne.gnu.23-02-14.175006.0) | 
 
