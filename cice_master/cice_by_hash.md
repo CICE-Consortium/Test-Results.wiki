@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | CICE_6.4.1 | 2023-02-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [338](b946a95ea4.gaffney.intel.23-02-18.140014.0) | 
 | onyx | intel | CICE_6.4.1 | 2023-02-18 | ![#FFA500](images/FFA500.png) 77, 0 | ![#FFE600](images/FFE600.png) 0, 83 | [392](b946a95ea4.onyx.intel.23-02-18.105439.0) | 
 | onyx | gnu | CICE_6.4.1 | 2023-02-18 | ![#FFA500](images/FFA500.png) 45, 0 | ![#FFE600](images/FFE600.png) 0, 56 | [392](b946a95ea4.onyx.gnu.23-02-18.105439.0) | 
 | onyx | cray | CICE_6.4.1 | 2023-02-18 | ![#FFA500](images/FFA500.png) 56, 0 | ![#FFE600](images/FFE600.png) 0, 64 | [392](b946a95ea4.onyx.cray.23-02-18.105439.0) | 
