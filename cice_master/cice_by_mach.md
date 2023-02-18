@@ -223,6 +223,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.1 | b946a95ea4 | intel | 2023-02-18 | ![#FFA500](images/FFA500.png) 77, 0 | ![#FFE600](images/FFE600.png) 0, 83 | [392](b946a95ea4.onyx.intel.23-02-18.105439.0) | 
+| CICE_6.4.1 | b946a95ea4 | gnu | 2023-02-18 | ![#FFA500](images/FFA500.png) 45, 0 | ![#FFE600](images/FFE600.png) 0, 56 | [392](b946a95ea4.onyx.gnu.23-02-18.105439.0) | 
+| CICE_6.4.1 | b946a95ea4 | cray | 2023-02-18 | ![#FFA500](images/FFA500.png) 56, 0 | ![#FFE600](images/FFE600.png) 0, 64 | [392](b946a95ea4.onyx.cray.23-02-18.105439.0) | 
 | CICE_6.4.1 | b946a95ea4 | intel | 2023-02-11 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [392](b946a95ea4.onyx.intel.23-02-11.080054.0) | 
 | CICE_6.4.1 | b946a95ea4 | gnu | 2023-02-11 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [392](b946a95ea4.onyx.gnu.23-02-11.080054.0) | 
 | CICE_6.4.1 | b946a95ea4 | cray | 2023-02-11 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 0, 11 | [392](b946a95ea4.onyx.cray.23-02-11.080054.0) | 

@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.4.1 | 2023-02-18 | ![#FFA500](images/FFA500.png) 77, 0 | ![#FFE600](images/FFE600.png) 0, 83 | [392](b946a95ea4.onyx.intel.23-02-18.105439.0) | 
+| onyx | gnu | CICE_6.4.1 | 2023-02-18 | ![#FFA500](images/FFA500.png) 45, 0 | ![#FFE600](images/FFE600.png) 0, 56 | [392](b946a95ea4.onyx.gnu.23-02-18.105439.0) | 
+| onyx | cray | CICE_6.4.1 | 2023-02-18 | ![#FFA500](images/FFA500.png) 56, 0 | ![#FFE600](images/FFE600.png) 0, 64 | [392](b946a95ea4.onyx.cray.23-02-18.105439.0) | 
 | gaffney | intel | CICE_6.4.1 | 2023-02-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [338](b946a95ea4.gaffney.intel.23-02-11.140019.0) | 
 | izumi | pgi | CICE_6.4.1 | 2023-02-11 | ![#F00000](images/F00000.png) 75, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 75 | [75](b946a95ea4.izumi.pgi.23-02-11.130009.0) | 
 | izumi | nag | CICE_6.4.1 | 2023-02-11 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 9, 6 | [86](b946a95ea4.izumi.nag.23-02-11.130009.0) | 
