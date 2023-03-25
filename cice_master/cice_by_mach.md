@@ -783,6 +783,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.1 | 9424497512 | pgi | 2023-03-25 | ![#F00000](images/F00000.png) 90, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 90 | [90](9424497512.izumi.pgi.23-03-25.120010.0) | 
+| CICE_6.4.1 | 9424497512 | nag | 2023-03-25 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 29, 0 | [101](9424497512.izumi.nag.23-03-25.120010.0) | 
+| CICE_6.4.1 | 9424497512 | intel | 2023-03-25 | ![#F00000](images/F00000.png) 35, 0 | ![#FFA500](images/FFA500.png) 18, 35 | [101](9424497512.izumi.intel.23-03-25.120010.0) | 
+| CICE_6.4.1 | 9424497512 | gnu | 2023-03-25 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 20, 2 | [101](9424497512.izumi.gnu.23-03-25.120010.0) | 
 | CICE_6.4.1 | 0fcc140c19 | pgi | 2023-03-11 | ![#F00000](images/F00000.png) 75, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 75 | [75](0fcc140c19.izumi.pgi.23-03-11.130009.0) | 
 | CICE_6.4.1 | 0fcc140c19 | nag | 2023-03-11 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 9, 0 | [86](0fcc140c19.izumi.nag.23-03-11.130009.0) | 
 | CICE_6.4.1 | 0fcc140c19 | intel | 2023-03-11 | ![#F00000](images/F00000.png) 35, 0 | ![#FFE600](images/FFE600.png) 1, 35 | [86](0fcc140c19.izumi.intel.23-03-11.130009.0) | 
