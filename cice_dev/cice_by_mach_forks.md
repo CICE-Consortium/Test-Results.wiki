@@ -160,6 +160,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.1 | bcf3de0a20 | intel | 2023-05-15 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [76](bcf3de0a20.cheyenne.intel.23-05-15.215000.0) | 
 | CICE_6.4.1 | bcf3de0a20 | gnu | 2023-05-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [76](bcf3de0a20.cheyenne.gnu.23-05-16.150036.0) | 
 | CICE_6.4.1 | 38e030347f | intel | 2023-05-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [76](38e030347f.cheyenne.intel.23-05-04.201626.0) | 
 | CICE_6.4.1 | 38e030347f | gnu | 2023-05-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [76](38e030347f.cheyenne.gnu.23-05-04.201626.0) | 
