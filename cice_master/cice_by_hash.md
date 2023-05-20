@@ -1,3 +1,11 @@
+#### 35ec167dc6beee685a6e9485b8a1db3604d566bd
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.4.1 | 2023-05-20 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 9 | [408](35ec167dc6.onyx.intel.23-05-20.070059.0) | 
+| onyx | gnu | CICE_6.4.1 | 2023-05-20 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 0, 12 | [408](35ec167dc6.onyx.gnu.23-05-20.070059.0) | 
+| onyx | cray | CICE_6.4.1 | 2023-05-20 | ![#FFE600](images/FFE600.png) 13, 0 | ![#FFE600](images/FFE600.png) 0, 13 | [408](35ec167dc6.onyx.cray.23-05-20.070059.0) |
+
 #### 5b0418a9f6d181d668ddebdc2c540566529e4125
 
 | machine | envname | version | date | test fail | comp fail | total |
