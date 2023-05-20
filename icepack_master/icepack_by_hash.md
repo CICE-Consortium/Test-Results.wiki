@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.3.3 | 2023-05-20 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [40](e6727c13f1.onyx.intel.23-05-20.050909.0) | 
+| onyx | gnu | ICEPACK_1.3.3 | 2023-05-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](e6727c13f1.onyx.gnu.23-05-20.050909.0) | 
+| onyx | cray | ICEPACK_1.3.3 | 2023-05-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](e6727c13f1.onyx.cray.23-05-20.050909.0) | 
 | gaffney | pgi | ICEPACK_1.3.3 | 2023-05-13 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 40 | [40](e6727c13f1.gaffney.pgi.23-05-13.120009.0) | 
 | gaffney | intel | ICEPACK_1.3.3 | 2023-05-13 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 40 | [40](e6727c13f1.gaffney.intel.23-05-13.120009.0) | 
 | gaffney | gnu | ICEPACK_1.3.3 | 2023-05-13 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 40 | [40](e6727c13f1.gaffney.gnu.23-05-13.120009.0) | 
