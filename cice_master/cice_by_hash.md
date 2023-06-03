@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.4.1 | 2023-06-03 | ![#F00000](images/F00000.png) 375, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 375 | [375](b98b8ae899.onyx.intel.23-06-03.070133.0) | 
+| onyx | gnu | CICE_6.4.1 | 2023-06-03 | ![#F00000](images/F00000.png) 375, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 375 | [375](b98b8ae899.onyx.gnu.23-06-03.070133.0) | 
+| onyx | cray | CICE_6.4.1 | 2023-06-03 | ![#F00000](images/F00000.png) 375, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 375 | [375](b98b8ae899.onyx.cray.23-06-03.070133.0) | 
 | onyx | intel | CICE_6.4.1 | 2023-05-30 | ![#F00000](images/F00000.png) 375, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 375 | [375](b98b8ae899.onyx.intel.23-05-30.143214.0) | 
 | onyx | gnu | CICE_6.4.1 | 2023-05-30 | ![#F00000](images/F00000.png) 375, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 375 | [375](b98b8ae899.onyx.gnu.23-05-30.143214.0) | 
 | onyx | cray | CICE_6.4.1 | 2023-05-30 | ![#F00000](images/F00000.png) 375, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 375 | [375](b98b8ae899.onyx.cray.23-05-30.143214.0) | 
