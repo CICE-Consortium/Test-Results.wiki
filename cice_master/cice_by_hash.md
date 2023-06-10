@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | CICE_6.4.1 | 2023-06-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [489](b98b8ae899.cheyenne.pgi.23-06-10.085017.0) | 
+| cheyenne | intel | CICE_6.4.1 | 2023-06-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [489](b98b8ae899.cheyenne.intel.23-06-10.085017.0) | 
+| cheyenne | gnu | CICE_6.4.1 | 2023-06-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [489](b98b8ae899.cheyenne.gnu.23-06-10.085017.0) | 
 | onyx | intel | CICE_6.4.1 | 2023-06-10 | ![#F00000](images/F00000.png) 375, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 375 | [375](b98b8ae899.onyx.intel.23-06-10.082418.0) | 
 | onyx | gnu | CICE_6.4.1 | 2023-06-10 | ![#F00000](images/F00000.png) 375, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 375 | [375](b98b8ae899.onyx.gnu.23-06-10.082418.0) | 
 | onyx | cray | CICE_6.4.1 | 2023-06-10 | ![#F00000](images/F00000.png) 375, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 375 | [375](b98b8ae899.onyx.cray.23-06-10.082418.0) | 
