@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.4.1 | 2023-06-10 | ![#F00000](images/F00000.png) 375, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 375 | [375](b98b8ae899.onyx.intel.23-06-10.082418.0) | 
+| onyx | gnu | CICE_6.4.1 | 2023-06-10 | ![#F00000](images/F00000.png) 375, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 375 | [375](b98b8ae899.onyx.gnu.23-06-10.082418.0) | 
+| onyx | cray | CICE_6.4.1 | 2023-06-10 | ![#F00000](images/F00000.png) 375, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 375 | [375](b98b8ae899.onyx.cray.23-06-10.082418.0) | 
 | gaffney | intel | CICE_6.4.1 | 2023-06-03 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [354](b98b8ae899.gaffney.intel.23-06-03.140024.0) | 
 | izumi | pgi | CICE_6.4.1 | 2023-06-03 | ![#F00000](images/F00000.png) 91, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 91 | [91](b98b8ae899.izumi.pgi.23-06-03.120009.0) | 
 | izumi | nag | CICE_6.4.1 | 2023-06-03 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 17, 0 | [102](b98b8ae899.izumi.nag.23-06-03.120009.0) | 

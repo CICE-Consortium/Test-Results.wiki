@@ -223,6 +223,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.1 | b98b8ae899 | intel | 2023-06-10 | ![#F00000](images/F00000.png) 375, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 375 | [375](b98b8ae899.onyx.intel.23-06-10.082418.0) | 
+| CICE_6.4.1 | b98b8ae899 | gnu | 2023-06-10 | ![#F00000](images/F00000.png) 375, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 375 | [375](b98b8ae899.onyx.gnu.23-06-10.082418.0) | 
+| CICE_6.4.1 | b98b8ae899 | cray | 2023-06-10 | ![#F00000](images/F00000.png) 375, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 375 | [375](b98b8ae899.onyx.cray.23-06-10.082418.0) | 
 | CICE_6.4.1 | b98b8ae899 | intel | 2023-06-03 | ![#F00000](images/F00000.png) 375, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 375 | [375](b98b8ae899.onyx.intel.23-06-03.070133.0) | 
 | CICE_6.4.1 | b98b8ae899 | gnu | 2023-06-03 | ![#F00000](images/F00000.png) 375, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 375 | [375](b98b8ae899.onyx.gnu.23-06-03.070133.0) | 
 | CICE_6.4.1 | b98b8ae899 | cray | 2023-06-03 | ![#F00000](images/F00000.png) 375, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 375 | [375](b98b8ae899.onyx.cray.23-06-03.070133.0) | 
