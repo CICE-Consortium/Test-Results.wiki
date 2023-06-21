@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | gnu | CICE_6.4.1 | 2023-06-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [76](2efc26cdde.cheyenne.gnu.23-06-21.165748.0) | 
 | cheyenne | intel | CICE_6.4.1 | 2023-06-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [76](2efc26cdde.cheyenne.intel.23-06-20.215559.0) | 
 | cheyenne | gnu | CICE_6.4.1 | 2023-06-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [76](2efc26cdde.cheyenne.gnu.23-06-20.215559.0) |
 
