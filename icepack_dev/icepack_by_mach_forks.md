@@ -13,6 +13,9 @@
 
 #### compy
 
+| ICEPACK_1.3.3 | df691e4ba1 | intel | 2023-07-14 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 40 | [40](df691e4ba1.onyx.intel.23-07-14.202814.0) | 
+| ICEPACK_1.3.3 | df691e4ba1 | gnu | 2023-07-14 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 40 | [40](df691e4ba1.onyx.gnu.23-07-14.202814.0) | 
+| ICEPACK_1.3.3 | df691e4ba1 | cray | 2023-07-14 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 40 | [40](df691e4ba1.onyx.cray.23-07-14.202814.0) | 
 #### cheyenne
 
 | version | hash | compiler | date | test fail | comp fail | total |
