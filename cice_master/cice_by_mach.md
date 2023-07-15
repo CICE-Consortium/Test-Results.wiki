@@ -870,6 +870,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.1 | f9d3002c86 | pgi | 2023-07-15 | ![#F00000](images/F00000.png) 91, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 91 | [91](f9d3002c86.izumi.pgi.23-07-15.120010.0) | 
+| CICE_6.4.1 | f9d3002c86 | nag | 2023-07-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 18, 14 | [102](f9d3002c86.izumi.nag.23-07-15.120010.0) | 
+| CICE_6.4.1 | f9d3002c86 | intel | 2023-07-15 | ![#F00000](images/F00000.png) 36, 0 | ![#FFE600](images/FFE600.png) 5, 36 | [102](f9d3002c86.izumi.intel.23-07-15.120010.0) | 
+| CICE_6.4.1 | f9d3002c86 | gnu | 2023-07-15 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 5, 12 | [102](f9d3002c86.izumi.gnu.23-07-15.120010.0) | 
 | CICE_6.4.1 | 34dc66707f | pgi | 2023-07-08 | ![#F00000](images/F00000.png) 91, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 91 | [91](34dc66707f.izumi.pgi.23-07-08.120009.0) | 
 | CICE_6.4.1 | 34dc66707f | nag | 2023-07-08 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 17, 0 | [102](34dc66707f.izumi.nag.23-07-08.120009.0) | 
 | CICE_6.4.1 | 34dc66707f | intel | 2023-07-08 | ![#F00000](images/F00000.png) 36, 0 | ![#FFE600](images/FFE600.png) 3, 36 | [102](34dc66707f.izumi.intel.23-07-08.120009.0) | 
