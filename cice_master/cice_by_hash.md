@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | CICE_6.4.1 | 2023-07-15 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [357](f9d3002c86.gaffney.intel.23-07-15.140016.0) | 
 | izumi | pgi | CICE_6.4.1 | 2023-07-15 | ![#F00000](images/F00000.png) 91, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 91 | [91](f9d3002c86.izumi.pgi.23-07-15.120010.0) | 
 | izumi | nag | CICE_6.4.1 | 2023-07-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 18, 14 | [102](f9d3002c86.izumi.nag.23-07-15.120010.0) | 
 | izumi | intel | CICE_6.4.1 | 2023-07-15 | ![#F00000](images/F00000.png) 36, 0 | ![#FFE600](images/FFE600.png) 5, 36 | [102](f9d3002c86.izumi.intel.23-07-15.120010.0) | 
