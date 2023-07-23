@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | CICE_6.4.1 | 2023-07-22 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 4, 3 | [360](9f42a620e9.gaffney.intel.23-07-22.140015.0) | 
 | cheyenne | pgi | CICE_6.4.1 | 2023-07-22 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 4, 6 | [495](9f42a620e9.cheyenne.pgi.23-07-22.085008.0) | 
 | cheyenne | intel | CICE_6.4.1 | 2023-07-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 4, 0 | [495](9f42a620e9.cheyenne.intel.23-07-22.085008.0) | 
 | cheyenne | gnu | CICE_6.4.1 | 2023-07-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 4, 0 | [495](9f42a620e9.cheyenne.gnu.23-07-22.085008.0) | 
