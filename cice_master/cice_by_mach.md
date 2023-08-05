@@ -885,6 +885,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.1 | 4cb296c400 | pgi | 2023-08-05 | ![#F00000](images/F00000.png) 95, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 95 | [95](4cb296c400.izumi.pgi.23-08-05.120010.0) | 
+| CICE_6.4.1 | 4cb296c400 | nag | 2023-08-05 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 20, 14 | [106](4cb296c400.izumi.nag.23-08-05.120010.0) | 
+| CICE_6.4.1 | 4cb296c400 | intel | 2023-08-05 | ![#F00000](images/F00000.png) 38, 0 | ![#FFE600](images/FFE600.png) 10, 45 | [106](4cb296c400.izumi.intel.23-08-05.120010.0) | 
+| CICE_6.4.1 | 4cb296c400 | gnu | 2023-08-05 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 8, 32 | [106](4cb296c400.izumi.gnu.23-08-05.120010.0) | 
 | CICE_6.4.1 | 4cb296c400 | pgi | 2023-07-29 | ![#F00000](images/F00000.png) 95, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 95 | [95](4cb296c400.izumi.pgi.23-07-29.120010.0) | 
 | CICE_6.4.1 | 4cb296c400 | nag | 2023-07-29 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 20, 14 | [106](4cb296c400.izumi.nag.23-07-29.120010.0) | 
 | CICE_6.4.1 | 4cb296c400 | intel | 2023-07-29 | ![#F00000](images/F00000.png) 38, 0 | ![#FFE600](images/FFE600.png) 10, 45 | [106](4cb296c400.izumi.intel.23-07-29.120010.0) | 
