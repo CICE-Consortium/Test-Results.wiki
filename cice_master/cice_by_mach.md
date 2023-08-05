@@ -1270,6 +1270,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.1 | 4cb296c400 | intel | 2023-08-05 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [360](4cb296c400.gaffney.intel.23-08-05.140029.0) | 
 | CICE_6.4.1 | 4cb296c400 | intel | 2023-07-29 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 7, 3 | [360](4cb296c400.gaffney.intel.23-07-29.140035.0) | 
 | CICE_6.4.1 | 9f42a620e9 | intel | 2023-07-22 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 4, 3 | [360](9f42a620e9.gaffney.intel.23-07-22.140015.0) | 
 | CICE_6.4.1 | f9d3002c86 | intel | 2023-07-15 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [357](f9d3002c86.gaffney.intel.23-07-15.140016.0) | 
