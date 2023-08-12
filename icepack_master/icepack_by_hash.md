@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.3.3 | 2023-08-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](66682a877b.onyx.intel.23-08-12.084911.0) | 
+| onyx | gnu | ICEPACK_1.3.3 | 2023-08-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](66682a877b.onyx.gnu.23-08-12.084911.0) | 
+| onyx | cray | ICEPACK_1.3.3 | 2023-08-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](66682a877b.onyx.cray.23-08-12.084911.0) | 
 | onyx | intel | ICEPACK_1.3.3 | 2023-08-06 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](66682a877b.onyx.intel.23-08-06.024146.0) | 
 | onyx | gnu | ICEPACK_1.3.3 | 2023-08-06 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](66682a877b.onyx.gnu.23-08-06.024146.0) | 
 | onyx | cray | ICEPACK_1.3.3 | 2023-08-06 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](66682a877b.onyx.cray.23-08-06.024146.0) | 
