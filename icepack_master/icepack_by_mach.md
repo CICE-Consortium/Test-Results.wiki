@@ -1028,6 +1028,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.3 | 86cae16d1b | pgi | 2023-08-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 3, 0 | [40](86cae16d1b.gaffney.pgi.23-08-19.120031.0) | 
+| ICEPACK_1.3.3 | 86cae16d1b | intel | 2023-08-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 3, 0 | [40](86cae16d1b.gaffney.intel.23-08-19.120031.0) | 
+| ICEPACK_1.3.3 | 86cae16d1b | gnu | 2023-08-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 3, 0 | [40](86cae16d1b.gaffney.gnu.23-08-19.120031.0) | 
 | ICEPACK_1.3.3 | 66682a877b | pgi | 2023-08-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](66682a877b.gaffney.pgi.23-08-12.120011.0) | 
 | ICEPACK_1.3.3 | 66682a877b | intel | 2023-08-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](66682a877b.gaffney.intel.23-08-12.120011.0) | 
 | ICEPACK_1.3.3 | 66682a877b | gnu | 2023-08-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](66682a877b.gaffney.gnu.23-08-12.120011.0) | 
