@@ -223,6 +223,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.1 | 8322416793 | intel | 2023-08-19 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 9, 4 | [414](8322416793.onyx.intel.23-08-19.185020.0) | 
+| CICE_6.4.1 | 8322416793 | gnu | 2023-08-19 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 9, 1 | [414](8322416793.onyx.gnu.23-08-19.185020.0) | 
+| CICE_6.4.1 | 8322416793 | cray | 2023-08-19 | ![#FFE600](images/FFE600.png) 12, 0 | ![#FFE600](images/FFE600.png) 9, 12 | [414](8322416793.onyx.cray.23-08-19.185020.0) | 
 | CICE_6.4.1 | 7e8dc5b2ae | intel | 2023-08-12 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [414](7e8dc5b2ae.onyx.intel.23-08-12.094317.0) | 
 | CICE_6.4.1 | 7e8dc5b2ae | gnu | 2023-08-12 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [414](7e8dc5b2ae.onyx.gnu.23-08-12.094317.0) | 
 | CICE_6.4.1 | 7e8dc5b2ae | cray | 2023-08-12 | ![#FFE600](images/FFE600.png) 12, 0 | ![#FFE600](images/FFE600.png) 1, 14 | [414](7e8dc5b2ae.onyx.cray.23-08-12.094317.0) | 
