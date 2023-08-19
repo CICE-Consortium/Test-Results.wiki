@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.3.3 | 2023-08-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 3, 0 | [40](86cae16d1b.onyx.intel.23-08-19.184109.0) | 
+| onyx | gnu | ICEPACK_1.3.3 | 2023-08-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 3, 0 | [40](86cae16d1b.onyx.gnu.23-08-19.184109.0) | 
+| onyx | cray | ICEPACK_1.3.3 | 2023-08-19 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 2, 1 | [40](86cae16d1b.onyx.cray.23-08-19.184109.0) | 
 | gaffney | pgi | ICEPACK_1.3.3 | 2023-08-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 3, 0 | [40](86cae16d1b.gaffney.pgi.23-08-19.120031.0) | 
 | gaffney | intel | ICEPACK_1.3.3 | 2023-08-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 3, 0 | [40](86cae16d1b.gaffney.intel.23-08-19.120031.0) | 
 | gaffney | gnu | ICEPACK_1.3.3 | 2023-08-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 3, 0 | [40](86cae16d1b.gaffney.gnu.23-08-19.120031.0) | 
