@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | ICEPACK_1.3.3 | 2023-08-26 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](f5e093f514.izumi.nag.23-08-26.100006.0) | 
+| izumi | intel | ICEPACK_1.3.3 | 2023-08-26 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](f5e093f514.izumi.intel.23-08-26.100006.0) | 
+| izumi | gnu | ICEPACK_1.3.3 | 2023-08-26 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](f5e093f514.izumi.gnu.23-08-26.100006.0) | 
 | cheyenne | pgi | ICEPACK_1.3.3 | 2023-08-26 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 1, 1 | [48](f5e093f514.cheyenne.pgi.23-08-26.085005.0) | 
 | cheyenne | intel | ICEPACK_1.3.3 | 2023-08-26 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [48](f5e093f514.cheyenne.intel.23-08-26.085005.0) | 
 | cheyenne | gnu | ICEPACK_1.3.3 | 2023-08-26 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [48](f5e093f514.cheyenne.gnu.23-08-26.085005.0) | 
