@@ -44,6 +44,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.3 | 23b6c1272b | intel | 2023-09-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](23b6c1272b.onyx.intel.23-09-02.053740.0) | 
+| ICEPACK_1.3.3 | 23b6c1272b | gnu | 2023-09-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](23b6c1272b.onyx.gnu.23-09-02.053740.0) | 
+| ICEPACK_1.3.3 | 23b6c1272b | cray | 2023-09-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](23b6c1272b.onyx.cray.23-09-02.053740.0) | 
 | ICEPACK_1.3.3 | f5e093f514 | intel | 2023-08-26 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](f5e093f514.onyx.intel.23-08-26.052505.0) | 
 | ICEPACK_1.3.3 | f5e093f514 | gnu | 2023-08-26 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](f5e093f514.onyx.gnu.23-08-26.052505.0) | 
 | ICEPACK_1.3.3 | f5e093f514 | cray | 2023-08-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [40](f5e093f514.onyx.cray.23-08-26.052505.0) | 
