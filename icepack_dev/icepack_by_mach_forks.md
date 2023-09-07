@@ -2,6 +2,12 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.3 | 23b6c1272b | nvhpc | 2023-09-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](23b6c1272b.derecho.nvhpc.23-09-07.002504.0) | 
+| ICEPACK_1.3.3 | 23b6c1272b | inteloneapi | 2023-09-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](23b6c1272b.derecho.inteloneapi.23-09-07.002504.0) | 
+| ICEPACK_1.3.3 | 23b6c1272b | intelclassic | 2023-09-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](23b6c1272b.derecho.intelclassic.23-09-07.002504.0) | 
+| ICEPACK_1.3.3 | 23b6c1272b | intel | 2023-09-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](23b6c1272b.derecho.intel.23-09-07.002504.0) | 
+| ICEPACK_1.3.3 | 23b6c1272b | gnu | 2023-09-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](23b6c1272b.derecho.gnu.23-09-07.002504.0) | 
+| ICEPACK_1.3.3 | 23b6c1272b | cray | 2023-09-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](23b6c1272b.derecho.cray.23-09-07.002504.0) | 
 | ICEPACK_1.3.3 | 66de407dc8 | intel | 2023-07-14 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](66de407dc8.derecho.intel.23-07-14.204040.0) |
 
 * [badger](#badger)

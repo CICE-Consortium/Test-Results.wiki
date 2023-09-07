@@ -2,6 +2,12 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | ICEPACK_1.3.3 | 2023-09-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](23b6c1272b.derecho.nvhpc.23-09-07.002504.0) | 
+| derecho | inteloneapi | ICEPACK_1.3.3 | 2023-09-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](23b6c1272b.derecho.inteloneapi.23-09-07.002504.0) | 
+| derecho | intelclassic | ICEPACK_1.3.3 | 2023-09-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](23b6c1272b.derecho.intelclassic.23-09-07.002504.0) | 
+| derecho | intel | ICEPACK_1.3.3 | 2023-09-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](23b6c1272b.derecho.intel.23-09-07.002504.0) | 
+| derecho | gnu | ICEPACK_1.3.3 | 2023-09-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](23b6c1272b.derecho.gnu.23-09-07.002504.0) | 
+| derecho | cray | ICEPACK_1.3.3 | 2023-09-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](23b6c1272b.derecho.cray.23-09-07.002504.0) | 
 | cheyenne | pgi | ICEPACK_1.3.3 | 2023-09-07 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 44, 0 | [48](23b6c1272b.cheyenne.pgi.23-09-07.001338.0) | 
 | cheyenne | intel | ICEPACK_1.3.3 | 2023-09-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [48](23b6c1272b.cheyenne.intel.23-09-07.001338.0) | 
 | cheyenne | gnu | ICEPACK_1.3.3 | 2023-09-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [48](23b6c1272b.cheyenne.gnu.23-09-07.001338.0) |
