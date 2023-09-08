@@ -1,3 +1,9 @@
+#### 06282a538e03599aed27bc3c5506ccc31a590069
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | CICE_6.4.2 | 2023-09-08 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](06282a538e.conda.macos.23-09-08.203450.0) |
+
 #### 32dc48eae101749b437bd777c18830e3c397b17a
 
 | machine | envname | version | date | test fail | comp fail | total |
