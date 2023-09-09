@@ -749,6 +749,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.4 | b2bd1a4e66 | nag | 2023-09-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](b2bd1a4e66.izumi.nag.23-09-09.100007.0) | 
+| ICEPACK_1.3.4 | b2bd1a4e66 | intel | 2023-09-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](b2bd1a4e66.izumi.intel.23-09-09.100007.0) | 
+| ICEPACK_1.3.4 | b2bd1a4e66 | gnu | 2023-09-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](b2bd1a4e66.izumi.gnu.23-09-09.100007.0) | 
 | ICEPACK_1.3.3 | 23b6c1272b | nag | 2023-09-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](23b6c1272b.izumi.nag.23-09-02.100007.0) | 
 | ICEPACK_1.3.3 | 23b6c1272b | intel | 2023-09-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](23b6c1272b.izumi.intel.23-09-02.100007.0) | 
 | ICEPACK_1.3.3 | 23b6c1272b | gnu | 2023-09-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](23b6c1272b.izumi.gnu.23-09-02.100007.0) | 
