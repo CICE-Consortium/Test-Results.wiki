@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| mustang | intel20 | CICE_6.4.2 | 2023-09-08 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 32, 382 | [414](06282a538e.mustang.intel20.23-09-08.192722.0) | 
+| mustang | intel19 | CICE_6.4.2 | 2023-09-08 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 32, 382 | [414](06282a538e.mustang.intel19.23-09-08.192722.0) | 
+| mustang | intel18 | CICE_6.4.2 | 2023-09-08 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 32, 382 | [414](06282a538e.mustang.intel18.23-09-08.192722.0) | 
 | koehr | intel | CICE_6.4.2 | 2023-09-08 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 32, 382 | [414](06282a538e.koehr.intel.23-09-08.184142.0) | 
 | hera | intel | CICE_6.4.2 | 2023-09-08 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 326, 4 | [414](06282a538e.hera.intel.23-09-08.193036.0) | 
 | conda | macos | CICE_6.4.2 | 2023-09-08 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](06282a538e.conda.macos.23-09-08.203450.0) |

@@ -168,6 +168,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.2 | 06282a538e | intel20 | 2023-09-08 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 32, 382 | [414](06282a538e.mustang.intel20.23-09-08.192722.0) | 
+| CICE_6.4.2 | 06282a538e | intel19 | 2023-09-08 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 32, 382 | [414](06282a538e.mustang.intel19.23-09-08.192722.0) | 
+| CICE_6.4.2 | 06282a538e | intel18 | 2023-09-08 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 32, 382 | [414](06282a538e.mustang.intel18.23-09-08.192722.0) | 
 | CICE_6.4.0 | 48cf07a336 | intel20 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 13, 379 | [392](48cf07a336.mustang.intel20.22-12-07.181919.0) | 
 | CICE_6.4.0 | 48cf07a336 | intel19 | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 13, 379 | [392](48cf07a336.mustang.intel19.22-12-07.181919.0) | 
 | CICE_6.4.0 | 48cf07a336 | intel18 | 2022-12-07 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 13, 379 | [392](48cf07a336.mustang.intel18.22-12-07.181919.0) | 
