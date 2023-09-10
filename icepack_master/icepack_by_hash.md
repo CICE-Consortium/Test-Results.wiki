@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.3.4 | 2023-09-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](b2bd1a4e66.onyx.intel.23-09-10.060356.0) | 
+| onyx | gnu | ICEPACK_1.3.4 | 2023-09-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](b2bd1a4e66.onyx.gnu.23-09-10.060356.0) | 
+| onyx | cray | ICEPACK_1.3.4 | 2023-09-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](b2bd1a4e66.onyx.cray.23-09-10.060356.0) | 
 | derecho | nvhpc | ICEPACK_1.3.4 | 2023-09-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [48](b2bd1a4e66.derecho.nvhpc.23-09-09.170302.0) | 
 | derecho | inteloneapi | ICEPACK_1.3.4 | 2023-09-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [48](b2bd1a4e66.derecho.inteloneapi.23-09-09.170302.0) | 
 | derecho | intelclassic | ICEPACK_1.3.4 | 2023-09-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [48](b2bd1a4e66.derecho.intelclassic.23-09-09.170302.0) | 
