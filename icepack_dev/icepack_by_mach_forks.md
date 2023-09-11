@@ -1,3 +1,9 @@
+#### chicoma
+
+| version | hash | envname | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.4 | e4bc61184b | intel | 2023-09-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](e4bc61184b.chicoma.intel.23-09-11.142102.0) |
+
 #### derecho
 
 | version | hash | envname | date | test fail | comp fail | total |
