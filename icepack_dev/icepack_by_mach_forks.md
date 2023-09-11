@@ -1,3 +1,14 @@
+* [badger](#badger)
+* [cheyenne](#cheyenne)
+* [chicoma](#chicoma)
+* [compy](#compy)
+* [conda](#conda)
+* [cori](#cori)
+* [derecho](#derecho)
+* [gaffney](#gaffney)
+* [izumi](#izumi)
+* [onyx](#onyx)
+
 #### chicoma
 
 | version | hash | envname | date | test fail | comp fail | total |
@@ -15,15 +26,6 @@
 | ICEPACK_1.3.3 | 23b6c1272b | gnu | 2023-09-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](23b6c1272b.derecho.gnu.23-09-07.002504.0) | 
 | ICEPACK_1.3.3 | 23b6c1272b | cray | 2023-09-07 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](23b6c1272b.derecho.cray.23-09-07.002504.0) | 
 | ICEPACK_1.3.3 | 66de407dc8 | intel | 2023-07-14 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](66de407dc8.derecho.intel.23-07-14.204040.0) |
-
-* [badger](#badger)
-* [cheyenne](#cheyenne)
-* [compy](#compy)
-* [conda](#conda)
-* [cori](#cori)
-* [gaffney](#gaffney)
-* [izumi](#izumi)
-* [onyx](#onyx)
 
 #### gaffney
 
@@ -91,16 +93,6 @@
 | ICEPACK_1.3.2 | 8944646238 | pgi | 2022-11-18 | ![#00C000](images/00C000.png) 0, 18 | ![#FFE600](images/FFE600.png) 2, 1 | [38](8944646238.cheyenne.pgi.22-11-18.234904.0) | 
 | ICEPACK_1.3.2 | 8944646238 | intel | 2022-11-18 | ![#00C000](images/00C000.png) 0, 18 | ![#FFE600](images/FFE600.png) 2, 0 | [38](8944646238.cheyenne.intel.22-11-18.234904.0) | 
 | ICEPACK_1.3.2 | 8944646238 | gnu | 2022-11-18 | ![#FFE600](images/FFE600.png) 1, 18 | ![#FFE600](images/FFE600.png) 2, 1 | [38](8944646238.cheyenne.gnu.22-11-18.234904.0) | 
-| ICEPACK_1.3.2 | 878af2655d | pgi | 2022-08-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](878af2655d.cheyenne.pgi.22-08-10.202950.0) | 
-| ICEPACK_1.3.2 | 878af2655d | intel | 2022-08-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](878af2655d.cheyenne.intel.22-08-10.202950.0) | 
-| ICEPACK_1.3.2 | 878af2655d | gnu | 2022-08-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](878af2655d.cheyenne.gnu.22-08-10.202950.0) | 
-| ICEPACK_1.3.2 | dff7810461 | pgi | 2022-08-03 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](dff7810461.cheyenne.pgi.22-08-03.234923.0) | 
-| ICEPACK_1.3.2 | dff7810461 | intel | 2022-08-03 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](dff7810461.cheyenne.intel.22-08-03.234923.0) | 
-| ICEPACK_1.3.2 | dff7810461 | gnu | 2022-08-03 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](dff7810461.cheyenne.gnu.22-08-03.234923.0) | 
-| ICEPACK_1.3.1 | 7c33d8ebea | intel | 2022-06-22 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [29](7c33d8ebea.cheyenne.intel.22-06-22.180807.0) | 
-| ICEPACK_1.3.1 | 19d97451df | pgi | 2022-02-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [3](19d97451df.cheyenne.pgi.22-02-21.032306.0) | 
-| ICEPACK_1.3.1 | 19d97451df | intel | 2022-02-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [3](19d97451df.cheyenne.intel.22-02-21.032306.0) | 
-| ICEPACK_1.3.1 | 19d97451df | gnu | 2022-02-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [3](19d97451df.cheyenne.gnu.22-02-21.032306.0) | 
 
 #### badger
 
