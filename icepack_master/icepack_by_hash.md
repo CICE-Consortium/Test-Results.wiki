@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.3.4 | 2023-09-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](795280797a.onyx.intel.23-09-16.105358.0) | 
+| onyx | gnu | ICEPACK_1.3.4 | 2023-09-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](795280797a.onyx.gnu.23-09-16.105358.0) | 
+| onyx | cray | ICEPACK_1.3.4 | 2023-09-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](795280797a.onyx.cray.23-09-16.105358.0) | 
 | koehr | pgi | ICEPACK_1.3.4 | 2023-09-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](795280797a.koehr.pgi.23-09-16.110013.0) | 
 | koehr | intel | ICEPACK_1.3.4 | 2023-09-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](795280797a.koehr.intel.23-09-16.110013.0) | 
 | koehr | gnu | ICEPACK_1.3.4 | 2023-09-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](795280797a.koehr.gnu.23-09-16.110013.0) | 
