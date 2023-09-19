@@ -16,11 +16,6 @@
 | izumi | nag | CICE_6.4.2 | 2023-09-16 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 88, 2 | [106](a5bb4f9a0c.izumi.nag.23-09-16.120010.0) | 
 | izumi | intel | CICE_6.4.2 | 2023-09-16 | ![#F00000](images/F00000.png) 38, 0 | ![#F00000](images/F00000.png) 37, 38 | [106](a5bb4f9a0c.izumi.intel.23-09-16.120010.0) | 
 | izumi | gnu | CICE_6.4.2 | 2023-09-16 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 79, 4 | [106](a5bb4f9a0c.izumi.gnu.23-09-16.120010.0) | 
-| derecho | nvhpc | CICE_6.4.2 | 2023-09-16 | ![#F00000](images/F00000.png) 462, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 462 | [462](a5bb4f9a0c.derecho.nvhpc.23-09-16.075006.0) | 
-| derecho | intelclassic | CICE_6.4.2 | 2023-09-16 | ![#F00000](images/F00000.png) 462, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 462 | [462](a5bb4f9a0c.derecho.intelclassic.23-09-16.075006.0) | 
-| derecho | intel | CICE_6.4.2 | 2023-09-16 | ![#F00000](images/F00000.png) 462, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 462 | [462](a5bb4f9a0c.derecho.intel.23-09-16.075006.0) | 
-| derecho | gnu | CICE_6.4.2 | 2023-09-16 | ![#F00000](images/F00000.png) 462, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 462 | [462](a5bb4f9a0c.derecho.gnu.23-09-16.075006.0) | 
-| derecho | cray | CICE_6.4.2 | 2023-09-16 | ![#F00000](images/F00000.png) 462, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 462 | [462](a5bb4f9a0c.derecho.cray.23-09-16.075006.0) |
 
 #### 06282a538e03599aed27bc3c5506ccc31a590069
 
