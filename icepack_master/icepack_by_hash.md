@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | ICEPACK_1.3.4 | 2023-09-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](795280797a.izumi.nag.23-09-23.100007.0) | 
+| izumi | intel | ICEPACK_1.3.4 | 2023-09-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](795280797a.izumi.intel.23-09-23.100007.0) | 
+| izumi | gnu | ICEPACK_1.3.4 | 2023-09-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](795280797a.izumi.gnu.23-09-23.100007.0) | 
 | derecho | gnu | ICEPACK_1.3.4 | 2023-09-23 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](795280797a.derecho.gnu.23-09-23.095003.0) | 
 | derecho | cray | ICEPACK_1.3.4 | 2023-09-23 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](795280797a.derecho.cray.23-09-23.095003.0) | 
 | derecho | nvhpc | ICEPACK_1.3.4 | 2023-09-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [48](795280797a.derecho.nvhpc.23-09-18.152925.0) | 
