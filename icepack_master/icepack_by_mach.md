@@ -275,6 +275,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.4 | 795280797a | pgi | 2023-09-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [48](795280797a.cheyenne.pgi.23-09-23.085005.0) | 
+| ICEPACK_1.3.4 | 795280797a | intel | 2023-09-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [48](795280797a.cheyenne.intel.23-09-23.085005.0) | 
+| ICEPACK_1.3.4 | 795280797a | gnu | 2023-09-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [48](795280797a.cheyenne.gnu.23-09-23.085005.0) | 
 | ICEPACK_1.3.4 | 795280797a | pgi | 2023-09-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [48](795280797a.cheyenne.pgi.23-09-16.085005.0) | 
 | ICEPACK_1.3.4 | 795280797a | intel | 2023-09-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [48](795280797a.cheyenne.intel.23-09-16.085005.0) | 
 | ICEPACK_1.3.4 | 795280797a | gnu | 2023-09-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [48](795280797a.cheyenne.gnu.23-09-16.085005.0) | 
