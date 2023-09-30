@@ -21,6 +21,11 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.2 | d466031001 | nvhpc | 2023-09-30 | ![#F00000](images/F00000.png) 471, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 471 | [471](d466031001.derecho.nvhpc.23-09-30.075006.0) | 
+| CICE_6.4.2 | d466031001 | intelclassic | 2023-09-30 | ![#F00000](images/F00000.png) 471, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 471 | [471](d466031001.derecho.intelclassic.23-09-30.075006.0) | 
+| CICE_6.4.2 | d466031001 | intel | 2023-09-30 | ![#F00000](images/F00000.png) 471, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 471 | [471](d466031001.derecho.intel.23-09-30.075006.0) | 
+| CICE_6.4.2 | d466031001 | gnu | 2023-09-30 | ![#F00000](images/F00000.png) 471, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 471 | [471](d466031001.derecho.gnu.23-09-30.075006.0) | 
+| CICE_6.4.2 | d466031001 | cray | 2023-09-30 | ![#F00000](images/F00000.png) 471, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 471 | [471](d466031001.derecho.cray.23-09-30.075006.0) | 
 | CICE_6.4.2 | a5bb4f9a0c | nvhpc | 2023-09-23 | ![#F00000](images/F00000.png) 462, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 462 | [462](a5bb4f9a0c.derecho.nvhpc.23-09-23.075006.0) | 
 | CICE_6.4.2 | a5bb4f9a0c | intelclassic | 2023-09-23 | ![#F00000](images/F00000.png) 462, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 462 | [462](a5bb4f9a0c.derecho.intelclassic.23-09-23.075006.0) | 
 | CICE_6.4.2 | a5bb4f9a0c | intel | 2023-09-23 | ![#F00000](images/F00000.png) 462, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 462 | [462](a5bb4f9a0c.derecho.intel.23-09-23.075006.0) | 
