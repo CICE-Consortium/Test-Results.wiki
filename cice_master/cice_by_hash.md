@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | CICE_6.4.2 | 2023-09-30 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFA500](images/FFA500.png) 60, 3 | [360](d466031001.gaffney.intel.23-09-30.140027.0) | 
 | koehr | intel | CICE_6.4.2 | 2023-09-30 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFA500](images/FFA500.png) 80, 12 | [423](d466031001.koehr.intel.23-09-30.130019.0) | 
 | cheyenne | pgi | CICE_6.4.2 | 2023-09-30 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 80, 9 | [504](d466031001.cheyenne.pgi.23-09-30.085009.0) | 
 | cheyenne | intel | CICE_6.4.2 | 2023-09-30 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 80, 9 | [504](d466031001.cheyenne.intel.23-09-30.085009.0) | 
