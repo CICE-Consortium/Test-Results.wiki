@@ -17,6 +17,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.4 | 795280797a | gnu | 2023-09-30 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](795280797a.derecho.gnu.23-09-30.095004.0) | 
+| ICEPACK_1.3.4 | 795280797a | cray | 2023-09-30 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](795280797a.derecho.cray.23-09-30.095004.0) | 
 | ICEPACK_1.3.4 | 795280797a | gnu | 2023-09-23 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](795280797a.derecho.gnu.23-09-23.095003.0) | 
 | ICEPACK_1.3.4 | 795280797a | cray | 2023-09-23 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](795280797a.derecho.cray.23-09-23.095003.0) | 
 | ICEPACK_1.3.4 | 795280797a | nvhpc | 2023-09-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [48](795280797a.derecho.nvhpc.23-09-18.152925.0) | 
