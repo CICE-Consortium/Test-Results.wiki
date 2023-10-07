@@ -1,3 +1,13 @@
+#### deb247bcec381615d01006bfa15dddf3a4f068fd
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.4.2 | 2023-10-07 | ![#F00000](images/F00000.png) 471, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 471 | [471](deb247bcec.derecho.nvhpc.23-10-07.075008.0) | 
+| derecho | intelclassic | CICE_6.4.2 | 2023-10-07 | ![#F00000](images/F00000.png) 471, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 471 | [471](deb247bcec.derecho.intelclassic.23-10-07.075008.0) | 
+| derecho | intel | CICE_6.4.2 | 2023-10-07 | ![#F00000](images/F00000.png) 471, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 471 | [471](deb247bcec.derecho.intel.23-10-07.075008.0) | 
+| derecho | gnu | CICE_6.4.2 | 2023-10-07 | ![#F00000](images/F00000.png) 471, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 471 | [471](deb247bcec.derecho.gnu.23-10-07.075008.0) | 
+| derecho | cray | CICE_6.4.2 | 2023-10-07 | ![#F00000](images/F00000.png) 471, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 471 | [471](deb247bcec.derecho.cray.23-10-07.075008.0) |
+
 #### d466031001cf447bcd64220c842dcd2707f61e90
 
 | machine | envname | version | date | test fail | comp fail | total |
