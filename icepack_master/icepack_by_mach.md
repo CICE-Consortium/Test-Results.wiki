@@ -17,6 +17,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.3.4 | 0aa2305c35 | gnu | 2023-10-07 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](0aa2305c35.derecho.gnu.23-10-07.095003.0) | 
+| ICEPACK_1.3.4 | 0aa2305c35 | cray | 2023-10-07 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](0aa2305c35.derecho.cray.23-10-07.095003.0) | 
 | ICEPACK_1.3.4 | 795280797a | gnu | 2023-09-30 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](795280797a.derecho.gnu.23-09-30.095004.0) | 
 | ICEPACK_1.3.4 | 795280797a | cray | 2023-09-30 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](795280797a.derecho.cray.23-09-30.095004.0) | 
 | ICEPACK_1.3.4 | 795280797a | gnu | 2023-09-23 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](795280797a.derecho.gnu.23-09-23.095003.0) | 

@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | gnu | ICEPACK_1.3.4 | 2023-10-07 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](0aa2305c35.derecho.gnu.23-10-07.095003.0) | 
+| derecho | cray | ICEPACK_1.3.4 | 2023-10-07 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](0aa2305c35.derecho.cray.23-10-07.095003.0) | 
 | cheyenne | pgi | ICEPACK_1.3.4 | 2023-10-07 | ![#FFE600](images/FFE600.png) 1, 28 | ![#FFE600](images/FFE600.png) 2, 1 | [48](0aa2305c35.cheyenne.pgi.23-10-07.085006.0) | 
 | cheyenne | intel | ICEPACK_1.3.4 | 2023-10-07 | ![#00C000](images/00C000.png) 0, 28 | ![#FFE600](images/FFE600.png) 2, 0 | [48](0aa2305c35.cheyenne.intel.23-10-07.085006.0) | 
 | cheyenne | gnu | ICEPACK_1.3.4 | 2023-10-07 | ![#00C000](images/00C000.png) 0, 28 | ![#FFE600](images/FFE600.png) 2, 0 | [48](0aa2305c35.cheyenne.gnu.23-10-07.085006.0) |
