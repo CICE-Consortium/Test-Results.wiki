@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | CICE_6.4.2 | 2023-10-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [504](deb247bcec.cheyenne.pgi.23-10-07.085009.0) | 
+| cheyenne | intel | CICE_6.4.2 | 2023-10-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [504](deb247bcec.cheyenne.intel.23-10-07.085009.0) | 
+| cheyenne | gnu | CICE_6.4.2 | 2023-10-07 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [504](deb247bcec.cheyenne.gnu.23-10-07.085009.0) | 
 | izumi | pgi | CICE_6.4.2 | 2023-10-07 | ![#F00000](images/F00000.png) 95, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 95 | [95](deb247bcec.izumi.pgi.23-10-07.120010.0) | 
 | izumi | nag | CICE_6.4.2 | 2023-10-07 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 88, 2 | [106](deb247bcec.izumi.nag.23-10-07.120010.0) | 
 | izumi | intel | CICE_6.4.2 | 2023-10-07 | ![#F00000](images/F00000.png) 38, 0 | ![#F00000](images/F00000.png) 42, 38 | [106](deb247bcec.izumi.intel.23-10-07.120010.0) | 
