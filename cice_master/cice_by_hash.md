@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.4.2 | 2023-10-07 | ![#F00000](images/F00000.png) 95, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 95 | [95](deb247bcec.izumi.pgi.23-10-07.120010.0) | 
+| izumi | nag | CICE_6.4.2 | 2023-10-07 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 88, 2 | [106](deb247bcec.izumi.nag.23-10-07.120010.0) | 
+| izumi | intel | CICE_6.4.2 | 2023-10-07 | ![#F00000](images/F00000.png) 38, 0 | ![#F00000](images/F00000.png) 42, 38 | [106](deb247bcec.izumi.intel.23-10-07.120010.0) | 
+| izumi | gnu | CICE_6.4.2 | 2023-10-07 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 74, 4 | [106](deb247bcec.izumi.gnu.23-10-07.120010.0) | 
 | derecho | nvhpc | CICE_6.4.2 | 2023-10-07 | ![#F00000](images/F00000.png) 471, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 471 | [471](deb247bcec.derecho.nvhpc.23-10-07.075008.0) | 
 | derecho | intelclassic | CICE_6.4.2 | 2023-10-07 | ![#F00000](images/F00000.png) 471, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 471 | [471](deb247bcec.derecho.intelclassic.23-10-07.075008.0) | 
 | derecho | intel | CICE_6.4.2 | 2023-10-07 | ![#F00000](images/F00000.png) 471, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 471 | [471](deb247bcec.derecho.intel.23-10-07.075008.0) | 

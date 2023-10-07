@@ -659,6 +659,10 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.2 | deb247bcec | pgi | 2023-10-07 | ![#F00000](images/F00000.png) 95, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 95 | [95](deb247bcec.izumi.pgi.23-10-07.120010.0) | 
+| CICE_6.4.2 | deb247bcec | nag | 2023-10-07 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 88, 2 | [106](deb247bcec.izumi.nag.23-10-07.120010.0) | 
+| CICE_6.4.2 | deb247bcec | intel | 2023-10-07 | ![#F00000](images/F00000.png) 38, 0 | ![#F00000](images/F00000.png) 42, 38 | [106](deb247bcec.izumi.intel.23-10-07.120010.0) | 
+| CICE_6.4.2 | deb247bcec | gnu | 2023-10-07 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 74, 4 | [106](deb247bcec.izumi.gnu.23-10-07.120010.0) | 
 | CICE_6.4.2 | d466031001 | pgi | 2023-09-30 | ![#F00000](images/F00000.png) 95, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 95 | [95](d466031001.izumi.pgi.23-09-30.120010.0) | 
 | CICE_6.4.2 | d466031001 | nag | 2023-09-30 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 16, 2 | [106](d466031001.izumi.nag.23-09-30.120010.0) | 
 | CICE_6.4.2 | d466031001 | intel | 2023-09-30 | ![#F00000](images/F00000.png) 38, 0 | ![#FFE600](images/FFE600.png) 6, 38 | [106](d466031001.izumi.intel.23-09-30.120010.0) | 
