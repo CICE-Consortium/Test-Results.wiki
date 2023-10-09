@@ -1,3 +1,11 @@
+#### deb247bcec381615d01006bfa15dddf3a4f068fd
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | CICE_6.4.2 | 2023-10-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [508](deb247bcec.cheyenne.pgi.23-10-06.184745.0) | 
+| cheyenne | intel | CICE_6.4.2 | 2023-10-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [508](deb247bcec.cheyenne.intel.23-10-06.184745.0) | 
+| cheyenne | gnu | CICE_6.4.2 | 2023-10-06 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [508](deb247bcec.cheyenne.gnu.23-10-06.184745.0) |
+
 #### fd0549efc3307c95e4f0174df2e9773fbb2814df
 
 | machine | envname | version | date | test fail | comp fail | total |

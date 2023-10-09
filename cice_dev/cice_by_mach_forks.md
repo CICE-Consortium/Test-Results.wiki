@@ -15,6 +15,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.2 | deb247bcec | pgi | 2023-10-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [508](deb247bcec.cheyenne.pgi.23-10-06.184745.0) | 
+| CICE_6.4.2 | deb247bcec | intel | 2023-10-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [508](deb247bcec.cheyenne.intel.23-10-06.184745.0) | 
+| CICE_6.4.2 | deb247bcec | gnu | 2023-10-06 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [508](deb247bcec.cheyenne.gnu.23-10-06.184745.0) | 
 | CICE_6.4.2 | fd0549efc3 | pgi | 2023-10-05 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 6, 0 | [504](fd0549efc3.cheyenne.pgi.23-10-05.031219.0) | 
 | CICE_6.4.2 | fd0549efc3 | intel | 2023-10-05 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 6, 0 | [504](fd0549efc3.cheyenne.intel.23-10-05.031219.0) | 
 | CICE_6.4.2 | fd0549efc3 | gnu | 2023-10-05 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 6, 1 | [504](fd0549efc3.cheyenne.gnu.23-10-05.031219.0) | 
