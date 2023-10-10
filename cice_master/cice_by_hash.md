@@ -2,6 +2,11 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.4.2 | 2023-10-10 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 406, 14 | [504](deb247bcec.derecho.nvhpc.23-10-10.022913.0) | 
+| derecho | intelclassic | CICE_6.4.2 | 2023-10-10 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 407, 9 | [504](deb247bcec.derecho.intelclassic.23-10-10.022913.0) | 
+| derecho | intel | CICE_6.4.2 | 2023-10-10 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 407, 9 | [504](deb247bcec.derecho.intel.23-10-10.022913.0) | 
+| derecho | gnu | CICE_6.4.2 | 2023-10-10 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 406, 11 | [504](deb247bcec.derecho.gnu.23-10-10.022913.0) | 
+| derecho | cray | CICE_6.4.2 | 2023-10-10 | ![#FFE600](images/FFE600.png) 8, 0 | ![#F00000](images/F00000.png) 402, 17 | [504](deb247bcec.derecho.cray.23-10-10.022913.0) | 
 | cheyenne | pgi | CICE_6.4.2 | 2023-10-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [504](deb247bcec.cheyenne.pgi.23-10-07.085009.0) | 
 | cheyenne | intel | CICE_6.4.2 | 2023-10-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [504](deb247bcec.cheyenne.intel.23-10-07.085009.0) | 
 | cheyenne | gnu | CICE_6.4.2 | 2023-10-07 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [504](deb247bcec.cheyenne.gnu.23-10-07.085009.0) | 
