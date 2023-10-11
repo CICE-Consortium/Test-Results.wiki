@@ -14,8 +14,6 @@
 | izumi | nag | ICEPACK_1.3.4 | 2023-10-07 | ![#00C000](images/00C000.png) 0, 22 | ![#FFE600](images/FFE600.png) 2, 1 | [40](0aa2305c35.izumi.nag.23-10-07.100006.0) | 
 | izumi | intel | ICEPACK_1.3.4 | 2023-10-07 | ![#00C000](images/00C000.png) 0, 22 | ![#FFE600](images/FFE600.png) 2, 0 | [40](0aa2305c35.izumi.intel.23-10-07.100006.0) | 
 | izumi | gnu | ICEPACK_1.3.4 | 2023-10-07 | ![#00C000](images/00C000.png) 0, 22 | ![#FFE600](images/FFE600.png) 2, 0 | [40](0aa2305c35.izumi.gnu.23-10-07.100006.0) | 
-| derecho | gnu | ICEPACK_1.3.4 | 2023-10-07 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](0aa2305c35.derecho.gnu.23-10-07.095003.0) | 
-| derecho | cray | ICEPACK_1.3.4 | 2023-10-07 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](0aa2305c35.derecho.cray.23-10-07.095003.0) | 
 | cheyenne | pgi | ICEPACK_1.3.4 | 2023-10-07 | ![#FFE600](images/FFE600.png) 1, 28 | ![#FFE600](images/FFE600.png) 2, 1 | [48](0aa2305c35.cheyenne.pgi.23-10-07.085006.0) | 
 | cheyenne | intel | ICEPACK_1.3.4 | 2023-10-07 | ![#00C000](images/00C000.png) 0, 28 | ![#FFE600](images/FFE600.png) 2, 0 | [48](0aa2305c35.cheyenne.intel.23-10-07.085006.0) | 
 | cheyenne | gnu | ICEPACK_1.3.4 | 2023-10-07 | ![#00C000](images/00C000.png) 0, 28 | ![#FFE600](images/FFE600.png) 2, 0 | [48](0aa2305c35.cheyenne.gnu.23-10-07.085006.0) |
@@ -36,8 +34,6 @@
 | cheyenne | pgi | ICEPACK_1.3.4 | 2023-09-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [48](795280797a.cheyenne.pgi.23-09-30.085005.0) | 
 | cheyenne | intel | ICEPACK_1.3.4 | 2023-09-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [48](795280797a.cheyenne.intel.23-09-30.085005.0) | 
 | cheyenne | gnu | ICEPACK_1.3.4 | 2023-09-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [48](795280797a.cheyenne.gnu.23-09-30.085005.0) | 
-| derecho | gnu | ICEPACK_1.3.4 | 2023-09-30 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](795280797a.derecho.gnu.23-09-30.095004.0) | 
-| derecho | cray | ICEPACK_1.3.4 | 2023-09-30 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](795280797a.derecho.cray.23-09-30.095004.0) | 
 | onyx | intel | ICEPACK_1.3.4 | 2023-09-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](795280797a.onyx.intel.23-09-30.061537.0) | 
 | onyx | gnu | ICEPACK_1.3.4 | 2023-09-30 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [40](795280797a.onyx.gnu.23-09-30.061537.0) | 
 | onyx | cray | ICEPACK_1.3.4 | 2023-09-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [40](795280797a.onyx.cray.23-09-30.061537.0) | 
