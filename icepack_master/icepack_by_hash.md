@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | pgi | ICEPACK_1.3.4 | 2023-10-11 | ![#00C000](images/00C000.png) 0, 22 | ![#FFE600](images/FFE600.png) 2, 0 | [40](0aa2305c35.gaffney.pgi.23-10-11.174154.0) | 
+| gaffney | intel | ICEPACK_1.3.4 | 2023-10-11 | ![#00C000](images/00C000.png) 0, 22 | ![#FFE600](images/FFE600.png) 3, 0 | [40](0aa2305c35.gaffney.intel.23-10-11.174154.0) | 
+| gaffney | gnu | ICEPACK_1.3.4 | 2023-10-11 | ![#00C000](images/00C000.png) 0, 22 | ![#FFE600](images/FFE600.png) 2, 0 | [40](0aa2305c35.gaffney.gnu.23-10-11.174154.0) | 
 | derecho | nvhpc | ICEPACK_1.3.4 | 2023-10-10 | ![#00C000](images/00C000.png) 0, 28 | ![#FFE600](images/FFE600.png) 2, 0 | [48](0aa2305c35.derecho.nvhpc.23-10-10.022900.0) | 
 | derecho | inteloneapi | ICEPACK_1.3.4 | 2023-10-10 | ![#00C000](images/00C000.png) 0, 28 | ![#FFE600](images/FFE600.png) 2, 0 | [48](0aa2305c35.derecho.inteloneapi.23-10-10.022900.0) | 
 | derecho | intelclassic | ICEPACK_1.3.4 | 2023-10-10 | ![#00C000](images/00C000.png) 0, 28 | ![#FFE600](images/FFE600.png) 3, 0 | [48](0aa2305c35.derecho.intelclassic.23-10-10.022900.0) | 
