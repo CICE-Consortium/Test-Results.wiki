@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | CICE_6.4.2 | 2023-10-11 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 292, 3 | [360](deb247bcec.gaffney.intel.23-10-11.174242.0) | 
 | derecho | nvhpc | CICE_6.4.2 | 2023-10-10 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 406, 14 | [504](deb247bcec.derecho.nvhpc.23-10-10.022913.0) | 
 | derecho | intelclassic | CICE_6.4.2 | 2023-10-10 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 407, 9 | [504](deb247bcec.derecho.intelclassic.23-10-10.022913.0) | 
 | derecho | intel | CICE_6.4.2 | 2023-10-10 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 407, 9 | [504](deb247bcec.derecho.intel.23-10-10.022913.0) | 

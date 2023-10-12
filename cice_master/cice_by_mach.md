@@ -940,6 +940,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.2 | deb247bcec | intel | 2023-10-11 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 292, 3 | [360](deb247bcec.gaffney.intel.23-10-11.174242.0) | 
 | CICE_6.4.2 | d466031001 | intel | 2023-09-30 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFA500](images/FFA500.png) 60, 3 | [360](d466031001.gaffney.intel.23-09-30.140027.0) | 
 | CICE_6.4.2 | a5bb4f9a0c | intel | 2023-09-23 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [360](a5bb4f9a0c.gaffney.intel.23-09-23.140030.0) | 
 | CICE_6.4.2 | a5bb4f9a0c | intel | 2023-09-16 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 304, 3 | [360](a5bb4f9a0c.gaffney.intel.23-09-16.140023.0) | 
