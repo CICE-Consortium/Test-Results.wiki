@@ -1,3 +1,14 @@
+#### f6989f1db6239ecaa2573eb5e50a7f06d127bb53
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | ICEPACK_1.3.4 | 2023-10-14 | ![#00C000](images/00C000.png) 0, 28 | ![#FFA500](images/FFA500.png) 7, 0 | [48](f6989f1db6.derecho.nvhpc.23-10-14.060014.0) | 
+| derecho | inteloneapi | ICEPACK_1.3.4 | 2023-10-14 | ![#00C000](images/00C000.png) 0, 28 | ![#FFA500](images/FFA500.png) 7, 0 | [48](f6989f1db6.derecho.inteloneapi.23-10-14.060014.0) | 
+| derecho | intelclassic | ICEPACK_1.3.4 | 2023-10-14 | ![#00C000](images/00C000.png) 0, 28 | ![#FFA500](images/FFA500.png) 7, 0 | [48](f6989f1db6.derecho.intelclassic.23-10-14.060014.0) | 
+| derecho | intel | ICEPACK_1.3.4 | 2023-10-14 | ![#00C000](images/00C000.png) 0, 28 | ![#FFA500](images/FFA500.png) 7, 0 | [48](f6989f1db6.derecho.intel.23-10-14.060014.0) | 
+| derecho | gnu | ICEPACK_1.3.4 | 2023-10-14 | ![#00C000](images/00C000.png) 0, 28 | ![#FFA500](images/FFA500.png) 8, 0 | [48](f6989f1db6.derecho.gnu.23-10-14.060014.0) | 
+| derecho | cray | ICEPACK_1.3.4 | 2023-10-14 | ![#00C000](images/00C000.png) 0, 28 | ![#FFA500](images/FFA500.png) 7, 0 | [48](f6989f1db6.derecho.cray.23-10-14.060014.0) |
+
 #### 69f6a51a7b53485f912010eb9647666b74cec600
 
 | machine | envname | version | date | test fail | comp fail | total |
