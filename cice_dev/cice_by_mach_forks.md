@@ -15,6 +15,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.2 | 48a92ef6dd | pgi | 2023-10-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [504](48a92ef6dd.cheyenne.pgi.23-10-14.233814.0) | 
+| CICE_6.4.2 | 48a92ef6dd | intel | 2023-10-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [504](48a92ef6dd.cheyenne.intel.23-10-14.233814.0) | 
+| CICE_6.4.2 | 48a92ef6dd | gnu | 2023-10-14 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [504](48a92ef6dd.cheyenne.gnu.23-10-14.233814.0) | 
 | CICE_6.4.2 | deb247bcec | pgi | 2023-10-12 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 50, 0 | [424](deb247bcec.cheyenne.pgi.23-10-12.181337.0) | 
 | CICE_6.4.2 | deb247bcec | intel | 2023-10-12 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 50, 0 | [424](deb247bcec.cheyenne.intel.23-10-12.181337.0) | 
 | CICE_6.4.2 | deb247bcec | gnu | 2023-10-12 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 50, 1 | [424](deb247bcec.cheyenne.gnu.23-10-12.181337.0) | 
