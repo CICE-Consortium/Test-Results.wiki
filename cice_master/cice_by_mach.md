@@ -21,6 +21,11 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.2 | 8916b9ff2c | nvhpc | 2023-10-21 | ![#FFE600](images/FFE600.png) 16, 0 | ![#FFE600](images/FFE600.png) 0, 16 | [504](8916b9ff2c.derecho.nvhpc.23-10-21.090015.0) | 
+| CICE_6.4.2 | 8916b9ff2c | intelclassic | 2023-10-21 | ![#FFE600](images/FFE600.png) 14, 0 | ![#FFE600](images/FFE600.png) 0, 14 | [504](8916b9ff2c.derecho.intelclassic.23-10-21.090015.0) | 
+| CICE_6.4.2 | 8916b9ff2c | intel | 2023-10-21 | ![#FFE600](images/FFE600.png) 14, 0 | ![#FFE600](images/FFE600.png) 0, 14 | [504](8916b9ff2c.derecho.intel.23-10-21.090015.0) | 
+| CICE_6.4.2 | 8916b9ff2c | gnu | 2023-10-21 | ![#FFE600](images/FFE600.png) 15, 0 | ![#FFE600](images/FFE600.png) 0, 15 | [504](8916b9ff2c.derecho.gnu.23-10-21.090015.0) | 
+| CICE_6.4.2 | 8916b9ff2c | cray | 2023-10-21 | ![#FFE600](images/FFE600.png) 22, 0 | ![#FFE600](images/FFE600.png) 0, 22 | [504](8916b9ff2c.derecho.cray.23-10-21.090015.0) | 
 | CICE_6.4.2 | 48a92ef6dd | nvhpc | 2023-10-14 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 32, 467 | [504](48a92ef6dd.derecho.nvhpc.23-10-14.090016.0) | 
 | CICE_6.4.2 | 48a92ef6dd | intelclassic | 2023-10-14 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 36, 463 | [504](48a92ef6dd.derecho.intelclassic.23-10-14.090016.0) | 
 | CICE_6.4.2 | 48a92ef6dd | intel | 2023-10-14 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 36, 463 | [504](48a92ef6dd.derecho.intel.23-10-14.090016.0) | 
