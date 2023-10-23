@@ -1,3 +1,9 @@
+#### ppp6
+
+| version | hash | envname | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.2 | 2d5104077f | intel | 2023-10-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [90](2d5104077f.ppp6.intel.23-10-23.143741.0) |
+
 * [cheyenne](#cheyenne)
 * [derecho](#derecho)
 

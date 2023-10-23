@@ -1,3 +1,9 @@
+#### 2d5104077f9318cbd0ef655c87f2ca6aa0d95832
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| ppp6 | intel | CICE_6.4.2 | 2023-10-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [90](2d5104077f.ppp6.intel.23-10-23.143741.0) |
+
 #### 8916b9ff2c58a3a095235bb5b4ce7e8a68f76e87
 
 | machine | envname | version | date | test fail | comp fail | total |
