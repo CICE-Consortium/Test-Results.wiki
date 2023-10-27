@@ -21,6 +21,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.4.2 | 9c2f26c39f | pgi | 2023-10-26 | ![#FFE600](images/FFE600.png) 14, 0 | ![#FFE600](images/FFE600.png) 0, 18 | [503](9c2f26c39f.cheyenne.pgi.23-10-26.181539.0) | 
+| CICE_6.4.2 | 9c2f26c39f | intel | 2023-10-26 | ![#FFE600](images/FFE600.png) 14, 0 | ![#FFE600](images/FFE600.png) 0, 18 | [503](9c2f26c39f.cheyenne.intel.23-10-26.181539.0) | 
+| CICE_6.4.2 | 9c2f26c39f | gnu | 2023-10-26 | ![#FFE600](images/FFE600.png) 15, 0 | ![#FFE600](images/FFE600.png) 0, 19 | [503](9c2f26c39f.cheyenne.gnu.23-10-26.181539.0) | 
 | CICE_6.4.2 | 8916b9ff2c | pgi | 2023-10-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [508](8916b9ff2c.cheyenne.pgi.23-10-19.224540.0) | 
 | CICE_6.4.2 | 8916b9ff2c | intel | 2023-10-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [508](8916b9ff2c.cheyenne.intel.23-10-19.224540.0) | 
 | CICE_6.4.2 | 8916b9ff2c | gnu | 2023-10-19 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [508](8916b9ff2c.cheyenne.gnu.23-10-19.224540.0) | 
