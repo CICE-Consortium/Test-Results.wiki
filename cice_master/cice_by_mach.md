@@ -1,3 +1,11 @@
+#### perlmutter
+
+| version | hash | envname | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.5.0 | ea241fa81a | intel | 2023-10-28 | ![#FFE600](images/FFE600.png) 22, 0 | ![#FFE600](images/FFE600.png) 31, 398 | [429](ea241fa81a.perlmutter.intel.23-10-28.012120.0) | 
+| CICE_6.5.0 | ea241fa81a | gnu | 2023-10-28 | ![#FFE600](images/FFE600.png) 32, 0 | ![#FFE600](images/FFE600.png) 31, 398 | [429](ea241fa81a.perlmutter.gnu.23-10-28.012120.0) | 
+| CICE_6.5.0 | ea241fa81a | cray | 2023-10-28 | ![#F00000](images/F00000.png) 389, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 396 | [396](ea241fa81a.perlmutter.cray.23-10-28.012120.0) |
+
 * [badger](#badger)
 * [cheyenne](#cheyenne)
 * [compy](#compy)

@@ -19,6 +19,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| perlmutter | intel | CICE_6.5.0 | 2023-10-28 | ![#FFE600](images/FFE600.png) 22, 0 | ![#FFE600](images/FFE600.png) 31, 398 | [429](ea241fa81a.perlmutter.intel.23-10-28.012120.0) | 
+| perlmutter | gnu | CICE_6.5.0 | 2023-10-28 | ![#FFE600](images/FFE600.png) 32, 0 | ![#FFE600](images/FFE600.png) 31, 398 | [429](ea241fa81a.perlmutter.gnu.23-10-28.012120.0) | 
+| perlmutter | cray | CICE_6.5.0 | 2023-10-28 | ![#F00000](images/F00000.png) 389, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 396 | [396](ea241fa81a.perlmutter.cray.23-10-28.012120.0) | 
 | cheyenne | pgi | CICE_6.5.0 | 2023-10-27 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 361, 10 | [510](ea241fa81a.cheyenne.pgi.23-10-27.232743.0) | 
 | cheyenne | intel | CICE_6.5.0 | 2023-10-27 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 361, 10 | [510](ea241fa81a.cheyenne.intel.23-10-27.232743.0) | 
 | cheyenne | gnu | CICE_6.5.0 | 2023-10-27 | ![#FFE600](images/FFE600.png) 1, 0 | ![#F00000](images/F00000.png) 360, 11 | [510](ea241fa81a.cheyenne.gnu.23-10-27.232743.0) | 
