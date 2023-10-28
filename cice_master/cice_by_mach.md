@@ -460,6 +460,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.5.0 | 4450a3e8c6 | pgi | 2023-10-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [510](4450a3e8c6.cheyenne.pgi.23-10-28.085042.0) | 
+| CICE_6.5.0 | 4450a3e8c6 | intel | 2023-10-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [510](4450a3e8c6.cheyenne.intel.23-10-28.085042.0) | 
+| CICE_6.5.0 | 4450a3e8c6 | gnu | 2023-10-28 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [510](4450a3e8c6.cheyenne.gnu.23-10-28.085042.0) | 
 | CICE_6.5.0 | ea241fa81a | pgi | 2023-10-27 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 361, 10 | [510](ea241fa81a.cheyenne.pgi.23-10-27.232743.0) | 
 | CICE_6.5.0 | ea241fa81a | intel | 2023-10-27 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 361, 10 | [510](ea241fa81a.cheyenne.intel.23-10-27.232743.0) | 
 | CICE_6.5.0 | ea241fa81a | gnu | 2023-10-27 | ![#FFE600](images/FFE600.png) 1, 0 | ![#F00000](images/F00000.png) 360, 11 | [510](ea241fa81a.cheyenne.gnu.23-10-27.232743.0) | 
