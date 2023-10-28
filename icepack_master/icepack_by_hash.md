@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | ICEPACK_1.4.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 30 | ![#FFE600](images/FFE600.png) 2, 4 | [52](d1a42fb142.cheyenne.pgi.23-10-28.085036.0) | 
+| cheyenne | intel | ICEPACK_1.4.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 30 | ![#FFE600](images/FFE600.png) 2, 4 | [52](d1a42fb142.cheyenne.intel.23-10-28.085036.0) | 
+| cheyenne | gnu | ICEPACK_1.4.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 30 | ![#FFE600](images/FFE600.png) 2, 4 | [52](d1a42fb142.cheyenne.gnu.23-10-28.085036.0) | 
 | perlmutter | intel | ICEPACK_1.4.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](d1a42fb142.perlmutter.intel.23-10-28.053410.0) | 
 | perlmutter | gnu | ICEPACK_1.4.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](d1a42fb142.perlmutter.gnu.23-10-28.053410.0) | 
 | perlmutter | cray | ICEPACK_1.4.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](d1a42fb142.perlmutter.cray.23-10-28.053410.0) | 
