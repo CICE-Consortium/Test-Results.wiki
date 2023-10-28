@@ -1,3 +1,9 @@
+#### ea241fa81a53b614f54cf5c2dad93bda20b72a78
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | intel | CICE_6.5.0 | 2023-10-28 | ![#FFE600](images/FFE600.png) 4, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 99 | [99](ea241fa81a.koehr.intel.23-10-28.011743.0) |
+
 #### 8916b9ff2c58a3a095235bb5b4ce7e8a68f76e87
 
 | machine | envname | version | date | test fail | comp fail | total |
