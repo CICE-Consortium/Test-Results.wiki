@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | CICE_6.5.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](4450a3e8c6.conda.macos.23-10-28.184100.0) | 
 | cheyenne | pgi | CICE_6.5.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [510](4450a3e8c6.cheyenne.pgi.23-10-28.085042.0) | 
 | cheyenne | intel | CICE_6.5.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [510](4450a3e8c6.cheyenne.intel.23-10-28.085042.0) | 
 | cheyenne | gnu | CICE_6.5.0 | 2023-10-28 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [510](4450a3e8c6.cheyenne.gnu.23-10-28.085042.0) | 
