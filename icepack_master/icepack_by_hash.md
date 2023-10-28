@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| perlmutter | intel | ICEPACK_1.4.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](d1a42fb142.perlmutter.intel.23-10-28.053410.0) | 
+| perlmutter | gnu | ICEPACK_1.4.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](d1a42fb142.perlmutter.gnu.23-10-28.053410.0) | 
+| perlmutter | cray | ICEPACK_1.4.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](d1a42fb142.perlmutter.cray.23-10-28.053410.0) | 
 | onyx | intel | ICEPACK_1.4.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 24 | ![#AAAAAA](images/AAAAAA.png) 0, 44 | [44](d1a42fb142.onyx.intel.23-10-28.053740.0) | 
 | onyx | gnu | ICEPACK_1.4.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 24 | ![#AAAAAA](images/AAAAAA.png) 0, 44 | [44](d1a42fb142.onyx.gnu.23-10-28.053740.0) | 
 | onyx | cray | ICEPACK_1.4.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 24 | ![#AAAAAA](images/AAAAAA.png) 0, 44 | [44](d1a42fb142.onyx.cray.23-10-28.053740.0) |
