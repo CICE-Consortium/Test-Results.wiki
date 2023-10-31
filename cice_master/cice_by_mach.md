@@ -167,6 +167,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.5.0 | 4450a3e8c6 | intel20 | 2023-10-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 5 | [429](4450a3e8c6.mustang.intel20.23-10-31.160828.0) | 
+| CICE_6.5.0 | 4450a3e8c6 | intel19 | 2023-10-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 5 | [429](4450a3e8c6.mustang.intel19.23-10-31.160828.0) | 
+| CICE_6.5.0 | 4450a3e8c6 | intel18 | 2023-10-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 5 | [429](4450a3e8c6.mustang.intel18.23-10-31.160828.0) | 
 | CICE_6.5.0 | 4450a3e8c6 | intel20 | 2023-10-28 | ![#FFE600](images/FFE600.png) 15, 0 | ![#F00000](images/F00000.png) 352, 29 | [429](4450a3e8c6.mustang.intel20.23-10-28.213714.0) | 
 | CICE_6.5.0 | 4450a3e8c6 | intel19 | 2023-10-28 | ![#FFE600](images/FFE600.png) 15, 0 | ![#F00000](images/F00000.png) 352, 29 | [429](4450a3e8c6.mustang.intel19.23-10-28.213714.0) | 
 | CICE_6.5.0 | 4450a3e8c6 | intel18 | 2023-10-28 | ![#FFE600](images/FFE600.png) 15, 0 | ![#F00000](images/F00000.png) 352, 29 | [429](4450a3e8c6.mustang.intel18.23-10-28.213714.0) | 
