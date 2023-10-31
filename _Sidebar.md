@@ -2,6 +2,7 @@
 * [Legend and Notes](legend)
 
 CICE:
+* [CICE6.5.0](CICE6.5.0)
 * [CICE6.4.2](CICE6.4.2)
 * [CICE6.4.1](CICE6.4.1)
 * [CICE6.4.0](CICE6.4.0)
@@ -22,6 +23,7 @@ CICE:
 * [Dev by machine](cice_by_mach_forks)
 
 Icepack:
+* [Icepack1.4.0](Icepack1.4.0)
 * [Icepack1.3.4](Icepack1.3.4)
 * [Icepack1.3.3](Icepack1.3.3)
 * [Icepack1.3.2](Icepack1.3.2)
