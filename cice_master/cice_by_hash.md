@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hera | intel | CICE_6.5.0 | 2023-10-31 | ![#FFE600](images/FFE600.png) 20, 0 | ![#F00000](images/F00000.png) 351, 30 | [429](4450a3e8c6.hera.intel.23-10-31.014635.0) | 
 | perlmutter | intel | CICE_6.5.0 | 2023-10-29 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 1, 21 | [429](4450a3e8c6.perlmutter.intel.23-10-29.173021.0) | 
 | perlmutter | gnu | CICE_6.5.0 | 2023-10-29 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 32 | [429](4450a3e8c6.perlmutter.gnu.23-10-29.173021.0) | 
 | perlmutter | cray | CICE_6.5.0 | 2023-10-29 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 32, 390 | [429](4450a3e8c6.perlmutter.cray.23-10-29.173021.0) | 
