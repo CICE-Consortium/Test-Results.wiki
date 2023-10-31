@@ -5,9 +5,10 @@
 | perlmutter | intel | CICE_6.5.0 | 2023-10-29 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 1, 21 | [429](4450a3e8c6.perlmutter.intel.23-10-29.173021.0) | 
 | perlmutter | gnu | CICE_6.5.0 | 2023-10-29 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 32 | [429](4450a3e8c6.perlmutter.gnu.23-10-29.173021.0) | 
 | perlmutter | cray | CICE_6.5.0 | 2023-10-29 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 32, 390 | [429](4450a3e8c6.perlmutter.cray.23-10-29.173021.0) | 
-| mustang | intel20 | CICE_6.5.0 | 2023-10-28 | ![#FFE600](images/FFE600.png) 15, 0 | ![#F00000](images/F00000.png) 352, 29 | [429](4450a3e8c6.mustang.intel20.23-10-28.213714.0) | 
-| mustang | intel19 | CICE_6.5.0 | 2023-10-28 | ![#FFE600](images/FFE600.png) 15, 0 | ![#F00000](images/F00000.png) 352, 29 | [429](4450a3e8c6.mustang.intel19.23-10-28.213714.0) | 
-| mustang | intel18 | CICE_6.5.0 | 2023-10-28 | ![#FFE600](images/FFE600.png) 15, 0 | ![#F00000](images/F00000.png) 352, 29 | [429](4450a3e8c6.mustang.intel18.23-10-28.213714.0) | 
+| mustang | intel20 | CICE_6.5.0 | 2023-10-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 5 | [429](4450a3e8c6.mustang.intel20.23-10-31.160828.0) | 
+| mustang | intel19 | CICE_6.5.0 | 2023-10-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 5 | [429](4450a3e8c6.mustang.intel19.23-10-31.160828.0) | 
+| mustang | intel18 | CICE_6.5.0 | 2023-10-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 5 | [429](4450a3e8c6.mustang.intel18.23-10-31.160828.0) | 
+| hera | intel | CICE_6.5.0 | 2023-10-31 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 10, 10 | [429](4450a3e8c6.hera.intel.23-10-31.183441.0) | 
 | conda | macos | CICE_6.5.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](4450a3e8c6.conda.macos.23-10-28.184100.0) | 
 | cheyenne | pgi | CICE_6.5.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [510](4450a3e8c6.cheyenne.pgi.23-10-28.085042.0) | 
 | cheyenne | intel | CICE_6.5.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [510](4450a3e8c6.cheyenne.intel.23-10-28.085042.0) | 
