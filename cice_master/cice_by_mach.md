@@ -193,6 +193,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.5.0 | 4450a3e8c6 | intel | 2023-10-31 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 10, 10 | [429](4450a3e8c6.hera.intel.23-10-31.183441.0) | 
 | CICE_6.5.0 | 4450a3e8c6 | intel | 2023-10-31 | ![#FFE600](images/FFE600.png) 20, 0 | ![#F00000](images/F00000.png) 351, 30 | [429](4450a3e8c6.hera.intel.23-10-31.014635.0) | 
 | CICE_6.4.2 | 06282a538e | intel | 2023-09-08 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 326, 4 | [414](06282a538e.hera.intel.23-09-08.193036.0) | 
 | CICE_6.4.0 | 48cf07a336 | intel | 2022-12-07 | ![#FFE600](images/FFE600.png) 1, 0 | ![#F00000](images/F00000.png) 300, 46 | [392](48cf07a336.hera.intel.22-12-07.041633.0) | 
