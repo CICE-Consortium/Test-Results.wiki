@@ -30,6 +30,11 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| narwhal | intelhpcx | CICE_6.5.0 | 2023-10-28 | ![#F00000](images/F00000.png) 396, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 396 | [396](ea241fa81a.narwhal.intelhpcx.23-10-28.005901.0) | 
+| narwhal | intel | CICE_6.5.0 | 2023-10-28 | ![#F00000](images/F00000.png) 308, 0 | ![#FFE600](images/FFE600.png) 4, 403 | [407](ea241fa81a.narwhal.intel.23-10-28.005901.0) | 
+| narwhal | gnu | CICE_6.5.0 | 2023-10-28 | ![#F00000](images/F00000.png) 363, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 407 | [407](ea241fa81a.narwhal.gnu.23-10-28.005901.0) | 
+| narwhal | cray | CICE_6.5.0 | 2023-10-28 | ![#F00000](images/F00000.png) 395, 0 | ![#FFE600](images/FFE600.png) 1, 395 | [396](ea241fa81a.narwhal.cray.23-10-28.005901.0) | 
+| narwhal | aocc | CICE_6.5.0 | 2023-10-28 | ![#F00000](images/F00000.png) 332, 0 | ![#FFE600](images/FFE600.png) 5, 413 | [418](ea241fa81a.narwhal.aocc.23-10-28.005901.0) | 
 | perlmutter | intel | CICE_6.5.0 | 2023-10-28 | ![#FFE600](images/FFE600.png) 22, 0 | ![#FFE600](images/FFE600.png) 31, 398 | [429](ea241fa81a.perlmutter.intel.23-10-28.012120.0) | 
 | perlmutter | gnu | CICE_6.5.0 | 2023-10-28 | ![#FFE600](images/FFE600.png) 32, 0 | ![#FFE600](images/FFE600.png) 31, 398 | [429](ea241fa81a.perlmutter.gnu.23-10-28.012120.0) | 
 | perlmutter | cray | CICE_6.5.0 | 2023-10-28 | ![#F00000](images/F00000.png) 389, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 396 | [396](ea241fa81a.perlmutter.cray.23-10-28.012120.0) | 
