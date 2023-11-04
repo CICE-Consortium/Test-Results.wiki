@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.5.0 | 2023-11-04 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 0, 13 | [429](4450a3e8c6.onyx.intel.23-11-04.070038.0) | 
+| onyx | gnu | CICE_6.5.0 | 2023-11-04 | ![#FFE600](images/FFE600.png) 8, 0 | ![#FFE600](images/FFE600.png) 0, 9 | [429](4450a3e8c6.onyx.gnu.23-11-04.070038.0) | 
+| onyx | cray | CICE_6.5.0 | 2023-11-04 | ![#FFE600](images/FFE600.png) 13, 0 | ![#FFE600](images/FFE600.png) 2, 13 | [429](4450a3e8c6.onyx.cray.23-11-04.070038.0) | 
 | mustang | intel20 | CICE_6.5.0 | 2023-10-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 5 | [429](4450a3e8c6.mustang.intel20.23-10-31.160828.0) | 
 | mustang | intel19 | CICE_6.5.0 | 2023-10-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 5 | [429](4450a3e8c6.mustang.intel19.23-10-31.160828.0) | 
 | mustang | intel18 | CICE_6.5.0 | 2023-10-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 5 | [429](4450a3e8c6.mustang.intel18.23-10-31.160828.0) | 
