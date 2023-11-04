@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | ICEPACK_1.4.0 | 2023-11-04 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](d1a42fb142.cheyenne.pgi.23-11-04.085004.0) | 
+| cheyenne | intel | ICEPACK_1.4.0 | 2023-11-04 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](d1a42fb142.cheyenne.intel.23-11-04.085004.0) | 
+| cheyenne | gnu | ICEPACK_1.4.0 | 2023-11-04 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](d1a42fb142.cheyenne.gnu.23-11-04.085004.0) | 
 | derecho | nvhpc | ICEPACK_1.4.0 | 2023-11-04 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](d1a42fb142.derecho.nvhpc.23-11-04.060026.0) | 
 | derecho | inteloneapi | ICEPACK_1.4.0 | 2023-11-04 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](d1a42fb142.derecho.inteloneapi.23-11-04.060026.0) | 
 | derecho | intelclassic | ICEPACK_1.4.0 | 2023-11-04 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](d1a42fb142.derecho.intelclassic.23-11-04.060026.0) | 
