@@ -2,6 +2,11 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.5.0 | 2023-11-04 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [510](4450a3e8c6.derecho.nvhpc.23-11-04.090022.0) | 
+| derecho | intelclassic | CICE_6.5.0 | 2023-11-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [510](4450a3e8c6.derecho.intelclassic.23-11-04.090022.0) | 
+| derecho | intel | CICE_6.5.0 | 2023-11-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [510](4450a3e8c6.derecho.intel.23-11-04.090022.0) | 
+| derecho | gnu | CICE_6.5.0 | 2023-11-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [510](4450a3e8c6.derecho.gnu.23-11-04.090022.0) | 
+| derecho | cray | CICE_6.5.0 | 2023-11-04 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 8 | [510](4450a3e8c6.derecho.cray.23-11-04.090022.0) | 
 | cheyenne | pgi | CICE_6.5.0 | 2023-11-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [510](4450a3e8c6.cheyenne.pgi.23-11-04.085009.0) | 
 | cheyenne | intel | CICE_6.5.0 | 2023-11-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [510](4450a3e8c6.cheyenne.intel.23-11-04.085009.0) | 
 | cheyenne | gnu | CICE_6.5.0 | 2023-11-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [510](4450a3e8c6.cheyenne.gnu.23-11-04.085009.0) | 
