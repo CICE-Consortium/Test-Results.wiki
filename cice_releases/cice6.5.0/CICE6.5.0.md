@@ -2,26 +2,27 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
-| perlmutter | intel | CICE_6.5.0 | 2023-10-29 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 1, 21 | [429](4450a3e8c6.perlmutter.intel.23-10-29.173021.0) | 
-| perlmutter | gnu | CICE_6.5.0 | 2023-10-29 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 32 | [429](4450a3e8c6.perlmutter.gnu.23-10-29.173021.0) | 
-| perlmutter | cray | CICE_6.5.0 | 2023-10-29 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 32, 390 | [429](4450a3e8c6.perlmutter.cray.23-10-29.173021.0) | 
-| mustang | intel20 | CICE_6.5.0 | 2023-10-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 5 | [429](4450a3e8c6.mustang.intel20.23-10-31.160828.0) | 
-| mustang | intel19 | CICE_6.5.0 | 2023-10-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 5 | [429](4450a3e8c6.mustang.intel19.23-10-31.160828.0) | 
-| mustang | intel18 | CICE_6.5.0 | 2023-10-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 5 | [429](4450a3e8c6.mustang.intel18.23-10-31.160828.0) | 
-| hera | intel | CICE_6.5.0 | 2023-10-31 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 10, 10 | [429](4450a3e8c6.hera.intel.23-10-31.183441.0) | 
-| conda | macos | CICE_6.5.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](4450a3e8c6.conda.macos.23-10-28.184100.0) | 
 | cheyenne | pgi | CICE_6.5.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [510](4450a3e8c6.cheyenne.pgi.23-10-28.085042.0) | 
 | cheyenne | intel | CICE_6.5.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [510](4450a3e8c6.cheyenne.intel.23-10-28.085042.0) | 
 | cheyenne | gnu | CICE_6.5.0 | 2023-10-28 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [510](4450a3e8c6.cheyenne.gnu.23-10-28.085042.0) | 
+| compy | intel | CICE_6.5.0 | 2023-11-07 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 11, 18 | [429](4450a3e8c6.compy.intel.23-11-07.091238.0) | 
+| conda | macos | CICE_6.5.0 | 2023-10-28 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](4450a3e8c6.conda.macos.23-10-28.184100.0) | 
+| hera | intel | CICE_6.5.0 | 2023-10-31 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 10, 10 | [429](4450a3e8c6.hera.intel.23-10-31.183441.0) | 
 | gaffney | intel | CICE_6.5.0 | 2023-10-28 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 259, 9 | [366](4450a3e8c6.gaffney.intel.23-10-28.140034.0) | 
 | izumi | pgi | CICE_6.5.0 | 2023-10-28 | ![#F00000](images/F00000.png) 95, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 95 | [95](4450a3e8c6.izumi.pgi.23-10-28.120011.0) | 
 | izumi | nag | CICE_6.5.0 | 2023-10-28 | ![#FFA500](images/FFA500.png) 12, 0 | ![#F00000](images/F00000.png) 84, 12 | [106](4450a3e8c6.izumi.nag.23-10-28.120011.0) | 
 | izumi | intel | CICE_6.5.0 | 2023-10-28 | ![#F00000](images/F00000.png) 46, 0 | ![#F00000](images/F00000.png) 41, 46 | [106](4450a3e8c6.izumi.intel.23-10-28.120011.0) | 
 | izumi | gnu | CICE_6.5.0 | 2023-10-28 | ![#FFA500](images/FFA500.png) 12, 0 | ![#F00000](images/F00000.png) 76, 12 | [106](4450a3e8c6.izumi.gnu.23-10-28.120011.0) | 
+| koehr | intel | CICE_6.5.0 | 2023-10-28 | ![#FFE600](images/FFE600.png) 4, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 99 | [99](ea241fa81a.koehr.intel.23-10-28.011743.0) |
+| mustang | intel20 | CICE_6.5.0 | 2023-10-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 5 | [429](4450a3e8c6.mustang.intel20.23-10-31.160828.0) | 
+| mustang | intel19 | CICE_6.5.0 | 2023-10-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 5 | [429](4450a3e8c6.mustang.intel19.23-10-31.160828.0) | 
+| mustang | intel18 | CICE_6.5.0 | 2023-10-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 5 | [429](4450a3e8c6.mustang.intel18.23-10-31.160828.0) | 
+| perlmutter | intel | CICE_6.5.0 | 2023-10-29 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 1, 21 | [429](4450a3e8c6.perlmutter.intel.23-10-29.173021.0) | 
+| perlmutter | gnu | CICE_6.5.0 | 2023-10-29 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 32 | [429](4450a3e8c6.perlmutter.gnu.23-10-29.173021.0) | 
+| perlmutter | cray | CICE_6.5.0 | 2023-10-29 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 32, 390 | [429](4450a3e8c6.perlmutter.cray.23-10-29.173021.0) | 
 | onyx | intel | CICE_6.5.0 | 2023-10-28 | ![#FFE600](images/FFE600.png) 11, 0 | ![#F00000](images/F00000.png) 289, 21 | [429](4450a3e8c6.onyx.intel.23-10-28.070052.0) | 
 | onyx | gnu | CICE_6.5.0 | 2023-10-28 | ![#FFE600](images/FFE600.png) 6, 0 | ![#F00000](images/F00000.png) 288, 26 | [429](4450a3e8c6.onyx.gnu.23-10-28.070052.0) | 
 | onyx | cray | CICE_6.5.0 | 2023-10-28 | ![#FFE600](images/FFE600.png) 13, 0 | ![#F00000](images/F00000.png) 300, 24 | [429](4450a3e8c6.onyx.cray.23-10-28.070052.0) |
-| koehr | intel | CICE_6.5.0 | 2023-10-28 | ![#FFE600](images/FFE600.png) 4, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 99 | [99](ea241fa81a.koehr.intel.23-10-28.011743.0) |
 
 
 - cheyenne : SGI ICE XA Xeon E5-2697V4 Broadwell
