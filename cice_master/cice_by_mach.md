@@ -165,6 +165,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.5.0 | 4450a3e8c6 | intel | 2023-11-07 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 11, 18 | [429](4450a3e8c6.compy.intel.23-11-07.091238.0) | 
 | CICE_6.5.0 | 4450a3e8c6 | intel | 2023-11-07 | ![#FFE600](images/FFE600.png) 29, 0 | ![#F00000](images/F00000.png) 353, 38 | [429](4450a3e8c6.compy.intel.23-11-07.003039.0) | 
 | CICE_6.4.0 | 48cf07a336 | intel | 2022-12-07 | ![#FFE600](images/FFE600.png) 10, 0 | ![#F00000](images/F00000.png) 296, 50 | [392](48cf07a336.compy.intel.22-12-07.042100.0) | 
 | CICE_6.4.0 | 5a1701c005 | intel | 2022-08-04 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFA500](images/FFA500.png) 48, 14 | [372](5a1701c005.compy.intel.22-08-04.204319.0) | 

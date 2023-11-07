@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| compy | intel | CICE_6.5.0 | 2023-11-07 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 11, 18 | [429](4450a3e8c6.compy.intel.23-11-07.091238.0) | 
 | compy | intel | CICE_6.5.0 | 2023-11-07 | ![#FFE600](images/FFE600.png) 29, 0 | ![#F00000](images/F00000.png) 353, 38 | [429](4450a3e8c6.compy.intel.23-11-07.003039.0) | 
 | gaffney | intel | CICE_6.5.0 | 2023-11-04 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [366](4450a3e8c6.gaffney.intel.23-11-04.140025.0) | 
 | derecho | nvhpc | CICE_6.5.0 | 2023-11-04 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [510](4450a3e8c6.derecho.nvhpc.23-11-04.090022.0) | 
