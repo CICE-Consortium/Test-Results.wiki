@@ -555,6 +555,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.4.0 | d1a42fb142 | nag | 2023-11-11 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](d1a42fb142.izumi.nag.23-11-11.110005.0) | 
+| ICEPACK_1.4.0 | d1a42fb142 | intel | 2023-11-11 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](d1a42fb142.izumi.intel.23-11-11.110005.0) | 
+| ICEPACK_1.4.0 | d1a42fb142 | gnu | 2023-11-11 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](d1a42fb142.izumi.gnu.23-11-11.110005.0) | 
 | ICEPACK_1.4.0 | d1a42fb142 | nag | 2023-11-04 | ![#00C000](images/00C000.png) 0, 24 | ![#F00000](images/F00000.png) 10, 9 | [44](d1a42fb142.izumi.nag.23-11-04.100006.0) | 
 | ICEPACK_1.4.0 | d1a42fb142 | intel | 2023-11-04 | ![#00C000](images/00C000.png) 0, 24 | ![#F00000](images/F00000.png) 10, 4 | [44](d1a42fb142.izumi.intel.23-11-04.100006.0) | 
 | ICEPACK_1.4.0 | d1a42fb142 | gnu | 2023-11-04 | ![#00C000](images/00C000.png) 0, 24 | ![#F00000](images/F00000.png) 10, 9 | [44](d1a42fb142.izumi.gnu.23-11-04.100006.0) | 
