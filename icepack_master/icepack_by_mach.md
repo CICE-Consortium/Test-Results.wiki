@@ -750,6 +750,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.4.0 | d1a42fb142 | pgi | 2023-11-11 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](d1a42fb142.gaffney.pgi.23-11-11.120022.0) | 
+| ICEPACK_1.4.0 | d1a42fb142 | intel | 2023-11-11 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](d1a42fb142.gaffney.intel.23-11-11.120022.0) | 
+| ICEPACK_1.4.0 | d1a42fb142 | gnu | 2023-11-11 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](d1a42fb142.gaffney.gnu.23-11-11.120022.0) | 
 | ICEPACK_1.4.0 | d1a42fb142 | pgi | 2023-11-04 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](d1a42fb142.gaffney.pgi.23-11-04.120023.0) | 
 | ICEPACK_1.4.0 | d1a42fb142 | intel | 2023-11-04 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](d1a42fb142.gaffney.intel.23-11-04.120023.0) | 
 | ICEPACK_1.4.0 | d1a42fb142 | gnu | 2023-11-04 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](d1a42fb142.gaffney.gnu.23-11-04.120023.0) | 
