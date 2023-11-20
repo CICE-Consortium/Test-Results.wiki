@@ -31,6 +31,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.5.0 | fc0d1ae43d | intel | 2023-11-20 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 6, 0 | [76](fc0d1ae43d.cheyenne.intel.23-11-20.220024.0) | 
 | CICE_6.5.0 | 4454216df8 | pgi | 2023-11-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 11, 0 | [501](4454216df8.cheyenne.pgi.23-11-15.210144.0) | 
 | CICE_6.5.0 | 4454216df8 | intel | 2023-11-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 11, 0 | [501](4454216df8.cheyenne.intel.23-11-15.210144.0) | 
 | CICE_6.5.0 | 4454216df8 | gnu | 2023-11-15 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 11, 1 | [501](4454216df8.cheyenne.gnu.23-11-15.210144.0) | 
