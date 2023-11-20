@@ -1,3 +1,9 @@
+#### d05b1f30e57d2531799d4dbfb53464422582dd6f
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | intel | CICE_6.5.0 | 2023-11-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [76](d05b1f30e5.cheyenne.intel.23-11-20.231424.0) |
+
 #### fc0d1ae43d3b75e4c1d33ed3a62618c12c3fe33f
 
 | machine | envname | version | date | test fail | comp fail | total |
