@@ -1,3 +1,9 @@
+#### b313d4f82a87bb6e14c26b8b2fe453ddaa70a9df
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | CICE_6.5.0 | 2023-12-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [96](b313d4f82a.derecho.intel.23-12-01.152557.0) |
+
 #### d05b1f30e57d2531799d4dbfb53464422582dd6f
 
 | machine | envname | version | date | test fail | comp fail | total |
