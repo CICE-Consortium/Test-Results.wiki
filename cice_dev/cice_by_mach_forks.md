@@ -11,6 +11,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.5.0 | b313d4f82a | gnu | 2023-12-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [96](b313d4f82a.derecho.gnu.23-12-01.155752.0) | 
 | CICE_6.5.0 | b313d4f82a | intel | 2023-12-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [96](b313d4f82a.derecho.intel.23-12-01.152557.0) | 
 | CICE_6.5.0 | 4454216df8 | nvhpc | 2023-11-15 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 11, 4 | [501](4454216df8.derecho.nvhpc.23-11-15.224248.0) | 
 | CICE_6.5.0 | 4454216df8 | intelclassic | 2023-11-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 11, 0 | [501](4454216df8.derecho.intelclassic.23-11-15.224248.0) | 
