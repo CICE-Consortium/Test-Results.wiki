@@ -1,3 +1,12 @@
+#### b14cedfaed8b81500fc5422cfc44b6d80e5893ef
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.5.0 | 2023-12-02 | ![#F00000](images/F00000.png) 95, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 95 | [95](b14cedfaed.izumi.pgi.23-12-02.130011.0) | 
+| izumi | nag | CICE_6.5.0 | 2023-12-02 | ![#FFA500](images/FFA500.png) 11, 0 | ![#FFA500](images/FFA500.png) 16, 11 | [106](b14cedfaed.izumi.nag.23-12-02.130011.0) | 
+| izumi | intel | CICE_6.5.0 | 2023-12-02 | ![#F00000](images/F00000.png) 46, 0 | ![#FFE600](images/FFE600.png) 9, 49 | [106](b14cedfaed.izumi.intel.23-12-02.130011.0) | 
+| izumi | gnu | CICE_6.5.0 | 2023-12-02 | ![#FFA500](images/FFA500.png) 11, 0 | ![#FFE600](images/FFE600.png) 6, 13 | [106](b14cedfaed.izumi.gnu.23-12-02.130011.0) |
+
 #### 21fab166fd2b8e903df366dbc1c518dabd08c23f
 
 | machine | envname | version | date | test fail | comp fail | total |
