@@ -527,6 +527,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.5.0 | b14cedfaed | pgi | 2023-12-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](b14cedfaed.cheyenne.pgi.23-12-09.100322.0) | 
+| CICE_6.5.0 | b14cedfaed | intel | 2023-12-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](b14cedfaed.cheyenne.intel.23-12-09.100322.0) | 
+| CICE_6.5.0 | b14cedfaed | gnu | 2023-12-09 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](b14cedfaed.cheyenne.gnu.23-12-09.100322.0) | 
 | CICE_6.5.0 | b14cedfaed | pgi | 2023-12-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](b14cedfaed.cheyenne.pgi.23-12-02.095016.0) | 
 | CICE_6.5.0 | b14cedfaed | intel | 2023-12-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](b14cedfaed.cheyenne.intel.23-12-02.095016.0) | 
 | CICE_6.5.0 | b14cedfaed | gnu | 2023-12-02 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 1, 0 | [506](b14cedfaed.cheyenne.gnu.23-12-02.095016.0) | 
