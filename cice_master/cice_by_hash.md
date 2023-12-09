@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | CICE_6.5.0 | 2023-12-09 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 8 | [425](b14cedfaed.onyx.intel.23-12-09.080651.0) | 
+| onyx | gnu | CICE_6.5.0 | 2023-12-09 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [425](b14cedfaed.onyx.gnu.23-12-09.080651.0) | 
+| onyx | cray | CICE_6.5.0 | 2023-12-09 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [425](b14cedfaed.onyx.cray.23-12-09.080651.0) | 
 | derecho | nvhpc | CICE_6.5.0 | 2023-12-02 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [506](b14cedfaed.derecho.nvhpc.23-12-02.100023.0) | 
 | derecho | intelclassic | CICE_6.5.0 | 2023-12-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](b14cedfaed.derecho.intelclassic.23-12-02.100023.0) | 
 | derecho | intel | CICE_6.5.0 | 2023-12-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [505](b14cedfaed.derecho.intel.23-12-02.100023.0) | 
