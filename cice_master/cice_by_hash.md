@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | CICE_6.5.0 | 2023-12-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](b14cedfaed.cheyenne.pgi.23-12-16.095010.0) | 
+| cheyenne | intel | CICE_6.5.0 | 2023-12-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](b14cedfaed.cheyenne.intel.23-12-16.095010.0) | 
+| cheyenne | gnu | CICE_6.5.0 | 2023-12-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](b14cedfaed.cheyenne.gnu.23-12-16.095010.0) | 
 | izumi | pgi | CICE_6.5.0 | 2023-12-16 | ![#F00000](images/F00000.png) 95, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 95 | [95](b14cedfaed.izumi.pgi.23-12-16.130010.0) | 
 | izumi | nag | CICE_6.5.0 | 2023-12-16 | ![#FFA500](images/FFA500.png) 11, 0 | ![#FFA500](images/FFA500.png) 11, 11 | [106](b14cedfaed.izumi.nag.23-12-16.130010.0) | 
 | izumi | intel | CICE_6.5.0 | 2023-12-16 | ![#F00000](images/F00000.png) 46, 0 | ![#FFE600](images/FFE600.png) 2, 46 | [106](b14cedfaed.izumi.intel.23-12-16.130010.0) | 
