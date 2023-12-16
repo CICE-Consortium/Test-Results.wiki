@@ -271,6 +271,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.5.0 | b14cedfaed | intel | 2023-12-16 | ![#FFE600](images/FFE600.png) 13, 0 | ![#FFE600](images/FFE600.png) 0, 14 | [425](b14cedfaed.onyx.intel.23-12-16.080043.0) | 
+| CICE_6.5.0 | b14cedfaed | gnu | 2023-12-16 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 0, 12 | [425](b14cedfaed.onyx.gnu.23-12-16.080043.0) | 
+| CICE_6.5.0 | b14cedfaed | cray | 2023-12-16 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [425](b14cedfaed.onyx.cray.23-12-16.080043.0) | 
 | CICE_6.5.0 | b14cedfaed | intel | 2023-12-09 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 8 | [425](b14cedfaed.onyx.intel.23-12-09.080651.0) | 
 | CICE_6.5.0 | b14cedfaed | gnu | 2023-12-09 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [425](b14cedfaed.onyx.gnu.23-12-09.080651.0) | 
 | CICE_6.5.0 | b14cedfaed | cray | 2023-12-09 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [425](b14cedfaed.onyx.cray.23-12-09.080651.0) | 
