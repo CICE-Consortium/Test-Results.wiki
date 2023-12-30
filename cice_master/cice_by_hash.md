@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| cheyenne | pgi | CICE_6.5.0 | 2023-12-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](37f9a98b1b.cheyenne.pgi.23-12-30.095009.0) | 
+| cheyenne | intel | CICE_6.5.0 | 2023-12-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](37f9a98b1b.cheyenne.intel.23-12-30.095009.0) | 
+| cheyenne | gnu | CICE_6.5.0 | 2023-12-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](37f9a98b1b.cheyenne.gnu.23-12-30.095009.0) | 
 | izumi | pgi | CICE_6.5.0 | 2023-12-30 | ![#F00000](images/F00000.png) 95, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 95 | [95](37f9a98b1b.izumi.pgi.23-12-30.130010.0) | 
 | izumi | nag | CICE_6.5.0 | 2023-12-30 | ![#FFA500](images/FFA500.png) 11, 0 | ![#FFE600](images/FFE600.png) 10, 11 | [106](37f9a98b1b.izumi.nag.23-12-30.130010.0) | 
 | izumi | intel | CICE_6.5.0 | 2023-12-30 | ![#F00000](images/F00000.png) 46, 0 | ![#FFE600](images/FFE600.png) 2, 46 | [106](37f9a98b1b.izumi.intel.23-12-30.130010.0) | 
