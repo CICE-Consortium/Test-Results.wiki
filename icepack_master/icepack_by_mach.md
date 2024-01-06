@@ -417,6 +417,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.4.0 | f6ff8f7c4d | pgi | 2024-01-06 | ![#F00000](images/F00000.png) 52, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 52 | [52](f6ff8f7c4d.cheyenne.pgi.24-01-06.095009.0) | 
+| ICEPACK_1.4.0 | f6ff8f7c4d | intel | 2024-01-06 | ![#F00000](images/F00000.png) 52, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 52 | [52](f6ff8f7c4d.cheyenne.intel.24-01-06.095009.0) | 
+| ICEPACK_1.4.0 | f6ff8f7c4d | gnu | 2024-01-06 | ![#F00000](images/F00000.png) 52, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 52 | [52](f6ff8f7c4d.cheyenne.gnu.24-01-06.095009.0) | 
 | ICEPACK_1.4.0 | f6ff8f7c4d | pgi | 2023-12-30 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](f6ff8f7c4d.cheyenne.pgi.23-12-30.095005.0) | 
 | ICEPACK_1.4.0 | f6ff8f7c4d | intel | 2023-12-30 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](f6ff8f7c4d.cheyenne.intel.23-12-30.095005.0) | 
 | ICEPACK_1.4.0 | f6ff8f7c4d | gnu | 2023-12-30 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](f6ff8f7c4d.cheyenne.gnu.23-12-30.095005.0) | 
