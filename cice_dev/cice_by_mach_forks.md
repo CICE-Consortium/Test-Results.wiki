@@ -11,6 +11,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.5.0 | dc14ce98d7 | intel | 2024-01-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](dc14ce98d7.derecho.intel.24-01-13.003655.0) | 
+| CICE_6.5.0 | dc14ce98d7 | gnu | 2024-01-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](dc14ce98d7.derecho.gnu.24-01-13.003655.0) | 
+| CICE_6.5.0 | dc14ce98d7 | cray | 2024-01-13 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [506](dc14ce98d7.derecho.cray.24-01-13.003655.0) | 
 | CICE_6.5.0 | f848367767 | nvhpc | 2024-01-10 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [506](f848367767.derecho.nvhpc.24-01-10.194158.0) | 
 | CICE_6.5.0 | f848367767 | intelclassic | 2024-01-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](f848367767.derecho.intelclassic.24-01-10.194158.0) | 
 | CICE_6.5.0 | f848367767 | intel | 2024-01-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](f848367767.derecho.intel.24-01-10.194158.0) | 
