@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| onyx | intel | ICEPACK_1.4.0 | 2024-01-20 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](f6ff8f7c4d.onyx.intel.24-01-20.060727.0) | 
+| onyx | gnu | ICEPACK_1.4.0 | 2024-01-20 | ![#FFE600](images/FFE600.png) 1, 23 | ![#FFE600](images/FFE600.png) 0, 1 | [44](f6ff8f7c4d.onyx.gnu.24-01-20.060727.0) | 
+| onyx | cray | ICEPACK_1.4.0 | 2024-01-20 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](f6ff8f7c4d.onyx.cray.24-01-20.060727.0) | 
 | gaffney | pgi | ICEPACK_1.4.0 | 2024-01-13 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](f6ff8f7c4d.gaffney.pgi.24-01-13.120008.0) | 
 | gaffney | intel | ICEPACK_1.4.0 | 2024-01-13 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](f6ff8f7c4d.gaffney.intel.24-01-13.120008.0) | 
 | gaffney | gnu | ICEPACK_1.4.0 | 2024-01-13 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](f6ff8f7c4d.gaffney.gnu.24-01-13.120008.0) | 
