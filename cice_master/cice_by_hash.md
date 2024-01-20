@@ -2,6 +2,11 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.5.0 | 2024-01-20 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [506](6449f40c41.derecho.nvhpc.24-01-20.100059.0) | 
+| derecho | intelclassic | CICE_6.5.0 | 2024-01-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](6449f40c41.derecho.intelclassic.24-01-20.100059.0) | 
+| derecho | intel | CICE_6.5.0 | 2024-01-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](6449f40c41.derecho.intel.24-01-20.100059.0) | 
+| derecho | gnu | CICE_6.5.0 | 2024-01-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](6449f40c41.derecho.gnu.24-01-20.100059.0) | 
+| derecho | cray | CICE_6.5.0 | 2024-01-20 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [506](6449f40c41.derecho.cray.24-01-20.100059.0) | 
 | izumi | pgi | CICE_6.5.0 | 2024-01-20 | ![#F00000](images/F00000.png) 95, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 95 | [95](6449f40c41.izumi.pgi.24-01-20.130011.0) | 
 | izumi | nag | CICE_6.5.0 | 2024-01-20 | ![#FFA500](images/FFA500.png) 11, 0 | ![#FFE600](images/FFE600.png) 10, 11 | [106](6449f40c41.izumi.nag.24-01-20.130011.0) | 
 | izumi | intel | CICE_6.5.0 | 2024-01-20 | ![#F00000](images/F00000.png) 46, 0 | ![#FFE600](images/FFE600.png) 2, 46 | [106](6449f40c41.izumi.intel.24-01-20.130011.0) | 
