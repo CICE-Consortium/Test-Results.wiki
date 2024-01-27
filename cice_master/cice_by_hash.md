@@ -1,3 +1,12 @@
+#### 7a4b95e6deec0ec72c1da35a23ae1eb3ffe3d077
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.5.0 | 2024-01-27 | ![#F00000](images/F00000.png) 95, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 95 | [95](7a4b95e6de.izumi.pgi.24-01-27.130011.0) | 
+| izumi | nag | CICE_6.5.0 | 2024-01-27 | ![#FFA500](images/FFA500.png) 11, 0 | ![#FFA500](images/FFA500.png) 11, 12 | [106](7a4b95e6de.izumi.nag.24-01-27.130011.0) | 
+| izumi | intel | CICE_6.5.0 | 2024-01-27 | ![#F00000](images/F00000.png) 46, 0 | ![#FFE600](images/FFE600.png) 5, 47 | [106](7a4b95e6de.izumi.intel.24-01-27.130011.0) | 
+| izumi | gnu | CICE_6.5.0 | 2024-01-27 | ![#FFA500](images/FFA500.png) 11, 0 | ![#FFE600](images/FFE600.png) 2, 12 | [106](7a4b95e6de.izumi.gnu.24-01-27.130011.0) |
+
 #### 6449f40c41aa1a5c00096696202d7bd7ebd2a69a
 
 | machine | envname | version | date | test fail | comp fail | total |
