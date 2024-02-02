@@ -1,3 +1,13 @@
+#### 1619d6ca92028d1c0341be06081d226882a0739a
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.5.0 | 2024-02-02 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 45 | [482](1619d6ca92.derecho.nvhpc.24-02-02.040055.0) | 
+| derecho | intelclassic | CICE_6.5.0 | 2024-02-02 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 41 | [482](1619d6ca92.derecho.intelclassic.24-02-02.040055.0) | 
+| derecho | intel | CICE_6.5.0 | 2024-02-02 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 2, 41 | [482](1619d6ca92.derecho.intel.24-02-02.040055.0) | 
+| derecho | gnu | CICE_6.5.0 | 2024-02-02 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 41 | [482](1619d6ca92.derecho.gnu.24-02-02.040055.0) | 
+| derecho | cray | CICE_6.5.0 | 2024-02-02 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 43 | [482](1619d6ca92.derecho.cray.24-02-02.040055.0) |
+
 #### dc14ce98d71a742d9132d7ed8b7ecad3a39bd0a1
 
 | machine | envname | version | date | test fail | comp fail | total |
