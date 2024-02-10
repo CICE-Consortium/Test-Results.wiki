@@ -187,6 +187,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.4.0 | f6ff8f7c4d | intel | 2024-02-10 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](f6ff8f7c4d.onyx.intel.24-02-10.060732.0) | 
+| ICEPACK_1.4.0 | f6ff8f7c4d | gnu | 2024-02-10 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](f6ff8f7c4d.onyx.gnu.24-02-10.060732.0) | 
+| ICEPACK_1.4.0 | f6ff8f7c4d | cray | 2024-02-10 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](f6ff8f7c4d.onyx.cray.24-02-10.060732.0) | 
 | ICEPACK_1.4.0 | f6ff8f7c4d | intel | 2024-02-03 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](f6ff8f7c4d.onyx.intel.24-02-03.061141.0) | 
 | ICEPACK_1.4.0 | f6ff8f7c4d | gnu | 2024-02-03 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](f6ff8f7c4d.onyx.gnu.24-02-03.061141.0) | 
 | ICEPACK_1.4.0 | f6ff8f7c4d | cray | 2024-02-03 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](f6ff8f7c4d.onyx.cray.24-02-03.061141.0) | 
