@@ -2,6 +2,12 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | ICEPACK_1.4.0 | 2024-02-17 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](f6ff8f7c4d.derecho.nvhpc.24-02-17.070044.0) | 
+| derecho | inteloneapi | ICEPACK_1.4.0 | 2024-02-17 | ![#00C000](images/00C000.png) 0, 30 | ![#FFE600](images/FFE600.png) 0, 9 | [52](f6ff8f7c4d.derecho.inteloneapi.24-02-17.070044.0) | 
+| derecho | intelclassic | ICEPACK_1.4.0 | 2024-02-17 | ![#00C000](images/00C000.png) 0, 30 | ![#FFE600](images/FFE600.png) 0, 3 | [52](f6ff8f7c4d.derecho.intelclassic.24-02-17.070044.0) | 
+| derecho | intel | ICEPACK_1.4.0 | 2024-02-17 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](f6ff8f7c4d.derecho.intel.24-02-17.070044.0) | 
+| derecho | gnu | ICEPACK_1.4.0 | 2024-02-17 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](f6ff8f7c4d.derecho.gnu.24-02-17.070044.0) | 
+| derecho | cray | ICEPACK_1.4.0 | 2024-02-17 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](f6ff8f7c4d.derecho.cray.24-02-17.070044.0) | 
 | onyx | intel | ICEPACK_1.4.0 | 2024-02-17 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](f6ff8f7c4d.onyx.intel.24-02-17.060030.0) | 
 | onyx | gnu | ICEPACK_1.4.0 | 2024-02-17 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](f6ff8f7c4d.onyx.gnu.24-02-17.060030.0) | 
 | onyx | cray | ICEPACK_1.4.0 | 2024-02-17 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](f6ff8f7c4d.onyx.cray.24-02-17.060030.0) | 
