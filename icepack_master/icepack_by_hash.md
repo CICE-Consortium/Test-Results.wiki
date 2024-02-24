@@ -2,6 +2,12 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | ICEPACK_1.4.0 | 2024-02-24 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](f6ff8f7c4d.derecho.nvhpc.24-02-24.070023.0) | 
+| derecho | inteloneapi | ICEPACK_1.4.0 | 2024-02-24 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](f6ff8f7c4d.derecho.inteloneapi.24-02-24.070023.0) | 
+| derecho | intelclassic | ICEPACK_1.4.0 | 2024-02-24 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](f6ff8f7c4d.derecho.intelclassic.24-02-24.070023.0) | 
+| derecho | intel | ICEPACK_1.4.0 | 2024-02-24 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](f6ff8f7c4d.derecho.intel.24-02-24.070023.0) | 
+| derecho | gnu | ICEPACK_1.4.0 | 2024-02-24 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](f6ff8f7c4d.derecho.gnu.24-02-24.070023.0) | 
+| derecho | cray | ICEPACK_1.4.0 | 2024-02-24 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](f6ff8f7c4d.derecho.cray.24-02-24.070023.0) | 
 | gaffney | pgi | ICEPACK_1.4.0 | 2024-02-17 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](f6ff8f7c4d.gaffney.pgi.24-02-17.120021.0) | 
 | gaffney | intel | ICEPACK_1.4.0 | 2024-02-17 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](f6ff8f7c4d.gaffney.intel.24-02-17.120021.0) | 
 | gaffney | gnu | ICEPACK_1.4.0 | 2024-02-17 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](f6ff8f7c4d.gaffney.gnu.24-02-17.120021.0) | 
