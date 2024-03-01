@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | gnu | CICE_6.5.0 | 2024-03-01 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 5 | [5](740f2a65e0.carpenter.gnu.24-03-01.042442.0) | 
 | carpenter | intel | CICE_6.5.0 | 2024-03-01 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 32, 388 | [425](740f2a65e0.carpenter.intel.24-03-01.003705.0) |
 
 #### 64177e3e5658711f5f19030ddfcc6927f1dbda5d
