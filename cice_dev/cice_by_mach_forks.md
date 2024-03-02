@@ -11,6 +11,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.5.0 | 1db0d9c13c | intel | 2024-03-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [96](1db0d9c13c.derecho.intel.24-03-01.234114.0) | 
 | CICE_6.5.0 | 25467263df | nvhpc | 2024-02-20 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [482](25467263df.derecho.nvhpc.24-02-20.225936.0) | 
 | CICE_6.5.0 | 25467263df | intelclassic | 2024-02-20 | ![#FFE600](images/FFE600.png) 2, 0 | ![#00C000](images/00C000.png) 0, 0 | [482](25467263df.derecho.intelclassic.24-02-20.225936.0) | 
 | CICE_6.5.0 | 25467263df | intel | 2024-02-20 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [482](25467263df.derecho.intel.24-02-20.225936.0) | 
