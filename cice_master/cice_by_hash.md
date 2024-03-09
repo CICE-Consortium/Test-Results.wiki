@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.5.0 | 2024-03-09 | ![#F00000](images/F00000.png) 95, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 95 | [95](740f2a65e0.izumi.pgi.24-03-09.130010.0) | 
+| izumi | nag | CICE_6.5.0 | 2024-03-09 | ![#F00000](images/F00000.png) 93, 0 | ![#FFE600](images/FFE600.png) 0, 93 | [95](740f2a65e0.izumi.nag.24-03-09.130010.0) | 
+| izumi | intel | CICE_6.5.0 | 2024-03-09 | ![#F00000](images/F00000.png) 46, 0 | ![#FFE600](images/FFE600.png) 3, 46 | [106](740f2a65e0.izumi.intel.24-03-09.130010.0) | 
+| izumi | gnu | CICE_6.5.0 | 2024-03-09 | ![#FFA500](images/FFA500.png) 11, 0 | ![#FFE600](images/FFE600.png) 2, 11 | [106](740f2a65e0.izumi.gnu.24-03-09.130010.0) | 
 | derecho | nvhpc | CICE_6.5.0 | 2024-03-02 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 1, 5 | [482](740f2a65e0.derecho.nvhpc.24-03-02.100104.0) | 
 | derecho | intelclassic | CICE_6.5.0 | 2024-03-02 | ![#FFE600](images/FFE600.png) 2, 0 | ![#00C000](images/00C000.png) 0, 0 | [482](740f2a65e0.derecho.intelclassic.24-03-02.100104.0) | 
 | derecho | intel | CICE_6.5.0 | 2024-03-02 | ![#FFE600](images/FFE600.png) 2, 0 | ![#00C000](images/00C000.png) 0, 0 | [482](740f2a65e0.derecho.intel.24-03-02.100104.0) | 
