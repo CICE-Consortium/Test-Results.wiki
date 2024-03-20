@@ -1,3 +1,9 @@
+#### f6ff8f7c4d4cb6feabe3651b13204cf43fc948e3
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | ICEPACK_1.4.0 | 2024-02-29 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 8 | [8](f6ff8f7c4d.conda.macos.24-02-29.210513.0) |
+
 #### 741f301381b0281d2bcbb726968153eb3178c514
 
 | machine | envname | version | date | test fail | comp fail | total |
