@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.5.0 | 2024-03-23 | ![#F00000](images/F00000.png) 95, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 95 | [95](12dd204349.izumi.pgi.24-03-23.120010.0) | 
+| izumi | nag | CICE_6.5.0 | 2024-03-23 | ![#F00000](images/F00000.png) 93, 0 | ![#FFE600](images/FFE600.png) 0, 93 | [95](12dd204349.izumi.nag.24-03-23.120010.0) | 
+| izumi | intel | CICE_6.5.0 | 2024-03-23 | ![#F00000](images/F00000.png) 46, 0 | ![#FFE600](images/FFE600.png) 1, 46 | [106](12dd204349.izumi.intel.24-03-23.120010.0) | 
+| izumi | gnu | CICE_6.5.0 | 2024-03-23 | ![#FFA500](images/FFA500.png) 11, 0 | ![#FFE600](images/FFE600.png) 4, 11 | [106](12dd204349.izumi.gnu.24-03-23.120010.0) | 
 | carpenter | intelimpi | CICE_6.5.0 | 2024-03-23 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 32, 6 | [38](12dd204349.carpenter.intelimpi.24-03-23.113051.0) | 
 | carpenter | gnuimpi | CICE_6.5.0 | 2024-03-23 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 32, 6 | [38](12dd204349.carpenter.gnuimpi.24-03-23.113051.0) | 
 | carpenter | intel | CICE_6.5.0 | 2024-03-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [425](12dd204349.carpenter.intel.24-03-23.070012.0) | 
