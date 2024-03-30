@@ -2,6 +2,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.5.0 | 12dd204349 | intelimpi | 2024-03-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](12dd204349.carpenter.intelimpi.24-03-30.114402.0) | 
+| CICE_6.5.0 | 12dd204349 | gnuimpi | 2024-03-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](12dd204349.carpenter.gnuimpi.24-03-30.114402.0) | 
 | CICE_6.5.0 | 12dd204349 | intel | 2024-03-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [425](12dd204349.carpenter.intel.24-03-30.070012.0) | 
 | CICE_6.5.0 | 12dd204349 | gnu | 2024-03-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [425](12dd204349.carpenter.gnu.24-03-30.070012.0) | 
 | CICE_6.5.0 | 12dd204349 | cray | 2024-03-30 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [425](12dd204349.carpenter.cray.24-03-30.070012.0) | 
