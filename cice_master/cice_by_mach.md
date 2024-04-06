@@ -2,6 +2,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.5.0 | 67a2f16574 | intelimpi | 2024-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](67a2f16574.carpenter.intelimpi.24-04-06.103103.0) | 
+| CICE_6.5.0 | 67a2f16574 | gnuimpi | 2024-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](67a2f16574.carpenter.gnuimpi.24-04-06.103103.0) | 
 | CICE_6.5.0 | 67a2f16574 | intel | 2024-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [425](67a2f16574.carpenter.intel.24-04-06.070016.0) | 
 | CICE_6.5.0 | 67a2f16574 | gnu | 2024-04-06 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [425](67a2f16574.carpenter.gnu.24-04-06.070016.0) | 
 | CICE_6.5.0 | 67a2f16574 | cray | 2024-04-06 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [425](67a2f16574.carpenter.cray.24-04-06.070016.0) | 
