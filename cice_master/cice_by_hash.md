@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | pgi | CICE_6.5.0 | 2024-04-13 | ![#F00000](images/F00000.png) 95, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 95 | [95](67a2f16574.izumi.pgi.24-04-13.120011.0) | 
+| izumi | nag | CICE_6.5.0 | 2024-04-13 | ![#F00000](images/F00000.png) 93, 0 | ![#FFE600](images/FFE600.png) 0, 93 | [95](67a2f16574.izumi.nag.24-04-13.120011.0) | 
+| izumi | intel | CICE_6.5.0 | 2024-04-13 | ![#F00000](images/F00000.png) 46, 0 | ![#FFE600](images/FFE600.png) 0, 46 | [106](67a2f16574.izumi.intel.24-04-13.120011.0) | 
+| izumi | gnu | CICE_6.5.0 | 2024-04-13 | ![#FFA500](images/FFA500.png) 11, 0 | ![#FFE600](images/FFE600.png) 3, 11 | [106](67a2f16574.izumi.gnu.24-04-13.120011.0) | 
 | carpenter | intel | CICE_6.5.0 | 2024-04-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [425](67a2f16574.carpenter.intel.24-04-13.070012.0) | 
 | carpenter | gnu | CICE_6.5.0 | 2024-04-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [425](67a2f16574.carpenter.gnu.24-04-13.070012.0) | 
 | carpenter | cray | CICE_6.5.0 | 2024-04-13 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [425](67a2f16574.carpenter.cray.24-04-13.070012.0) | 
