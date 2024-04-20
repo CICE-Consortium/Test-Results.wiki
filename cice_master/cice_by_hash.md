@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | intelimpi | CICE_6.5.0 | 2024-04-20 | ![#F00000](images/F00000.png) 38, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 38 | [38](29c7bcf839.carpenter.intelimpi.24-04-20.080359.0) | 
+| carpenter | gnuimpi | CICE_6.5.0 | 2024-04-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](29c7bcf839.carpenter.gnuimpi.24-04-20.080359.0) | 
 | carpenter | intel | CICE_6.5.0 | 2024-04-20 | ![#F00000](images/F00000.png) 392, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 392 | [392](29c7bcf839.carpenter.intel.24-04-20.070013.0) | 
 | carpenter | gnu | CICE_6.5.0 | 2024-04-20 | ![#F00000](images/F00000.png) 392, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 392 | [392](29c7bcf839.carpenter.gnu.24-04-20.070013.0) | 
 | carpenter | cray | CICE_6.5.0 | 2024-04-20 | ![#F00000](images/F00000.png) 392, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 392 | [392](29c7bcf839.carpenter.cray.24-04-20.070013.0) |
