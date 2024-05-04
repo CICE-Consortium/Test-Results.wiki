@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | pgi | ICEPACK_1.4.0 | 2024-05-04 | ![#00C000](images/00C000.png) 0, 24 | ![#FFE600](images/FFE600.png) 0, 7 | [44](74cc6f4260.gaffney.pgi.24-05-04.120012.0) | 
+| gaffney | intel | ICEPACK_1.4.0 | 2024-05-04 | ![#00C000](images/00C000.png) 0, 24 | ![#FFE600](images/FFE600.png) 0, 1 | [44](74cc6f4260.gaffney.intel.24-05-04.120012.0) | 
+| gaffney | gnu | ICEPACK_1.4.0 | 2024-05-04 | ![#00C000](images/00C000.png) 0, 24 | ![#FFE600](images/FFE600.png) 0, 5 | [44](74cc6f4260.gaffney.gnu.24-05-04.120012.0) | 
 | derecho | nvhpc | ICEPACK_1.4.0 | 2024-05-04 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](74cc6f4260.derecho.nvhpc.24-05-04.060023.0) | 
 | derecho | inteloneapi | ICEPACK_1.4.0 | 2024-05-04 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](74cc6f4260.derecho.inteloneapi.24-05-04.060023.0) | 
 | derecho | intelclassic | ICEPACK_1.4.0 | 2024-05-04 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](74cc6f4260.derecho.intelclassic.24-05-04.060023.0) | 
