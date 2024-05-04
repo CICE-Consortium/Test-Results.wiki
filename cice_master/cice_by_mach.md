@@ -2,6 +2,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.5.0 | 0af031d785 | intel | 2024-05-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [425](0af031d785.carpenter.intel.24-05-04.070013.0) | 
+| CICE_6.5.0 | 0af031d785 | gnu | 2024-05-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [425](0af031d785.carpenter.gnu.24-05-04.070013.0) | 
+| CICE_6.5.0 | 0af031d785 | cray | 2024-05-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [425](0af031d785.carpenter.cray.24-05-04.070013.0) | 
 | CICE_6.5.0 | 29c7bcf839 | intelimpi | 2024-04-27 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 32, 6 | [38](29c7bcf839.carpenter.intelimpi.24-04-27.105442.0) | 
 | CICE_6.5.0 | 29c7bcf839 | gnuimpi | 2024-04-27 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [38](29c7bcf839.carpenter.gnuimpi.24-04-27.105442.0) | 
 | CICE_6.5.0 | 29c7bcf839 | intel | 2024-04-27 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 32, 393 | [425](29c7bcf839.carpenter.intel.24-04-27.070013.0) | 

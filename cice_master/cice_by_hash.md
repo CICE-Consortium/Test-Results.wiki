@@ -1,3 +1,11 @@
+#### 0af031d785d3bc622cd19af48a2e9465b5abe9a0
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | intel | CICE_6.5.0 | 2024-05-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [425](0af031d785.carpenter.intel.24-05-04.070013.0) | 
+| carpenter | gnu | CICE_6.5.0 | 2024-05-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [425](0af031d785.carpenter.gnu.24-05-04.070013.0) | 
+| carpenter | cray | CICE_6.5.0 | 2024-05-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [425](0af031d785.carpenter.cray.24-05-04.070013.0) |
+
 #### 29c7bcf839bc3ce48e4d6128d6f29ba73839222e
 
 | machine | envname | version | date | test fail | comp fail | total |
