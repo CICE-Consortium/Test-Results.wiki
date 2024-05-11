@@ -1038,6 +1038,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.4.0 | 74cc6f4260 | pgi | 2024-05-11 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](74cc6f4260.gaffney.pgi.24-05-11.120023.0) | 
+| ICEPACK_1.4.0 | 74cc6f4260 | intel | 2024-05-11 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](74cc6f4260.gaffney.intel.24-05-11.120023.0) | 
+| ICEPACK_1.4.0 | 74cc6f4260 | gnu | 2024-05-11 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](74cc6f4260.gaffney.gnu.24-05-11.120023.0) | 
 | ICEPACK_1.4.0 | 74cc6f4260 | pgi | 2024-05-04 | ![#00C000](images/00C000.png) 0, 24 | ![#FFE600](images/FFE600.png) 0, 7 | [44](74cc6f4260.gaffney.pgi.24-05-04.120012.0) | 
 | ICEPACK_1.4.0 | 74cc6f4260 | intel | 2024-05-04 | ![#00C000](images/00C000.png) 0, 24 | ![#FFE600](images/FFE600.png) 0, 1 | [44](74cc6f4260.gaffney.intel.24-05-04.120012.0) | 
 | ICEPACK_1.4.0 | 74cc6f4260 | gnu | 2024-05-04 | ![#00C000](images/00C000.png) 0, 24 | ![#FFE600](images/FFE600.png) 0, 5 | [44](74cc6f4260.gaffney.gnu.24-05-04.120012.0) | 
