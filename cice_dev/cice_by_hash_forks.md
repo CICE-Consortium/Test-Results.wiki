@@ -1,3 +1,9 @@
+#### 7402dc7f04f98d840890f29f8f02a59f956a8fc2
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | cray | CICE_6.5.0 | 2024-05-13 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 15, 78 | [505](7402dc7f04.derecho.cray.24-05-13.213713.0) |
+
 #### 740f2a65e055e37bebc81aa25675ebc2a65d735d
 
 | machine | envname | version | date | test fail | comp fail | total |
