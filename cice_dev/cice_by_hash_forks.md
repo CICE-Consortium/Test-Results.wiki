@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | CICE_6.5.0 | 2024-05-14 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 15, 78 | [505](7402dc7f04.derecho.intel.24-05-14.010258.0) | 
+| derecho | gnu | CICE_6.5.0 | 2024-05-14 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 15, 78 | [505](7402dc7f04.derecho.gnu.24-05-14.010258.0) | 
 | derecho | cray | CICE_6.5.0 | 2024-05-13 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 15, 78 | [505](7402dc7f04.derecho.cray.24-05-13.213713.0) |
 
 #### 740f2a65e055e37bebc81aa25675ebc2a65d735d
