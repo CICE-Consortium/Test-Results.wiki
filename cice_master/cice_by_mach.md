@@ -1386,6 +1386,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.5.1 | af2bdecb59 | intel | 2024-05-17 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 43, 180 | [227](af2bdecb59.gaffney.intel.24-05-17.042435.0) | 
 | CICE_6.5.1 | 969a76d812 | intel | 2024-05-17 | ![#F00000](images/F00000.png) 180, 0 | ![#FFE600](images/FFE600.png) 2, 181 | [183](969a76d812.gaffney.intel.24-05-17.004430.0) | 
 | CICE_6.5.0 | 4450a3e8c6 | intel | 2023-11-04 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [366](4450a3e8c6.gaffney.intel.23-11-04.140025.0) | 
 | CICE_6.5.0 | 4450a3e8c6 | intel | 2023-10-28 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 259, 9 | [366](4450a3e8c6.gaffney.intel.23-10-28.140034.0) | 
