@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| perlmutter | intel | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](ae69b80699.perlmutter.intel.24-05-17.004702.0) | 
+| perlmutter | gnu | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](ae69b80699.perlmutter.gnu.24-05-17.004702.0) | 
+| perlmutter | cray | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](ae69b80699.perlmutter.cray.24-05-17.004702.0) | 
 | compy | intel | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 24 | ![#F00000](images/F00000.png) 35, 7 | [44](ae69b80699.compy.intel.24-05-17.034325.0) | 
 | derecho | nvhpc | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](ae69b80699.derecho.nvhpc.24-05-17.003925.0) | 
 | derecho | inteloneapi | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](ae69b80699.derecho.inteloneapi.24-05-17.003925.0) | 
