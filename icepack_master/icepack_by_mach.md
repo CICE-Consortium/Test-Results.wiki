@@ -259,6 +259,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.4.1 | ae69b80699 | intel | 2024-05-17 | ![#00C000](images/00C000.png) 0, 24 | ![#F00000](images/F00000.png) 35, 7 | [44](ae69b80699.compy.intel.24-05-17.034325.0) | 
 | ICEPACK_1.3.2 | 8637a2d287 | intel | 2022-12-07 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 1, 11 | [37](8637a2d287.compy.intel.22-12-07.042006.0) | 
 
 

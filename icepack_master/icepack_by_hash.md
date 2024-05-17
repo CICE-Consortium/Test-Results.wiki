@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| compy | intel | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 24 | ![#F00000](images/F00000.png) 35, 7 | [44](ae69b80699.compy.intel.24-05-17.034325.0) | 
 | derecho | nvhpc | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](ae69b80699.derecho.nvhpc.24-05-17.003925.0) | 
 | derecho | inteloneapi | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](ae69b80699.derecho.inteloneapi.24-05-17.003925.0) | 
 | derecho | intelclassic | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](ae69b80699.derecho.intelclassic.24-05-17.003925.0) | 
