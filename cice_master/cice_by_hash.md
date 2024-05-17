@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | CICE_6.5.1 | 2024-05-17 | ![#F00000](images/F00000.png) 180, 0 | ![#FFE600](images/FFE600.png) 2, 181 | [183](969a76d812.gaffney.intel.24-05-17.004430.0) | 
 | conda | macos | CICE_6.5.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [6](969a76d812.conda.macos.24-05-17.024330.0) | 
 | carpenter | intelimpi | CICE_6.5.1 | 2024-05-17 | ![#F00000](images/F00000.png) 49, 0 | ![#FFE600](images/FFE600.png) 0, 49 | [51](969a76d812.carpenter.intelimpi.24-05-17.023441.0) | 
 | carpenter | gnuimpi | CICE_6.5.1 | 2024-05-17 | ![#F00000](images/F00000.png) 49, 0 | ![#FFE600](images/FFE600.png) 0, 49 | [51](969a76d812.carpenter.gnuimpi.24-05-17.023441.0) | 
