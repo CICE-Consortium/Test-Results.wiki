@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| mustang | intel20 | CICE_6.5.1 | 2024-05-17 | ![#F00000](images/F00000.png) 409, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 409 | [409](af2bdecb59.mustang.intel20.24-05-17.042842.0) | 
+| mustang | intel19 | CICE_6.5.1 | 2024-05-17 | ![#F00000](images/F00000.png) 409, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 409 | [409](af2bdecb59.mustang.intel19.24-05-17.042842.0) | 
+| mustang | intel18 | CICE_6.5.1 | 2024-05-17 | ![#F00000](images/F00000.png) 409, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 409 | [409](af2bdecb59.mustang.intel18.24-05-17.042842.0) | 
 | gaffney | intel | CICE_6.5.1 | 2024-05-17 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 43, 180 | [227](af2bdecb59.gaffney.intel.24-05-17.042435.0) | 
 | koehr | intel | CICE_6.5.1 | 2024-05-17 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 98 | [99](af2bdecb59.koehr.intel.24-05-17.042621.0) |
 
