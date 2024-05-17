@@ -1,3 +1,9 @@
+#### af2bdecb5979fc964a44f605a4bcdfceee1f3f4c
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| koehr | intel | CICE_6.5.1 | 2024-05-17 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 98 | [99](af2bdecb59.koehr.intel.24-05-17.042621.0) |
+
 #### 969a76d812a1e8479276a9964c0e0fd0341641d0
 
 | machine | envname | version | date | test fail | comp fail | total |
