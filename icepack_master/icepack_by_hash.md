@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | pgi | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](ae69b80699.gaffney.pgi.24-05-17.004427.0) | 
+| gaffney | intel | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](ae69b80699.gaffney.intel.24-05-17.004427.0) | 
+| gaffney | gnu | ICEPACK_1.4.1 | 2024-05-17 | ![#FFE600](images/FFE600.png) 3, 21 | ![#FFE600](images/FFE600.png) 1, 2 | [41](ae69b80699.gaffney.gnu.24-05-17.004427.0) | 
 | conda | macos | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 26 | [34](ae69b80699.conda.macos.24-05-17.005653.0) |
 
 #### 74cc6f42607f3c286132edbf60b687ab3ec00fab
