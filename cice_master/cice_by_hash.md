@@ -9,7 +9,6 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
-| compy | intel | CICE_6.5.1 | 2024-05-17 | ![#F00000](images/F00000.png) 406, 0 | ![#FFE600](images/FFE600.png) 0, 406 | [409](969a76d812.compy.intel.24-05-17.043741.0) | 
 | derecho | nvhpc | CICE_6.5.1 | 2024-05-17 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 14, 83 | [510](969a76d812.derecho.nvhpc.24-05-17.025539.0) | 
 | derecho | intelclassic | CICE_6.5.1 | 2024-05-17 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 13, 78 | [510](969a76d812.derecho.intelclassic.24-05-17.025539.0) | 
 | derecho | intel | CICE_6.5.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 13, 78 | [510](969a76d812.derecho.intel.24-05-17.025539.0) | 
@@ -26,14 +25,8 @@
 | narwhal | gnu | CICE_6.5.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 99 | [99](969a76d812.narwhal.gnu.24-05-17.003957.0) | 
 | narwhal | cray | CICE_6.5.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 99 | [99](969a76d812.narwhal.cray.24-05-17.003957.0) | 
 | narwhal | aocc | CICE_6.5.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 99 | [99](969a76d812.narwhal.aocc.24-05-17.003957.0) | 
-| gaffney | intel | CICE_6.5.1 | 2024-05-17 | ![#F00000](images/F00000.png) 180, 0 | ![#FFE600](images/FFE600.png) 2, 181 | [183](969a76d812.gaffney.intel.24-05-17.004430.0) | 
 | conda | macos | CICE_6.5.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [6](969a76d812.conda.macos.24-05-17.024330.0) | 
-| carpenter | intelimpi | CICE_6.5.1 | 2024-05-17 | ![#F00000](images/F00000.png) 49, 0 | ![#FFE600](images/FFE600.png) 0, 49 | [51](969a76d812.carpenter.intelimpi.24-05-17.023441.0) | 
-| carpenter | gnuimpi | CICE_6.5.1 | 2024-05-17 | ![#F00000](images/F00000.png) 49, 0 | ![#FFE600](images/FFE600.png) 0, 49 | [51](969a76d812.carpenter.gnuimpi.24-05-17.023441.0) | 
-| carpenter | intel | CICE_6.5.1 | 2024-05-17 | ![#F00000](images/F00000.png) 407, 0 | ![#FFE600](images/FFE600.png) 0, 407 | [409](969a76d812.carpenter.intel.24-05-17.005815.0) | 
-| carpenter | gnu | CICE_6.5.1 | 2024-05-17 | ![#F00000](images/F00000.png) 407, 0 | ![#FFE600](images/FFE600.png) 0, 407 | [409](969a76d812.carpenter.gnu.24-05-17.005815.0) | 
-| carpenter | cray | CICE_6.5.1 | 2024-05-17 | ![#F00000](images/F00000.png) 408, 0 | ![#FFE600](images/FFE600.png) 0, 408 | [409](969a76d812.carpenter.cray.24-05-17.005815.0) | 
-| koehr | intel | CICE_6.5.1 | 2024-05-17 | ![#F00000](images/F00000.png) 87, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 88 | [88](969a76d812.koehr.intel.24-05-17.005451.0) |
+
 
 #### b2a9b0fe669b0f3b9bc51fabebd24001889a030a
 
