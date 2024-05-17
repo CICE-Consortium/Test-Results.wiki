@@ -12,6 +12,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | intel | CICE_6.5.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 43, 408 | [453](969a76d812.carpenter.intel.24-05-17.033336.0) | 
+| carpenter | gnu | CICE_6.5.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 43, 408 | [453](969a76d812.carpenter.gnu.24-05-17.033336.0) | 
+| carpenter | cray | CICE_6.5.1 | 2024-05-17 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 43, 409 | [453](969a76d812.carpenter.cray.24-05-17.033336.0) | 
 | hera | intel | CICE_6.5.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 44, 408 | [453](969a76d812.hera.intel.24-05-17.024110.0) | 
 | narwhal | intelhpcx | CICE_6.5.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 99 | [99](969a76d812.narwhal.intelhpcx.24-05-17.003957.0) | 
 | narwhal | intel | CICE_6.5.1 | 2024-05-17 | ![#FFE600](images/FFE600.png) 3, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 99 | [99](969a76d812.narwhal.intel.24-05-17.003957.0) | 
