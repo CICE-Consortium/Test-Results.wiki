@@ -2,6 +2,12 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](ae69b80699.derecho.nvhpc.24-05-17.003925.0) | 
+| derecho | inteloneapi | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](ae69b80699.derecho.inteloneapi.24-05-17.003925.0) | 
+| derecho | intelclassic | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](ae69b80699.derecho.intelclassic.24-05-17.003925.0) | 
+| derecho | intel | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](ae69b80699.derecho.intel.24-05-17.003925.0) | 
+| derecho | gnu | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](ae69b80699.derecho.gnu.24-05-17.003925.0) | 
+| derecho | cray | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 30 | ![#00C000](images/00C000.png) 0, 0 | [52](ae69b80699.derecho.cray.24-05-17.003925.0) | 
 | koehr | pgi | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 24 | ![#AAAAAA](images/AAAAAA.png) 0, 44 | [44](ae69b80699.koehr.pgi.24-05-17.005424.0) | 
 | koehr | intel | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 24 | ![#AAAAAA](images/AAAAAA.png) 0, 44 | [44](ae69b80699.koehr.intel.24-05-17.005424.0) | 
 | koehr | gnu | ICEPACK_1.4.1 | 2024-05-17 | ![#00C000](images/00C000.png) 0, 24 | ![#AAAAAA](images/AAAAAA.png) 0, 44 | [44](ae69b80699.koehr.gnu.24-05-17.005424.0) | 
