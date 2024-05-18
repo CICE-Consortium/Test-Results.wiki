@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | pgi | ICEPACK_1.4.1 | 2024-05-18 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](ae69b80699.gaffney.pgi.24-05-18.120013.0) | 
+| gaffney | intel | ICEPACK_1.4.1 | 2024-05-18 | ![#FFE600](images/FFE600.png) 1, 24 | ![#FFE600](images/FFE600.png) 0, 1 | [44](ae69b80699.gaffney.intel.24-05-18.120013.0) | 
+| gaffney | gnu | ICEPACK_1.4.1 | 2024-05-18 | ![#00C000](images/00C000.png) 0, 24 | ![#FFE600](images/FFE600.png) 0, 6 | [44](ae69b80699.gaffney.gnu.24-05-18.120013.0) | 
 | koehr | pgi | ICEPACK_1.4.1 | 2024-05-18 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](ae69b80699.koehr.pgi.24-05-18.110011.0) | 
 | koehr | intel | ICEPACK_1.4.1 | 2024-05-18 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](ae69b80699.koehr.intel.24-05-18.110011.0) | 
 | koehr | gnu | ICEPACK_1.4.1 | 2024-05-18 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](ae69b80699.koehr.gnu.24-05-18.110011.0) | 
