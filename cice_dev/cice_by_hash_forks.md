@@ -1,8 +1,3 @@
-#### af2bdecb5979fc964a44f605a4bcdfceee1f3f4c
-
-| machine | envname | version | date | test fail | comp fail | total |
-| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
-| compy | intel | CICE_6.5.1 | 2024-05-17 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 43, 407 | [453](af2bdecb59.compy.intel.24-05-17.154653.0) |
 
 #### c5b390ec0507633c319e6c7d1cb2a6850924dc59
 
