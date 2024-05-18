@@ -1,3 +1,9 @@
+#### 44c59980dc9b0cbcdab0a168083f43307b009258
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | CICE_6.5.1 | 2024-05-18 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFA500](images/FFA500.png) 42, 180 | [226](44c59980dc.gaffney.intel.24-05-18.193329.0) |
+
 #### af2bdecb5979fc964a44f605a4bcdfceee1f3f4c
 
 | machine | envname | version | date | test fail | comp fail | total |
