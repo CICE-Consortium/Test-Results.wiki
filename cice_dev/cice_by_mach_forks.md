@@ -1,3 +1,9 @@
+#### compy
+
+| version | hash | envname | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.5.1 | af2bdecb59 | intel | 2024-05-17 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 43, 407 | [453](af2bdecb59.compy.intel.24-05-17.154653.0) |
+
 #### carpenter
 
 | version | hash | envname | date | test fail | comp fail | total |
