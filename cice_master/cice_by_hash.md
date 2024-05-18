@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| compy | intel | CICE_6.5.1 | 2024-05-17 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 43, 407 | [453](af2bdecb59.compy.intel.24-05-17.154653.0) |
 | gaffney | intel | CICE_6.5.1 | 2024-05-17 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 43, 180 | [227](af2bdecb59.gaffney.intel.24-05-17.042435.0) | 
 | koehr | intel | CICE_6.5.1 | 2024-05-17 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 98 | [99](af2bdecb59.koehr.intel.24-05-17.042621.0) |
 
