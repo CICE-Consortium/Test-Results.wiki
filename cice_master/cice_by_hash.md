@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| compy | intel | CICE_6.5.1 | 2024-05-18 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [453](44c59980dc.compy.intel.24-05-18.195349.0) | 
 | conda | macos | CICE_6.5.1 | 2024-05-18 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 6 | [6](44c59980dc.conda.macos.24-05-18.213352.0) | 
 | gaffney | intel | CICE_6.5.1 | 2024-05-18 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFA500](images/FFA500.png) 42, 180 | [226](44c59980dc.gaffney.intel.24-05-18.193329.0) |
 
