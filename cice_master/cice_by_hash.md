@@ -2,6 +2,11 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| narwhal | intelhpcx | CICE_6.5.1 | 2024-05-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [99](44c59980dc.narwhal.intelhpcx.24-05-18.193953.0) | 
+| narwhal | intel | CICE_6.5.1 | 2024-05-18 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [99](44c59980dc.narwhal.intel.24-05-18.193953.0) | 
+| narwhal | gnu | CICE_6.5.1 | 2024-05-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [99](44c59980dc.narwhal.gnu.24-05-18.193953.0) | 
+| narwhal | cray | CICE_6.5.1 | 2024-05-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [99](44c59980dc.narwhal.cray.24-05-18.193953.0) | 
+| narwhal | aocc | CICE_6.5.1 | 2024-05-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [99](44c59980dc.narwhal.aocc.24-05-18.193953.0) | 
 | carpenter | intelimpi | CICE_6.5.1 | 2024-05-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](44c59980dc.carpenter.intelimpi.24-05-18.233538.0) | 
 | carpenter | gnuimpi | CICE_6.5.1 | 2024-05-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](44c59980dc.carpenter.gnuimpi.24-05-18.233538.0) | 
 | carpenter | intel | CICE_6.5.1 | 2024-05-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](44c59980dc.carpenter.intel.24-05-18.193019.0) | 
