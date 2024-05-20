@@ -1,3 +1,9 @@
+* [carpenter](#carpenter)
+* [cheyenne](#cheyenne)
+* [compy](#compy)
+* [derecho](#derecho)
+* [ppp6](#ppp6)
+
 #### compy
 
 | version | hash | envname | date | test fail | comp fail | total |
@@ -19,9 +25,6 @@
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
 | CICE_6.4.2 | 2d5104077f | intel | 2023-10-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [90](2d5104077f.ppp6.intel.23-10-23.143741.0) |
-
-* [cheyenne](#cheyenne)
-* [derecho](#derecho)
 
 #### derecho
 
@@ -146,48 +149,3 @@
 | CICE_6.4.1 | 34dc66707f | pgi | 2023-07-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [489](34dc66707f.cheyenne.pgi.23-07-10.195439.0) | 
 | CICE_6.4.1 | 34dc66707f | intel | 2023-07-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [489](34dc66707f.cheyenne.intel.23-07-10.195439.0) | 
 | CICE_6.4.1 | 34dc66707f | gnu | 2023-07-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [489](34dc66707f.cheyenne.gnu.23-07-10.195439.0) | 
-| CICE_6.4.1 | 2efc26cdde | intel | 2023-06-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [76](2efc26cdde.cheyenne.intel.23-06-21.161516.0) | 
-| CICE_6.4.1 | 2efc26cdde | gnu | 2023-06-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [76](2efc26cdde.cheyenne.gnu.23-06-21.165748.0) | 
-| CICE_6.4.1 | 2efc26cdde | intel | 2023-06-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [76](2efc26cdde.cheyenne.intel.23-06-20.215559.0) | 
-| CICE_6.4.1 | 2efc26cdde | gnu | 2023-06-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [76](2efc26cdde.cheyenne.gnu.23-06-20.215559.0) | 
-| CICE_6.4.1 | 3d26d4cdb6 | pgi | 2023-06-14 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFA500](images/FFA500.png) 88, 6 | [484](3d26d4cdb6.cheyenne.pgi.23-06-14.213008.0) | 
-| CICE_6.4.1 | 3d26d4cdb6 | intel | 2023-06-14 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFA500](images/FFA500.png) 88, 6 | [484](3d26d4cdb6.cheyenne.intel.23-06-14.213008.0) | 
-| CICE_6.4.1 | 3d26d4cdb6 | gnu | 2023-06-14 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFA500](images/FFA500.png) 88, 6 | [484](3d26d4cdb6.cheyenne.gnu.23-06-14.213008.0) | 
-| CICE_6.4.1 | bcf3de0a20 | intel | 2023-05-15 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [76](bcf3de0a20.cheyenne.intel.23-05-15.215000.0) | 
-| CICE_6.4.1 | bcf3de0a20 | gnu | 2023-05-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [76](bcf3de0a20.cheyenne.gnu.23-05-16.150036.0) | 
-| CICE_6.4.1 | 38e030347f | intel | 2023-05-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [76](38e030347f.cheyenne.intel.23-05-04.201626.0) | 
-| CICE_6.4.1 | 38e030347f | gnu | 2023-05-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [76](38e030347f.cheyenne.gnu.23-05-04.201626.0) | 
-| CICE_6.4.1 | 5b0418a9f6 | pgi | 2023-04-17 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [484](5b0418a9f6.cheyenne.pgi.23-04-17.000415.0) | 
-| CICE_6.4.1 | 5b0418a9f6 | intel | 2023-04-17 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [484](5b0418a9f6.cheyenne.intel.23-04-17.000415.0) | 
-| CICE_6.4.1 | 5b0418a9f6 | gnu | 2023-04-17 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [484](5b0418a9f6.cheyenne.gnu.23-04-17.000415.0) | 
-| CICE_6.4.1 | 9424497512 | pgi | 2023-03-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 5, 0 | [484](9424497512.cheyenne.pgi.23-03-31.200458.0) | 
-| CICE_6.4.1 | 9424497512 | intel | 2023-03-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 5, 0 | [484](9424497512.cheyenne.intel.23-03-31.200458.0) | 
-| CICE_6.4.1 | 9424497512 | gnu | 2023-03-31 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 5, 1 | [484](9424497512.cheyenne.gnu.23-03-31.200458.0) | 
-| CICE_6.4.1 | 86f54d1539 | pgi | 2023-03-10 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 15, 0 | [483](86f54d1539.cheyenne.pgi.23-03-10.213359.0) | 
-| CICE_6.4.1 | 86f54d1539 | intel | 2023-03-10 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 15, 0 | [483](86f54d1539.cheyenne.intel.23-03-10.213359.0) | 
-| CICE_6.4.1 | 86f54d1539 | gnu | 2023-03-10 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 15, 0 | [483](86f54d1539.cheyenne.gnu.23-03-10.213359.0) | 
-| CICE_6.4.1 | 957ce31398 | intel | 2023-03-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [76](957ce31398.cheyenne.intel.23-03-01.213707.0) | 
-| CICE_6.4.1 | 957ce31398 | gnu | 2023-03-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [76](957ce31398.cheyenne.gnu.23-03-01.213707.0) | 
-| CICE_6.4.1 | 347689413d | intel | 2023-02-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [87](347689413d.cheyenne.intel.23-02-28.194354.0) | 
-| CICE_6.4.1 | 347689413d | gnu | 2023-02-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [87](347689413d.cheyenne.gnu.23-02-28.194354.0) | 
-| CICE_6.4.1 | 0dab0da735 | pgi | 2023-02-26 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 25, 1 | [473](0dab0da735.cheyenne.pgi.23-02-26.224743.0) | 
-| CICE_6.4.1 | 0dab0da735 | intel | 2023-02-26 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 25, 0 | [473](0dab0da735.cheyenne.intel.23-02-26.224743.0) | 
-| CICE_6.4.1 | 0dab0da735 | gnu | 2023-02-26 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 25, 1 | [473](0dab0da735.cheyenne.gnu.23-02-26.224743.0) | 
-| CICE_6.4.1 | 8d8a2d7db8 | intel | 2023-02-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 7, 0 | [87](8d8a2d7db8.cheyenne.intel.23-02-15.162343.0) | 
-| CICE_6.4.1 | 8d8a2d7db8 | gnu | 2023-02-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 7, 0 | [87](8d8a2d7db8.cheyenne.gnu.23-02-15.162343.0) | 
-| CICE_6.4.1 | b946a95ea4 | pgi | 2023-02-14 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 8, 0 | [468](b946a95ea4.cheyenne.pgi.23-02-14.013441.0) | 
-| CICE_6.4.1 | b946a95ea4 | intel | 2023-02-14 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 8, 0 | [468](b946a95ea4.cheyenne.intel.23-02-14.013441.0) | 
-| CICE_6.4.1 | b946a95ea4 | gnu | 2023-02-14 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 8, 0 | [468](b946a95ea4.cheyenne.gnu.23-02-14.013441.0) | 
-| CICE_6.4.1 | 28fdbebf4a | pgi | 2023-02-01 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 8, 0 | [468](28fdbebf4a.cheyenne.pgi.23-02-01.032007.0) | 
-| CICE_6.4.1 | 28fdbebf4a | intel | 2023-02-01 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 8, 0 | [468](28fdbebf4a.cheyenne.intel.23-02-01.032007.0) | 
-| CICE_6.4.1 | 28fdbebf4a | gnu | 2023-02-01 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 8, 0 | [468](28fdbebf4a.cheyenne.gnu.23-02-01.032007.0) | 
-| CICE_6.4.1 | 8afd0be233 | intel | 2023-01-26 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [87](8afd0be233.cheyenne.intel.23-01-26.210554.0) | 
-| CICE_6.4.1 | 8afd0be233 | gnu | 2023-01-26 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [87](8afd0be233.cheyenne.gnu.23-01-26.210554.0) | 
-| CICE_6.4.1 | 0bf0fdcabd | pgi | 2023-01-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [468](0bf0fdcabd.cheyenne.pgi.23-01-23.205713.0) | 
-| CICE_6.4.1 | 0bf0fdcabd | intel | 2023-01-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [468](0bf0fdcabd.cheyenne.intel.23-01-23.205713.0) | 
-| CICE_6.4.1 | 0bf0fdcabd | gnu | 2023-01-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [468](0bf0fdcabd.cheyenne.gnu.23-01-23.205713.0) | 
-| CICE_6.4.1 | 0bf0fdcabd | pgi | 2023-01-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [468](0bf0fdcabd.cheyenne.pgi.23-01-13.202338.0) | 
-| CICE_6.4.1 | 0bf0fdcabd | intel | 2023-01-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [468](0bf0fdcabd.cheyenne.intel.23-01-13.202338.0) | 
-| CICE_6.4.1 | 0bf0fdcabd | gnu | 2023-01-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [468](0bf0fdcabd.cheyenne.gnu.23-01-13.202338.0) | 
-
-
