@@ -80,6 +80,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.5.1 | 44c59980dc | intel | 2024-05-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](44c59980dc.perlmutter.intel.24-05-18.194925.0) | 
+| CICE_6.5.1 | 44c59980dc | gnu | 2024-05-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](44c59980dc.perlmutter.gnu.24-05-18.194925.0) | 
+| CICE_6.5.1 | 44c59980dc | cray | 2024-05-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](44c59980dc.perlmutter.cray.24-05-18.194925.0) | 
 | CICE_6.5.1 | 969a76d812 | intel | 2024-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 65, 81 | [453](969a76d812.perlmutter.intel.24-05-17.004736.0) | 
 | CICE_6.5.1 | 969a76d812 | gnu | 2024-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 19, 81 | [453](969a76d812.perlmutter.gnu.24-05-17.004736.0) | 
 | CICE_6.5.1 | 969a76d812 | cray | 2024-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 18, 81 | [453](969a76d812.perlmutter.cray.24-05-17.004736.0) | 

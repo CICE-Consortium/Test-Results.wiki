@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| perlmutter | intel | CICE_6.5.1 | 2024-05-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](44c59980dc.perlmutter.intel.24-05-18.194925.0) | 
+| perlmutter | gnu | CICE_6.5.1 | 2024-05-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](44c59980dc.perlmutter.gnu.24-05-18.194925.0) | 
+| perlmutter | cray | CICE_6.5.1 | 2024-05-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](44c59980dc.perlmutter.cray.24-05-18.194925.0) | 
 | derecho | nvhpc | CICE_6.5.1 | 2024-05-19 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 1, 5 | [510](44c59980dc.derecho.nvhpc.24-05-19.060027.0) | 
 | derecho | intelclassic | CICE_6.5.1 | 2024-05-19 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 1, 0 | [510](44c59980dc.derecho.intelclassic.24-05-19.060027.0) | 
 | derecho | intel | CICE_6.5.1 | 2024-05-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [510](44c59980dc.derecho.intel.24-05-19.060027.0) | 
