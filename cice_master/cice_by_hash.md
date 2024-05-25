@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | intel | CICE_6.5.1 | 2024-05-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](44c59980dc.carpenter.intel.24-05-25.070014.0) | 
+| carpenter | gnu | CICE_6.5.1 | 2024-05-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](44c59980dc.carpenter.gnu.24-05-25.070014.0) | 
+| carpenter | cray | CICE_6.5.1 | 2024-05-25 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 1, 4 | [453](44c59980dc.carpenter.cray.24-05-25.070014.0) | 
 | perlmutter | intel | CICE_6.5.1 | 2024-05-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](44c59980dc.perlmutter.intel.24-05-18.194925.0) | 
 | perlmutter | gnu | CICE_6.5.1 | 2024-05-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](44c59980dc.perlmutter.gnu.24-05-18.194925.0) | 
 | perlmutter | cray | CICE_6.5.1 | 2024-05-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](44c59980dc.perlmutter.cray.24-05-18.194925.0) | 
