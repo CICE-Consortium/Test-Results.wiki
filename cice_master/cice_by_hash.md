@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaffney | intel | CICE_6.5.1 | 2024-05-25 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 1, 6 | [227](44c59980dc.gaffney.intel.24-05-25.140028.0) | 
 | carpenter | intelimpi | CICE_6.5.1 | 2024-05-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](44c59980dc.carpenter.intelimpi.24-05-25.104034.0) | 
 | carpenter | gnuimpi | CICE_6.5.1 | 2024-05-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](44c59980dc.carpenter.gnuimpi.24-05-25.104034.0) | 
 | carpenter | intel | CICE_6.5.1 | 2024-05-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](44c59980dc.carpenter.intel.24-05-25.070014.0) | 
