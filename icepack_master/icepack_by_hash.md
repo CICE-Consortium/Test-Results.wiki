@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | ICEPACK_1.4.1 | 2024-05-27 | ![#00C000](images/00C000.png) 0, 24 | ![#AAAAAA](images/AAAAAA.png) 0, 44 | [44](ae69b80699.izumi.nag.24-05-27.184424.0) | 
+| izumi | intel | ICEPACK_1.4.1 | 2024-05-27 | ![#00C000](images/00C000.png) 0, 24 | ![#AAAAAA](images/AAAAAA.png) 0, 44 | [44](ae69b80699.izumi.intel.24-05-27.184424.0) | 
+| izumi | gnu | ICEPACK_1.4.1 | 2024-05-27 | ![#00C000](images/00C000.png) 0, 24 | ![#AAAAAA](images/AAAAAA.png) 0, 44 | [44](ae69b80699.izumi.gnu.24-05-27.184424.0) | 
 | gaffney | pgi | ICEPACK_1.4.1 | 2024-05-25 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](ae69b80699.gaffney.pgi.24-05-25.120018.0) | 
 | gaffney | intel | ICEPACK_1.4.1 | 2024-05-25 | ![#00C000](images/00C000.png) 0, 24 | ![#FFE600](images/FFE600.png) 0, 1 | [44](ae69b80699.gaffney.intel.24-05-25.120018.0) | 
 | gaffney | gnu | ICEPACK_1.4.1 | 2024-05-25 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](ae69b80699.gaffney.gnu.24-05-25.120018.0) | 
