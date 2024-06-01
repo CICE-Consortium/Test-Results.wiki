@@ -569,6 +569,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.4.1 | 083d6e3cf4 | nag | 2024-06-01 | ![#FFE600](images/FFE600.png) 1, 24 | ![#FFE600](images/FFE600.png) 1, 0 | [44](083d6e3cf4.izumi.nag.24-06-01.100018.0) | 
+| ICEPACK_1.4.1 | 083d6e3cf4 | intel | 2024-06-01 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](083d6e3cf4.izumi.intel.24-06-01.100018.0) | 
+| ICEPACK_1.4.1 | 083d6e3cf4 | gnu | 2024-06-01 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](083d6e3cf4.izumi.gnu.24-06-01.100018.0) | 
 | ICEPACK_1.4.1 | ae69b80699 | nag | 2024-05-27 | ![#00C000](images/00C000.png) 0, 24 | ![#AAAAAA](images/AAAAAA.png) 0, 44 | [44](ae69b80699.izumi.nag.24-05-27.184424.0) | 
 | ICEPACK_1.4.1 | ae69b80699 | intel | 2024-05-27 | ![#00C000](images/00C000.png) 0, 24 | ![#AAAAAA](images/AAAAAA.png) 0, 44 | [44](ae69b80699.izumi.intel.24-05-27.184424.0) | 
 | ICEPACK_1.4.1 | ae69b80699 | gnu | 2024-05-27 | ![#00C000](images/00C000.png) 0, 24 | ![#AAAAAA](images/AAAAAA.png) 0, 44 | [44](ae69b80699.izumi.gnu.24-05-27.184424.0) | 
