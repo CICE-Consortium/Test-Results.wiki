@@ -399,6 +399,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.4.1 | 083d6e3cf4 | pgi | 2024-06-01 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](083d6e3cf4.koehr.pgi.24-06-01.110016.0) | 
+| ICEPACK_1.4.1 | 083d6e3cf4 | intel | 2024-06-01 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](083d6e3cf4.koehr.intel.24-06-01.110016.0) | 
+| ICEPACK_1.4.1 | 083d6e3cf4 | gnu | 2024-06-01 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](083d6e3cf4.koehr.gnu.24-06-01.110016.0) | 
 | ICEPACK_1.4.1 | ae69b80699 | pgi | 2024-05-25 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](ae69b80699.koehr.pgi.24-05-25.110025.0) | 
 | ICEPACK_1.4.1 | ae69b80699 | intel | 2024-05-25 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](ae69b80699.koehr.intel.24-05-25.110025.0) | 
 | ICEPACK_1.4.1 | ae69b80699 | gnu | 2024-05-25 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](ae69b80699.koehr.gnu.24-05-25.110025.0) | 
