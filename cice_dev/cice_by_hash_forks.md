@@ -1,3 +1,9 @@
+#### b109fa41023ac75bdaa3be820d5b076268b7670b
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | CICE_6.5.1 | 2024-07-05 | ![#F00000](images/F00000.png) 82, 0 | ![#FFE600](images/FFE600.png) 0, 82 | [85](b109fa4102.derecho.intel.24-07-05.204606.0) |
+
 
 #### c5b390ec0507633c319e6c7d1cb2a6850924dc59
 
