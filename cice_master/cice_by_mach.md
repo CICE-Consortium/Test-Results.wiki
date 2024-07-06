@@ -855,6 +855,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.5.1 | b109fa4102 | nag | 2024-07-06 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 20, 1 | [119](b109fa4102.izumi.nag.24-07-06.120104.0) | 
+| CICE_6.5.1 | b109fa4102 | intel | 2024-07-06 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 1, 39 | [119](b109fa4102.izumi.intel.24-07-06.120104.0) | 
+| CICE_6.5.1 | b109fa4102 | gnu | 2024-07-06 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 5, 3 | [119](b109fa4102.izumi.gnu.24-07-06.120104.0) | 
 | CICE_6.5.1 | 2771786a4c | nag | 2024-06-29 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 20, 1 | [119](2771786a4c.izumi.nag.24-06-29.120103.0) | 
 | CICE_6.5.1 | 2771786a4c | intel | 2024-06-29 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 3, 39 | [119](2771786a4c.izumi.intel.24-06-29.120103.0) | 
 | CICE_6.5.1 | 2771786a4c | gnu | 2024-06-29 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 4, 3 | [119](2771786a4c.izumi.gnu.24-06-29.120103.0) | 
