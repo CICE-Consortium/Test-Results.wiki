@@ -30,6 +30,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.5.1 | b109fa4102 | intel | 2024-07-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [96](b109fa4102.derecho.intel.24-07-08.192846.0) | 
 | CICE_6.5.1 | b109fa4102 | intel | 2024-07-05 | ![#F00000](images/F00000.png) 82, 0 | ![#FFE600](images/FFE600.png) 0, 82 | [85](b109fa4102.derecho.intel.24-07-05.204606.0) | 
 | CICE_6.5.0 | c5b390ec05 | intel | 2024-05-13 | ![#FFE600](images/FFE600.png) 1, 0 | ![#00C000](images/00C000.png) 0, 0 | [482](c5b390ec05.derecho.intel.24-05-13.234800.0) | 
 | CICE_6.5.0 | c5b390ec05 | gnu | 2024-05-13 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [482](c5b390ec05.derecho.gnu.24-05-13.234800.0) | 
