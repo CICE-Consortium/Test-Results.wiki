@@ -1,3 +1,9 @@
+#### 3b2bdfaf213360402ca67081f5da70eb72082ee3
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | ICEPACK_1.4.1 | 2024-07-10 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](3b2bdfaf21.derecho.intel.24-07-10.163322.0) |
+
 #### f6ff8f7c4d4cb6feabe3651b13204cf43fc948e3
 
 | machine | envname | version | date | test fail | comp fail | total |
