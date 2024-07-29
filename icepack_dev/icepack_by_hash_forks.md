@@ -1,3 +1,9 @@
+#### 925bdea8760a8d833f0550b408226e80a8969378
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | ICEPACK_1.4.1 | 2024-07-29 | ![#FFE600](images/FFE600.png) 3, 24 | ![#F00000](images/F00000.png) 43, 1 | [44](925bdea876.derecho.intel.24-07-29.202011.0) |
+
 #### 3b2bdfaf213360402ca67081f5da70eb72082ee3
 
 | machine | envname | version | date | test fail | comp fail | total |
