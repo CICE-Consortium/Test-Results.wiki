@@ -2,6 +2,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.4.1 | 925bdea876 | intel | 2024-07-29 | ![#00C000](images/00C000.png) 0, 24 | ![#F00000](images/F00000.png) 44, 0 | [44](925bdea876.derecho.intel.24-07-29.202011.1) | 
 | ICEPACK_1.4.1 | 3b2bdfaf21 | intel | 2024-07-30 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](3b2bdfaf21.derecho.intel.24-07-30.154149.0) | 
 | ICEPACK_1.4.1 | 925bdea876 | intel | 2024-07-29 | ![#FFE600](images/FFE600.png) 3, 24 | ![#F00000](images/F00000.png) 43, 1 | [44](925bdea876.derecho.intel.24-07-29.202011.0) | 
 | ICEPACK_1.4.1 | 3b2bdfaf21 | intel | 2024-07-10 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](3b2bdfaf21.derecho.intel.24-07-10.163322.0) |
