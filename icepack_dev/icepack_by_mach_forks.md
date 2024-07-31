@@ -2,6 +2,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.4.1 | 1a820b45cc | inteloneapi | 2024-07-31 | ![#00C000](images/00C000.png) 0, 30 | ![#AAAAAA](images/AAAAAA.png) 0, 52 | [52](1a820b45cc.casper.inteloneapi.24-07-31.193447.0) | 
 | ICEPACK_1.4.1 | 083d6e3cf4 | intel | 2024-07-31 | ![#00C000](images/00C000.png) 0, 30 | ![#AAAAAA](images/AAAAAA.png) 0, 52 | [52](083d6e3cf4.casper.intel.24-07-31.175535.0) | 
 | ICEPACK_1.4.1 | 083d6e3cf4 | gnu | 2024-07-31 | ![#00C000](images/00C000.png) 0, 30 | ![#AAAAAA](images/AAAAAA.png) 0, 52 | [52](083d6e3cf4.casper.gnu.24-07-31.175535.0) |
 
