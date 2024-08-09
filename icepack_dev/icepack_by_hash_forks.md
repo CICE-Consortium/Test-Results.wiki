@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | inteloneapi | ICEPACK_1.4.1 | 2024-08-08 | ![#00C000](images/00C000.png) 0, 20 | ![#00C000](images/00C000.png) 0, 0 | [42](306159f47e.derecho.inteloneapi.24-08-08.201929.0) | 
 | derecho | intel | ICEPACK_1.4.1 | 2024-08-08 | ![#00C000](images/00C000.png) 0, 19 | ![#00C000](images/00C000.png) 0, 0 | [41](306159f47e.derecho.intel.24-08-08.195242.0) |
 
 #### b9514dc4bd422aebebc81862a45b8419d605ffa8
