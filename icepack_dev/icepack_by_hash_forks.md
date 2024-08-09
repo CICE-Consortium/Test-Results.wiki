@@ -1,3 +1,14 @@
+#### b9514dc4bd422aebebc81862a45b8419d605ffa8
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | ICEPACK_1.4.1 | 2024-08-01 | ![#00C000](images/00C000.png) 0, 1 | ![#00C000](images/00C000.png) 0, 0 | [9](b9514dc4bd.derecho.nvhpc.24-08-01.175141.0) | 
+| derecho | inteloneapi | ICEPACK_1.4.1 | 2024-08-01 | ![#FFA500](images/FFA500.png) 1, 1 | ![#FFA500](images/FFA500.png) 1, 0 | [9](b9514dc4bd.derecho.inteloneapi.24-08-01.175141.0) | 
+| derecho | intelclassic | ICEPACK_1.4.1 | 2024-08-01 | ![#FFA500](images/FFA500.png) 1, 1 | ![#FFA500](images/FFA500.png) 1, 0 | [9](b9514dc4bd.derecho.intelclassic.24-08-01.175141.0) | 
+| derecho | intel | ICEPACK_1.4.1 | 2024-08-01 | ![#FFA500](images/FFA500.png) 1, 1 | ![#FFA500](images/FFA500.png) 1, 0 | [9](b9514dc4bd.derecho.intel.24-08-01.175141.0) | 
+| derecho | gnu | ICEPACK_1.4.1 | 2024-08-01 | ![#FFA500](images/FFA500.png) 1, 1 | ![#FFA500](images/FFA500.png) 1, 0 | [9](b9514dc4bd.derecho.gnu.24-08-01.175141.0) | 
+| derecho | cray | ICEPACK_1.4.1 | 2024-08-01 | ![#F00000](images/F00000.png) 4, 1 | ![#F00000](images/F00000.png) 2, 2 | [9](b9514dc4bd.derecho.cray.24-08-01.175141.0) |
+
 #### 168d2008c8658863eeac29703dfd0d7d9daa32c2
 
 | machine | envname | version | date | test fail | comp fail | total |

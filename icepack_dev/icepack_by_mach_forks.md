@@ -13,6 +13,12 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.4.1 | b9514dc4bd | nvhpc | 2024-08-01 | ![#00C000](images/00C000.png) 0, 1 | ![#00C000](images/00C000.png) 0, 0 | [9](b9514dc4bd.derecho.nvhpc.24-08-01.175141.0) | 
+| ICEPACK_1.4.1 | b9514dc4bd | inteloneapi | 2024-08-01 | ![#FFA500](images/FFA500.png) 1, 1 | ![#FFA500](images/FFA500.png) 1, 0 | [9](b9514dc4bd.derecho.inteloneapi.24-08-01.175141.0) | 
+| ICEPACK_1.4.1 | b9514dc4bd | intelclassic | 2024-08-01 | ![#FFA500](images/FFA500.png) 1, 1 | ![#FFA500](images/FFA500.png) 1, 0 | [9](b9514dc4bd.derecho.intelclassic.24-08-01.175141.0) | 
+| ICEPACK_1.4.1 | b9514dc4bd | intel | 2024-08-01 | ![#FFA500](images/FFA500.png) 1, 1 | ![#FFA500](images/FFA500.png) 1, 0 | [9](b9514dc4bd.derecho.intel.24-08-01.175141.0) | 
+| ICEPACK_1.4.1 | b9514dc4bd | gnu | 2024-08-01 | ![#FFA500](images/FFA500.png) 1, 1 | ![#FFA500](images/FFA500.png) 1, 0 | [9](b9514dc4bd.derecho.gnu.24-08-01.175141.0) | 
+| ICEPACK_1.4.1 | b9514dc4bd | cray | 2024-08-01 | ![#F00000](images/F00000.png) 4, 1 | ![#F00000](images/F00000.png) 2, 2 | [9](b9514dc4bd.derecho.cray.24-08-01.175141.0) | 
 | ICEPACK_1.4.1 | 925bdea876 | intel | 2024-07-29 | ![#00C000](images/00C000.png) 0, 24 | ![#F00000](images/F00000.png) 44, 0 | [44](925bdea876.derecho.intel.24-07-29.202011.1) | 
 | ICEPACK_1.4.1 | 3b2bdfaf21 | intel | 2024-07-30 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](3b2bdfaf21.derecho.intel.24-07-30.154149.0) | 
 | ICEPACK_1.4.1 | 925bdea876 | intel | 2024-07-29 | ![#FFE600](images/FFE600.png) 3, 24 | ![#F00000](images/F00000.png) 43, 1 | [44](925bdea876.derecho.intel.24-07-29.202011.0) | 
