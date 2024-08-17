@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | CICE_6.5.1 | 2024-08-17 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 20, 1 | [119](9c4334a8d7.izumi.nag.24-08-17.120130.0) | 
+| izumi | intel | CICE_6.5.1 | 2024-08-17 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 6, 39 | [119](9c4334a8d7.izumi.intel.24-08-17.120130.0) | 
+| izumi | gnu | CICE_6.5.1 | 2024-08-17 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 5, 3 | [119](9c4334a8d7.izumi.gnu.24-08-17.120130.0) | 
 | carpenter | intelimpi | CICE_6.5.1 | 2024-08-17 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](9c4334a8d7.carpenter.intelimpi.24-08-17.114134.0) | 
 | carpenter | gnuimpi | CICE_6.5.1 | 2024-08-17 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](9c4334a8d7.carpenter.gnuimpi.24-08-17.114134.0) | 
 | carpenter | intel | CICE_6.5.1 | 2024-08-17 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [455](9c4334a8d7.carpenter.intel.24-08-17.070018.0) | 
