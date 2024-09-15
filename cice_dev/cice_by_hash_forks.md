@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+|  | nvhpc |  |  | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 1, 5 | [512](..nvhpc...0) | 
+|  | intelclassic |  |  | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [512](..intelclassic...0) | 
+|  | gnu |  |  | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 2, 1 | [292](..gnu...0) | 
 | derecho | intel | CICE_6.5.1 | 2024-08-15 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 14, 9 | [512](4ecfd8c6ad.derecho.intel.24-08-15.223908.0) | 
 | derecho | gnu | CICE_6.5.1 | 2024-08-15 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 14, 10 | [512](4ecfd8c6ad.derecho.gnu.24-08-15.223908.0) | 
 | derecho | cray | CICE_6.5.1 | 2024-08-15 | ![#FFE600](images/FFE600.png) 23, 0 | ![#FFE600](images/FFE600.png) 2, 21 | [512](4ecfd8c6ad.derecho.cray.24-08-15.223908.0) |
