@@ -8,9 +8,6 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
-|  |  | nvhpc |  | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 1, 5 | [512](..nvhpc...0) | 
-|  |  | intelclassic |  | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [512](..intelclassic...0) | 
-|  |  | gnu |  | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 2, 1 | [292](..gnu...0) | 
 | CICE_6.5.1 | af2bdecb59 | intel | 2024-05-17 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 43, 407 | [453](af2bdecb59.compy.intel.24-05-17.154653.0) |
 
 #### carpenter
