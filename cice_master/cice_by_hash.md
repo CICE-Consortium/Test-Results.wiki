@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | intelimpi | CICE_6.5.1 | 2024-09-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](d9d0176ad7.carpenter.intelimpi.24-09-18.100013.0) | 
+| carpenter | gnuimpi | CICE_6.5.1 | 2024-09-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](d9d0176ad7.carpenter.gnuimpi.24-09-18.100013.0) | 
 | carpenter | intel | CICE_6.5.1 | 2024-09-18 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 4 | [455](d9d0176ad7.carpenter.intel.24-09-18.041937.0) | 
 | carpenter | gnu | CICE_6.5.1 | 2024-09-18 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 9, 46 | [455](d9d0176ad7.carpenter.gnu.24-09-18.041937.0) | 
 | carpenter | cray | CICE_6.5.1 | 2024-09-18 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 8, 302 | [455](d9d0176ad7.carpenter.cray.24-09-18.041937.0) |
