@@ -13,6 +13,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.4.1 | b7270c6404 | intel | 2024-09-23 | ![#FFE600](images/FFE600.png) 2, 26 | ![#F00000](images/F00000.png) 43, 5 | [48](b7270c6404.derecho.intel.24-09-23.171729.0) | 
 | ICEPACK_1.4.1 | 3a8b2f99c8 | nvhpc | 2024-08-15 | ![#00C000](images/00C000.png) 0, 32 | ![#FFE600](images/FFE600.png) 4, 2 | [56](3a8b2f99c8.derecho.nvhpc.24-08-15.223800.0) | 
 | ICEPACK_1.4.1 | 3a8b2f99c8 | inteloneapi | 2024-08-15 | ![#FFE600](images/FFE600.png) 1, 32 | ![#FFE600](images/FFE600.png) 4, 2 | [56](3a8b2f99c8.derecho.inteloneapi.24-08-15.223800.0) | 
 | ICEPACK_1.4.1 | 3a8b2f99c8 | intelclassic | 2024-08-15 | ![#FFE600](images/FFE600.png) 1, 32 | ![#FFE600](images/FFE600.png) 5, 2 | [56](3a8b2f99c8.derecho.intelclassic.24-08-15.223800.0) | 
