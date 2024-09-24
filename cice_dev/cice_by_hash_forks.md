@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | inteloneapi | CICE_6.5.1 | 2024-09-23 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 304, 1 | [506](d9d0176ad7.derecho.inteloneapi.24-09-23.232731.0) | 
 | derecho | nvhpc | CICE_6.5.1 | 2024-09-20 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 1, 9 | [506](d9d0176ad7.derecho.nvhpc.24-09-20.193413.0) | 
 | derecho | inteloneapi | CICE_6.5.1 | 2024-09-20 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 45, 461 | [506](d9d0176ad7.derecho.inteloneapi.24-09-20.193413.0) | 
 | derecho | intelclassic | CICE_6.5.1 | 2024-09-20 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 1, 8 | [506](d9d0176ad7.derecho.intelclassic.24-09-20.193413.0) | 
