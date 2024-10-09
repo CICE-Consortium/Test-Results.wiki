@@ -1,3 +1,9 @@
+#### d8c458dda8bafd3409cc56d716b026f0126fa13e
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | ICEPACK_1.4.1 | 2024-10-09 | ![#00C000](images/00C000.png) 0, 26 | ![#F00000](images/F00000.png) 48, 0 | [48](d8c458dda8.derecho.intel.24-10-09.210536.0) |
+
 #### ba0bc0b8f76d965aa4186bc3e4ffc7255a91e7fb
 
 | machine | envname | version | date | test fail | comp fail | total |
