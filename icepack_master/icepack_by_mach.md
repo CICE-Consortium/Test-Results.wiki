@@ -74,6 +74,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.4.1 | 286630fdec | intel | 2024-11-11 | ![#00C000](images/00C000.png) 0, 26 | ![#00C000](images/00C000.png) 0, 0 | [48](286630fdec.derecho.intel.24-11-11.220202.0) | 
 | ICEPACK_1.4.1 | 286630fdec | nvhpc | 2024-11-09 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](286630fdec.derecho.nvhpc.24-11-09.070101.0) | 
 | ICEPACK_1.4.1 | 286630fdec | inteloneapi | 2024-11-09 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](286630fdec.derecho.inteloneapi.24-11-09.070101.0) | 
 | ICEPACK_1.4.1 | 286630fdec | intelclassic | 2024-11-09 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](286630fdec.derecho.intelclassic.24-11-09.070101.0) | 
