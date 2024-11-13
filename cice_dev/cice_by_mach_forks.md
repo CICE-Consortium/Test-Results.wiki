@@ -30,6 +30,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.5.1 | b3d5813f15 | intel | 2024-11-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [94](b3d5813f15.derecho.intel.24-11-12.205447.0) | 
 | CICE_6.5.1 | d9d0176ad7 | nvhpc | 2024-09-20 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 1, 9 | [506](d9d0176ad7.derecho.nvhpc.24-09-20.193413.1) | 
 | CICE_6.5.1 | d9d0176ad7 | inteloneapi | 2024-09-20 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 45, 461 | [506](d9d0176ad7.derecho.inteloneapi.24-09-20.193413.1) | 
 | CICE_6.5.1 | d9d0176ad7 | intelclassic | 2024-09-20 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 1, 8 | [506](d9d0176ad7.derecho.intelclassic.24-09-20.193413.1) | 
