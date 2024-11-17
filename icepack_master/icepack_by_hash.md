@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| perlmutter | intel | ICEPACK_1.5.0 | 2024-11-17 | ![#F00000](images/F00000.png) 23, 13 | ![#F00000](images/F00000.png) 23, 25 | [48](3792520561.perlmutter.intel.24-11-17.181727.0) | 
+| perlmutter | gnu | ICEPACK_1.5.0 | 2024-11-17 | ![#F00000](images/F00000.png) 23, 13 | ![#F00000](images/F00000.png) 23, 25 | [48](3792520561.perlmutter.gnu.24-11-17.181727.0) | 
+| perlmutter | cray | ICEPACK_1.5.0 | 2024-11-17 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](3792520561.perlmutter.cray.24-11-17.181727.0) | 
 | derecho | nvhpc | ICEPACK_1.5.0 | 2024-11-16 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](3792520561.derecho.nvhpc.24-11-16.070019.0) | 
 | derecho | inteloneapi | ICEPACK_1.5.0 | 2024-11-16 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](3792520561.derecho.inteloneapi.24-11-16.070019.0) | 
 | derecho | intelclassic | ICEPACK_1.5.0 | 2024-11-16 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](3792520561.derecho.intelclassic.24-11-16.070019.0) | 

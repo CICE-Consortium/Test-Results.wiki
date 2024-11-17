@@ -65,6 +65,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.0 | 3792520561 | intel | 2024-11-17 | ![#F00000](images/F00000.png) 23, 13 | ![#F00000](images/F00000.png) 23, 25 | [48](3792520561.perlmutter.intel.24-11-17.181727.0) | 
+| ICEPACK_1.5.0 | 3792520561 | gnu | 2024-11-17 | ![#F00000](images/F00000.png) 23, 13 | ![#F00000](images/F00000.png) 23, 25 | [48](3792520561.perlmutter.gnu.24-11-17.181727.0) | 
+| ICEPACK_1.5.0 | 3792520561 | cray | 2024-11-17 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](3792520561.perlmutter.cray.24-11-17.181727.0) | 
 | ICEPACK_1.4.1 | ae69b80699 | intel | 2024-05-17 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](ae69b80699.perlmutter.intel.24-05-17.004702.0) | 
 | ICEPACK_1.4.1 | ae69b80699 | gnu | 2024-05-17 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](ae69b80699.perlmutter.gnu.24-05-17.004702.0) | 
 | ICEPACK_1.4.1 | ae69b80699 | cray | 2024-05-17 | ![#00C000](images/00C000.png) 0, 24 | ![#00C000](images/00C000.png) 0, 0 | [44](ae69b80699.perlmutter.cray.24-05-17.004702.0) | 
