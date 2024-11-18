@@ -2,6 +2,11 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| narwhal | intelhpcx | CICE_6.6.0 | 2024-11-17 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 97 | [97](3ba4042bfa.narwhal.intelhpcx.24-11-17.180112.0) | 
+| narwhal | intel | CICE_6.6.0 | 2024-11-17 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 97 | [97](3ba4042bfa.narwhal.intel.24-11-17.180112.0) | 
+| narwhal | gnu | CICE_6.6.0 | 2024-11-17 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 97 | [97](3ba4042bfa.narwhal.gnu.24-11-17.180112.0) | 
+| narwhal | cray | CICE_6.6.0 | 2024-11-17 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 97 | [97](3ba4042bfa.narwhal.cray.24-11-17.180112.0) | 
+| narwhal | aocc | CICE_6.6.0 | 2024-11-17 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 97 | [97](3ba4042bfa.narwhal.aocc.24-11-17.180112.0) | 
 | derecho | nvhpc | CICE_6.6.0 | 2024-11-16 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 5, 6 | [509](3ba4042bfa.derecho.nvhpc.24-11-16.225433.0) | 
 | derecho | inteloneapi | CICE_6.6.0 | 2024-11-16 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 5, 1 | [509](3ba4042bfa.derecho.inteloneapi.24-11-16.225433.0) | 
 | derecho | intelclassic | CICE_6.6.0 | 2024-11-16 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 5, 1 | [509](3ba4042bfa.derecho.intelclassic.24-11-16.225433.0) | 
