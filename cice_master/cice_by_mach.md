@@ -830,6 +830,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.0 | 3ba4042bfa | macos | 2024-11-19 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](3ba4042bfa.conda.macos.24-11-19.203125.0) | 
 | CICE_6.6.0 | 3ba4042bfa | macos | 2024-11-19 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](3ba4042bfa.conda.macos.24-11-19.013820.0) | 
 | CICE_6.5.1 | 44c59980dc | macos | 2024-05-18 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 6 | [6](44c59980dc.conda.macos.24-05-18.213352.0) | 
 | CICE_6.5.1 | 969a76d812 | macos | 2024-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [6](969a76d812.conda.macos.24-05-17.024330.0) | 
