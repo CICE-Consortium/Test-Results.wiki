@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | ICEPACK_1.5.0 | 2024-11-19 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 43, 5 | [48](3792520561.conda.macos.24-11-19.194144.0) | 
 | izumi | nag | ICEPACK_1.5.0 | 2024-11-19 | ![#00C000](images/00C000.png) 0, 26 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](3792520561.izumi.nag.24-11-19.011911.0) | 
 | izumi | intel | ICEPACK_1.5.0 | 2024-11-19 | ![#00C000](images/00C000.png) 0, 26 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](3792520561.izumi.intel.24-11-19.011911.0) | 
 | izumi | gnu | ICEPACK_1.5.0 | 2024-11-19 | ![#00C000](images/00C000.png) 0, 26 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](3792520561.izumi.gnu.24-11-19.011911.0) | 
