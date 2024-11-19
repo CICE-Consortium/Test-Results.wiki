@@ -597,6 +597,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.0 | 3792520561 | macos | 2024-11-19 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 33, 1 | [34](3792520561.conda.macos.24-11-19.012115.0) | 
 | ICEPACK_1.4.1 | ae69b80699 | macos | 2024-05-18 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 26, 18 | [44](ae69b80699.conda.macos.24-05-18.195117.0) | 
 | ICEPACK_1.4.1 | ae69b80699 | macos | 2024-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 26 | [34](ae69b80699.conda.macos.24-05-17.005653.0) | 
 | ICEPACK_1.4.0 | d1a42fb142 | macos | 2023-10-28 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 9, 0 | [34](d1a42fb142.conda.macos.23-10-28.181234.0) | 

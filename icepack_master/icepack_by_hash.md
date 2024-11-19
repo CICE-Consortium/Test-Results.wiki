@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | ICEPACK_1.5.0 | 2024-11-19 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 33, 1 | [34](3792520561.conda.macos.24-11-19.012115.0) | 
 | perlmutter | intel | ICEPACK_1.5.0 | 2024-11-17 | ![#F00000](images/F00000.png) 23, 13 | ![#F00000](images/F00000.png) 23, 25 | [48](3792520561.perlmutter.intel.24-11-17.181727.0) | 
 | perlmutter | gnu | ICEPACK_1.5.0 | 2024-11-17 | ![#F00000](images/F00000.png) 23, 13 | ![#F00000](images/F00000.png) 23, 25 | [48](3792520561.perlmutter.gnu.24-11-17.181727.0) | 
 | perlmutter | cray | ICEPACK_1.5.0 | 2024-11-17 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](3792520561.perlmutter.cray.24-11-17.181727.0) | 
