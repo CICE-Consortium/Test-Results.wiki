@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | CICE_6.6.0 | 2024-11-19 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](3ba4042bfa.conda.macos.24-11-19.013820.0) | 
 | narwhal | intelhpcx | CICE_6.6.0 | 2024-11-17 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 97 | [97](3ba4042bfa.narwhal.intelhpcx.24-11-17.180112.0) | 
 | narwhal | intel | CICE_6.6.0 | 2024-11-17 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 97 | [97](3ba4042bfa.narwhal.intel.24-11-17.180112.0) | 
 | narwhal | gnu | CICE_6.6.0 | 2024-11-17 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 97 | [97](3ba4042bfa.narwhal.gnu.24-11-17.180112.0) | 
