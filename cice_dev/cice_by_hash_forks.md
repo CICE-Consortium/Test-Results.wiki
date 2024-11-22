@@ -1,3 +1,9 @@
+#### 6aa677ec49b415298b6368a19e5122f9c9d49f8e
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | CICE_6.6.0 | 2024-11-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [94](6aa677ec49.derecho.intel.24-11-21.224113.0) |
+
 #### b3d5813f15a5bd23870f73c07016e719d0041bcc
 
 | machine | envname | version | date | test fail | comp fail | total |
