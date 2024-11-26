@@ -1,3 +1,11 @@
+#### 3ba4042bfa118aa9c4d2a4b48f81e230c8a13409
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| perlmutter | intel | CICE_6.6.0 | 2024-11-25 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 312, 14 | [451](3ba4042bfa.perlmutter.intel.24-11-25.042754.0) | 
+| perlmutter | gnu | CICE_6.6.0 | 2024-11-25 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 338, 14 | [451](3ba4042bfa.perlmutter.gnu.24-11-25.042754.0) | 
+| perlmutter | cray | CICE_6.6.0 | 2024-11-25 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 351, 16 | [451](3ba4042bfa.perlmutter.cray.24-11-25.042754.0) |
+
 #### 6aa677ec49b415298b6368a19e5122f9c9d49f8e
 
 | machine | envname | version | date | test fail | comp fail | total |
