@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | intel | CICE_6.6.0 | 2024-11-26 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [451](3ba4042bfa.carpenter.intel.24-11-26.150220.0) | 
+| carpenter | gnu | CICE_6.6.0 | 2024-11-26 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [451](3ba4042bfa.carpenter.gnu.24-11-26.150220.0) | 
+| carpenter | cray | CICE_6.6.0 | 2024-11-26 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [451](3ba4042bfa.carpenter.cray.24-11-26.150220.0) | 
 | conda | macos | CICE_6.6.0 | 2024-11-19 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](3ba4042bfa.conda.macos.24-11-19.203125.0) | 
 | izumi | nag | CICE_6.6.0 | 2024-11-19 | ![#FFE600](images/FFE600.png) 1, 0 | ![#F00000](images/F00000.png) 44, 75 | [119](3ba4042bfa.izumi.nag.24-11-19.012108.0) | 
 | izumi | intel | CICE_6.6.0 | 2024-11-19 | ![#F00000](images/F00000.png) 39, 0 | ![#F00000](images/F00000.png) 40, 79 | [119](3ba4042bfa.izumi.intel.24-11-19.012108.0) | 
