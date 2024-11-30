@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | ICEPACK_1.5.0 | 2024-11-30 | ![#00C000](images/00C000.png) 0, 26 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](fa56e7e387.izumi.nag.24-11-30.110015.0) | 
+| izumi | intel | ICEPACK_1.5.0 | 2024-11-30 | ![#00C000](images/00C000.png) 0, 26 | ![#00C000](images/00C000.png) 0, 0 | [48](fa56e7e387.izumi.intel.24-11-30.110015.0) | 
+| izumi | gnu | ICEPACK_1.5.0 | 2024-11-30 | ![#00C000](images/00C000.png) 0, 26 | ![#00C000](images/00C000.png) 0, 0 | [48](fa56e7e387.izumi.gnu.24-11-30.110015.0) | 
 | casper | inteloneapi | ICEPACK_1.5.0 | 2024-11-30 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.casper.inteloneapi.24-11-30.080012.0) | 
 | casper | intel | ICEPACK_1.5.0 | 2024-11-30 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.casper.intel.24-11-30.080012.0) | 
 | casper | gnu | ICEPACK_1.5.0 | 2024-11-30 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.casper.gnu.24-11-30.080012.0) | 
