@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | intelimpi | CICE_6.6.0 | 2024-11-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](749e0742c0.carpenter.intelimpi.24-11-30.194132.0) | 
+| carpenter | gnuimpi | CICE_6.6.0 | 2024-11-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](749e0742c0.carpenter.gnuimpi.24-11-30.194132.0) | 
 | carpenter | intel | CICE_6.6.0 | 2024-11-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [451](749e0742c0.carpenter.intel.24-11-30.080033.0) | 
 | carpenter | gnu | CICE_6.6.0 | 2024-11-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [451](749e0742c0.carpenter.gnu.24-11-30.080033.0) | 
 | carpenter | cray | CICE_6.6.0 | 2024-11-30 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [451](749e0742c0.carpenter.cray.24-11-30.080033.0) | 
