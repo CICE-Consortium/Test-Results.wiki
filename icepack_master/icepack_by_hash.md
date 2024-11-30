@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| casper | inteloneapi | ICEPACK_1.5.0 | 2024-11-30 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.casper.inteloneapi.24-11-30.080012.0) | 
+| casper | intel | ICEPACK_1.5.0 | 2024-11-30 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.casper.intel.24-11-30.080012.0) | 
+| casper | gnu | ICEPACK_1.5.0 | 2024-11-30 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.casper.gnu.24-11-30.080012.0) | 
 | perlmutter | intel | ICEPACK_1.5.0 | 2024-11-27 | ![#00C000](images/00C000.png) 0, 26 | ![#FFE600](images/FFE600.png) 0, 23 | [48](fa56e7e387.perlmutter.intel.24-11-27.165913.0) | 
 | perlmutter | gnu | ICEPACK_1.5.0 | 2024-11-27 | ![#00C000](images/00C000.png) 0, 26 | ![#FFE600](images/FFE600.png) 0, 23 | [48](fa56e7e387.perlmutter.gnu.24-11-27.165913.0) | 
 | perlmutter | cray | ICEPACK_1.5.0 | 2024-11-27 | ![#FFE600](images/FFE600.png) 1, 26 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](fa56e7e387.perlmutter.cray.24-11-27.165913.0) |
