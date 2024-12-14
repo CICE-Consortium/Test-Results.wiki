@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | ICEPACK_1.5.0 | 2024-12-14 | ![#00C000](images/00C000.png) 0, 26 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](fa56e7e387.izumi.nag.24-12-14.110017.0) | 
+| izumi | intel | ICEPACK_1.5.0 | 2024-12-14 | ![#00C000](images/00C000.png) 0, 26 | ![#00C000](images/00C000.png) 0, 0 | [48](fa56e7e387.izumi.intel.24-12-14.110017.0) | 
+| izumi | gnu | ICEPACK_1.5.0 | 2024-12-14 | ![#00C000](images/00C000.png) 0, 26 | ![#00C000](images/00C000.png) 0, 0 | [48](fa56e7e387.izumi.gnu.24-12-14.110017.0) | 
 | derecho | nvhpc | ICEPACK_1.5.0 | 2024-12-14 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.derecho.nvhpc.24-12-14.070011.0) | 
 | derecho | inteloneapi | ICEPACK_1.5.0 | 2024-12-14 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.derecho.inteloneapi.24-12-14.070011.0) | 
 | derecho | intelclassic | ICEPACK_1.5.0 | 2024-12-14 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.derecho.intelclassic.24-12-14.070011.0) | 
