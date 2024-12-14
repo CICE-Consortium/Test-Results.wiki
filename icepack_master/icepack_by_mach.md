@@ -2,6 +2,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.0 | fa56e7e387 | inteloneapi | 2024-12-14 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.casper.inteloneapi.24-12-14.080009.0) | 
+| ICEPACK_1.5.0 | fa56e7e387 | intel | 2024-12-14 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.casper.intel.24-12-14.080009.0) | 
+| ICEPACK_1.5.0 | fa56e7e387 | gnu | 2024-12-14 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.casper.gnu.24-12-14.080009.0) | 
 | ICEPACK_1.5.0 | fa56e7e387 | inteloneapi | 2024-12-07 | ![#F00000](images/F00000.png) 56, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 56 | [56](fa56e7e387.casper.inteloneapi.24-12-07.080008.0) | 
 | ICEPACK_1.5.0 | fa56e7e387 | intel | 2024-12-07 | ![#F00000](images/F00000.png) 56, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 56 | [56](fa56e7e387.casper.intel.24-12-07.080008.0) | 
 | ICEPACK_1.5.0 | fa56e7e387 | gnu | 2024-12-07 | ![#F00000](images/F00000.png) 56, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 56 | [56](fa56e7e387.casper.gnu.24-12-07.080008.0) | 
