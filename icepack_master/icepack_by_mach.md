@@ -95,6 +95,12 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.0 | fa56e7e387 | nvhpc | 2024-12-14 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.derecho.nvhpc.24-12-14.070011.0) | 
+| ICEPACK_1.5.0 | fa56e7e387 | inteloneapi | 2024-12-14 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.derecho.inteloneapi.24-12-14.070011.0) | 
+| ICEPACK_1.5.0 | fa56e7e387 | intelclassic | 2024-12-14 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.derecho.intelclassic.24-12-14.070011.0) | 
+| ICEPACK_1.5.0 | fa56e7e387 | intel | 2024-12-14 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.derecho.intel.24-12-14.070011.0) | 
+| ICEPACK_1.5.0 | fa56e7e387 | gnu | 2024-12-14 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.derecho.gnu.24-12-14.070011.0) | 
+| ICEPACK_1.5.0 | fa56e7e387 | cray | 2024-12-14 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.derecho.cray.24-12-14.070011.0) | 
 | ICEPACK_1.5.0 | fa56e7e387 | nvhpc | 2024-12-10 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.derecho.nvhpc.24-12-10.020907.0) | 
 | ICEPACK_1.5.0 | fa56e7e387 | inteloneapi | 2024-12-10 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.derecho.inteloneapi.24-12-10.020907.0) | 
 | ICEPACK_1.5.0 | fa56e7e387 | intelclassic | 2024-12-10 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](fa56e7e387.derecho.intelclassic.24-12-10.020907.0) | 
