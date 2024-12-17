@@ -1,3 +1,14 @@
+#### 749e0742c0323cafe1723974b9e5ea4a6cc31bbe
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.6.0 | 2024-12-16 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 78, 0 | [97](749e0742c0.derecho.nvhpc.24-12-16.224147.0) | 
+| derecho | inteloneapi | CICE_6.6.0 | 2024-12-16 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 78, 0 | [97](749e0742c0.derecho.inteloneapi.24-12-16.224147.0) | 
+| derecho | intelclassic | CICE_6.6.0 | 2024-12-16 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 78, 0 | [97](749e0742c0.derecho.intelclassic.24-12-16.224147.0) | 
+| derecho | intel | CICE_6.6.0 | 2024-12-16 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 78, 0 | [97](749e0742c0.derecho.intel.24-12-16.224147.0) | 
+| derecho | gnu | CICE_6.6.0 | 2024-12-16 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 78, 0 | [97](749e0742c0.derecho.gnu.24-12-16.224147.0) | 
+| derecho | cray | CICE_6.6.0 | 2024-12-16 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 78, 0 | [97](749e0742c0.derecho.cray.24-12-16.224147.0) |
+
 #### 3ba4042bfa118aa9c4d2a4b48f81e230c8a13409
 
 | machine | envname | version | date | test fail | comp fail | total |
