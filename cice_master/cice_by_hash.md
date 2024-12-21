@@ -1,3 +1,11 @@
+#### dcba50002303b5002bad65f5a8d17ceaaaf34fe2
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | CICE_6.6.0 | 2024-12-21 | ![#F00000](images/F00000.png) 108, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 108 | [108](dcba500023.izumi.nag.24-12-21.130117.0) | 
+| izumi | intel | CICE_6.6.0 | 2024-12-21 | ![#F00000](images/F00000.png) 108, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 108 | [108](dcba500023.izumi.intel.24-12-21.130117.0) | 
+| izumi | gnu | CICE_6.6.0 | 2024-12-21 | ![#F00000](images/F00000.png) 108, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 108 | [108](dcba500023.izumi.gnu.24-12-21.130117.0) |
+
 #### 749e0742c0323cafe1723974b9e5ea4a6cc31bbe
 
 | machine | envname | version | date | test fail | comp fail | total |
