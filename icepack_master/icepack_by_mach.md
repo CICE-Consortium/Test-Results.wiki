@@ -830,6 +830,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.0 | 43ead56380 | nag | 2024-12-28 | ![#00C000](images/00C000.png) 0, 26 | ![#F00000](images/F00000.png) 39, 1 | [48](43ead56380.izumi.nag.24-12-28.110027.0) | 
+| ICEPACK_1.5.0 | 43ead56380 | intel | 2024-12-28 | ![#00C000](images/00C000.png) 0, 26 | ![#F00000](images/F00000.png) 40, 0 | [48](43ead56380.izumi.intel.24-12-28.110027.0) | 
+| ICEPACK_1.5.0 | 43ead56380 | gnu | 2024-12-28 | ![#00C000](images/00C000.png) 0, 26 | ![#F00000](images/F00000.png) 40, 0 | [48](43ead56380.izumi.gnu.24-12-28.110027.0) | 
 | ICEPACK_1.5.0 | 43ead56380 | nag | 2024-12-21 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](43ead56380.izumi.nag.24-12-21.110038.0) | 
 | ICEPACK_1.5.0 | 43ead56380 | intel | 2024-12-21 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](43ead56380.izumi.intel.24-12-21.110038.0) | 
 | ICEPACK_1.5.0 | 43ead56380 | gnu | 2024-12-21 | ![#F00000](images/F00000.png) 48, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](43ead56380.izumi.gnu.24-12-21.110038.0) | 
