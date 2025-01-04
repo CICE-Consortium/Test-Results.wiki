@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | CICE_6.6.0 | 2025-01-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 20, 1 | [119](dcba500023.izumi.nag.25-01-04.130107.0) | 
+| izumi | intel | CICE_6.6.0 | 2025-01-04 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 0, 39 | [119](dcba500023.izumi.intel.25-01-04.130107.0) | 
+| izumi | gnu | CICE_6.6.0 | 2025-01-04 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 2, 3 | [119](dcba500023.izumi.gnu.25-01-04.130107.0) | 
 | izumi | nag | CICE_6.6.0 | 2024-12-28 | ![#FFE600](images/FFE600.png) 1, 0 | ![#F00000](images/F00000.png) 82, 1 | [119](dcba500023.izumi.nag.24-12-28.130109.0) | 
 | izumi | intel | CICE_6.6.0 | 2024-12-28 | ![#F00000](images/F00000.png) 39, 0 | ![#F00000](images/F00000.png) 31, 39 | [119](dcba500023.izumi.intel.24-12-28.130109.0) | 
 | izumi | gnu | CICE_6.6.0 | 2024-12-28 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 66, 3 | [119](dcba500023.izumi.gnu.24-12-28.130109.0) | 
