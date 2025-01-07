@@ -2,6 +2,12 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.6.0 | 2024-12-21 | ![#FFE600](images/FFE600.png) 6, 0 | ![#F00000](images/F00000.png) 352, 6 | [509](dcba500023.derecho.nvhpc.24-12-21.100027.0) | 
+| derecho | inteloneapi | CICE_6.6.0 | 2024-12-21 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 352, 1 | [509](dcba500023.derecho.inteloneapi.24-12-21.100027.0) | 
+| derecho | intelclassic | CICE_6.6.0 | 2024-12-21 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 352, 1 | [509](dcba500023.derecho.intelclassic.24-12-21.100027.0) | 
+| derecho | intel | CICE_6.6.0 | 2024-12-21 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 352, 1 | [509](dcba500023.derecho.intel.24-12-21.100027.0) | 
+| derecho | gnu | CICE_6.6.0 | 2024-12-21 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 352, 1 | [509](dcba500023.derecho.gnu.24-12-21.100027.0) | 
+| derecho | cray | CICE_6.6.0 | 2024-12-21 | ![#FFE600](images/FFE600.png) 6, 0 | ![#F00000](images/F00000.png) 351, 4 | [509](dcba500023.derecho.cray.24-12-21.100027.0) | 
 | izumi | nag | CICE_6.6.0 | 2025-01-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 20, 1 | [119](dcba500023.izumi.nag.25-01-04.130107.0) | 
 | izumi | intel | CICE_6.6.0 | 2025-01-04 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 0, 39 | [119](dcba500023.izumi.intel.25-01-04.130107.0) | 
 | izumi | gnu | CICE_6.6.0 | 2025-01-04 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 2, 3 | [119](dcba500023.izumi.gnu.25-01-04.130107.0) | 
