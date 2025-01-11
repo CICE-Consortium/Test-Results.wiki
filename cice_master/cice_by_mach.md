@@ -1067,6 +1067,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.0 | dcba500023 | nag | 2025-01-11 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 20, 1 | [119](dcba500023.izumi.nag.25-01-11.130108.0) | 
+| CICE_6.6.0 | dcba500023 | intel | 2025-01-11 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 1, 39 | [119](dcba500023.izumi.intel.25-01-11.130108.0) | 
+| CICE_6.6.0 | dcba500023 | gnu | 2025-01-11 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 3, 3 | [119](dcba500023.izumi.gnu.25-01-11.130108.0) | 
 | CICE_6.6.0 | dcba500023 | nag | 2025-01-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 20, 1 | [119](dcba500023.izumi.nag.25-01-04.130107.0) | 
 | CICE_6.6.0 | dcba500023 | intel | 2025-01-04 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 0, 39 | [119](dcba500023.izumi.intel.25-01-04.130107.0) | 
 | CICE_6.6.0 | dcba500023 | gnu | 2025-01-04 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 2, 3 | [119](dcba500023.izumi.gnu.25-01-04.130107.0) | 
