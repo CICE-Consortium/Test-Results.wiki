@@ -2,6 +2,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.0 | 43ead56380 | inteloneapi | 2025-01-11 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](43ead56380.casper.inteloneapi.25-01-11.080008.0) | 
+| ICEPACK_1.5.0 | 43ead56380 | intel | 2025-01-11 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](43ead56380.casper.intel.25-01-11.080008.0) | 
+| ICEPACK_1.5.0 | 43ead56380 | gnu | 2025-01-11 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](43ead56380.casper.gnu.25-01-11.080008.0) | 
 | ICEPACK_1.5.0 | 43ead56380 | inteloneapi | 2025-01-04 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](43ead56380.casper.inteloneapi.25-01-04.080009.0) | 
 | ICEPACK_1.5.0 | 43ead56380 | intel | 2025-01-04 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](43ead56380.casper.intel.25-01-04.080009.0) | 
 | ICEPACK_1.5.0 | 43ead56380 | gnu | 2025-01-04 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](43ead56380.casper.gnu.25-01-04.080009.0) | 
