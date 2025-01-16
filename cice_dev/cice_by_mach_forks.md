@@ -38,6 +38,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.0 | 242329f7be | gnu | 2025-01-16 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 9, 1 | [504](242329f7be.derecho.gnu.25-01-16.003904.0) | 
 | CICE_6.6.0 | 736c1771a8 | gnu | 2025-01-15 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [5](736c1771a8.derecho.gnu.25-01-15.170757.0) | 
 | CICE_6.6.0 | 736c1771a8 | gnu | 2025-01-14 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFA500](images/FFA500.png) 9, 1 | [53](736c1771a8.derecho.gnu.25-01-14.181107.0) | 
 | CICE_6.6.0 | 749e0742c0 | nvhpc | 2024-12-17 | ![#FFE600](images/FFE600.png) 6, 0 | ![#F00000](images/F00000.png) 288, 6 | [427](749e0742c0.derecho.nvhpc.24-12-17.010410.0) | 
