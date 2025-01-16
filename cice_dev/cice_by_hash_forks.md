@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | gnu | CICE_6.6.0 | 2025-01-15 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [5](736c1771a8.derecho.gnu.25-01-15.170757.0) | 
 | derecho | gnu | CICE_6.6.0 | 2025-01-14 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFA500](images/FFA500.png) 9, 1 | [53](736c1771a8.derecho.gnu.25-01-14.181107.0) |
 
 #### 749e0742c0323cafe1723974b9e5ea4a6cc31bbe
