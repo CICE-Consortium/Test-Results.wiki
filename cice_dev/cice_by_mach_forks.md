@@ -38,6 +38,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.0 | 736c1771a8 | gnu | 2025-01-14 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFA500](images/FFA500.png) 9, 1 | [53](736c1771a8.derecho.gnu.25-01-14.181107.0) | 
 | CICE_6.6.0 | 749e0742c0 | nvhpc | 2024-12-17 | ![#FFE600](images/FFE600.png) 6, 0 | ![#F00000](images/F00000.png) 288, 6 | [427](749e0742c0.derecho.nvhpc.24-12-17.010410.0) | 
 | CICE_6.6.0 | 749e0742c0 | inteloneapi | 2024-12-17 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 288, 1 | [427](749e0742c0.derecho.inteloneapi.24-12-17.010410.0) | 
 | CICE_6.6.0 | 749e0742c0 | intelclassic | 2024-12-17 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 288, 1 | [427](749e0742c0.derecho.intelclassic.24-12-17.010410.0) | 
