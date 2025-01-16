@@ -21,6 +21,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.0 | 3d8b76b919 | gnu | 2025-01-15 | ![#00C000](images/00C000.png) 0, 32 | ![#F00000](images/F00000.png) 27, 0 | [56](3d8b76b919.derecho.gnu.25-01-15.224309.0) | 
 | ICEPACK_1.5.0 | c02d10b312 | nvhpc | 2024-12-16 | ![#00C000](images/00C000.png) 0, 32 | ![#F00000](images/F00000.png) 48, 0 | [56](c02d10b312.derecho.nvhpc.24-12-16.224203.0) | 
 | ICEPACK_1.5.0 | c02d10b312 | inteloneapi | 2024-12-16 | ![#00C000](images/00C000.png) 0, 32 | ![#F00000](images/F00000.png) 48, 0 | [56](c02d10b312.derecho.inteloneapi.24-12-16.224203.0) | 
 | ICEPACK_1.5.0 | c02d10b312 | intelclassic | 2024-12-16 | ![#00C000](images/00C000.png) 0, 32 | ![#F00000](images/F00000.png) 48, 0 | [56](c02d10b312.derecho.intelclassic.24-12-16.224203.0) | 
