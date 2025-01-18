@@ -110,6 +110,12 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.0 | 9f4b99afd9 | nvhpc | 2025-01-18 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](9f4b99afd9.derecho.nvhpc.25-01-18.091832.0) | 
+| ICEPACK_1.5.0 | 9f4b99afd9 | inteloneapi | 2025-01-18 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](9f4b99afd9.derecho.inteloneapi.25-01-18.091832.0) | 
+| ICEPACK_1.5.0 | 9f4b99afd9 | intelclassic | 2025-01-18 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](9f4b99afd9.derecho.intelclassic.25-01-18.091832.0) | 
+| ICEPACK_1.5.0 | 9f4b99afd9 | intel | 2025-01-18 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](9f4b99afd9.derecho.intel.25-01-18.091832.0) | 
+| ICEPACK_1.5.0 | 9f4b99afd9 | gnu | 2025-01-18 | ![#00C000](images/00C000.png) 0, 32 | ![#F00000](images/F00000.png) 27, 0 | [56](9f4b99afd9.derecho.gnu.25-01-18.091832.0) | 
+| ICEPACK_1.5.0 | 9f4b99afd9 | cray | 2025-01-18 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](9f4b99afd9.derecho.cray.25-01-18.091832.0) | 
 | ICEPACK_1.5.0 | 43ead56380 | nvhpc | 2025-01-11 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](43ead56380.derecho.nvhpc.25-01-11.071419.0) | 
 | ICEPACK_1.5.0 | 43ead56380 | inteloneapi | 2025-01-11 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](43ead56380.derecho.inteloneapi.25-01-11.071419.0) | 
 | ICEPACK_1.5.0 | 43ead56380 | intelclassic | 2025-01-11 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](43ead56380.derecho.intelclassic.25-01-11.071419.0) | 
