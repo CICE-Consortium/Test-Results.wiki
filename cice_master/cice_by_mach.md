@@ -19,6 +19,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.0 | bfac934362 | intelimpi | 2025-01-22 | ![#FFA500](images/FFA500.png) 7, 0 | ![#FFA500](images/FFA500.png) 6, 7 | [51](bfac934362.carpenter.intelimpi.25-01-22.172332.0) | 
+| CICE_6.6.0 | bfac934362 | gnuimpi | 2025-01-22 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 10, 0 | [51](bfac934362.carpenter.gnuimpi.25-01-22.172332.0) | 
 | CICE_6.6.0 | bfac934362 | intel | 2025-01-17 | ![#FFA500](images/FFA500.png) 75, 0 | ![#F00000](images/F00000.png) 253, 75 | [451](bfac934362.carpenter.intel.25-01-17.232244.0) | 
 | CICE_6.6.0 | bfac934362 | gnu | 2025-01-17 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 313, 0 | [451](bfac934362.carpenter.gnu.25-01-17.232244.0) | 
 | CICE_6.6.0 | bfac934362 | cray | 2025-01-17 | ![#FFE600](images/FFE600.png) 1, 0 | ![#F00000](images/F00000.png) 313, 1 | [451](bfac934362.carpenter.cray.25-01-17.232244.0) | 
