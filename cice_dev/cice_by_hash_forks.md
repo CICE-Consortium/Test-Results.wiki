@@ -1,3 +1,11 @@
+#### 792aac351375090653303efe6280f8f8fc141db8
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.6.0 | 2025-01-30 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 0, 10 | [152](792aac3513.derecho.nvhpc.25-01-30.021032.0) | 
+| derecho | inteloneapi | CICE_6.6.0 | 2025-01-30 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [152](792aac3513.derecho.inteloneapi.25-01-30.021032.0) | 
+| derecho | intelclassic | CICE_6.6.0 | 2025-01-30 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [152](792aac3513.derecho.intelclassic.25-01-30.021032.0) |
+
 #### 242329f7be9ff1c1b43f173d5e2c5585eaa6f53d
 
 | machine | envname | version | date | test fail | comp fail | total |
