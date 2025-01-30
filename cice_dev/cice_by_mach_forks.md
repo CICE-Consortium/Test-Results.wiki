@@ -38,6 +38,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.0 | 792aac3513 | intel | 2025-01-30 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [506](792aac3513.derecho.intel.25-01-30.020935.0) | 
+| CICE_6.6.0 | 792aac3513 | gnu | 2025-01-30 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [506](792aac3513.derecho.gnu.25-01-30.020935.0) | 
+| CICE_6.6.0 | 792aac3513 | cray | 2025-01-30 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 1, 8 | [506](792aac3513.derecho.cray.25-01-30.020935.0) | 
 | CICE_6.6.0 | 792aac3513 | nvhpc | 2025-01-30 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 0, 10 | [152](792aac3513.derecho.nvhpc.25-01-30.021032.0) | 
 | CICE_6.6.0 | 792aac3513 | inteloneapi | 2025-01-30 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [152](792aac3513.derecho.inteloneapi.25-01-30.021032.0) | 
 | CICE_6.6.0 | 792aac3513 | intelclassic | 2025-01-30 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [152](792aac3513.derecho.intelclassic.25-01-30.021032.0) | 
