@@ -19,6 +19,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.0 | a19e5cabcc | intel | 2025-02-08 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 0, 75 | [451](a19e5cabcc.carpenter.intel.25-02-08.080056.0) | 
+| CICE_6.6.0 | a19e5cabcc | gnu | 2025-02-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [451](a19e5cabcc.carpenter.gnu.25-02-08.080056.0) | 
+| CICE_6.6.0 | a19e5cabcc | cray | 2025-02-08 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [451](a19e5cabcc.carpenter.cray.25-02-08.080056.0) | 
 | CICE_6.6.0 | bfac934362 | intelimpi | 2025-02-02 | ![#FFA500](images/FFA500.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [51](bfac934362.carpenter.intelimpi.25-02-02.222553.0) | 
 | CICE_6.6.0 | bfac934362 | gnuimpi | 2025-02-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](bfac934362.carpenter.gnuimpi.25-02-02.222553.0) | 
 | CICE_6.6.0 | bfac934362 | intel | 2025-02-02 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 0, 123 | [451](bfac934362.carpenter.intel.25-02-02.173847.0) | 
