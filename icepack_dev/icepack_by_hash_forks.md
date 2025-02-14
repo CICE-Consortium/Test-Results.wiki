@@ -1,3 +1,11 @@
+#### 5b0b3fd89dd9c7109bdd487ffdaf8b47c13c7d7e
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | ICEPACK_1.5.0 | 2025-02-13 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](5b0b3fd89d.derecho.intel.25-02-13.191203.0) | 
+| derecho | gnu | ICEPACK_1.5.0 | 2025-02-13 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](5b0b3fd89d.derecho.gnu.25-02-13.191203.0) | 
+| derecho | cray | ICEPACK_1.5.0 | 2025-02-13 | ![#00C000](images/00C000.png) 0, 32 | ![#00C000](images/00C000.png) 0, 0 | [56](5b0b3fd89d.derecho.cray.25-02-13.191203.0) |
+
 #### 3d8b76b9194718c332cc3706f009e8ddc186cd5f
 
 | machine | envname | version | date | test fail | comp fail | total |
