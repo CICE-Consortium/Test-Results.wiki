@@ -1,3 +1,11 @@
+#### 666468075b346e2da536c40dc19d964ef2c1c107
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | CICE_6.6.0 | 2025-02-13 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 6, 0 | [97](666468075b.derecho.intel.25-02-13.192643.0) | 
+| derecho | gnu | CICE_6.6.0 | 2025-02-13 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 6, 0 | [97](666468075b.derecho.gnu.25-02-13.192643.0) | 
+| derecho | cray | CICE_6.6.0 | 2025-02-13 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 5, 1 | [97](666468075b.derecho.cray.25-02-13.192643.0) |
+
 #### c3429c9a8f34869800e2ef8d06a2096be89d1d0e
 
 | machine | envname | version | date | test fail | comp fail | total |

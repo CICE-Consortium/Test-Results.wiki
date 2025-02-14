@@ -38,6 +38,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.0 | 666468075b | intel | 2025-02-13 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 6, 0 | [97](666468075b.derecho.intel.25-02-13.192643.0) | 
+| CICE_6.6.0 | 666468075b | gnu | 2025-02-13 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 6, 0 | [97](666468075b.derecho.gnu.25-02-13.192643.0) | 
+| CICE_6.6.0 | 666468075b | cray | 2025-02-13 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 5, 1 | [97](666468075b.derecho.cray.25-02-13.192643.0) | 
 | CICE_6.6.0 | c3429c9a8f | intel | 2025-02-05 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 28, 7 | [473](c3429c9a8f.derecho.intel.25-02-05.025051.0) | 
 | CICE_6.6.0 | c3429c9a8f | gnu | 2025-02-05 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 28, 7 | [473](c3429c9a8f.derecho.gnu.25-02-05.025051.0) | 
 | CICE_6.6.0 | c3429c9a8f | cray | 2025-02-05 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 29, 8 | [473](c3429c9a8f.derecho.cray.25-02-05.025051.0) | 
