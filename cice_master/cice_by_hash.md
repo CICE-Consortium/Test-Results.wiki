@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | intelimpi | CICE_6.6.0 | 2025-02-15 | ![#FFA500](images/FFA500.png) 7, 0 | ![#FFE600](images/FFE600.png) 2, 7 | [51](666468075b.carpenter.intelimpi.25-02-15.204759.0) | 
+| carpenter | gnuimpi | CICE_6.6.0 | 2025-02-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [51](666468075b.carpenter.gnuimpi.25-02-15.204759.0) | 
 | carpenter | intel | CICE_6.6.0 | 2025-02-15 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 26, 75 | [451](666468075b.carpenter.intel.25-02-15.080049.0) | 
 | carpenter | gnu | CICE_6.6.0 | 2025-02-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 29, 0 | [451](666468075b.carpenter.gnu.25-02-15.080049.0) | 
 | carpenter | cray | CICE_6.6.0 | 2025-02-15 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 29, 1 | [451](666468075b.carpenter.cray.25-02-15.080049.0) | 
