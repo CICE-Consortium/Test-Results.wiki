@@ -1,3 +1,9 @@
+#### fa1b1b4101773826bc748e9f9da89df764e323c9
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | CICE_6.6.0 | 2025-02-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [94](fa1b1b4101.derecho.intel.25-02-18.200914.0) |
+
 #### 666468075b346e2da536c40dc19d964ef2c1c107
 
 | machine | envname | version | date | test fail | comp fail | total |

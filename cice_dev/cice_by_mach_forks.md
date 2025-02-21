@@ -38,6 +38,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.0 | fa1b1b4101 | intel | 2025-02-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [94](fa1b1b4101.derecho.intel.25-02-18.200914.0) | 
 | CICE_6.6.0 | 666468075b | intel | 2025-02-13 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 6, 0 | [97](666468075b.derecho.intel.25-02-13.192643.0) | 
 | CICE_6.6.0 | 666468075b | gnu | 2025-02-13 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 6, 0 | [97](666468075b.derecho.gnu.25-02-13.192643.0) | 
 | CICE_6.6.0 | 666468075b | cray | 2025-02-13 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 5, 1 | [97](666468075b.derecho.cray.25-02-13.192643.0) | 
