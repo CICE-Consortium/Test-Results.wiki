@@ -941,6 +941,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.0 | 619d06d420 | nag | 2025-03-22 | ![#00C000](images/00C000.png) 0, 26 | ![#00C000](images/00C000.png) 0, 0 | [48](619d06d420.izumi.nag.25-03-22.100017.0) | 
+| ICEPACK_1.5.0 | 619d06d420 | intel | 2025-03-22 | ![#00C000](images/00C000.png) 0, 26 | ![#00C000](images/00C000.png) 0, 0 | [48](619d06d420.izumi.intel.25-03-22.100017.0) | 
+| ICEPACK_1.5.0 | 619d06d420 | gnu | 2025-03-22 | ![#00C000](images/00C000.png) 0, 26 | ![#00C000](images/00C000.png) 0, 0 | [48](619d06d420.izumi.gnu.25-03-22.100017.0) | 
 | ICEPACK_1.5.0 | 619d06d420 | nag | 2025-03-15 | ![#00C000](images/00C000.png) 0, 26 | ![#FFE600](images/FFE600.png) 0, 2 | [48](619d06d420.izumi.nag.25-03-15.100019.0) | 
 | ICEPACK_1.5.0 | 619d06d420 | intel | 2025-03-15 | ![#00C000](images/00C000.png) 0, 26 | ![#00C000](images/00C000.png) 0, 0 | [48](619d06d420.izumi.intel.25-03-15.100019.0) | 
 | ICEPACK_1.5.0 | 619d06d420 | gnu | 2025-03-15 | ![#00C000](images/00C000.png) 0, 26 | ![#00C000](images/00C000.png) 0, 0 | [48](619d06d420.izumi.gnu.25-03-15.100019.0) | 
