@@ -19,6 +19,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.0 | 3466a02f53 | intelimpi | 2025-03-22 | ![#FFA500](images/FFA500.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [51](3466a02f53.carpenter.intelimpi.25-03-22.173753.0) | 
+| CICE_6.6.0 | 3466a02f53 | gnuimpi | 2025-03-22 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](3466a02f53.carpenter.gnuimpi.25-03-22.173753.0) | 
 | CICE_6.6.0 | 3466a02f53 | intel | 2025-03-22 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 0, 75 | [451](3466a02f53.carpenter.intel.25-03-22.070043.0) | 
 | CICE_6.6.0 | 3466a02f53 | gnu | 2025-03-22 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [451](3466a02f53.carpenter.gnu.25-03-22.070043.0) | 
 | CICE_6.6.0 | 3466a02f53 | cray | 2025-03-22 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [451](3466a02f53.carpenter.cray.25-03-22.070043.0) | 
