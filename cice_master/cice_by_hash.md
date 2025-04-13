@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | intelimpi | CICE_6.6.0 | 2025-04-12 | ![#FFA500](images/FFA500.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [51](ce8cc304c7.carpenter.intelimpi.25-04-12.235023.0) | 
+| carpenter | gnuimpi | CICE_6.6.0 | 2025-04-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](ce8cc304c7.carpenter.gnuimpi.25-04-12.235023.0) | 
 | carpenter | intel | CICE_6.6.0 | 2025-04-12 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 9, 75 | [451](ce8cc304c7.carpenter.intel.25-04-12.171204.0) | 
 | carpenter | gnu | CICE_6.6.0 | 2025-04-12 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 10, 0 | [451](ce8cc304c7.carpenter.gnu.25-04-12.171204.0) | 
 | carpenter | cray | CICE_6.6.0 | 2025-04-12 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 10, 1 | [451](ce8cc304c7.carpenter.cray.25-04-12.171204.0) | 
