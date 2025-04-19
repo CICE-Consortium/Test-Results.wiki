@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | intel | CICE_6.6.0 | 2025-04-19 | ![#F00000](images/F00000.png) 144, 0 | ![#FFE600](images/FFE600.png) 0, 144 | [418](ce8cc304c7.carpenter.intel.25-04-19.070044.0) | 
+| carpenter | gnu | CICE_6.6.0 | 2025-04-19 | ![#F00000](images/F00000.png) 407, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 407 | [407](ce8cc304c7.carpenter.gnu.25-04-19.070044.0) | 
+| carpenter | cray | CICE_6.6.0 | 2025-04-19 | ![#F00000](images/F00000.png) 128, 0 | ![#FFE600](images/FFE600.png) 0, 128 | [418](ce8cc304c7.carpenter.cray.25-04-19.070044.0) | 
 | derecho | nvhpc | CICE_6.6.0 | 2025-04-12 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 45, 466 | [511](ce8cc304c7.derecho.nvhpc.25-04-12.234855.0) | 
 | derecho | inteloneapi | CICE_6.6.0 | 2025-04-12 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 49, 462 | [511](ce8cc304c7.derecho.inteloneapi.25-04-12.234855.0) | 
 | derecho | intelclassic | CICE_6.6.0 | 2025-04-12 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 49, 462 | [511](ce8cc304c7.derecho.intelclassic.25-04-12.234855.0) | 
