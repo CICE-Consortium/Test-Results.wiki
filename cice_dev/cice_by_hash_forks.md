@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | gnu | CICE_6.6.0 | 2025-04-24 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [94](ce8cc304c7.derecho.gnu.25-04-24.154056.0) | 
 | derecho | intel | CICE_6.6.0 | 2025-04-24 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [94](ce8cc304c7.derecho.intel.25-04-24.151856.0) |
 
 #### 0355cef27d6d8765b711a2e0a5974eff83fdedf1
