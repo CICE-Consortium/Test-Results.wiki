@@ -1210,6 +1210,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.0 | 253237784b | nag | 2025-04-26 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 22, 1 | [119](253237784b.izumi.nag.25-04-26.120108.0) | 
+| CICE_6.6.0 | 253237784b | intel | 2025-04-26 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 4, 39 | [119](253237784b.izumi.intel.25-04-26.120108.0) | 
+| CICE_6.6.0 | 253237784b | gnu | 2025-04-26 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 4, 3 | [119](253237784b.izumi.gnu.25-04-26.120108.0) | 
 | CICE_6.6.0 | ce8cc304c7 | nag | 2025-04-19 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 20, 2 | [119](ce8cc304c7.izumi.nag.25-04-19.120110.0) | 
 | CICE_6.6.0 | ce8cc304c7 | intel | 2025-04-19 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 1, 39 | [119](ce8cc304c7.izumi.intel.25-04-19.120110.0) | 
 | CICE_6.6.0 | ce8cc304c7 | gnu | 2025-04-19 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 1, 3 | [119](ce8cc304c7.izumi.gnu.25-04-19.120110.0) | 
