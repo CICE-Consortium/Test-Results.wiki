@@ -21,6 +21,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.0 | bc350b37dd | gnu | 2025-04-29 | ![#00C000](images/00C000.png) 0, 26 | ![#FFE600](images/FFE600.png) 0, 1 | [50](bc350b37dd.derecho.gnu.25-04-29.192021.0) | 
 | ICEPACK_1.5.0 | 16ddc316e5 | intel | 2025-04-29 | ![#00C000](images/00C000.png) 0, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](16ddc316e5.derecho.intel.25-04-29.180107.0) | 
 | ICEPACK_1.5.0 | b70af8529e | nvhpc | 2025-04-02 | ![#00C000](images/00C000.png) 0, 32 | ![#FFE600](images/FFE600.png) 4, 0 | [56](b70af8529e.derecho.nvhpc.25-04-02.175931.0) | 
 | ICEPACK_1.5.0 | b70af8529e | inteloneapi | 2025-04-02 | ![#00C000](images/00C000.png) 0, 32 | ![#FFE600](images/FFE600.png) 4, 0 | [56](b70af8529e.derecho.inteloneapi.25-04-02.175931.0) | 

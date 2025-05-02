@@ -1,3 +1,9 @@
+#### bc350b37ddf5961e2101474632bee37603ef3de1
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | gnu | ICEPACK_1.5.0 | 2025-04-29 | ![#00C000](images/00C000.png) 0, 26 | ![#FFE600](images/FFE600.png) 0, 1 | [50](bc350b37dd.derecho.gnu.25-04-29.192021.0) |
+
 #### 16ddc316e5692a9c762459afe6644fca36c23786
 
 | machine | envname | version | date | test fail | comp fail | total |
