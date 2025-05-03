@@ -2,6 +2,12 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | ICEPACK_1.5.0 | 2025-05-03 | ![#00C000](images/00C000.png) 0, 33 | ![#00C000](images/00C000.png) 0, 0 | [57](5feadd007a.derecho.nvhpc.25-05-03.060038.0) | 
+| derecho | inteloneapi | ICEPACK_1.5.0 | 2025-05-03 | ![#00C000](images/00C000.png) 0, 33 | ![#00C000](images/00C000.png) 0, 0 | [57](5feadd007a.derecho.inteloneapi.25-05-03.060038.0) | 
+| derecho | intelclassic | ICEPACK_1.5.0 | 2025-05-03 | ![#00C000](images/00C000.png) 0, 33 | ![#00C000](images/00C000.png) 0, 0 | [57](5feadd007a.derecho.intelclassic.25-05-03.060038.0) | 
+| derecho | intel | ICEPACK_1.5.0 | 2025-05-03 | ![#00C000](images/00C000.png) 0, 33 | ![#00C000](images/00C000.png) 0, 0 | [57](5feadd007a.derecho.intel.25-05-03.060038.0) | 
+| derecho | gnu | ICEPACK_1.5.0 | 2025-05-03 | ![#00C000](images/00C000.png) 0, 33 | ![#00C000](images/00C000.png) 0, 0 | [57](5feadd007a.derecho.gnu.25-05-03.060038.0) | 
+| derecho | cray | ICEPACK_1.5.0 | 2025-05-03 | ![#00C000](images/00C000.png) 0, 33 | ![#00C000](images/00C000.png) 0, 0 | [57](5feadd007a.derecho.cray.25-05-03.060038.0) | 
 | casper | inteloneapi | ICEPACK_1.5.0 | 2025-05-03 | ![#00C000](images/00C000.png) 0, 33 | ![#00C000](images/00C000.png) 0, 0 | [57](5feadd007a.casper.inteloneapi.25-05-03.070031.0) | 
 | casper | intel | ICEPACK_1.5.0 | 2025-05-03 | ![#00C000](images/00C000.png) 0, 33 | ![#00C000](images/00C000.png) 0, 0 | [57](5feadd007a.casper.intel.25-05-03.070031.0) | 
 | casper | gnu | ICEPACK_1.5.0 | 2025-05-03 | ![#00C000](images/00C000.png) 0, 33 | ![#00C000](images/00C000.png) 0, 0 | [57](5feadd007a.casper.gnu.25-05-03.070031.0) | 
