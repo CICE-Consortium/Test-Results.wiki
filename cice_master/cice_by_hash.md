@@ -2,6 +2,12 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.6.0 | 2025-05-03 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 45, 466 | [511](517a7df3b6.derecho.nvhpc.25-05-03.090118.0) | 
+| derecho | inteloneapi | CICE_6.6.0 | 2025-05-03 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 49, 462 | [511](517a7df3b6.derecho.inteloneapi.25-05-03.090118.0) | 
+| derecho | intelclassic | CICE_6.6.0 | 2025-05-03 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 49, 462 | [511](517a7df3b6.derecho.intelclassic.25-05-03.090118.0) | 
+| derecho | intel | CICE_6.6.0 | 2025-05-03 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 49, 462 | [511](517a7df3b6.derecho.intel.25-05-03.090118.0) | 
+| derecho | gnu | CICE_6.6.0 | 2025-05-03 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 49, 462 | [511](517a7df3b6.derecho.gnu.25-05-03.090118.0) | 
+| derecho | cray | CICE_6.6.0 | 2025-05-03 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 48, 463 | [511](517a7df3b6.derecho.cray.25-05-03.090118.0) | 
 | blueback | nvhpc | CICE_6.6.0 | 2025-05-04 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 41, 10 | [51](517a7df3b6.blueback.nvhpc.25-05-04.041101.0) | 
 | blueback | aocc | CICE_6.6.0 | 2025-05-04 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 45, 6 | [51](517a7df3b6.blueback.aocc.25-05-04.041101.0) | 
 | blueback | intel | CICE_6.6.0 | 2025-05-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [451](517a7df3b6.blueback.intel.25-05-04.002133.0) | 
