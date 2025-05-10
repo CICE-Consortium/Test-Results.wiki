@@ -1004,6 +1004,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.0 | 5feadd007a | nag | 2025-05-10 | ![#F00000](images/F00000.png) 49, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 49 | [49](5feadd007a.izumi.nag.25-05-10.100018.0) | 
+| ICEPACK_1.5.0 | 5feadd007a | intel | 2025-05-10 | ![#FFE600](images/FFE600.png) 1, 26 | ![#FFE600](images/FFE600.png) 0, 1 | [49](5feadd007a.izumi.intel.25-05-10.100018.0) | 
+| ICEPACK_1.5.0 | 5feadd007a | gnu | 2025-05-10 | ![#FFE600](images/FFE600.png) 1, 26 | ![#FFE600](images/FFE600.png) 0, 1 | [49](5feadd007a.izumi.gnu.25-05-10.100018.0) | 
 | ICEPACK_1.5.0 | 5feadd007a | nag | 2025-05-03 | ![#F00000](images/F00000.png) 49, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 49 | [49](5feadd007a.izumi.nag.25-05-03.100020.0) | 
 | ICEPACK_1.5.0 | 5feadd007a | intel | 2025-05-03 | ![#FFE600](images/FFE600.png) 1, 26 | ![#FFE600](images/FFE600.png) 0, 1 | [49](5feadd007a.izumi.intel.25-05-03.100020.0) | 
 | ICEPACK_1.5.0 | 5feadd007a | gnu | 2025-05-03 | ![#FFE600](images/FFE600.png) 1, 26 | ![#FFE600](images/FFE600.png) 0, 1 | [49](5feadd007a.izumi.gnu.25-05-03.100020.0) | 
