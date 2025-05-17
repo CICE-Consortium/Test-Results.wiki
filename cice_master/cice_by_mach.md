@@ -1253,6 +1253,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.0 | d5b0c741a2 | nag | 2025-05-17 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 20, 2 | [119](d5b0c741a2.izumi.nag.25-05-17.120116.0) | 
+| CICE_6.6.0 | d5b0c741a2 | intel | 2025-05-17 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 2, 39 | [119](d5b0c741a2.izumi.intel.25-05-17.120116.0) | 
+| CICE_6.6.0 | d5b0c741a2 | gnu | 2025-05-17 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 2, 3 | [119](d5b0c741a2.izumi.gnu.25-05-17.120116.0) | 
 | CICE_6.6.0 | 95e581eb1d | nag | 2025-05-10 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 19, 3 | [119](95e581eb1d.izumi.nag.25-05-10.120111.0) | 
 | CICE_6.6.0 | 95e581eb1d | intel | 2025-05-10 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 1, 39 | [119](95e581eb1d.izumi.intel.25-05-10.120111.0) | 
 | CICE_6.6.0 | 95e581eb1d | gnu | 2025-05-10 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 3, 3 | [119](95e581eb1d.izumi.gnu.25-05-10.120111.0) | 
