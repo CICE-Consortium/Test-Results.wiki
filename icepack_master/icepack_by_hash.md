@@ -2,9 +2,6 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
-| casper | inteloneapi | ICEPACK_1.5.1 | 2025-05-24 | ![#00C000](images/00C000.png) 0, 33 | ![#00C000](images/00C000.png) 0, 0 | [57](cfdf8cc9cb.casper.inteloneapi.25-05-24.070053.1) | 
-| casper | intel | ICEPACK_1.5.1 | 2025-05-24 | ![#00C000](images/00C000.png) 0, 33 | ![#00C000](images/00C000.png) 0, 0 | [57](cfdf8cc9cb.casper.intel.25-05-24.070053.1) | 
-| casper | gnu | ICEPACK_1.5.1 | 2025-05-24 | ![#00C000](images/00C000.png) 0, 33 | ![#00C000](images/00C000.png) 0, 0 | [57](cfdf8cc9cb.casper.gnu.25-05-24.070053.1) | 
 | izumi | nag | ICEPACK_1.5.1 | 2025-05-24 | ![#F00000](images/F00000.png) 49, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 49 | [49](cfdf8cc9cb.izumi.nag.25-05-24.100017.0) | 
 | izumi | intel | ICEPACK_1.5.1 | 2025-05-24 | ![#FFE600](images/FFE600.png) 1, 26 | ![#FFE600](images/FFE600.png) 0, 1 | [49](cfdf8cc9cb.izumi.intel.25-05-24.100017.0) | 
 | izumi | gnu | ICEPACK_1.5.1 | 2025-05-24 | ![#FFE600](images/FFE600.png) 1, 26 | ![#FFE600](images/FFE600.png) 0, 1 | [49](cfdf8cc9cb.izumi.gnu.25-05-24.100017.0) | 
