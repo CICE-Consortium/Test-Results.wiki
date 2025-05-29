@@ -1,3 +1,14 @@
+#### be5757df4ffa79e6bd283445892ce5c31c054780
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | ICEPACK_1.5.1 | 2025-05-29 | ![#00C000](images/00C000.png) 0, 33 | ![#F00000](images/F00000.png) 51, 0 | [57](be5757df4f.derecho.nvhpc.25-05-29.173703.0) | 
+| derecho | inteloneapi | ICEPACK_1.5.1 | 2025-05-29 | ![#00C000](images/00C000.png) 0, 33 | ![#00C000](images/00C000.png) 0, 0 | [57](be5757df4f.derecho.inteloneapi.25-05-29.173703.0) | 
+| derecho | intelclassic | ICEPACK_1.5.1 | 2025-05-29 | ![#00C000](images/00C000.png) 0, 33 | ![#00C000](images/00C000.png) 0, 0 | [57](be5757df4f.derecho.intelclassic.25-05-29.173703.0) | 
+| derecho | intel | ICEPACK_1.5.1 | 2025-05-29 | ![#00C000](images/00C000.png) 0, 33 | ![#00C000](images/00C000.png) 0, 0 | [57](be5757df4f.derecho.intel.25-05-29.173703.0) | 
+| derecho | gnu | ICEPACK_1.5.1 | 2025-05-29 | ![#00C000](images/00C000.png) 0, 33 | ![#FFE600](images/FFE600.png) 2, 0 | [57](be5757df4f.derecho.gnu.25-05-29.173703.0) | 
+| derecho | cray | ICEPACK_1.5.1 | 2025-05-29 | ![#00C000](images/00C000.png) 0, 33 | ![#F00000](images/F00000.png) 21, 0 | [57](be5757df4f.derecho.cray.25-05-29.173703.0) |
+
 #### bc350b37ddf5961e2101474632bee37603ef3de1
 
 | machine | envname | version | date | test fail | comp fail | total |
