@@ -54,6 +54,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.1 | 636856f0ff | intel | 2025-06-07 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 0, 75 | [451](636856f0ff.carpenter.intel.25-06-07.070053.0) | 
+| CICE_6.6.1 | 636856f0ff | gnu | 2025-06-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [451](636856f0ff.carpenter.gnu.25-06-07.070053.0) | 
+| CICE_6.6.1 | 636856f0ff | cray | 2025-06-07 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [451](636856f0ff.carpenter.cray.25-06-07.070053.0) | 
 | CICE_6.6.1 | 636856f0ff | intelimpi | 2025-06-01 | ![#FFA500](images/FFA500.png) 7, 0 | ![#F00000](images/F00000.png) 40, 11 | [51](636856f0ff.carpenter.intelimpi.25-06-01.194806.0) | 
 | CICE_6.6.1 | 636856f0ff | gnuimpi | 2025-06-01 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 45, 6 | [51](636856f0ff.carpenter.gnuimpi.25-06-01.194806.0) | 
 | CICE_6.6.1 | 636856f0ff | intel | 2025-06-01 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 9, 233 | [451](636856f0ff.carpenter.intel.25-06-01.145040.0) | 
