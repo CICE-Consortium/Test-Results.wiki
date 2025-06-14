@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | CICE_6.6.1 | 2025-06-14 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 21, 1 | [119](636856f0ff.izumi.nag.25-06-14.120119.0) | 
+| izumi | intel | CICE_6.6.1 | 2025-06-14 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 4, 39 | [119](636856f0ff.izumi.intel.25-06-14.120119.0) | 
+| izumi | gnu | CICE_6.6.1 | 2025-06-14 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 1, 4 | [119](636856f0ff.izumi.gnu.25-06-14.120119.0) | 
 | blueback | nvhpc | CICE_6.6.1 | 2025-06-14 | ![#F00000](images/F00000.png) 51, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 51 | [51](636856f0ff.blueback.nvhpc.25-06-14.113932.0) | 
 | blueback | aocc | CICE_6.6.1 | 2025-06-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](636856f0ff.blueback.aocc.25-06-14.113932.0) | 
 | blueback | intel | CICE_6.6.1 | 2025-06-14 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [451](636856f0ff.blueback.intel.25-06-14.090042.0) | 
