@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | intel | CICE_6.6.1 | 2025-06-21 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 0, 75 | [451](a84c3e37e9.carpenter.intel.25-06-21.070045.0) | 
+| carpenter | gnu | CICE_6.6.1 | 2025-06-21 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 17, 3 | [451](a84c3e37e9.carpenter.gnu.25-06-21.070045.0) | 
+| carpenter | cray | CICE_6.6.1 | 2025-06-21 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 253, 4 | [451](a84c3e37e9.carpenter.cray.25-06-21.070045.0) | 
 | blueback | nvhpc | CICE_6.6.1 | 2025-06-21 | ![#F00000](images/F00000.png) 51, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 51 | [51](a84c3e37e9.blueback.nvhpc.25-06-21.114204.0) | 
 | blueback | aocc | CICE_6.6.1 | 2025-06-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](a84c3e37e9.blueback.aocc.25-06-21.114204.0) | 
 | blueback | intel | CICE_6.6.1 | 2025-06-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [451](a84c3e37e9.blueback.intel.25-06-21.090049.0) | 
