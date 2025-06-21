@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | CICE_6.6.1 | 2025-06-21 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 22, 1 | [119](a84c3e37e9.izumi.nag.25-06-21.120109.0) | 
+| izumi | intel | CICE_6.6.1 | 2025-06-21 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 3, 39 | [119](a84c3e37e9.izumi.intel.25-06-21.120109.0) | 
+| izumi | gnu | CICE_6.6.1 | 2025-06-21 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 2, 4 | [119](a84c3e37e9.izumi.gnu.25-06-21.120109.0) | 
 | carpenter | intelimpi | CICE_6.6.1 | 2025-06-21 | ![#FFA500](images/FFA500.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [51](a84c3e37e9.carpenter.intelimpi.25-06-21.142404.0) | 
 | carpenter | gnuimpi | CICE_6.6.1 | 2025-06-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](a84c3e37e9.carpenter.gnuimpi.25-06-21.142404.0) | 
 | carpenter | intel | CICE_6.6.1 | 2025-06-21 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 0, 75 | [451](a84c3e37e9.carpenter.intel.25-06-21.070045.0) | 
