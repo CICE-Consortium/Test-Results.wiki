@@ -2,6 +2,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.1 | a84c3e37e9 | nvhpc | 2025-06-28 | ![#F00000](images/F00000.png) 51, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 51 | [51](a84c3e37e9.blueback.nvhpc.25-06-28.114226.0) | 
+| CICE_6.6.1 | a84c3e37e9 | aocc | 2025-06-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](a84c3e37e9.blueback.aocc.25-06-28.114226.0) | 
 | CICE_6.6.1 | a84c3e37e9 | nvhpc | 2025-06-21 | ![#F00000](images/F00000.png) 51, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 51 | [51](a84c3e37e9.blueback.nvhpc.25-06-21.114204.0) | 
 | CICE_6.6.1 | a84c3e37e9 | aocc | 2025-06-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](a84c3e37e9.blueback.aocc.25-06-21.114204.0) | 
 | CICE_6.6.1 | a84c3e37e9 | intel | 2025-06-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [451](a84c3e37e9.blueback.intel.25-06-21.090049.0) | 
