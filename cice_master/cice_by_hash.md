@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| blueback | nvhpc | CICE_6.6.1 | 2025-07-05 | ![#F00000](images/F00000.png) 51, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 51 | [51](3d944f30b1.blueback.nvhpc.25-07-05.115620.0) | 
+| blueback | aocc | CICE_6.6.1 | 2025-07-05 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](3d944f30b1.blueback.aocc.25-07-05.115620.0) | 
 | blueback | intel | CICE_6.6.1 | 2025-07-05 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [451](3d944f30b1.blueback.intel.25-07-05.090055.0) | 
 | blueback | gnu | CICE_6.6.1 | 2025-07-05 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [451](3d944f30b1.blueback.gnu.25-07-05.090055.0) | 
 | blueback | cray | CICE_6.6.1 | 2025-07-05 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [451](3d944f30b1.blueback.cray.25-07-05.090055.0) | 
