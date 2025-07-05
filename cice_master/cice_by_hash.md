@@ -1,3 +1,11 @@
+#### 3d944f30b1854e4e47340638a0ed54bf4a9e7bca
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | intel | CICE_6.6.1 | 2025-07-05 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 0, 75 | [451](3d944f30b1.carpenter.intel.25-07-05.070045.0) | 
+| carpenter | gnu | CICE_6.6.1 | 2025-07-05 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [451](3d944f30b1.carpenter.gnu.25-07-05.070045.0) | 
+| carpenter | cray | CICE_6.6.1 | 2025-07-05 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 41 | [451](3d944f30b1.carpenter.cray.25-07-05.070045.0) |
+
 #### a84c3e37e981004cd2e5e4f7addbfe77a8651b20
 
 | machine | envname | version | date | test fail | comp fail | total |
