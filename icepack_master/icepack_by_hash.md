@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | ICEPACK_1.5.1 | 2025-07-12 | ![#F00000](images/F00000.png) 49, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 49 | [49](ec7ad9c298.izumi.nag.25-07-12.100017.0) | 
+| izumi | intel | ICEPACK_1.5.1 | 2025-07-12 | ![#FFE600](images/FFE600.png) 1, 26 | ![#FFE600](images/FFE600.png) 0, 1 | [49](ec7ad9c298.izumi.intel.25-07-12.100017.0) | 
+| izumi | gnu | ICEPACK_1.5.1 | 2025-07-12 | ![#FFE600](images/FFE600.png) 1, 26 | ![#FFE600](images/FFE600.png) 0, 1 | [49](ec7ad9c298.izumi.gnu.25-07-12.100017.0) | 
 | derecho | nvhpc | ICEPACK_1.5.1 | 2025-07-12 | ![#00C000](images/00C000.png) 0, 33 | ![#00C000](images/00C000.png) 0, 0 | [57](ec7ad9c298.derecho.nvhpc.25-07-12.060040.0) | 
 | derecho | inteloneapi | ICEPACK_1.5.1 | 2025-07-12 | ![#00C000](images/00C000.png) 0, 33 | ![#00C000](images/00C000.png) 0, 0 | [57](ec7ad9c298.derecho.inteloneapi.25-07-12.060040.0) | 
 | derecho | intelclassic | ICEPACK_1.5.1 | 2025-07-12 | ![#00C000](images/00C000.png) 0, 33 | ![#00C000](images/00C000.png) 0, 0 | [57](ec7ad9c298.derecho.intelclassic.25-07-12.060040.0) | 
