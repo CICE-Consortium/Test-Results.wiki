@@ -2,6 +2,12 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.6.1 | 2025-07-12 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 0, 13 | [511](49cc48072d.derecho.nvhpc.25-07-12.090040.0) | 
+| derecho | inteloneapi | CICE_6.6.1 | 2025-07-12 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 49, 85 | [511](49cc48072d.derecho.inteloneapi.25-07-12.090040.0) | 
+| derecho | intelclassic | CICE_6.6.1 | 2025-07-12 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 4, 5 | [511](49cc48072d.derecho.intelclassic.25-07-12.090040.0) | 
+| derecho | intel | CICE_6.6.1 | 2025-07-12 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [511](49cc48072d.derecho.intel.25-07-12.090040.0) | 
+| derecho | gnu | CICE_6.6.1 | 2025-07-12 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 25 | [511](49cc48072d.derecho.gnu.25-07-12.090040.0) | 
+| derecho | cray | CICE_6.6.1 | 2025-07-12 | ![#FFE600](images/FFE600.png) 15, 0 | ![#FFE600](images/FFE600.png) 0, 15 | [511](49cc48072d.derecho.cray.25-07-12.090040.0) | 
 | carpenter | intelimpi | CICE_6.6.1 | 2025-07-12 | ![#FFA500](images/FFA500.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [51](49cc48072d.carpenter.intelimpi.25-07-12.212109.0) | 
 | carpenter | gnuimpi | CICE_6.6.1 | 2025-07-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](49cc48072d.carpenter.gnuimpi.25-07-12.212109.0) | 
 | carpenter | intel | CICE_6.6.1 | 2025-07-12 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 0, 75 | [451](49cc48072d.carpenter.intel.25-07-12.070058.0) | 
