@@ -81,6 +81,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.1 | 2cdd3d007a | intel | 2025-07-19 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 0, 76 | [452](2cdd3d007a.carpenter.intel.25-07-19.070046.0) | 
+| CICE_6.6.1 | 2cdd3d007a | gnu | 2025-07-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [452](2cdd3d007a.carpenter.gnu.25-07-19.070046.0) | 
+| CICE_6.6.1 | 2cdd3d007a | cray | 2025-07-19 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [452](2cdd3d007a.carpenter.cray.25-07-19.070046.0) | 
 | CICE_6.6.1 | 49cc48072d | intelimpi | 2025-07-12 | ![#FFA500](images/FFA500.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [51](49cc48072d.carpenter.intelimpi.25-07-12.212109.0) | 
 | CICE_6.6.1 | 49cc48072d | gnuimpi | 2025-07-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](49cc48072d.carpenter.gnuimpi.25-07-12.212109.0) | 
 | CICE_6.6.1 | 49cc48072d | intel | 2025-07-12 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 0, 75 | [451](49cc48072d.carpenter.intel.25-07-12.070058.0) | 
