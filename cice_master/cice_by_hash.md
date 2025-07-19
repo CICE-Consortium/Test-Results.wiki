@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | intelimpi | CICE_6.6.1 | 2025-07-19 | ![#FFA500](images/FFA500.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [51](2cdd3d007a.carpenter.intelimpi.25-07-19.185442.0) | 
+| carpenter | gnuimpi | CICE_6.6.1 | 2025-07-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](2cdd3d007a.carpenter.gnuimpi.25-07-19.185442.0) | 
 | izumi | nag | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 20, 1 | [119](2cdd3d007a.izumi.nag.25-07-19.120101.0) | 
 | izumi | intel | CICE_6.6.1 | 2025-07-19 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 5, 39 | [119](2cdd3d007a.izumi.intel.25-07-19.120101.0) | 
 | izumi | gnu | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 4, 3 | [119](2cdd3d007a.izumi.gnu.25-07-19.120101.0) | 
