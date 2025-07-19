@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 20, 1 | [119](2cdd3d007a.izumi.nag.25-07-19.120101.0) | 
+| izumi | intel | CICE_6.6.1 | 2025-07-19 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 5, 39 | [119](2cdd3d007a.izumi.intel.25-07-19.120101.0) | 
+| izumi | gnu | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 4, 3 | [119](2cdd3d007a.izumi.gnu.25-07-19.120101.0) | 
 | carpenter | intel | CICE_6.6.1 | 2025-07-19 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 0, 76 | [452](2cdd3d007a.carpenter.intel.25-07-19.070046.0) | 
 | carpenter | gnu | CICE_6.6.1 | 2025-07-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [452](2cdd3d007a.carpenter.gnu.25-07-19.070046.0) | 
 | carpenter | cray | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [452](2cdd3d007a.carpenter.cray.25-07-19.070046.0) | 
