@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | CICE_6.6.1 | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](2cdd3d007a.conda.macos.25-07-20.040350.0) | 
 | derecho | nvhpc | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 0, 11 | [512](2cdd3d007a.derecho.nvhpc.25-07-19.090131.0) | 
 | derecho | inteloneapi | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 0, 13 | [512](2cdd3d007a.derecho.inteloneapi.25-07-19.090131.0) | 
 | derecho | intelclassic | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 0, 11 | [512](2cdd3d007a.derecho.intelclassic.25-07-19.090131.0) | 
