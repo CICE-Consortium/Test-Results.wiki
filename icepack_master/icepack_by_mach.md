@@ -173,6 +173,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.1 | b91f1dd73d | intel | 2025-07-20 | ![#FFE600](images/FFE600.png) 1, 27 | ![#AAAAAA](images/AAAAAA.png) 0, 50 | [50](b91f1dd73d.perlmutter.intel.25-07-20.011717.0) | 
+| ICEPACK_1.5.1 | b91f1dd73d | gnu | 2025-07-20 | ![#FFE600](images/FFE600.png) 1, 27 | ![#AAAAAA](images/AAAAAA.png) 0, 50 | [50](b91f1dd73d.perlmutter.gnu.25-07-20.011717.0) | 
+| ICEPACK_1.5.1 | b91f1dd73d | cray | 2025-07-20 | ![#FFE600](images/FFE600.png) 2, 27 | ![#AAAAAA](images/AAAAAA.png) 0, 50 | [50](b91f1dd73d.perlmutter.cray.25-07-20.011717.0) | 
 | ICEPACK_1.5.0 | fa56e7e387 | intel | 2024-11-27 | ![#00C000](images/00C000.png) 0, 26 | ![#FFE600](images/FFE600.png) 0, 23 | [48](fa56e7e387.perlmutter.intel.24-11-27.165913.0) | 
 | ICEPACK_1.5.0 | fa56e7e387 | gnu | 2024-11-27 | ![#00C000](images/00C000.png) 0, 26 | ![#FFE600](images/FFE600.png) 0, 23 | [48](fa56e7e387.perlmutter.gnu.24-11-27.165913.0) | 
 | ICEPACK_1.5.0 | fa56e7e387 | cray | 2024-11-27 | ![#FFE600](images/FFE600.png) 1, 26 | ![#AAAAAA](images/AAAAAA.png) 0, 48 | [48](fa56e7e387.perlmutter.cray.24-11-27.165913.0) | 
