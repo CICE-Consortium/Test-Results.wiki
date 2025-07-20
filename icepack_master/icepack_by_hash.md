@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | ICEPACK_1.5.1 | 2025-07-20 | ![#FFE600](images/FFE600.png) 1, 0 | ![#F00000](images/F00000.png) 40, 2 | [50](b91f1dd73d.conda.macos.25-07-20.011951.0) | 
 | derecho | nvhpc | ICEPACK_1.5.1 | 2025-07-19 | ![#00C000](images/00C000.png) 0, 34 | ![#FFE600](images/FFE600.png) 0, 1 | [58](b91f1dd73d.derecho.nvhpc.25-07-19.060104.0) | 
 | derecho | inteloneapi | ICEPACK_1.5.1 | 2025-07-19 | ![#00C000](images/00C000.png) 0, 34 | ![#FFE600](images/FFE600.png) 0, 1 | [58](b91f1dd73d.derecho.inteloneapi.25-07-19.060104.0) | 
 | derecho | intelclassic | ICEPACK_1.5.1 | 2025-07-19 | ![#00C000](images/00C000.png) 0, 34 | ![#FFE600](images/FFE600.png) 0, 1 | [58](b91f1dd73d.derecho.intelclassic.25-07-19.060104.0) | 
