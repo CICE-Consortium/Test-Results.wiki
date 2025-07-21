@@ -1,7 +1,17 @@
 * [Home](https://github.com/CICE-Consortium/Test-Results/wiki)
 * [Legend and Notes](legend)
 
+Latest Releases
+* [CICE6.6.1](CICE6.6.1)
+* [Icepack1.5.1](Icepack1.5.1)
+
+Weekly Testing
+* [Main by hash](cice_by_hash)
+* [Main by hash](icepack_by_hash)
+
+
 CICE:
+* [CICE6.6.1](CICE6.6.1)
 * [CICE6.6.0](CICE6.6.0)
 * [CICE6.5.1](CICE6.5.1)
 * [CICE6.5.0](CICE6.5.0)
@@ -25,6 +35,7 @@ CICE:
 * [Dev by machine](cice_by_mach_forks)
 
 Icepack:
+* [Icepack1.5.1](Icepack1.5.1)
 * [Icepack1.5.0](Icepack1.5.0)
 * [Icepack1.4.1](Icepack1.4.1)
 * [Icepack1.4.0](Icepack1.4.0)
