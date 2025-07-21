@@ -35,11 +35,11 @@
   - [[CICE6.0.0|CICE6.0.0]]
 
 - ### Main
-  - [[by hash|cice_by_hash]]
-  - [[by machine|cice_by_mach]]
+  - [[CICE main by hash|cice_by_hash]]
+  - [[CICE main by machine|cice_by_mach]]
 - ### Development
-  - [[by hash|cice_by_hash_forks]]
-  - [[by machine|cice_by_mach_forks]]
+  - [[CICE dev by hash|cice_by_hash_forks]]
+  - [[CICE dev by machine|cice_by_mach_forks]]
 
 ------
 
@@ -65,11 +65,11 @@
   - [[Icepack1.1.0|icepack1.1.0]]
   - [[Icepack1.0.0|icepack1.0.0]]
 - ### Main
-  - [[by hash|icepack_by_hash]]
-  - [[by machine|icepack_by_mach]]
+  - [[Icepack main by hash|icepack_by_hash]]
+  - [[Icepack main by machine|icepack_by_mach]]
 - ### Development
-  - [[by hash|icepack_by_hash_forks]]
-  - [[by machine|icepack_by_mach_forks]]
+  - [[Icepack dev by hash|icepack_by_hash_forks]]
+  - [[Icepack dev by machine|icepack_by_mach_forks]]
 
 ------
 
