@@ -2,6 +2,11 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| narwhal | intelhpcx | CICE_6.6.1 | 2025-07-20 | ![#FFE600](images/FFE600.png) 4, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.intelhpcx.25-07-20.145808.0) | 
+| narwhal | intel | CICE_6.6.1 | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.intel.25-07-20.145808.0) | 
+| narwhal | gnu | CICE_6.6.1 | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.gnu.25-07-20.145808.0) | 
+| narwhal | cray | CICE_6.6.1 | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.cray.25-07-20.145808.0) | 
+| narwhal | aocc | CICE_6.6.1 | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.aocc.25-07-20.145808.0) | 
 | hera | intel | CICE_6.6.1 | 2025-07-21 | ![#F00000](images/F00000.png) 408, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 408 | [408](2cdd3d007a.hera.intel.25-07-21.003622.0) | 
 | conda | macos | CICE_6.6.1 | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](2cdd3d007a.conda.macos.25-07-20.040350.0) | 
 | derecho | nvhpc | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 0, 11 | [512](2cdd3d007a.derecho.nvhpc.25-07-19.090131.0) | 

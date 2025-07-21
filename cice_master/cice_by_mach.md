@@ -919,6 +919,11 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.1 | 2cdd3d007a | intelhpcx | 2025-07-20 | ![#FFE600](images/FFE600.png) 4, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.intelhpcx.25-07-20.145808.0) | 
+| CICE_6.6.1 | 2cdd3d007a | intel | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.intel.25-07-20.145808.0) | 
+| CICE_6.6.1 | 2cdd3d007a | gnu | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.gnu.25-07-20.145808.0) | 
+| CICE_6.6.1 | 2cdd3d007a | cray | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.cray.25-07-20.145808.0) | 
+| CICE_6.6.1 | 2cdd3d007a | aocc | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.aocc.25-07-20.145808.0) | 
 | CICE_6.6.0 | 3ba4042bfa | intelhpcx | 2024-11-17 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 97 | [97](3ba4042bfa.narwhal.intelhpcx.24-11-17.180112.0) | 
 | CICE_6.6.0 | 3ba4042bfa | intel | 2024-11-17 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 97 | [97](3ba4042bfa.narwhal.intel.24-11-17.180112.0) | 
 | CICE_6.6.0 | 3ba4042bfa | gnu | 2024-11-17 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 97 | [97](3ba4042bfa.narwhal.gnu.24-11-17.180112.0) | 
