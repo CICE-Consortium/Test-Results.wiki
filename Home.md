@@ -9,8 +9,8 @@
   - [[Icepack1.5.1|icepack1.5.1]]
 
 ## Weekly testing
-  - [[by hash|cice_by_hash]]
-  - [[by hash|icepack_by_hash]]
+  - [[CICE|cice_by_hash]]
+  - [[Icepack|icepack_by_hash]]
 
 
 ## CICE Model Test Results

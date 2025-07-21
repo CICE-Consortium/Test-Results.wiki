@@ -6,8 +6,8 @@ Latest Releases
 * [Icepack1.5.1](Icepack1.5.1)
 
 Weekly Testing
-* [Main by hash](cice_by_hash)
-* [Main by hash](icepack_by_hash)
+* [CICE](cice_by_hash)
+* [Icepack](icepack_by_hash)
 
 
 CICE:
