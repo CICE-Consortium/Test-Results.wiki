@@ -1,3 +1,9 @@
+#### hera
+
+| version | hash | envname | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.1 | 2cdd3d007a | intel | 2025-07-22 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 45, 407 | [452](2cdd3d007a.hera.intel.25-07-22.202141.0) |
+
 #### perlmutter
 
 | version | hash | envname | date | test fail | comp fail | total |
