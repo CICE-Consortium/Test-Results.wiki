@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| perlmutter | intel | CICE_6.6.1 | 2025-07-20 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 45, 407 | [452](2cdd3d007a.perlmutter.intel.25-07-20.040308.0) | 
+| perlmutter | gnu | CICE_6.6.1 | 2025-07-20 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 40, 412 | [452](2cdd3d007a.perlmutter.gnu.25-07-20.040308.0) | 
+| perlmutter | cray | CICE_6.6.1 | 2025-07-20 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 44, 408 | [452](2cdd3d007a.perlmutter.cray.25-07-20.040308.0) | 
 | narwhal | intelhpcx | CICE_6.6.1 | 2025-07-20 | ![#FFE600](images/FFE600.png) 4, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.intelhpcx.25-07-20.145808.0) | 
 | narwhal | intel | CICE_6.6.1 | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.intel.25-07-20.145808.0) | 
 | narwhal | gnu | CICE_6.6.1 | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.gnu.25-07-20.145808.0) | 
