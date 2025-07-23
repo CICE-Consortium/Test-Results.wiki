@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | ICEPACK_1.5.1 | 2025-07-23 | ![#F00000](images/F00000.png) 50, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 50 | [50](b91f1dd73d.izumi.nag.25-07-23.201236.0) | 
+| izumi | intel | ICEPACK_1.5.1 | 2025-07-23 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 2 | [50](b91f1dd73d.izumi.intel.25-07-23.201236.0) | 
+| izumi | gnu | ICEPACK_1.5.1 | 2025-07-23 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 2 | [50](b91f1dd73d.izumi.gnu.25-07-23.201236.0) | 
 | perlmutter | intel | ICEPACK_1.5.1 | 2025-07-20 | ![#FFE600](images/FFE600.png) 1, 27 | ![#AAAAAA](images/AAAAAA.png) 0, 50 | [50](b91f1dd73d.perlmutter.intel.25-07-20.011717.0) | 
 | perlmutter | gnu | ICEPACK_1.5.1 | 2025-07-20 | ![#FFE600](images/FFE600.png) 1, 27 | ![#AAAAAA](images/AAAAAA.png) 0, 50 | [50](b91f1dd73d.perlmutter.gnu.25-07-20.011717.0) | 
 | perlmutter | cray | ICEPACK_1.5.1 | 2025-07-20 | ![#FFE600](images/FFE600.png) 2, 27 | ![#AAAAAA](images/AAAAAA.png) 0, 50 | [50](b91f1dd73d.perlmutter.cray.25-07-20.011717.0) | 
