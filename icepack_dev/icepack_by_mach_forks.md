@@ -1,3 +1,9 @@
+#### izumi
+
+| version | hash | envname | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.1 | b91f1dd73d | nag | 2025-07-23 | ![#FFE600](images/FFE600.png) 1, 27 | ![#AAAAAA](images/AAAAAA.png) 0, 50 | [50](b91f1dd73d.izumi.nag.25-07-23.233335.0) |
+
 #### perlmutter
 
 | version | hash | envname | date | test fail | comp fail | total |
