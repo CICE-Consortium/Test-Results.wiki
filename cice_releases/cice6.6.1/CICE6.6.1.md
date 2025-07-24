@@ -20,6 +20,7 @@
 | derecho | intel | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 8, 0 | ![#FFE600](images/FFE600.png) 0, 10 | [512](2cdd3d007a.derecho.intel.25-07-19.090131.0) | 
 | derecho | gnu | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [512](2cdd3d007a.derecho.gnu.25-07-19.090131.0) | 
 | derecho | cray | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 12, 0 | ![#FFE600](images/FFE600.png) 0, 18 | [512](2cdd3d007a.derecho.cray.25-07-19.090131.0) | 
+| hera | intel | CICE_6.6.1 | 2025-07-22 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 45, 407 | [452](2cdd3d007a.hera.intel.25-07-22.202141.0) |
 | izumi | nag | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 20, 1 | [119](2cdd3d007a.izumi.nag.25-07-19.120101.0) | 
 | izumi | intel | CICE_6.6.1 | 2025-07-19 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 5, 39 | [119](2cdd3d007a.izumi.intel.25-07-19.120101.0) | 
 | izumi | gnu | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 4, 3 | [119](2cdd3d007a.izumi.gnu.25-07-19.120101.0) | 
@@ -28,6 +29,9 @@
 | narwhal | gnu | CICE_6.6.1 | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.gnu.25-07-20.145808.0) | 
 | narwhal | cray | CICE_6.6.1 | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.cray.25-07-20.145808.0) | 
 | narwhal | aocc | CICE_6.6.1 | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.aocc.25-07-20.145808.0) | 
+| perlmutter | intel | CICE_6.6.1 | 2025-07-20 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 45, 407 | [452](2cdd3d007a.perlmutter.intel.25-07-20.040308.0) | 
+| perlmutter | gnu | CICE_6.6.1 | 2025-07-20 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 40, 412 | [452](2cdd3d007a.perlmutter.gnu.25-07-20.040308.0) | 
+| perlmutter | cray | CICE_6.6.1 | 2025-07-20 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 44, 408 | [452](2cdd3d007a.perlmutter.cray.25-07-20.040308.0) | 
 
 - blueback : Cray EX4000 AMD Genoa, Slingshot-11 Interconnect
   - aocc : AMD clang version 16.0.3 (CLANG: AOCC_4.1.0-Build#270 2023_07_10, cray-mpich/8.1.30, netcdf/4.9.0.13
@@ -52,6 +56,8 @@
   - intelclassic : icc/ifort 2021.8.0 20221119, cray-mpich 8.1.25, netcdf4.9.2, pnetcdf1.12.3, pio1.10.1, pio2.6.2
   - inteloneapi : oneAPI DPC++/C++/ifx 2023.2.0 20230721, cray-mpich 8.1.27, netcdf4.9.2, pnetcdf1.12.3, pio1.10.1, pio2.6.2
   - nvhpc : nvfortran 23.7-0, cray-mpich 8.1.25, netcdf4.9.2, pnetcdf1.12.3, pio1.10.1, pio2.6.0
+- hera : Cray CS500 Intel SkyLake 2.4GHz, Infiniband HDR
+  - intel : icc/ifort 2021.10.0 20230609, intelmpi/2023.2.0, netcdf/4.7.0
 - izumi : Intel Xeon Gold 5118 2.3GHz Cluster
   - gnu : GNU Fortran (GCC) 9.3.0, mvapich2-2.3.3, netcdf4.7.4
   - intel : ifort 19.1.0.166 20191121, mvapich2-2.3.3, netcdf4.7.4
