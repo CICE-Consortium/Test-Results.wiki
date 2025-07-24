@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | inteloneapi | CICE_6.6.1 | 2025-07-23 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 45, 407 | [452](2cdd3d007a.carpenter.inteloneapi.25-07-23.232119.0) | 
+| carpenter | intel | CICE_6.6.1 | 2025-07-23 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 78, 70 | [452](2cdd3d007a.carpenter.intel.25-07-23.232119.0) | 
 | hera | intel | CICE_6.6.1 | 2025-07-22 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 45, 407 | [452](2cdd3d007a.hera.intel.25-07-22.202141.0) |
 
 #### bf2aa3f4abce18d657724bb72dae86cf715fe963

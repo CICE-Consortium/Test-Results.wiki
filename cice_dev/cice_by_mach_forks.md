@@ -28,6 +28,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.1 | 2cdd3d007a | inteloneapi | 2025-07-23 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 45, 407 | [452](2cdd3d007a.carpenter.inteloneapi.25-07-23.232119.0) | 
+| CICE_6.6.1 | 2cdd3d007a | intel | 2025-07-23 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 78, 70 | [452](2cdd3d007a.carpenter.intel.25-07-23.232119.0) | 
 | CICE_6.5.0 | 740f2a65e0 | intelimpi | 2024-03-19 | ![#FFE600](images/FFE600.png) 12, 0 | ![#FFE600](images/FFE600.png) 32, 393 | [425](740f2a65e0.carpenter.intelimpi.24-03-19.012948.0) | 
 | CICE_6.5.0 | 740f2a65e0 | intel | 2024-03-19 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 0, 9 | [425](740f2a65e0.carpenter.intel.24-03-19.012948.0) | 
 | CICE_6.5.0 | 740f2a65e0 | gnuimpi | 2024-03-19 | ![#FFE600](images/FFE600.png) 14, 0 | ![#FFE600](images/FFE600.png) 32, 393 | [425](740f2a65e0.carpenter.gnuimpi.24-03-19.012948.0) | 
