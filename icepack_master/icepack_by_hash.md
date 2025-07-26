@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| casper | inteloneapi | ICEPACK_1.5.1 | 2025-07-26 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](6bc2d0afcf.casper.inteloneapi.25-07-26.070017.0) | 
+| casper | intel | ICEPACK_1.5.1 | 2025-07-26 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](6bc2d0afcf.casper.intel.25-07-26.070017.0) | 
+| casper | gnu | ICEPACK_1.5.1 | 2025-07-26 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](6bc2d0afcf.casper.gnu.25-07-26.070017.0) | 
 | derecho | nvhpc | ICEPACK_1.5.1 | 2025-07-26 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](6bc2d0afcf.derecho.nvhpc.25-07-26.062138.0) | 
 | derecho | inteloneapi | ICEPACK_1.5.1 | 2025-07-26 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](6bc2d0afcf.derecho.inteloneapi.25-07-26.062138.0) | 
 | derecho | intelclassic | ICEPACK_1.5.1 | 2025-07-26 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](6bc2d0afcf.derecho.intelclassic.25-07-26.062138.0) | 
