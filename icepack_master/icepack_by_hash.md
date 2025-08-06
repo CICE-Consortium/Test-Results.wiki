@@ -36,6 +36,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| compy | intel | ICEPACK_1.5.1 | 2025-08-06 | ![#FFE600](images/FFE600.png) 1, 27 | ![#F00000](images/F00000.png) 43, 7 | [50](b91f1dd73d.compy.intel.25-08-06.220019.0) | 
 | izumi | nag | ICEPACK_1.5.1 | 2025-07-23 | ![#F00000](images/F00000.png) 50, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 50 | [50](b91f1dd73d.izumi.nag.25-07-23.201236.0) | 
 | izumi | intel | ICEPACK_1.5.1 | 2025-07-23 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 2 | [50](b91f1dd73d.izumi.intel.25-07-23.201236.0) | 
 | izumi | gnu | ICEPACK_1.5.1 | 2025-07-23 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 2 | [50](b91f1dd73d.izumi.gnu.25-07-23.201236.0) | 
