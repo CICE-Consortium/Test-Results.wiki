@@ -3,35 +3,36 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
-| blueback | nvhpc | CICE_6.6.1 | 2025-07-19 | ![#F00000](images/F00000.png) 51, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 51 | [51](2cdd3d007a.blueback.nvhpc.25-07-19.114427.0) | 
 | blueback | aocc | CICE_6.6.1 | 2025-07-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](2cdd3d007a.blueback.aocc.25-07-19.114427.0) | 
-| blueback | intel | CICE_6.6.1 | 2025-07-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [452](2cdd3d007a.blueback.intel.25-07-19.090037.0) | 
-| blueback | gnu | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [452](2cdd3d007a.blueback.gnu.25-07-19.090037.0) | 
 | blueback | cray | CICE_6.6.1 | 2025-07-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [452](2cdd3d007a.blueback.cray.25-07-19.090037.0) |
-| carpenter | intel | CICE_6.6.1 | 2025-07-19 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 0, 76 | [452](2cdd3d007a.carpenter.intel.25-07-19.070046.0) | 
-| carpenter | gnu | CICE_6.6.1 | 2025-07-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [452](2cdd3d007a.carpenter.gnu.25-07-19.070046.0) | 
+| blueback | gnu | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [452](2cdd3d007a.blueback.gnu.25-07-19.090037.0) | 
+| blueback | intel | CICE_6.6.1 | 2025-07-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [452](2cdd3d007a.blueback.intel.25-07-19.090037.0) | 
+| blueback | nvhpc | CICE_6.6.1 | 2025-07-19 | ![#F00000](images/F00000.png) 51, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 51 | [51](2cdd3d007a.blueback.nvhpc.25-07-19.114427.0) | 
 | carpenter | cray | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [452](2cdd3d007a.carpenter.cray.25-07-19.070046.0) | 
-| carpenter | intelimpi | CICE_6.6.1 | 2025-07-19 | ![#FFA500](images/FFA500.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [51](2cdd3d007a.carpenter.intelimpi.25-07-19.185442.0) | 
+| carpenter | gnu | CICE_6.6.1 | 2025-07-19 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [452](2cdd3d007a.carpenter.gnu.25-07-19.070046.0) | 
 | carpenter | gnuimpi | CICE_6.6.1 | 2025-07-19 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](2cdd3d007a.carpenter.gnuimpi.25-07-19.185442.0) | 
+| carpenter | intel | CICE_6.6.1 | 2025-07-19 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 0, 76 | [452](2cdd3d007a.carpenter.intel.25-07-19.070046.0) | 
+| carpenter | intelimpi | CICE_6.6.1 | 2025-07-19 | ![#FFA500](images/FFA500.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [51](2cdd3d007a.carpenter.intelimpi.25-07-19.185442.0) | 
+| compy | intel | CICE_6.6.1 | 2025-08-06 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 45, 402 | [452](2cdd3d007a.compy.intel.25-08-06.232157.0) | 
 | conda | macos | CICE_6.6.1 | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](2cdd3d007a.conda.macos.25-07-20.040350.0) | 
-| derecho | nvhpc | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 0, 11 | [512](2cdd3d007a.derecho.nvhpc.25-07-19.090131.0) | 
+| derecho | cray | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 12, 0 | ![#FFE600](images/FFE600.png) 0, 18 | [512](2cdd3d007a.derecho.cray.25-07-19.090131.0) | 
+| derecho | gnu | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [512](2cdd3d007a.derecho.gnu.25-07-19.090131.0) | 
 | derecho | inteloneapi | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 0, 13 | [512](2cdd3d007a.derecho.inteloneapi.25-07-19.090131.0) | 
 | derecho | intelclassic | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 0, 11 | [512](2cdd3d007a.derecho.intelclassic.25-07-19.090131.0) | 
 | derecho | intel | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 8, 0 | ![#FFE600](images/FFE600.png) 0, 10 | [512](2cdd3d007a.derecho.intel.25-07-19.090131.0) | 
-| derecho | gnu | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [512](2cdd3d007a.derecho.gnu.25-07-19.090131.0) | 
-| derecho | cray | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 12, 0 | ![#FFE600](images/FFE600.png) 0, 18 | [512](2cdd3d007a.derecho.cray.25-07-19.090131.0) | 
+| derecho | nvhpc | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 0, 11 | [512](2cdd3d007a.derecho.nvhpc.25-07-19.090131.0) | 
 | hera | intel | CICE_6.6.1 | 2025-07-22 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 45, 407 | [452](2cdd3d007a.hera.intel.25-07-22.202141.0) |
-| izumi | nag | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 20, 1 | [119](2cdd3d007a.izumi.nag.25-07-19.120101.0) | 
-| izumi | intel | CICE_6.6.1 | 2025-07-19 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 5, 39 | [119](2cdd3d007a.izumi.intel.25-07-19.120101.0) | 
 | izumi | gnu | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 4, 3 | [119](2cdd3d007a.izumi.gnu.25-07-19.120101.0) | 
+| izumi | intel | CICE_6.6.1 | 2025-07-19 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 5, 39 | [119](2cdd3d007a.izumi.intel.25-07-19.120101.0) | 
+| izumi | nag | CICE_6.6.1 | 2025-07-19 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 20, 1 | [119](2cdd3d007a.izumi.nag.25-07-19.120101.0) | 
+| narwhal | aocc | CICE_6.6.1 | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.aocc.25-07-20.145808.0) | 
+| narwhal | cray | CICE_6.6.1 | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.cray.25-07-20.145808.0) | 
+| narwhal | gnu | CICE_6.6.1 | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.gnu.25-07-20.145808.0) | 
 | narwhal | intelhpcx | CICE_6.6.1 | 2025-07-20 | ![#FFE600](images/FFE600.png) 4, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.intelhpcx.25-07-20.145808.0) | 
 | narwhal | intel | CICE_6.6.1 | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.intel.25-07-20.145808.0) | 
-| narwhal | gnu | CICE_6.6.1 | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.gnu.25-07-20.145808.0) | 
-| narwhal | cray | CICE_6.6.1 | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.cray.25-07-20.145808.0) | 
-| narwhal | aocc | CICE_6.6.1 | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 98 | [98](2cdd3d007a.narwhal.aocc.25-07-20.145808.0) | 
-| perlmutter | intel | CICE_6.6.1 | 2025-07-20 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 45, 407 | [452](2cdd3d007a.perlmutter.intel.25-07-20.040308.0) | 
-| perlmutter | gnu | CICE_6.6.1 | 2025-07-20 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 40, 412 | [452](2cdd3d007a.perlmutter.gnu.25-07-20.040308.0) | 
 | perlmutter | cray | CICE_6.6.1 | 2025-07-20 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 44, 408 | [452](2cdd3d007a.perlmutter.cray.25-07-20.040308.0) | 
+| perlmutter | gnu | CICE_6.6.1 | 2025-07-20 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 40, 412 | [452](2cdd3d007a.perlmutter.gnu.25-07-20.040308.0) | 
+| perlmutter | intel | CICE_6.6.1 | 2025-07-20 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 45, 407 | [452](2cdd3d007a.perlmutter.intel.25-07-20.040308.0) | 
 
 - blueback : Cray EX4000 AMD Genoa, Slingshot-11 Interconnect
   - aocc : AMD clang version 16.0.3 (CLANG: AOCC_4.1.0-Build#270 2023_07_10, cray-mpich/8.1.30, netcdf/4.9.0.13
