@@ -875,6 +875,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.1 | 2cdd3d007a | intel | 2025-08-06 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 45, 402 | [452](2cdd3d007a.compy.intel.25-08-06.232157.0) | 
 | CICE_6.5.1 | 44c59980dc | intel | 2024-05-18 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [453](44c59980dc.compy.intel.24-05-18.195349.0) | 
 | CICE_6.5.1 | 969a76d812 | intel | 2024-05-17 | ![#F00000](images/F00000.png) 406, 0 | ![#FFE600](images/FFE600.png) 0, 406 | [409](969a76d812.compy.intel.24-05-17.043741.0) | 
 
