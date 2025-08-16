@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | inteloneapi | CICE_6.6.1 | 2025-08-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](67cf13903b.carpenter.inteloneapi.25-08-16.070048.0) | 
+| carpenter | intel | CICE_6.6.1 | 2025-08-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](67cf13903b.carpenter.intel.25-08-16.070048.0) | 
+| carpenter | gnu | CICE_6.6.1 | 2025-08-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](67cf13903b.carpenter.gnu.25-08-16.070048.0) | 
+| carpenter | cray | CICE_6.6.1 | 2025-08-16 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [452](67cf13903b.carpenter.cray.25-08-16.070048.0) | 
 | blueback | nvhpc | CICE_6.6.1 | 2025-08-16 | ![#F00000](images/F00000.png) 51, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 51 | [51](67cf13903b.blueback.nvhpc.25-08-16.114310.0) | 
 | blueback | aocc | CICE_6.6.1 | 2025-08-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](67cf13903b.blueback.aocc.25-08-16.114310.0) | 
 | blueback | intel | CICE_6.6.1 | 2025-08-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](67cf13903b.blueback.intel.25-08-16.090053.0) | 
