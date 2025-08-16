@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | ICEPACK_1.5.1 | 2025-08-16 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](6a5c51e9e6.izumi.nag.25-08-16.100017.0) | 
+| izumi | intel | ICEPACK_1.5.1 | 2025-08-16 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](6a5c51e9e6.izumi.intel.25-08-16.100017.0) | 
+| izumi | gnu | ICEPACK_1.5.1 | 2025-08-16 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](6a5c51e9e6.izumi.gnu.25-08-16.100017.0) | 
 | izumi | nag | ICEPACK_1.5.1 | 2025-08-09 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](6a5c51e9e6.izumi.nag.25-08-09.100018.0) | 
 | izumi | intel | ICEPACK_1.5.1 | 2025-08-09 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](6a5c51e9e6.izumi.intel.25-08-09.100018.0) | 
 | izumi | gnu | ICEPACK_1.5.1 | 2025-08-09 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](6a5c51e9e6.izumi.gnu.25-08-09.100018.0) | 
