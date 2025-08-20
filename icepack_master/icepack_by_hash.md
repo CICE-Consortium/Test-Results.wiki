@@ -1,3 +1,9 @@
+#### a5b5ebe63f986dbda86d5b2ef91426811619d018
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | ICEPACK_1.5.2 | 2025-08-20 | ![#00C000](images/00C000.png) 0, 19 | ![#F00000](images/F00000.png) 34, 0 | [34](a5b5ebe63f.conda.macos.25-08-20.202204.0) |
+
 #### 6a5c51e9e6c643da0760a315e452755661d7d745
 
 | machine | envname | version | date | test fail | comp fail | total |
