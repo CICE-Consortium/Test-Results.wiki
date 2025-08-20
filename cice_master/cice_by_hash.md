@@ -1,9 +1,3 @@
-#### fd0d85eda573bd19e25105a0e1248b71900fc4b5
-
-| machine | envname | version | date | test fail | comp fail | total |
-| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
-| gaeac6 | intel | CICE_6.6.2 | 2025-08-20 | ![#F00000](images/F00000.png) 133, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 133 | [133](fd0d85eda5.gaeac6.intel.25-08-20.204103.0) |
-
 #### 67cf13903b5620c9ec85b36b68d5df4e529e8c35
 
 | machine | envname | version | date | test fail | comp fail | total |
