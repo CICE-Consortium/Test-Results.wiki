@@ -1,3 +1,9 @@
+#### gaeac6
+
+| version | hash | envname | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.2 | fd0d85eda5 | intel | 2025-08-20 | ![#F00000](images/F00000.png) 133, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 133 | [133](fd0d85eda5.gaeac6.intel.25-08-20.204103.0) |
+
 #### blueback
 
 | version | hash | envname | date | test fail | comp fail | total |
