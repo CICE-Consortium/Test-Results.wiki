@@ -1,3 +1,9 @@
+#### ursa
+
+| version | hash | envname | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.2 | fd0d85eda5 | intel | 2025-08-20 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 45, 407 | [452](fd0d85eda5.ursa.intel.25-08-20.203332.0) |
+
 #### gaeac5
 
 | version | hash | envname | date | test fail | comp fail | total |
