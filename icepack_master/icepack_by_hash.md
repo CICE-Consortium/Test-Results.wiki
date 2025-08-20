@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| compy | intel | ICEPACK_1.5.2 | 2025-08-20 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](a5b5ebe63f.compy.intel.25-08-20.202143.0) | 
 | conda | macos | ICEPACK_1.5.2 | 2025-08-20 | ![#00C000](images/00C000.png) 0, 19 | ![#F00000](images/F00000.png) 34, 0 | [34](a5b5ebe63f.conda.macos.25-08-20.202204.0) |
 
 #### 6a5c51e9e6c643da0760a315e452755661d7d745
