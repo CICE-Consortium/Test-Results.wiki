@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | ICEPACK_1.5.2 | 2025-08-23 | ![#FFE600](images/FFE600.png) 2, 27 | ![#FFE600](images/FFE600.png) 0, 2 | [50](a5b5ebe63f.izumi.nag.25-08-23.100020.0) | 
+| izumi | intel | ICEPACK_1.5.2 | 2025-08-23 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](a5b5ebe63f.izumi.intel.25-08-23.100020.0) | 
+| izumi | gnu | ICEPACK_1.5.2 | 2025-08-23 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](a5b5ebe63f.izumi.gnu.25-08-23.100020.0) | 
 | compy | intel | ICEPACK_1.5.2 | 2025-08-20 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](a5b5ebe63f.compy.intel.25-08-20.202143.0) | 
 | conda | macos | ICEPACK_1.5.2 | 2025-08-20 | ![#00C000](images/00C000.png) 0, 19 | ![#F00000](images/F00000.png) 34, 0 | [34](a5b5ebe63f.conda.macos.25-08-20.202204.0) |
 
