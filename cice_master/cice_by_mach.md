@@ -467,6 +467,9 @@
 | CICE_6.6.1 | 2cdd3d007a | intel | 2025-07-20 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 45, 407 | [452](2cdd3d007a.perlmutter.intel.25-07-20.040308.0) | 
 | CICE_6.6.1 | 2cdd3d007a | gnu | 2025-07-20 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 40, 412 | [452](2cdd3d007a.perlmutter.gnu.25-07-20.040308.0) | 
 | CICE_6.6.1 | 2cdd3d007a | cray | 2025-07-20 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 44, 408 | [452](2cdd3d007a.perlmutter.cray.25-07-20.040308.0) | 
+| CICE_6.6.1 | 2cdd3d007a | intel | 2025-07-20 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 45, 407 | [452](2cdd3d007a.perlmutter.intel.25-07-20.040308.0) | 
+| CICE_6.6.1 | 2cdd3d007a | gnu | 2025-07-20 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 40, 412 | [452](2cdd3d007a.perlmutter.gnu.25-07-20.040308.0) | 
+| CICE_6.6.1 | 2cdd3d007a | cray | 2025-07-20 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 44, 408 | [452](2cdd3d007a.perlmutter.cray.25-07-20.040308.0) | 
 | CICE_6.6.0 | 749e0742c0 | intel | 2024-11-28 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 45, 401 | [451](749e0742c0.perlmutter.intel.24-11-28.072804.0) | 
 | CICE_6.6.0 | 749e0742c0 | gnu | 2024-11-28 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 45, 406 | [451](749e0742c0.perlmutter.gnu.24-11-28.072804.0) | 
 | CICE_6.6.0 | 749e0742c0 | cray | 2024-11-28 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 44, 407 | [451](749e0742c0.perlmutter.cray.24-11-28.072804.0) | 
