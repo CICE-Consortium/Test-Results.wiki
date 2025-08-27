@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| perlmutter | intel | ICEPACK_1.5.2 | 2025-08-26 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](a5b5ebe63f.perlmutter.intel.25-08-26.045117.0) | 
+| perlmutter | gnu | ICEPACK_1.5.2 | 2025-08-26 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](a5b5ebe63f.perlmutter.gnu.25-08-26.045117.0) | 
+| perlmutter | cray | ICEPACK_1.5.2 | 2025-08-26 | ![#FFE600](images/FFE600.png) 2, 27 | ![#FFE600](images/FFE600.png) 1, 1 | [50](a5b5ebe63f.perlmutter.cray.25-08-26.045117.0) | 
 | derecho | nvhpc | ICEPACK_1.5.2 | 2025-08-23 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](a5b5ebe63f.derecho.nvhpc.25-08-23.112301.0) | 
 | derecho | inteloneapi | ICEPACK_1.5.2 | 2025-08-23 | ![#FFE600](images/FFE600.png) 1, 34 | ![#FFE600](images/FFE600.png) 0, 1 | [58](a5b5ebe63f.derecho.inteloneapi.25-08-23.112301.0) | 
 | derecho | intelclassic | ICEPACK_1.5.2 | 2025-08-23 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](a5b5ebe63f.derecho.intelclassic.25-08-23.112301.0) | 
