@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| perlmutter | intel | CICE_6.6.2 | 2025-08-26 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [452](fd0d85eda5.perlmutter.intel.25-08-26.045226.0) | 
+| perlmutter | gnu | CICE_6.6.2 | 2025-08-26 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 0, 75 | [452](fd0d85eda5.perlmutter.gnu.25-08-26.045226.0) | 
+| perlmutter | cray | CICE_6.6.2 | 2025-08-26 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [452](fd0d85eda5.perlmutter.cray.25-08-26.045226.0) | 
 | gaeac6 | intel | CICE_6.6.2 | 2025-08-21 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 45, 99 | [144](fd0d85eda5.gaeac6.intel.25-08-21.163929.0) | 
 | derecho | nvhpc | CICE_6.6.2 | 2025-08-23 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 0, 10 | [512](fd0d85eda5.derecho.nvhpc.25-08-23.144915.0) | 
 | derecho | inteloneapi | CICE_6.6.2 | 2025-08-23 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 2, 5 | [512](fd0d85eda5.derecho.inteloneapi.25-08-23.144915.0) | 

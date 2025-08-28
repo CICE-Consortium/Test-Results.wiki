@@ -465,6 +465,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.2 | fd0d85eda5 | intel | 2025-08-26 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [452](fd0d85eda5.perlmutter.intel.25-08-26.045226.0) | 
+| CICE_6.6.2 | fd0d85eda5 | gnu | 2025-08-26 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 0, 75 | [452](fd0d85eda5.perlmutter.gnu.25-08-26.045226.0) | 
+| CICE_6.6.2 | fd0d85eda5 | cray | 2025-08-26 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [452](fd0d85eda5.perlmutter.cray.25-08-26.045226.0) | 
 | CICE_6.6.1 | 2cdd3d007a | intel | 2025-07-20 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 45, 407 | [452](2cdd3d007a.perlmutter.intel.25-07-20.040308.0) | 
 | CICE_6.6.1 | 2cdd3d007a | gnu | 2025-07-20 | ![#FFA500](images/FFA500.png) 75, 0 | ![#FFE600](images/FFE600.png) 40, 412 | [452](2cdd3d007a.perlmutter.gnu.25-07-20.040308.0) | 
 | CICE_6.6.1 | 2cdd3d007a | cray | 2025-07-20 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 44, 408 | [452](2cdd3d007a.perlmutter.cray.25-07-20.040308.0) | 
