@@ -3,9 +3,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| casper | gnu | ICEPACK_1.5.2 | 2025-08-23 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](a5b5ebe63f.casper.gnu.25-08-23.070027.0) | 
 | casper | intel | ICEPACK_1.5.2 | 2025-08-23 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](a5b5ebe63f.casper.intel.25-08-23.070027.0) | 
 | casper | inteloneapi | ICEPACK_1.5.2 | 2025-08-23 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](a5b5ebe63f.casper.inteloneapi.25-08-23.070027.0) | 
-| casper | gnu | ICEPACK_1.5.2 | 2025-08-23 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](a5b5ebe63f.casper.gnu.25-08-23.070027.0) | 
 | compy | intel | ICEPACK_1.5.2 | 2025-08-20 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](a5b5ebe63f.compy.intel.25-08-20.202143.0) | 
 | conda | macos | ICEPACK_1.5.2 | 2025-08-20 | ![#00C000](images/00C000.png) 0, 19 | ![#F00000](images/F00000.png) 34, 0 | [34](a5b5ebe63f.conda.macos.25-08-20.202204.0) |
 | derecho | cray | ICEPACK_1.5.2 | 2025-08-23 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](a5b5ebe63f.derecho.cray.25-08-23.112301.0) | 
