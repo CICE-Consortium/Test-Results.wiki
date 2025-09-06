@@ -1,3 +1,11 @@
+#### 3c2eeb55149c38851f5f28769e7fa6f42e865b22
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | ICEPACK_1.5.2 | 2025-09-06 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](3c2eeb5514.izumi.nag.25-09-06.100019.0) | 
+| izumi | intel | ICEPACK_1.5.2 | 2025-09-06 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](3c2eeb5514.izumi.intel.25-09-06.100019.0) | 
+| izumi | gnu | ICEPACK_1.5.2 | 2025-09-06 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](3c2eeb5514.izumi.gnu.25-09-06.100019.0) |
+
 #### a5b5ebe63f986dbda86d5b2ef91426811619d018
 
 | machine | envname | version | date | test fail | comp fail | total |
