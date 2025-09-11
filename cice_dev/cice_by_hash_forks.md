@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | CICE_6.6.2 | 2025-09-10 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [507](9933267b00.derecho.intel.25-09-10.144044.0) | 
+| derecho | gnu | CICE_6.6.2 | 2025-09-10 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [507](9933267b00.derecho.gnu.25-09-10.144044.0) | 
 | derecho | nvhpc | CICE_6.6.2 | 2025-09-10 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [144](9933267b00.derecho.nvhpc.25-09-10.144059.0) | 
 | derecho | inteloneapi | CICE_6.6.2 | 2025-09-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [144](9933267b00.derecho.inteloneapi.25-09-10.144059.0) | 
 | derecho | intelclassic | CICE_6.6.2 | 2025-09-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [144](9933267b00.derecho.intelclassic.25-09-10.144059.0) | 
