@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.6.2 | 2025-09-13 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [144](b01032506d.derecho.nvhpc.25-09-13.132450.0) | 
+| derecho | inteloneapi | CICE_6.6.2 | 2025-09-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [144](b01032506d.derecho.inteloneapi.25-09-13.132450.0) | 
+| derecho | intelclassic | CICE_6.6.2 | 2025-09-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [144](b01032506d.derecho.intelclassic.25-09-13.132450.0) | 
+| derecho | cray | CICE_6.6.2 | 2025-09-13 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [144](b01032506d.derecho.cray.25-09-13.132450.0) | 
 | izumi | nag | CICE_6.6.2 | 2025-09-13 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 20, 1 | [119](b01032506d.izumi.nag.25-09-13.120103.0) | 
 | izumi | intel | CICE_6.6.2 | 2025-09-13 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 0, 39 | [119](b01032506d.izumi.intel.25-09-13.120103.0) | 
 | izumi | gnu | CICE_6.6.2 | 2025-09-13 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 3, 4 | [119](b01032506d.izumi.gnu.25-09-13.120103.0) | 
