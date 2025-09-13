@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | CICE_6.6.2 | 2025-09-13 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 20, 1 | [119](b01032506d.izumi.nag.25-09-13.120103.0) | 
+| izumi | intel | CICE_6.6.2 | 2025-09-13 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 0, 39 | [119](b01032506d.izumi.intel.25-09-13.120103.0) | 
+| izumi | gnu | CICE_6.6.2 | 2025-09-13 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 3, 4 | [119](b01032506d.izumi.gnu.25-09-13.120103.0) | 
 | derecho | intel | CICE_6.6.2 | 2025-09-13 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 8 | [512](b01032506d.derecho.intel.25-09-13.090057.0) | 
 | derecho | gnu | CICE_6.6.2 | 2025-09-13 | ![#FFE600](images/FFE600.png) 16, 0 | ![#FFE600](images/FFE600.png) 0, 16 | [512](b01032506d.derecho.gnu.25-09-13.090057.0) | 
 | blueback | nvhpc | CICE_6.6.2 | 2025-09-13 | ![#F00000](images/F00000.png) 51, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 51 | [51](b01032506d.blueback.nvhpc.25-09-13.113723.0) | 
