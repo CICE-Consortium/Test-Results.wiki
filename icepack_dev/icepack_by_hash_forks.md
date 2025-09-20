@@ -1,3 +1,9 @@
+#### e9d626f0e5b743e143a2e87248a1aa22ee4f3751
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | ICEPACK_1.5.2 | 2025-09-19 | ![#00C000](images/00C000.png) 0, 27 | ![#00C000](images/00C000.png) 0, 0 | [50](e9d626f0e5.derecho.intel.25-09-19.215900.0) |
+
 #### b91f1dd73d6c8475e6d94611f592b8036623bf78
 
 | machine | envname | version | date | test fail | comp fail | total |
