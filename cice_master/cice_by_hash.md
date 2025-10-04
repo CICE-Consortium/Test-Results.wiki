@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | intelimpi | CICE_6.6.2 | 2025-10-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 45, 181 | [226](b01032506d.carpenter.intelimpi.25-10-04.122400.0) | 
+| carpenter | gnuimpi | CICE_6.6.2 | 2025-10-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 45, 181 | [226](b01032506d.carpenter.gnuimpi.25-10-04.122400.0) | 
 | blueback | nvhpc | CICE_6.6.2 | 2025-10-04 | ![#F00000](images/F00000.png) 51, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 51 | [51](b01032506d.blueback.nvhpc.25-10-04.113530.0) | 
 | blueback | aocc | CICE_6.6.2 | 2025-10-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](b01032506d.blueback.aocc.25-10-04.113530.0) | 
 | blueback | intel | CICE_6.6.2 | 2025-10-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](b01032506d.blueback.intel.25-10-04.090049.0) | 
