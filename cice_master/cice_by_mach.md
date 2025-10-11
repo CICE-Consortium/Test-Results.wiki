@@ -155,6 +155,10 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.2 | bd30d63f31 | inteloneapi | 2025-10-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](bd30d63f31.carpenter.inteloneapi.25-10-11.070047.0) | 
+| CICE_6.6.2 | bd30d63f31 | intel | 2025-10-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](bd30d63f31.carpenter.intel.25-10-11.070047.0) | 
+| CICE_6.6.2 | bd30d63f31 | gnu | 2025-10-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](bd30d63f31.carpenter.gnu.25-10-11.070047.0) | 
+| CICE_6.6.2 | bd30d63f31 | cray | 2025-10-11 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [452](bd30d63f31.carpenter.cray.25-10-11.070047.0) | 
 | CICE_6.6.2 | b01032506d | inteloneapi | 2025-10-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](b01032506d.carpenter.inteloneapi.25-10-04.070044.0) | 
 | CICE_6.6.2 | b01032506d | intel | 2025-10-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](b01032506d.carpenter.intel.25-10-04.070044.0) | 
 | CICE_6.6.2 | b01032506d | gnu | 2025-10-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](b01032506d.carpenter.gnu.25-10-04.070044.0) | 
