@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | CICE_6.6.2 | 2025-10-11 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 20, 2 | [119](bd30d63f31.izumi.nag.25-10-11.120107.0) | 
+| izumi | intel | CICE_6.6.2 | 2025-10-11 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 6, 39 | [119](bd30d63f31.izumi.intel.25-10-11.120107.0) | 
+| izumi | gnu | CICE_6.6.2 | 2025-10-11 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 4, 3 | [119](bd30d63f31.izumi.gnu.25-10-11.120107.0) | 
 | blueback | nvhpc | CICE_6.6.2 | 2025-10-11 | ![#F00000](images/F00000.png) 51, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 51 | [51](bd30d63f31.blueback.nvhpc.25-10-11.120134.0) | 
 | blueback | aocc | CICE_6.6.2 | 2025-10-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](bd30d63f31.blueback.aocc.25-10-11.120134.0) | 
 | carpenter | intelimpi | CICE_6.6.2 | 2025-10-11 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [226](bd30d63f31.carpenter.intelimpi.25-10-11.112407.0) | 
