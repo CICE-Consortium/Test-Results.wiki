@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| blueback | nvhpc | CICE_6.6.2 | 2025-10-18 | ![#F00000](images/F00000.png) 51, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 51 | [51](bd30d63f31.blueback.nvhpc.25-10-18.114806.0) | 
+| blueback | aocc | CICE_6.6.2 | 2025-10-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](bd30d63f31.blueback.aocc.25-10-18.114806.0) | 
 | carpenter | inteloneapi | CICE_6.6.2 | 2025-10-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](bd30d63f31.carpenter.inteloneapi.25-10-18.070044.0) | 
 | carpenter | intel | CICE_6.6.2 | 2025-10-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](bd30d63f31.carpenter.intel.25-10-18.070044.0) | 
 | carpenter | gnu | CICE_6.6.2 | 2025-10-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](bd30d63f31.carpenter.gnu.25-10-18.070044.0) | 
