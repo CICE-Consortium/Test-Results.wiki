@@ -1,3 +1,12 @@
+#### a8862c3bc36f31d3f5fa07d180f45e3a8e8979b6
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.6.2 | 2025-10-23 | ![#FFE600](images/FFE600.png) 12, 0 | ![#FFA500](images/FFA500.png) 27, 14 | [199](a8862c3bc3.derecho.nvhpc.25-10-23.192750.0) | 
+| derecho | inteloneapi | CICE_6.6.2 | 2025-10-23 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFA500](images/FFA500.png) 27, 4 | [199](a8862c3bc3.derecho.inteloneapi.25-10-23.192750.0) | 
+| derecho | intelclassic | CICE_6.6.2 | 2025-10-23 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFA500](images/FFA500.png) 27, 4 | [199](a8862c3bc3.derecho.intelclassic.25-10-23.192750.0) | 
+| derecho | cray | CICE_6.6.2 | 2025-10-23 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFA500](images/FFA500.png) 27, 7 | [199](a8862c3bc3.derecho.cray.25-10-23.192750.0) |
+
 #### 85e4ed8a966197ba8479928cbd93ba8e0597df1a
 
 | machine | envname | version | date | test fail | comp fail | total |
