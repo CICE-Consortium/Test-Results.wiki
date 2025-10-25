@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | intelimpi | CICE_6.6.2 | 2025-10-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [226](bd30d63f31.carpenter.intelimpi.25-10-25.114856.0) | 
+| carpenter | gnuimpi | CICE_6.6.2 | 2025-10-25 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [226](bd30d63f31.carpenter.gnuimpi.25-10-25.114856.0) | 
 | blueback | intel | CICE_6.6.2 | 2025-10-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](bd30d63f31.blueback.intel.25-10-25.090040.0) | 
 | blueback | gnu | CICE_6.6.2 | 2025-10-25 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [452](bd30d63f31.blueback.gnu.25-10-25.090040.0) | 
 | blueback | cray | CICE_6.6.2 | 2025-10-25 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [452](bd30d63f31.blueback.cray.25-10-25.090040.0) | 
