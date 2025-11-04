@@ -588,6 +588,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.2 | bd30d63f31 | intel | 2025-11-01 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [512](bd30d63f31.derecho.intel.25-11-01.184013.0) | 
+| CICE_6.6.2 | bd30d63f31 | gnu | 2025-11-01 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [512](bd30d63f31.derecho.gnu.25-11-01.184013.0) | 
 | CICE_6.6.2 | bd30d63f31 | nvhpc | 2025-10-25 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 0, 22 | [199](bd30d63f31.derecho.nvhpc.25-10-25.133410.0) | 
 | CICE_6.6.2 | bd30d63f31 | inteloneapi | 2025-10-25 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 16 | [199](bd30d63f31.derecho.inteloneapi.25-10-25.133410.0) | 
 | CICE_6.6.2 | bd30d63f31 | intelclassic | 2025-10-25 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 16 | [199](bd30d63f31.derecho.intelclassic.25-10-25.133410.0) | 
