@@ -41,6 +41,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.2 | 58de585a39 | intel | 2025-11-07 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [55](58de585a39.derecho.intel.25-11-07.203014.0) | 
 | CICE_6.6.2 | a8862c3bc3 | nvhpc | 2025-10-23 | ![#FFE600](images/FFE600.png) 12, 0 | ![#FFA500](images/FFA500.png) 27, 14 | [199](a8862c3bc3.derecho.nvhpc.25-10-23.192750.0) | 
 | CICE_6.6.2 | a8862c3bc3 | inteloneapi | 2025-10-23 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFA500](images/FFA500.png) 27, 4 | [199](a8862c3bc3.derecho.inteloneapi.25-10-23.192750.0) | 
 | CICE_6.6.2 | a8862c3bc3 | intelclassic | 2025-10-23 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFA500](images/FFA500.png) 27, 4 | [199](a8862c3bc3.derecho.intelclassic.25-10-23.192750.0) | 
