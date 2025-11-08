@@ -1,3 +1,11 @@
+#### 8e3ef7c4cb657705ceff5bfec3e12b49dec4973e
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| blueback | intel | CICE_6.6.2 | 2025-11-08 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 27, 2 | [453](8e3ef7c4cb.blueback.intel.25-11-08.030040.0) | 
+| blueback | gnu | CICE_6.6.2 | 2025-11-08 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 27, 3 | [453](8e3ef7c4cb.blueback.gnu.25-11-08.030040.0) | 
+| blueback | cray | CICE_6.6.2 | 2025-11-08 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 27, 1 | [453](8e3ef7c4cb.blueback.cray.25-11-08.030040.0) |
+
 #### bd30d63f3166b5dc1906cb31072ebb932fc9435a
 
 | machine | envname | version | date | test fail | comp fail | total |
