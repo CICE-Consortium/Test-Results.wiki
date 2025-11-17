@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | CICE_6.6.2 | 2025-11-15 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [513](ec2e2bdc17.derecho.intel.25-11-15.202359.0) | 
+| derecho | gnu | CICE_6.6.2 | 2025-11-15 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [513](ec2e2bdc17.derecho.gnu.25-11-15.202359.0) | 
 | carpenter | intelimpi | CICE_6.6.2 | 2025-11-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [227](ec2e2bdc17.carpenter.intelimpi.25-11-16.085547.0) | 
 | carpenter | gnuimpi | CICE_6.6.2 | 2025-11-16 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [227](ec2e2bdc17.carpenter.gnuimpi.25-11-16.085547.0) | 
 | carpenter | inteloneapi | CICE_6.6.2 | 2025-11-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](ec2e2bdc17.carpenter.inteloneapi.25-11-16.040045.0) | 
