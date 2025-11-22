@@ -21,6 +21,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.2 | ec2e2bdc17 | nvhpc | 2025-11-22 | ![#F00000](images/F00000.png) 51, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 51 | [51](ec2e2bdc17.blueback.nvhpc.25-11-22.054203.0) | 
+| CICE_6.6.2 | ec2e2bdc17 | aocc | 2025-11-22 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](ec2e2bdc17.blueback.aocc.25-11-22.054203.0) | 
 | CICE_6.6.2 | ec2e2bdc17 | intel | 2025-11-22 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [453](ec2e2bdc17.blueback.intel.25-11-22.030055.0) | 
 | CICE_6.6.2 | ec2e2bdc17 | gnu | 2025-11-22 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [453](ec2e2bdc17.blueback.gnu.25-11-22.030055.0) | 
 | CICE_6.6.2 | ec2e2bdc17 | cray | 2025-11-22 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](ec2e2bdc17.blueback.cray.25-11-22.030055.0) | 
