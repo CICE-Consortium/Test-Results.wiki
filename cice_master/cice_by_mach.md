@@ -190,6 +190,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.2 | ec2e2bdc17 | intelimpi | 2025-11-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [227](ec2e2bdc17.carpenter.intelimpi.25-11-23.102041.0) | 
+| CICE_6.6.2 | ec2e2bdc17 | gnuimpi | 2025-11-23 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [227](ec2e2bdc17.carpenter.gnuimpi.25-11-23.102041.0) | 
 | CICE_6.6.2 | ec2e2bdc17 | inteloneapi | 2025-11-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](ec2e2bdc17.carpenter.inteloneapi.25-11-23.040045.0) | 
 | CICE_6.6.2 | ec2e2bdc17 | intel | 2025-11-23 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](ec2e2bdc17.carpenter.intel.25-11-23.040045.0) | 
 | CICE_6.6.2 | ec2e2bdc17 | gnu | 2025-11-23 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [453](ec2e2bdc17.carpenter.gnu.25-11-23.040045.0) | 
