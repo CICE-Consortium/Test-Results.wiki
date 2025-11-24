@@ -621,6 +621,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.2 | ec2e2bdc17 | intel | 2025-11-22 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [513](ec2e2bdc17.derecho.intel.25-11-22.204526.0) | 
+| CICE_6.6.2 | ec2e2bdc17 | gnu | 2025-11-22 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [513](ec2e2bdc17.derecho.gnu.25-11-22.204526.0) | 
 | CICE_6.6.2 | ec2e2bdc17 | nvhpc | 2025-11-15 | ![#FFE600](images/FFE600.png) 12, 0 | ![#FFE600](images/FFE600.png) 0, 24 | [200](ec2e2bdc17.derecho.nvhpc.25-11-15.202638.0) | 
 | CICE_6.6.2 | ec2e2bdc17 | inteloneapi | 2025-11-15 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 16 | [200](ec2e2bdc17.derecho.inteloneapi.25-11-15.202638.0) | 
 | CICE_6.6.2 | ec2e2bdc17 | intelclassic | 2025-11-15 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 16 | [200](ec2e2bdc17.derecho.intelclassic.25-11-15.202638.0) | 
