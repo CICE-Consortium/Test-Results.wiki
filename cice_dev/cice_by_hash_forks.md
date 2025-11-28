@@ -1,3 +1,14 @@
+#### 5766dbd0c59523d58d267d0502cfe5fa6789d5bb
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.6.2 | 2025-11-28 | ![#FFE600](images/FFE600.png) 14, 0 | ![#FFE600](images/FFE600.png) 0, 14 | [207](5766dbd0c5.derecho.nvhpc.25-11-28.010631.0) | 
+| derecho | inteloneapi | CICE_6.6.2 | 2025-11-28 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [207](5766dbd0c5.derecho.inteloneapi.25-11-28.010631.0) | 
+| derecho | intelclassic | CICE_6.6.2 | 2025-11-28 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [207](5766dbd0c5.derecho.intelclassic.25-11-28.010631.0) | 
+| derecho | intel | CICE_6.6.2 | 2025-11-28 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [207](5766dbd0c5.derecho.intel.25-11-28.010631.0) | 
+| derecho | gnu | CICE_6.6.2 | 2025-11-28 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [207](5766dbd0c5.derecho.gnu.25-11-28.010631.0) | 
+| derecho | cray | CICE_6.6.2 | 2025-11-28 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [207](5766dbd0c5.derecho.cray.25-11-28.010631.0) |
+
 #### 58de585a399ee27ea66d97e68b380159dfb5ce4a
 
 | machine | envname | version | date | test fail | comp fail | total |
