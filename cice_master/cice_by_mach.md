@@ -1237,6 +1237,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.2 | fa682b3178 | nag | 2025-11-29 | ![#FFE600](images/FFE600.png) 1, 0 | ![#F00000](images/F00000.png) 105, 1 | [119](fa682b3178.izumi.nag.25-11-29.130102.0) | 
+| CICE_6.6.2 | fa682b3178 | intel | 2025-11-29 | ![#F00000](images/F00000.png) 39, 0 | ![#F00000](images/F00000.png) 61, 39 | [119](fa682b3178.izumi.intel.25-11-29.130102.0) | 
+| CICE_6.6.2 | fa682b3178 | gnu | 2025-11-29 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 95, 4 | [119](fa682b3178.izumi.gnu.25-11-29.130102.0) | 
 | CICE_6.6.2 | ec2e2bdc17 | nag | 2025-11-22 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 35, 2 | [119](ec2e2bdc17.izumi.nag.25-11-22.130102.0) | 
 | CICE_6.6.2 | ec2e2bdc17 | intel | 2025-11-22 | ![#F00000](images/F00000.png) 39, 0 | ![#F00000](images/F00000.png) 27, 39 | [119](ec2e2bdc17.izumi.intel.25-11-22.130102.0) | 
 | CICE_6.6.2 | ec2e2bdc17 | gnu | 2025-11-22 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 28, 5 | [119](ec2e2bdc17.izumi.gnu.25-11-22.130102.0) | 
