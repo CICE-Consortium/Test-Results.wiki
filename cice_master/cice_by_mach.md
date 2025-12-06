@@ -21,6 +21,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.2 | fa682b3178 | intel | 2025-12-06 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](fa682b3178.blueback.intel.25-12-06.030045.0) | 
+| CICE_6.6.2 | fa682b3178 | gnu | 2025-12-06 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [453](fa682b3178.blueback.gnu.25-12-06.030045.0) | 
+| CICE_6.6.2 | fa682b3178 | cray | 2025-12-06 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [453](fa682b3178.blueback.cray.25-12-06.030045.0) | 
 | CICE_6.6.2 | fa682b3178 | nvhpc | 2025-11-29 | ![#F00000](images/F00000.png) 51, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 51 | [51](fa682b3178.blueback.nvhpc.25-11-29.053904.0) | 
 | CICE_6.6.2 | fa682b3178 | aocc | 2025-11-29 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 9, 0 | [51](fa682b3178.blueback.aocc.25-11-29.053904.0) | 
 | CICE_6.6.2 | fa682b3178 | intel | 2025-11-29 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 338, 1 | [453](fa682b3178.blueback.intel.25-11-29.030045.0) | 
