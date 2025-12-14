@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | inteloneapi | CICE_6.6.2 | 2025-12-14 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [453](fa682b3178.carpenter.inteloneapi.25-12-14.040058.0) | 
+| carpenter | intel | CICE_6.6.2 | 2025-12-14 | ![#F00000](images/F00000.png) 409, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 409 | [409](fa682b3178.carpenter.intel.25-12-14.040058.0) | 
+| carpenter | gnu | CICE_6.6.2 | 2025-12-14 | ![#F00000](images/F00000.png) 409, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 409 | [409](fa682b3178.carpenter.gnu.25-12-14.040058.0) | 
+| carpenter | cray | CICE_6.6.2 | 2025-12-14 | ![#F00000](images/F00000.png) 409, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 409 | [409](fa682b3178.carpenter.cray.25-12-14.040058.0) | 
 | izumi | nag | CICE_6.6.2 | 2025-12-13 | ![#FFE600](images/FFE600.png) 1, 0 | ![#F00000](images/F00000.png) 105, 1 | [119](fa682b3178.izumi.nag.25-12-13.130103.0) | 
 | izumi | intel | CICE_6.6.2 | 2025-12-13 | ![#F00000](images/F00000.png) 39, 0 | ![#F00000](images/F00000.png) 62, 39 | [119](fa682b3178.izumi.intel.25-12-13.130103.0) | 
 | izumi | gnu | CICE_6.6.2 | 2025-12-13 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 96, 5 | [119](fa682b3178.izumi.gnu.25-12-13.130103.0) | 
