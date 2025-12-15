@@ -248,6 +248,12 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.2 | eedb519247 | nvhpc | 2025-12-13 | ![#FFE600](images/FFE600.png) 1, 34 | ![#FFE600](images/FFE600.png) 0, 2 | [58](eedb519247.derecho.nvhpc.25-12-13.071744.0) | 
+| ICEPACK_1.5.2 | eedb519247 | inteloneapi | 2025-12-13 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](eedb519247.derecho.inteloneapi.25-12-13.071744.0) | 
+| ICEPACK_1.5.2 | eedb519247 | intelclassic | 2025-12-13 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](eedb519247.derecho.intelclassic.25-12-13.071744.0) | 
+| ICEPACK_1.5.2 | eedb519247 | intel | 2025-12-13 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](eedb519247.derecho.intel.25-12-13.071744.0) | 
+| ICEPACK_1.5.2 | eedb519247 | gnu | 2025-12-13 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](eedb519247.derecho.gnu.25-12-13.071744.0) | 
+| ICEPACK_1.5.2 | eedb519247 | cray | 2025-12-13 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](eedb519247.derecho.cray.25-12-13.071744.0) | 
 | ICEPACK_1.5.2 | eedb519247 | nvhpc | 2025-11-29 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](eedb519247.derecho.nvhpc.25-11-29.080939.0) | 
 | ICEPACK_1.5.2 | eedb519247 | inteloneapi | 2025-11-29 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](eedb519247.derecho.inteloneapi.25-11-29.080939.0) | 
 | ICEPACK_1.5.2 | eedb519247 | intelclassic | 2025-11-29 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](eedb519247.derecho.intelclassic.25-11-29.080939.0) | 
