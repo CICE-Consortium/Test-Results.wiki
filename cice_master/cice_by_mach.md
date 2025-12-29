@@ -664,6 +664,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.2 | 3ed08000a5 | intel | 2025-12-27 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [513](3ed08000a5.derecho.intel.25-12-27.080102.0) | 
+| CICE_6.6.2 | 3ed08000a5 | gnu | 2025-12-27 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 10 | [513](3ed08000a5.derecho.gnu.25-12-27.080102.0) | 
 | CICE_6.6.2 | fa682b3178 | nvhpc | 2025-12-13 | ![#FFE600](images/FFE600.png) 12, 0 | ![#FFE600](images/FFE600.png) 0, 13 | [200](fa682b3178.derecho.nvhpc.25-12-13.100927.0) | 
 | CICE_6.6.2 | fa682b3178 | inteloneapi | 2025-12-13 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [200](fa682b3178.derecho.inteloneapi.25-12-13.100927.0) | 
 | CICE_6.6.2 | fa682b3178 | intelclassic | 2025-12-13 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [200](fa682b3178.derecho.intelclassic.25-12-13.100927.0) | 
