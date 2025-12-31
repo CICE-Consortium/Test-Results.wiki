@@ -215,6 +215,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.2 | 3ed08000a5 | intelimpi | 2025-12-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 45, 182 | [227](3ed08000a5.carpenter.intelimpi.25-12-31.060545.1) | 
+| CICE_6.6.2 | 3ed08000a5 | gnuimpi | 2025-12-31 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 44, 183 | [227](3ed08000a5.carpenter.gnuimpi.25-12-31.060545.1) | 
 | CICE_6.6.2 | 3ed08000a5 | intelimpi | 2025-12-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 45, 182 | [227](3ed08000a5.carpenter.intelimpi.25-12-31.060545.0) | 
 | CICE_6.6.2 | 3ed08000a5 | gnuimpi | 2025-12-31 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 44, 183 | [227](3ed08000a5.carpenter.gnuimpi.25-12-31.060545.0) | 
 | CICE_6.6.2 | 3ed08000a5 | inteloneapi | 2025-12-30 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 45, 408 | [453](3ed08000a5.carpenter.inteloneapi.25-12-30.222616.1) | 
