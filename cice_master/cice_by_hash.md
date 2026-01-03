@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| blueback | intel | CICE_6.6.2 | 2026-01-03 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](3ed08000a5.blueback.intel.26-01-03.030041.0) | 
+| blueback | gnu | CICE_6.6.2 | 2026-01-03 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [453](3ed08000a5.blueback.gnu.26-01-03.030041.0) | 
+| blueback | cray | CICE_6.6.2 | 2026-01-03 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](3ed08000a5.blueback.cray.26-01-03.030041.0) | 
 | carpenter | intelimpi | CICE_6.6.2 | 2025-12-31 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 45, 182 | [227](3ed08000a5.carpenter.intelimpi.25-12-31.060545.0) | 
 | carpenter | gnuimpi | CICE_6.6.2 | 2025-12-31 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 44, 183 | [227](3ed08000a5.carpenter.gnuimpi.25-12-31.060545.0) | 
 | carpenter | inteloneapi | CICE_6.6.2 | 2025-12-30 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 45, 408 | [453](3ed08000a5.carpenter.inteloneapi.25-12-30.222616.0) | 
