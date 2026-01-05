@@ -8,14 +8,8 @@
 | derecho | cray | CICE_6.6.2 | 2026-01-03 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [200](3ed08000a5.derecho.cray.26-01-03.100216.0) | 
 | derecho | intel | CICE_6.6.2 | 2026-01-03 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [513](3ed08000a5.derecho.intel.26-01-03.080041.0) | 
 | derecho | gnu | CICE_6.6.2 | 2026-01-03 | ![#FFE600](images/FFE600.png) 15, 0 | ![#FFE600](images/FFE600.png) 0, 16 | [513](3ed08000a5.derecho.gnu.26-01-03.080041.0) | 
-| carpenter | intelimpi | CICE_6.6.2 | 2026-01-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [227](3ed08000a5.carpenter.intelimpi.26-01-04.114331.1) | 
-| carpenter | gnuimpi | CICE_6.6.2 | 2026-01-04 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [227](3ed08000a5.carpenter.gnuimpi.26-01-04.114331.1) | 
 | carpenter | intelimpi | CICE_6.6.2 | 2026-01-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [227](3ed08000a5.carpenter.intelimpi.26-01-04.114331.0) | 
 | carpenter | gnuimpi | CICE_6.6.2 | 2026-01-04 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [227](3ed08000a5.carpenter.gnuimpi.26-01-04.114331.0) | 
-| carpenter | inteloneapi | CICE_6.6.2 | 2026-01-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](3ed08000a5.carpenter.inteloneapi.26-01-04.040047.1) | 
-| carpenter | intel | CICE_6.6.2 | 2026-01-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [453](3ed08000a5.carpenter.intel.26-01-04.040047.1) | 
-| carpenter | gnu | CICE_6.6.2 | 2026-01-04 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [453](3ed08000a5.carpenter.gnu.26-01-04.040047.1) | 
-| carpenter | cray | CICE_6.6.2 | 2026-01-04 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [453](3ed08000a5.carpenter.cray.26-01-04.040047.1) | 
 | carpenter | inteloneapi | CICE_6.6.2 | 2026-01-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](3ed08000a5.carpenter.inteloneapi.26-01-04.040047.0) | 
 | carpenter | intel | CICE_6.6.2 | 2026-01-04 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [453](3ed08000a5.carpenter.intel.26-01-04.040047.0) | 
 | carpenter | gnu | CICE_6.6.2 | 2026-01-04 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [453](3ed08000a5.carpenter.gnu.26-01-04.040047.0) | 
