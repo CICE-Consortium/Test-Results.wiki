@@ -2,6 +2,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.2 | eedb519247 | inteloneapi | 2026-01-03 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](eedb519247.casper.inteloneapi.26-01-03.080031.0) | 
+| ICEPACK_1.5.2 | eedb519247 | intel | 2026-01-03 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](eedb519247.casper.intel.26-01-03.080031.0) | 
+| ICEPACK_1.5.2 | eedb519247 | gnu | 2026-01-03 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](eedb519247.casper.gnu.26-01-03.080031.0) | 
 | ICEPACK_1.5.2 | eedb519247 | inteloneapi | 2025-12-27 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](eedb519247.casper.inteloneapi.25-12-27.080016.0) | 
 | ICEPACK_1.5.2 | eedb519247 | intel | 2025-12-27 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](eedb519247.casper.intel.25-12-27.080016.0) | 
 | ICEPACK_1.5.2 | eedb519247 | gnu | 2025-12-27 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](eedb519247.casper.gnu.25-12-27.080016.0) | 
