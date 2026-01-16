@@ -1,3 +1,9 @@
+#### 3a220fa2de4ffe3ba93b69f02d3ff2bc146f9624
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | CICE_6.6.2 | 2026-01-16 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [56](3a220fa2de.derecho.intel.26-01-16.001049.0) |
+
 #### b653260a0f28509a80598e07635d01d0c56ce434
 
 | machine | envname | version | date | test fail | comp fail | total |
