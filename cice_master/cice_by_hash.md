@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| blueback | nvhpc | CICE_6.6.2 | 2026-01-17 | ![#F00000](images/F00000.png) 51, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 51 | [51](27a49820b5.blueback.nvhpc.26-01-17.053344.0) | 
+| blueback | aocc | CICE_6.6.2 | 2026-01-17 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 4, 0 | [51](27a49820b5.blueback.aocc.26-01-17.053344.0) | 
 | blueback | intel | CICE_6.6.2 | 2026-01-17 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 4, 1 | [453](27a49820b5.blueback.intel.26-01-17.030039.0) | 
 | blueback | gnu | CICE_6.6.2 | 2026-01-17 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 4, 2 | [453](27a49820b5.blueback.gnu.26-01-17.030039.0) | 
 | blueback | cray | CICE_6.6.2 | 2026-01-17 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 4, 0 | [453](27a49820b5.blueback.cray.26-01-17.030039.0) |
