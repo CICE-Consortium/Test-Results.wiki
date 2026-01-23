@@ -887,6 +887,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.3 | 2f31ee37f3 | intel | 2026-01-23 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](2f31ee37f3.compy.intel.26-01-23.171533.0) | 
 | ICEPACK_1.5.2 | a5b5ebe63f | intel | 2025-08-20 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](a5b5ebe63f.compy.intel.25-08-20.202143.0) | 
 | ICEPACK_1.5.1 | b91f1dd73d | intel | 2025-08-06 | ![#FFE600](images/FFE600.png) 1, 27 | ![#F00000](images/F00000.png) 43, 7 | [50](b91f1dd73d.compy.intel.25-08-06.220019.0) | 
 | ICEPACK_1.4.1 | ae69b80699 | intel | 2024-05-17 | ![#00C000](images/00C000.png) 0, 24 | ![#F00000](images/F00000.png) 35, 7 | [44](ae69b80699.compy.intel.24-05-17.034325.0) | 
