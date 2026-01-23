@@ -1336,6 +1336,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | 7c59f237d6 | macos | 2026-01-23 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](7c59f237d6.conda.macos.26-01-23.213001.0) | 
 | CICE_6.6.2 | fd0d85eda5 | macos | 2025-08-20 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](fd0d85eda5.conda.macos.25-08-20.204820.0) | 
 | CICE_6.6.1 | 2cdd3d007a | macos | 2025-07-20 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](2cdd3d007a.conda.macos.25-07-20.040350.0) | 
 | CICE_6.6.0 | 3ba4042bfa | macos | 2024-11-19 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 6, 0 | [6](3ba4042bfa.conda.macos.24-11-19.203125.0) | 
