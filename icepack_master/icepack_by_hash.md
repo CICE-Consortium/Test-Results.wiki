@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| perlmutter | intel | ICEPACK_1.5.3 | 2026-01-23 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](2f31ee37f3.perlmutter.intel.26-01-23.174355.0) | 
+| perlmutter | gnu | ICEPACK_1.5.3 | 2026-01-23 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](2f31ee37f3.perlmutter.gnu.26-01-23.174355.0) | 
+| perlmutter | cray | ICEPACK_1.5.3 | 2026-01-23 | ![#FFE600](images/FFE600.png) 2, 27 | ![#FFE600](images/FFE600.png) 1, 1 | [50](2f31ee37f3.perlmutter.cray.26-01-23.174355.0) | 
 | conda | macos | ICEPACK_1.5.3 | 2026-01-23 | ![#00C000](images/00C000.png) 0, 19 | ![#00C000](images/00C000.png) 0, 0 | [34](2f31ee37f3.conda.macos.26-01-23.211330.0) | 
 | compy | intel | ICEPACK_1.5.3 | 2026-01-23 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](2f31ee37f3.compy.intel.26-01-23.171533.0) |
 
