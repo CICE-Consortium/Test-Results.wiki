@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| ursa | intel | CICE_6.6.3 | 2026-01-24 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [453](a214a72597.ursa.intel.26-01-24.165908.0) | 
 | conda | macos | CICE_6.6.3 | 2026-01-24 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [6](a214a72597.conda.macos.26-01-24.170411.0) | 
 | blueback | nvhpc | CICE_6.6.3 | 2026-01-24 | ![#F00000](images/F00000.png) 51, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 51 | [51](a214a72597.blueback.nvhpc.26-01-24.064725.0) | 
 | blueback | aocc | CICE_6.6.3 | 2026-01-24 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](a214a72597.blueback.aocc.26-01-24.064725.0) | 
