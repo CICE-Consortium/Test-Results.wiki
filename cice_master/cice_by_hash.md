@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | CICE_6.6.3 | 2026-01-24 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 1, 57 | [521](a214a72597.derecho.intel.26-01-24.080307.0) | 
+| derecho | gnu | CICE_6.6.3 | 2026-01-24 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 16 | [521](a214a72597.derecho.gnu.26-01-24.080307.0) | 
 | derecho | nvhpc | CICE_6.6.3 | 2026-01-24 | ![#FFE600](images/FFE600.png) 12, 0 | ![#FFE600](images/FFE600.png) 0, 28 | [208](a214a72597.derecho.nvhpc.26-01-24.115157.0) | 
 | derecho | inteloneapi | CICE_6.6.3 | 2026-01-24 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 11 | [208](a214a72597.derecho.inteloneapi.26-01-24.115157.0) | 
 | derecho | intelclassic | CICE_6.6.3 | 2026-01-24 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 13 | [208](a214a72597.derecho.intelclassic.26-01-24.115157.0) | 
