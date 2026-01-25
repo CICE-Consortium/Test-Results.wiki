@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gaeac5 | intel | CICE_6.6.3 | 2026-01-24 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [145](a214a72597.gaeac5.intel.26-01-24.170355.1) | 
 | izumi | nag | CICE_6.6.3 | 2026-01-24 | ![#FFE600](images/FFE600.png) 1, 0 | ![#F00000](images/F00000.png) 25, 1 | [119](a214a72597.izumi.nag.26-01-24.130107.0) | 
 | izumi | intel | CICE_6.6.3 | 2026-01-24 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 4, 39 | [119](a214a72597.izumi.intel.26-01-24.130107.0) | 
 | izumi | gnu | CICE_6.6.3 | 2026-01-24 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 6, 4 | [119](a214a72597.izumi.gnu.26-01-24.130107.0) | 
