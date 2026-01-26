@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| perlmutter | intel | CICE_6.6.3 | 2026-01-24 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 45, 408 | [453](a214a72597.perlmutter.intel.26-01-24.170220.0) | 
+| perlmutter | gnu | CICE_6.6.3 | 2026-01-24 | ![#FFA500](images/FFA500.png) 76, 0 | ![#FFE600](images/FFE600.png) 40, 368 | [453](a214a72597.perlmutter.gnu.26-01-24.170220.0) | 
+| perlmutter | cray | CICE_6.6.3 | 2026-01-24 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 44, 409 | [453](a214a72597.perlmutter.cray.26-01-24.170220.0) | 
 | derecho | intel | CICE_6.6.3 | 2026-01-24 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 1, 57 | [521](a214a72597.derecho.intel.26-01-24.080307.0) | 
 | derecho | gnu | CICE_6.6.3 | 2026-01-24 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 16 | [521](a214a72597.derecho.gnu.26-01-24.080307.0) | 
 | derecho | nvhpc | CICE_6.6.3 | 2026-01-24 | ![#FFE600](images/FFE600.png) 12, 0 | ![#FFE600](images/FFE600.png) 0, 28 | [208](a214a72597.derecho.nvhpc.26-01-24.115157.0) | 
