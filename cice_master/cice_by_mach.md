@@ -2,6 +2,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | c734c12bfb | intel | 2026-01-28 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 19, 7 | [453](c734c12bfb.ursa.intel.26-01-28.200411.0) | 
 | CICE_6.6.3 | a214a72597 | intel | 2026-01-24 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [453](a214a72597.ursa.intel.26-01-24.165908.0) | 
 | CICE_6.6.3 | 7c59f237d6 | intel | 2026-01-23 | ![#FFE600](images/FFE600.png) 6, 0 | ![#F00000](images/F00000.png) 359, 7 | [453](7c59f237d6.ursa.intel.26-01-23.174310.0) | 
 | CICE_6.6.2 | fd0d85eda5 | intel | 2025-08-20 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 45, 407 | [452](fd0d85eda5.ursa.intel.25-08-20.203332.0) |
