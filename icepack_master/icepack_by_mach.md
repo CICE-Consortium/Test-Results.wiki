@@ -936,6 +936,7 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.3 | daa41638c6 | macos | 2026-01-28 | ![#00C000](images/00C000.png) 0, 19 | ![#FFE600](images/FFE600.png) 3, 0 | [34](daa41638c6.conda.macos.26-01-28.200000.0) | 
 | ICEPACK_1.5.3 | 2f31ee37f3 | macos | 2026-01-23 | ![#00C000](images/00C000.png) 0, 19 | ![#00C000](images/00C000.png) 0, 0 | [34](2f31ee37f3.conda.macos.26-01-23.211330.0) | 
 | ICEPACK_1.5.2 | a5b5ebe63f | macos | 2025-08-20 | ![#00C000](images/00C000.png) 0, 19 | ![#F00000](images/F00000.png) 34, 0 | [34](a5b5ebe63f.conda.macos.25-08-20.202204.0) | 
 | ICEPACK_1.5.1 | b91f1dd73d | macos | 2025-07-20 | ![#FFE600](images/FFE600.png) 1, 0 | ![#F00000](images/F00000.png) 40, 2 | [50](b91f1dd73d.conda.macos.25-07-20.011951.0) | 
