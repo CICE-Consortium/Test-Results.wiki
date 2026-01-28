@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| perlmutter | intel | ICEPACK_1.5.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFA500](images/FFA500.png) 7, 1 | [50](daa41638c6.perlmutter.intel.26-01-28.195236.0) | 
+| perlmutter | gnu | ICEPACK_1.5.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFA500](images/FFA500.png) 6, 1 | [50](daa41638c6.perlmutter.gnu.26-01-28.195236.0) | 
+| perlmutter | cray | ICEPACK_1.5.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 2, 27 | ![#FFA500](images/FFA500.png) 7, 1 | [50](daa41638c6.perlmutter.cray.26-01-28.195236.0) | 
 | izumi | nag | ICEPACK_1.5.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 4, 2 | [50](daa41638c6.izumi.nag.26-01-28.195952.0) | 
 | izumi | intel | ICEPACK_1.5.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFA500](images/FFA500.png) 7, 1 | [50](daa41638c6.izumi.intel.26-01-28.195952.0) | 
 | izumi | gnu | ICEPACK_1.5.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFA500](images/FFA500.png) 6, 1 | [50](daa41638c6.izumi.gnu.26-01-28.195952.0) | 
