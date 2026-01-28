@@ -1,3 +1,9 @@
+#### c734c12bfb19632cd700cb06b22c3ea62b4adeae
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| conda | macos | CICE_6.6.3 | 2026-01-28 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [6](c734c12bfb.conda.macos.26-01-28.202041.0) |
+
 #### a214a72597095ab6eed590ddae39b2d28679eade
 
 | machine | envname | version | date | test fail | comp fail | total |
