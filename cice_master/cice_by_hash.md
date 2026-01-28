@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| compy | intel | CICE_6.6.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 19, 7 | [453](c734c12bfb.compy.intel.26-01-28.201856.0) | 
 | gaeac5 | intel | CICE_6.6.3 | 2026-01-28 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 7, 0 | [145](c734c12bfb.gaeac5.intel.26-01-28.200517.0) | 
 | hera | intel | CICE_6.6.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 19, 7 | [453](c734c12bfb.hera.intel.26-01-28.200321.0) | 
 | ursa | intel | CICE_6.6.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 19, 7 | [453](c734c12bfb.ursa.intel.26-01-28.200411.0) | 
