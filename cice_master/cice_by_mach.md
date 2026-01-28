@@ -11,6 +11,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | c734c12bfb | intel | 2026-01-28 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 7, 0 | [145](c734c12bfb.gaeac5.intel.26-01-28.200517.0) | 
 | CICE_6.6.3 | a214a72597 | intel | 2026-01-24 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [145](a214a72597.gaeac5.intel.26-01-24.170355.1) | 
 | CICE_6.6.3 | a214a72597 | intel | 2026-01-24 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [145](a214a72597.gaeac5.intel.26-01-24.170355.0) | 
 | CICE_6.6.3 | 7c59f237d6 | intel | 2026-01-23 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 119, 1 | [145](7c59f237d6.gaeac5.intel.26-01-23.174053.0) | 
