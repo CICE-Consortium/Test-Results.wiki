@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.6.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 13, 0 | ![#FFE600](images/FFE600.png) 18, 14 | [208](c734c12bfb.derecho.nvhpc.26-01-28.195522.0) | 
+| derecho | inteloneapi | CICE_6.6.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 18, 4 | [208](c734c12bfb.derecho.inteloneapi.26-01-28.195522.0) | 
+| derecho | intelclassic | CICE_6.6.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 18, 5 | [208](c734c12bfb.derecho.intelclassic.26-01-28.195522.0) | 
+| derecho | cray | CICE_6.6.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 18, 6 | [208](c734c12bfb.derecho.cray.26-01-28.195522.0) | 
 | perlmutter | intel | CICE_6.6.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 19, 4 | [453](c734c12bfb.perlmutter.intel.26-01-28.195310.0) | 
 | perlmutter | gnu | CICE_6.6.3 | 2026-01-28 | ![#FFA500](images/FFA500.png) 76, 0 | ![#FFE600](images/FFE600.png) 17, 76 | [453](c734c12bfb.perlmutter.gnu.26-01-28.195310.0) | 
 | perlmutter | cray | CICE_6.6.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 19, 4 | [453](c734c12bfb.perlmutter.cray.26-01-28.195310.0) | 
