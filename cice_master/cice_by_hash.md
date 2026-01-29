@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| perlmutter | intel | CICE_6.6.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 19, 4 | [453](c734c12bfb.perlmutter.intel.26-01-28.195310.0) | 
+| perlmutter | gnu | CICE_6.6.3 | 2026-01-28 | ![#FFA500](images/FFA500.png) 76, 0 | ![#FFE600](images/FFE600.png) 17, 76 | [453](c734c12bfb.perlmutter.gnu.26-01-28.195310.0) | 
+| perlmutter | cray | CICE_6.6.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 19, 4 | [453](c734c12bfb.perlmutter.cray.26-01-28.195310.0) | 
 | izumi | nag | CICE_6.6.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 22, 1 | [119](c734c12bfb.izumi.nag.26-01-28.215601.0) | 
 | izumi | intel | CICE_6.6.3 | 2026-01-28 | ![#F00000](images/F00000.png) 40, 0 | ![#FFE600](images/FFE600.png) 2, 40 | [119](c734c12bfb.izumi.intel.26-01-28.215601.0) | 
 | izumi | gnu | CICE_6.6.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 2, 4 | [119](c734c12bfb.izumi.gnu.26-01-28.215601.0) | 
