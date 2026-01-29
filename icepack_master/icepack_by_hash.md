@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| casper | inteloneapi | ICEPACK_1.5.3 | 2026-01-28 | ![#00C000](images/00C000.png) 0, 34 | ![#FFE600](images/FFE600.png) 5, 0 | [58](daa41638c6.casper.inteloneapi.26-01-28.195610.0) | 
+| casper | intel | ICEPACK_1.5.3 | 2026-01-28 | ![#00C000](images/00C000.png) 0, 34 | ![#FFA500](images/FFA500.png) 7, 0 | [58](daa41638c6.casper.intel.26-01-28.195610.0) | 
+| casper | gnu | ICEPACK_1.5.3 | 2026-01-28 | ![#00C000](images/00C000.png) 0, 34 | ![#FFA500](images/FFA500.png) 6, 0 | [58](daa41638c6.casper.gnu.26-01-28.195610.0) | 
 | perlmutter | intel | ICEPACK_1.5.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFA500](images/FFA500.png) 7, 1 | [50](daa41638c6.perlmutter.intel.26-01-28.195236.0) | 
 | perlmutter | gnu | ICEPACK_1.5.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFA500](images/FFA500.png) 6, 1 | [50](daa41638c6.perlmutter.gnu.26-01-28.195236.0) | 
 | perlmutter | cray | ICEPACK_1.5.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 2, 27 | ![#FFA500](images/FFA500.png) 7, 1 | [50](daa41638c6.perlmutter.cray.26-01-28.195236.0) | 
