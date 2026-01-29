@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | CICE_6.6.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 30, 4 | [521](c734c12bfb.derecho.intel.26-01-28.195524.0) | 
+| derecho | gnu | CICE_6.6.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 30, 9 | [521](c734c12bfb.derecho.gnu.26-01-28.195524.0) | 
 | derecho | nvhpc | CICE_6.6.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 13, 0 | ![#FFE600](images/FFE600.png) 18, 14 | [208](c734c12bfb.derecho.nvhpc.26-01-28.195522.0) | 
 | derecho | inteloneapi | CICE_6.6.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 18, 4 | [208](c734c12bfb.derecho.inteloneapi.26-01-28.195522.0) | 
 | derecho | intelclassic | CICE_6.6.3 | 2026-01-28 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 18, 5 | [208](c734c12bfb.derecho.intelclassic.26-01-28.195522.0) | 
