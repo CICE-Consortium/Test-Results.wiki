@@ -5,8 +5,8 @@
 ------
 
 ## Latest Releases
-  - [[CICE6.6.2|CICE6.6.2]]
-  - [[Icepack1.5.2|icepack1.5.2]]
+  - [[CICE6.6.3|CICE6.6.3]]
+  - [[Icepack1.5.3|icepack1.5.3]]
 
 ## Weekly testing
   - [[CICE|cice_by_hash]]
@@ -15,6 +15,7 @@
 
 ## CICE Model Test Results
 - ### Releases
+  - [[CICE6.6.3|CICE6.6.3]]
   - [[CICE6.6.2|CICE6.6.2]]
   - [[CICE6.6.1|CICE6.6.1]]
   - [[CICE6.6.0|CICE6.6.0]]
@@ -46,6 +47,7 @@
 
 ## Icepack Model Test Results
 - ### Releases
+  - [[Icepack1.5.3|icepack1.5.3]]
   - [[Icepack1.5.2|icepack1.5.2]]
   - [[Icepack1.5.1|icepack1.5.1]]
   - [[Icepack1.5.0|icepack1.5.0]]

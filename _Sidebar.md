@@ -2,8 +2,8 @@
 * [Legend and Notes](legend)
 
 Latest Releases
-* [CICE6.6.2](CICE6.6.2)
-* [Icepack1.5.2](Icepack1.5.2)
+* [CICE6.6.3](CICE6.6.3)
+* [Icepack1.5.3](Icepack1.5.3)
 
 Weekly Testing
 * [CICE](cice_by_hash)
@@ -11,6 +11,7 @@ Weekly Testing
 
 
 CICE:
+* [CICE6.6.3](CICE6.6.3)
 * [CICE6.6.2](CICE6.6.2)
 * [CICE6.6.1](CICE6.6.1)
 * [CICE6.6.0](CICE6.6.0)
@@ -36,6 +37,7 @@ CICE:
 * [CICE dev by machine](cice_by_mach_forks)
 
 Icepack:
+* [Icepack1.5.3](Icepack1.5.3)
 * [Icepack1.5.2](Icepack1.5.2)
 * [Icepack1.5.1](Icepack1.5.1)
 * [Icepack1.5.0](Icepack1.5.0)

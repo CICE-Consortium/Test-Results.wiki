@@ -1,28 +1,3 @@
-#### hera
-
-| version | hash | envname | date | test fail | comp fail | total |
-| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
-| CICE_6.6.1 | 2cdd3d007a | intel | 2025-07-22 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 45, 407 | [452](2cdd3d007a.hera.intel.25-07-22.202141.0) |
-
-#### perlmutter
-
-| version | hash | envname | date | test fail | comp fail | total |
-| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
-| CICE_6.6.0 | 3ba4042bfa | intel | 2024-11-25 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 312, 14 | [451](3ba4042bfa.perlmutter.intel.24-11-25.042754.0) | 
-| CICE_6.6.0 | 3ba4042bfa | gnu | 2024-11-25 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 338, 14 | [451](3ba4042bfa.perlmutter.gnu.24-11-25.042754.0) | 
-| CICE_6.6.0 | 3ba4042bfa | cray | 2024-11-25 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 351, 16 | [451](3ba4042bfa.perlmutter.cray.24-11-25.042754.0) |
-
-* [carpenter](#carpenter)
-* [cheyenne](#cheyenne)
-* [compy](#compy)
-* [derecho](#derecho)
-* [ppp6](#ppp6)
-
-#### compy
-
-| version | hash | envname | date | test fail | comp fail | total |
-| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
-| CICE_6.5.1 | af2bdecb59 | intel | 2024-05-17 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 43, 407 | [453](af2bdecb59.compy.intel.24-05-17.154653.0) |
 
 #### carpenter
 
@@ -31,11 +6,6 @@
 | CICE_6.6.1 | 2cdd3d007a | intelimpi | 2025-07-24 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 5, 185 | [234](2cdd3d007a.carpenter.intelimpi.25-07-24.162147.0) | 
 | CICE_6.6.1 | 2cdd3d007a | inteloneapi | 2025-07-23 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 45, 407 | [452](2cdd3d007a.carpenter.inteloneapi.25-07-23.232119.0) | 
 | CICE_6.6.1 | 2cdd3d007a | intel | 2025-07-23 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 78, 70 | [452](2cdd3d007a.carpenter.intel.25-07-23.232119.0) | 
-| CICE_6.5.0 | 740f2a65e0 | intelimpi | 2024-03-19 | ![#FFE600](images/FFE600.png) 12, 0 | ![#FFE600](images/FFE600.png) 32, 393 | [425](740f2a65e0.carpenter.intelimpi.24-03-19.012948.0) | 
-| CICE_6.5.0 | 740f2a65e0 | intel | 2024-03-19 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 0, 9 | [425](740f2a65e0.carpenter.intel.24-03-19.012948.0) | 
-| CICE_6.5.0 | 740f2a65e0 | gnuimpi | 2024-03-19 | ![#FFE600](images/FFE600.png) 14, 0 | ![#FFE600](images/FFE600.png) 32, 393 | [425](740f2a65e0.carpenter.gnuimpi.24-03-19.012948.0) | 
-| CICE_6.5.0 | 740f2a65e0 | gnu | 2024-03-19 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 0, 9 | [425](740f2a65e0.carpenter.gnu.24-03-19.012948.0) | 
-| CICE_6.5.0 | 740f2a65e0 | cray | 2024-03-19 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 0, 23 | [425](740f2a65e0.carpenter.cray.24-03-19.012948.0) |
 
 #### derecho
 
@@ -136,64 +106,9 @@
 | CICE_6.6.0 | 242329f7be | gnu | 2025-01-16 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 9, 1 | [504](242329f7be.derecho.gnu.25-01-16.003904.0) | 
 | CICE_6.6.0 | 736c1771a8 | gnu | 2025-01-15 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [5](736c1771a8.derecho.gnu.25-01-15.170757.0) | 
 | CICE_6.6.0 | 736c1771a8 | gnu | 2025-01-14 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFA500](images/FFA500.png) 9, 1 | [53](736c1771a8.derecho.gnu.25-01-14.181107.0) | 
-| CICE_6.6.0 | 749e0742c0 | nvhpc | 2024-12-17 | ![#FFE600](images/FFE600.png) 6, 0 | ![#F00000](images/F00000.png) 288, 6 | [427](749e0742c0.derecho.nvhpc.24-12-17.010410.0) | 
-| CICE_6.6.0 | 749e0742c0 | inteloneapi | 2024-12-17 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 288, 1 | [427](749e0742c0.derecho.inteloneapi.24-12-17.010410.0) | 
-| CICE_6.6.0 | 749e0742c0 | intelclassic | 2024-12-17 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 288, 1 | [427](749e0742c0.derecho.intelclassic.24-12-17.010410.0) | 
-| CICE_6.6.0 | 749e0742c0 | intel | 2024-12-17 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 288, 1 | [427](749e0742c0.derecho.intel.24-12-17.010410.0) | 
-| CICE_6.6.0 | 749e0742c0 | gnu | 2024-12-17 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 288, 1 | [427](749e0742c0.derecho.gnu.24-12-17.010410.0) | 
-| CICE_6.6.0 | 749e0742c0 | cray | 2024-12-17 | ![#FFE600](images/FFE600.png) 5, 0 | ![#F00000](images/F00000.png) 287, 3 | [427](749e0742c0.derecho.cray.24-12-17.010410.0) | 
-| CICE_6.6.0 | 749e0742c0 | nvhpc | 2024-12-16 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 78, 0 | [97](749e0742c0.derecho.nvhpc.24-12-16.224147.0) | 
-| CICE_6.6.0 | 749e0742c0 | inteloneapi | 2024-12-16 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 78, 0 | [97](749e0742c0.derecho.inteloneapi.24-12-16.224147.0) | 
-| CICE_6.6.0 | 749e0742c0 | intelclassic | 2024-12-16 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 78, 0 | [97](749e0742c0.derecho.intelclassic.24-12-16.224147.0) | 
-| CICE_6.6.0 | 749e0742c0 | intel | 2024-12-16 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 78, 0 | [97](749e0742c0.derecho.intel.24-12-16.224147.0) | 
-| CICE_6.6.0 | 749e0742c0 | gnu | 2024-12-16 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 78, 0 | [97](749e0742c0.derecho.gnu.24-12-16.224147.0) | 
-| CICE_6.6.0 | 749e0742c0 | cray | 2024-12-16 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 78, 0 | [97](749e0742c0.derecho.cray.24-12-16.224147.0) | 
-| CICE_6.6.0 | 6aa677ec49 | intel | 2024-11-21 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [94](6aa677ec49.derecho.intel.24-11-21.224113.0) | 
-| CICE_6.5.1 | b3d5813f15 | intel | 2024-11-12 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [94](b3d5813f15.derecho.intel.24-11-12.205447.0) | 
-| CICE_6.5.1 | d9d0176ad7 | nvhpc | 2024-09-20 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 1, 9 | [506](d9d0176ad7.derecho.nvhpc.24-09-20.193413.1) | 
-| CICE_6.5.1 | d9d0176ad7 | inteloneapi | 2024-09-20 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 45, 461 | [506](d9d0176ad7.derecho.inteloneapi.24-09-20.193413.1) | 
-| CICE_6.5.1 | d9d0176ad7 | intelclassic | 2024-09-20 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 1, 8 | [506](d9d0176ad7.derecho.intelclassic.24-09-20.193413.1) | 
-| CICE_6.5.1 | d9d0176ad7 | intel | 2024-09-20 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 2, 2 | [506](d9d0176ad7.derecho.intel.24-09-20.193413.1) | 
-| CICE_6.5.1 | d9d0176ad7 | gnu | 2024-09-20 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 1, 3 | [506](d9d0176ad7.derecho.gnu.24-09-20.193413.1) | 
-| CICE_6.5.1 | d9d0176ad7 | cray | 2024-09-20 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 340, 2 | [506](d9d0176ad7.derecho.cray.24-09-20.193413.1) | 
-| CICE_6.5.1 | d9d0176ad7 | inteloneapi | 2024-09-23 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 304, 1 | [506](d9d0176ad7.derecho.inteloneapi.24-09-23.232731.0) | 
-| CICE_6.5.1 | d9d0176ad7 | nvhpc | 2024-09-20 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 1, 9 | [506](d9d0176ad7.derecho.nvhpc.24-09-20.193413.0) | 
-| CICE_6.5.1 | d9d0176ad7 | inteloneapi | 2024-09-20 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 45, 461 | [506](d9d0176ad7.derecho.inteloneapi.24-09-20.193413.0) | 
-| CICE_6.5.1 | d9d0176ad7 | intelclassic | 2024-09-20 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 1, 8 | [506](d9d0176ad7.derecho.intelclassic.24-09-20.193413.0) | 
-| CICE_6.5.1 | d9d0176ad7 | intel | 2024-09-20 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 2, 2 | [506](d9d0176ad7.derecho.intel.24-09-20.193413.0) | 
-| CICE_6.5.1 | d9d0176ad7 | gnu | 2024-09-20 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 1, 3 | [506](d9d0176ad7.derecho.gnu.24-09-20.193413.0) | 
-| CICE_6.5.1 | d9d0176ad7 | cray | 2024-09-20 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 340, 2 | [506](d9d0176ad7.derecho.cray.24-09-20.193413.0) | 
-| CICE_6.5.1 | 4ecfd8c6ad | intel | 2024-08-15 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 14, 9 | [512](4ecfd8c6ad.derecho.intel.24-08-15.223908.0) | 
-| CICE_6.5.1 | 4ecfd8c6ad | gnu | 2024-08-15 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 14, 10 | [512](4ecfd8c6ad.derecho.gnu.24-08-15.223908.0) | 
-| CICE_6.5.1 | 4ecfd8c6ad | cray | 2024-08-15 | ![#FFE600](images/FFE600.png) 23, 0 | ![#FFE600](images/FFE600.png) 2, 21 | [512](4ecfd8c6ad.derecho.cray.24-08-15.223908.0) | 
-| CICE_6.5.1 | 2771786a4c | intel | 2024-08-08 | ![#F00000](images/F00000.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [25](2771786a4c.derecho.intel.24-08-08.194951.0) | 
-| CICE_6.5.1 | 2771786a4c | gnu | 2024-08-08 | ![#F00000](images/F00000.png) 8, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [25](2771786a4c.derecho.gnu.24-08-08.194951.0) | 
-| CICE_6.5.1 | b109fa4102 | intel | 2024-07-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [96](b109fa4102.derecho.intel.24-07-08.192846.0) | 
-| CICE_6.5.1 | b109fa4102 | intel | 2024-07-05 | ![#F00000](images/F00000.png) 82, 0 | ![#FFE600](images/FFE600.png) 0, 82 | [85](b109fa4102.derecho.intel.24-07-05.204606.0) | 
-| CICE_6.5.0 | c5b390ec05 | intel | 2024-05-13 | ![#FFE600](images/FFE600.png) 1, 0 | ![#00C000](images/00C000.png) 0, 0 | [482](c5b390ec05.derecho.intel.24-05-13.234800.0) | 
-| CICE_6.5.0 | c5b390ec05 | gnu | 2024-05-13 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [482](c5b390ec05.derecho.gnu.24-05-13.234800.0) | 
-| CICE_6.5.0 | c5b390ec05 | cray | 2024-05-13 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 2, 1 | [482](c5b390ec05.derecho.cray.24-05-13.234800.0) | 
-| CICE_6.5.0 | 7402dc7f04 | intel | 2024-05-14 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 15, 78 | [505](7402dc7f04.derecho.intel.24-05-14.010258.0) | 
-| CICE_6.5.0 | 7402dc7f04 | gnu | 2024-05-14 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 15, 78 | [505](7402dc7f04.derecho.gnu.24-05-14.010258.0) | 
-| CICE_6.5.0 | 7402dc7f04 | cray | 2024-05-13 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 15, 78 | [505](7402dc7f04.derecho.cray.24-05-13.213713.0) | 
-| CICE_6.5.0 | e68dd144aa | intel | 2024-03-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [96](e68dd144aa.derecho.intel.24-03-13.174850.0) | 
-| CICE_6.5.0 | 1db0d9c13c | intel | 2024-03-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [96](1db0d9c13c.derecho.intel.24-03-01.234114.0) | 
-| CICE_6.5.0 | 25467263df | nvhpc | 2024-02-20 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [482](25467263df.derecho.nvhpc.24-02-20.225936.0) | 
-| CICE_6.5.0 | 25467263df | intelclassic | 2024-02-20 | ![#FFE600](images/FFE600.png) 2, 0 | ![#00C000](images/00C000.png) 0, 0 | [482](25467263df.derecho.intelclassic.24-02-20.225936.0) | 
-| CICE_6.5.0 | 25467263df | intel | 2024-02-20 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [482](25467263df.derecho.intel.24-02-20.225936.0) | 
-| CICE_6.5.0 | 25467263df | gnu | 2024-02-20 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 2, 0 | [482](25467263df.derecho.gnu.24-02-20.225936.0) | 
-| CICE_6.5.0 | 25467263df | cray | 2024-02-20 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 1, 2 | [482](25467263df.derecho.cray.24-02-20.225936.0) | 
-| CICE_6.5.0 | 1619d6ca92 | nvhpc | 2024-02-02 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 45 | [482](1619d6ca92.derecho.nvhpc.24-02-02.040055.0) | 
-| CICE_6.5.0 | 1619d6ca92 | intelclassic | 2024-02-02 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 41 | [482](1619d6ca92.derecho.intelclassic.24-02-02.040055.0) | 
-| CICE_6.5.0 | 1619d6ca92 | intel | 2024-02-02 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 2, 41 | [482](1619d6ca92.derecho.intel.24-02-02.040055.0) | 
-| CICE_6.5.0 | 1619d6ca92 | gnu | 2024-02-02 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 41 | [482](1619d6ca92.derecho.gnu.24-02-02.040055.0) | 
-| CICE_6.5.0 | 1619d6ca92 | cray | 2024-02-02 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 43 | [482](1619d6ca92.derecho.cray.24-02-02.040055.0) | 
-| CICE_6.5.0 | dc14ce98d7 | intel | 2024-01-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](dc14ce98d7.derecho.intel.24-01-13.003655.0) | 
-| CICE_6.5.0 | dc14ce98d7 | gnu | 2024-01-13 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](dc14ce98d7.derecho.gnu.24-01-13.003655.0) | 
-| CICE_6.5.0 | dc14ce98d7 | cray | 2024-01-13 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [506](dc14ce98d7.derecho.cray.24-01-13.003655.0) | 
-| CICE_6.5.0 | f848367767 | nvhpc | 2024-01-10 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [506](f848367767.derecho.nvhpc.24-01-10.194158.0) | 
-| CICE_6.5.0 | f848367767 | intelclassic | 2024-01-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](f848367767.derecho.intelclassic.24-01-10.194158.0) | 
-| CICE_6.5.0 | f848367767 | intel | 2024-01-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](f848367767.derecho.intel.24-01-10.194158.0) | 
-| CICE_6.5.0 | f848367767 | gnu | 2024-01-10 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [506](f848367767.derecho.gnu.24-01-10.194158.0) | 
-| CICE_6.5.0 | f848367767 | cray | 2024-01-10 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [506](f848367767.derecho.cray.24-01-10.194158.0) | 
 
+#### hera
+
+| version | hash | envname | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.1 | 2cdd3d007a | intel | 2025-07-22 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 45, 407 | [452](2cdd3d007a.hera.intel.25-07-22.202141.0) |
