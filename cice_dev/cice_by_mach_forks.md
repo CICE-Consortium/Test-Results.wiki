@@ -41,6 +41,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | c734c12bfb | intel | 2026-01-30 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [516](c734c12bfb.derecho.intel.26-01-30.080046.0) | 
+| CICE_6.6.3 | c734c12bfb | gnu | 2026-01-30 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 0, 19 | [516](c734c12bfb.derecho.gnu.26-01-30.080046.0) | 
 | CICE_6.6.3 | c734c12bfb | gnu | 2026-01-30 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 0, 19 | [516](c734c12bfb.derecho.gnu.26-01-30.063140.0) | 
 | CICE_6.6.3 | c734c12bfb | intel | 2026-01-30 | ![#FFE600](images/FFE600.png) 20, 0 | ![#FFE600](images/FFE600.png) 0, 20 | [516](c734c12bfb.derecho.intel.26-01-30.042433.0) | 
 | CICE_6.6.3 | c734c12bfb | nvhpc | 2026-01-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [5](c734c12bfb.derecho.nvhpc.26-01-30.043207.0) | 
