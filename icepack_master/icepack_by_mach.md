@@ -532,6 +532,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.3 | daa41638c6 | nag | 2026-01-31 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](daa41638c6.izumi.nag.26-01-31.110017.0) | 
+| ICEPACK_1.5.3 | daa41638c6 | intel | 2026-01-31 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](daa41638c6.izumi.intel.26-01-31.110017.0) | 
+| ICEPACK_1.5.3 | daa41638c6 | gnu | 2026-01-31 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](daa41638c6.izumi.gnu.26-01-31.110017.0) | 
 | ICEPACK_1.5.3 | daa41638c6 | nag | 2026-01-28 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 4, 2 | [50](daa41638c6.izumi.nag.26-01-28.195952.0) | 
 | ICEPACK_1.5.3 | daa41638c6 | intel | 2026-01-28 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFA500](images/FFA500.png) 7, 1 | [50](daa41638c6.izumi.intel.26-01-28.195952.0) | 
 | ICEPACK_1.5.3 | daa41638c6 | gnu | 2026-01-28 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFA500](images/FFA500.png) 6, 1 | [50](daa41638c6.izumi.gnu.26-01-28.195952.0) | 
