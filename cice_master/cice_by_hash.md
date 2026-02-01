@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.6.3 | 2026-01-31 | ![#FFE600](images/FFE600.png) 13, 0 | ![#FFE600](images/FFE600.png) 0, 13 | [208](c734c12bfb.derecho.nvhpc.26-01-31.100125.0) | 
+| derecho | inteloneapi | CICE_6.6.3 | 2026-01-31 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [208](c734c12bfb.derecho.inteloneapi.26-01-31.100125.0) | 
+| derecho | intelclassic | CICE_6.6.3 | 2026-01-31 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [208](c734c12bfb.derecho.intelclassic.26-01-31.100125.0) | 
+| derecho | cray | CICE_6.6.3 | 2026-01-31 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [208](c734c12bfb.derecho.cray.26-01-31.100125.0) | 
 | izumi | nag | CICE_6.6.3 | 2026-01-31 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFA500](images/FFA500.png) 20, 1 | [119](c734c12bfb.izumi.nag.26-01-31.130059.0) | 
 | izumi | intel | CICE_6.6.3 | 2026-01-31 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 0, 40 | [119](c734c12bfb.izumi.intel.26-01-31.130059.0) | 
 | izumi | gnu | CICE_6.6.3 | 2026-01-31 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 1, 4 | [119](c734c12bfb.izumi.gnu.26-01-31.130059.0) | 
