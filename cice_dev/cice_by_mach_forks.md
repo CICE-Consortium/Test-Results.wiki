@@ -11,6 +11,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | c734c12bfb | intel | 2026-02-01 | ![#FFE600](images/FFE600.png) 14, 0 | ![#FFE600](images/FFE600.png) 0, 14 | [516](c734c12bfb.derecho.intel.26-02-01.062752.0) | 
 | CICE_6.6.3 | c734c12bfb | intel | 2026-02-01 | ![#FFE600](images/FFE600.png) 11, 0 | ![#FFE600](images/FFE600.png) 0, 11 | [516](c734c12bfb.derecho.intel.26-02-01.015934.0) | 
 | CICE_6.6.3 | c734c12bfb | intel | 2026-02-01 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 5 | [5](c734c12bfb.derecho.intel.26-02-01.013824.0) | 
 | CICE_6.6.3 | c734c12bfb | intel | 2026-01-30 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [516](c734c12bfb.derecho.intel.26-01-30.080046.0) | 
