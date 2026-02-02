@@ -124,4 +124,5 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | 68d566854e | intel | 2026-02-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [5](68d566854e.hera.intel.26-02-02.192838.0) | 
 | CICE_6.6.1 | 2cdd3d007a | intel | 2025-07-22 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 45, 407 | [452](2cdd3d007a.hera.intel.25-07-22.202141.0) |

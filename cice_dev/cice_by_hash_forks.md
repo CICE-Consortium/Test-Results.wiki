@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| hera | intel | CICE_6.6.3 | 2026-02-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [5](68d566854e.hera.intel.26-02-02.192838.0) | 
 | blueback | intel | CICE_6.6.3 | 2026-02-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [5](68d566854e.blueback.intel.26-02-02.192132.0) | 
 | blueback | gnu | CICE_6.6.3 | 2026-02-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [5](68d566854e.blueback.gnu.26-02-02.192132.0) | 
 | blueback | cray | CICE_6.6.3 | 2026-02-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [5](68d566854e.blueback.cray.26-02-02.192132.0) |
