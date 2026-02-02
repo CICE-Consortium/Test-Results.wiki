@@ -1,3 +1,11 @@
+#### blueback
+
+| version | hash | envname | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | 68d566854e | intel | 2026-02-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [5](68d566854e.blueback.intel.26-02-02.192132.0) | 
+| CICE_6.6.3 | 68d566854e | gnu | 2026-02-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [5](68d566854e.blueback.gnu.26-02-02.192132.0) | 
+| CICE_6.6.3 | 68d566854e | cray | 2026-02-02 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [5](68d566854e.blueback.cray.26-02-02.192132.0) |
+
 
 #### carpenter
 
