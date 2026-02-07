@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | CICE_6.6.3 | 2026-02-07 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [521](dd53679dd8.derecho.intel.26-02-07.080100.0) | 
+| derecho | gnu | CICE_6.6.3 | 2026-02-07 | ![#FFE600](images/FFE600.png) 8, 0 | ![#FFE600](images/FFE600.png) 0, 12 | [521](dd53679dd8.derecho.gnu.26-02-07.080100.0) | 
 | blueback | nvhpc | CICE_6.6.3 | 2026-02-07 | ![#F00000](images/F00000.png) 51, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 51 | [51](dd53679dd8.blueback.nvhpc.26-02-07.054045.0) | 
 | blueback | aocc | CICE_6.6.3 | 2026-02-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [51](dd53679dd8.blueback.aocc.26-02-07.054045.0) | 
 | blueback | intel | CICE_6.6.3 | 2026-02-07 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [453](dd53679dd8.blueback.intel.26-02-07.030038.0) | 
