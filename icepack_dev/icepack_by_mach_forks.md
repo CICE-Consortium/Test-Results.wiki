@@ -8,6 +8,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.3 | 88477f8ded | intel | 2026-02-07 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](88477f8ded.derecho.intel.26-02-07.211334.0) | 
+| ICEPACK_1.5.3 | 88477f8ded | gnu | 2026-02-07 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](88477f8ded.derecho.gnu.26-02-07.211334.0) | 
 | ICEPACK_1.5.2 | 8395ff4e9a | intel | 2026-02-07 | ![#00C000](images/00C000.png) 0, 34 | ![#FFA500](images/FFA500.png) 7, 0 | [58](8395ff4e9a.derecho.intel.26-02-07.195116.0) | 
 | ICEPACK_1.5.2 | 8395ff4e9a | gnu | 2026-02-07 | ![#00C000](images/00C000.png) 0, 34 | ![#FFA500](images/FFA500.png) 6, 0 | [58](8395ff4e9a.derecho.gnu.26-02-07.195116.0) | 
 | ICEPACK_1.5.2 | e9d626f0e5 | intel | 2025-09-19 | ![#00C000](images/00C000.png) 0, 27 | ![#00C000](images/00C000.png) 0, 0 | [50](e9d626f0e5.derecho.intel.25-09-19.215900.0) | 

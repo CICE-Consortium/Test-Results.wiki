@@ -1,3 +1,10 @@
+#### 88477f8ded8b3c4a5b010ce71a081de0ceecaef7
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | ICEPACK_1.5.3 | 2026-02-07 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](88477f8ded.derecho.intel.26-02-07.211334.0) | 
+| derecho | gnu | ICEPACK_1.5.3 | 2026-02-07 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](88477f8ded.derecho.gnu.26-02-07.211334.0) |
+
 #### 8395ff4e9a12817121fed981bf028051e7af3539
 
 | machine | envname | version | date | test fail | comp fail | total |
