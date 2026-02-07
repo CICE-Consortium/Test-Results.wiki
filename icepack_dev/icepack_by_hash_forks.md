@@ -1,3 +1,10 @@
+#### 8395ff4e9a12817121fed981bf028051e7af3539
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | ICEPACK_1.5.2 | 2026-02-07 | ![#00C000](images/00C000.png) 0, 34 | ![#FFA500](images/FFA500.png) 7, 0 | [58](8395ff4e9a.derecho.intel.26-02-07.195116.0) | 
+| derecho | gnu | ICEPACK_1.5.2 | 2026-02-07 | ![#00C000](images/00C000.png) 0, 34 | ![#FFA500](images/FFA500.png) 6, 0 | [58](8395ff4e9a.derecho.gnu.26-02-07.195116.0) |
+
 #### e9d626f0e5b743e143a2e87248a1aa22ee4f3751
 
 | machine | envname | version | date | test fail | comp fail | total |
