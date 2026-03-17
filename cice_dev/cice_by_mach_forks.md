@@ -23,6 +23,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | 0e59535ce2 | intel | 2026-03-17 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 19 | [342](0e59535ce2.derecho.intel.26-03-17.055553.0) | 
+| CICE_6.6.3 | 0e59535ce2 | gnu | 2026-03-17 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 20 | [342](0e59535ce2.derecho.gnu.26-03-17.055553.0) | 
 | CICE_6.6.3 | 0e59535ce2 | nvhpc | 2026-03-17 | ![#FFE600](images/FFE600.png) 12, 0 | ![#FFA500](images/FFA500.png) 23, 14 | [216](0e59535ce2.derecho.nvhpc.26-03-17.002849.0) | 
 | CICE_6.6.3 | 0e59535ce2 | inteloneapi | 2026-03-17 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFA500](images/FFA500.png) 23, 7 | [216](0e59535ce2.derecho.inteloneapi.26-03-17.002849.0) | 
 | CICE_6.6.3 | 0e59535ce2 | intelclassic | 2026-03-17 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFA500](images/FFA500.png) 23, 7 | [216](0e59535ce2.derecho.intelclassic.26-03-17.002849.0) | 
