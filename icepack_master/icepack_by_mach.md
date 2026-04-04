@@ -622,6 +622,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.3 | 222ab41572 | nag | 2026-04-04 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](222ab41572.izumi.nag.26-04-04.100017.0) | 
+| ICEPACK_1.5.3 | 222ab41572 | intel | 2026-04-04 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](222ab41572.izumi.intel.26-04-04.100017.0) | 
+| ICEPACK_1.5.3 | 222ab41572 | gnu | 2026-04-04 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](222ab41572.izumi.gnu.26-04-04.100017.0) | 
 | ICEPACK_1.5.3 | 222ab41572 | nag | 2026-03-28 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](222ab41572.izumi.nag.26-03-28.100014.0) | 
 | ICEPACK_1.5.3 | 222ab41572 | intel | 2026-03-28 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](222ab41572.izumi.intel.26-03-28.100014.0) | 
 | ICEPACK_1.5.3 | 222ab41572 | gnu | 2026-03-28 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](222ab41572.izumi.gnu.26-03-28.100014.0) | 
