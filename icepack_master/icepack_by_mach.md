@@ -2,6 +2,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.3 | 222ab41572 | inteloneapi | 2026-04-04 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](222ab41572.casper.inteloneapi.26-04-04.070022.0) | 
+| ICEPACK_1.5.3 | 222ab41572 | intel | 2026-04-04 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](222ab41572.casper.intel.26-04-04.070022.0) | 
+| ICEPACK_1.5.3 | 222ab41572 | gnu | 2026-04-04 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](222ab41572.casper.gnu.26-04-04.070022.0) | 
 | ICEPACK_1.5.3 | 222ab41572 | inteloneapi | 2026-03-28 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](222ab41572.casper.inteloneapi.26-03-28.070018.0) | 
 | ICEPACK_1.5.3 | 222ab41572 | intel | 2026-03-28 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](222ab41572.casper.intel.26-03-28.070018.0) | 
 | ICEPACK_1.5.3 | 222ab41572 | gnu | 2026-03-28 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](222ab41572.casper.gnu.26-03-28.070018.0) | 
