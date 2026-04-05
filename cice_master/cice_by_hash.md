@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.6.3 | 2026-04-04 | ![#FFE600](images/FFE600.png) 12, 0 | ![#FFE600](images/FFE600.png) 0, 12 | [216](ce4dd0b4af.derecho.nvhpc.26-04-04.102226.0) | 
+| derecho | inteloneapi | CICE_6.6.3 | 2026-04-04 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 1, 4 | [216](ce4dd0b4af.derecho.inteloneapi.26-04-04.102226.0) | 
+| derecho | intelclassic | CICE_6.6.3 | 2026-04-04 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [216](ce4dd0b4af.derecho.intelclassic.26-04-04.102226.0) | 
+| derecho | cray | CICE_6.6.3 | 2026-04-04 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [216](ce4dd0b4af.derecho.cray.26-04-04.102226.0) | 
 | carpenter | inteloneapi | CICE_6.6.3 | 2026-04-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [480](ce4dd0b4af.carpenter.inteloneapi.26-04-04.060048.0) | 
 | carpenter | intel | CICE_6.6.3 | 2026-04-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [480](ce4dd0b4af.carpenter.intel.26-04-04.060048.0) | 
 | carpenter | gnu | CICE_6.6.3 | 2026-04-04 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [480](ce4dd0b4af.carpenter.gnu.26-04-04.060048.0) | 
