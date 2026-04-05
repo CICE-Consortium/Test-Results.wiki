@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | inteloneapi | CICE_6.6.3 | 2026-04-04 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [480](ce4dd0b4af.carpenter.inteloneapi.26-04-04.060048.0) | 
+| carpenter | intel | CICE_6.6.3 | 2026-04-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [480](ce4dd0b4af.carpenter.intel.26-04-04.060048.0) | 
+| carpenter | gnu | CICE_6.6.3 | 2026-04-04 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [480](ce4dd0b4af.carpenter.gnu.26-04-04.060048.0) | 
+| carpenter | cray | CICE_6.6.3 | 2026-04-04 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [480](ce4dd0b4af.carpenter.cray.26-04-04.060048.0) | 
 | izumi | nag | CICE_6.6.3 | 2026-04-04 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 41, 2 | [125](ce4dd0b4af.izumi.nag.26-04-04.120105.0) | 
 | izumi | intel | CICE_6.6.3 | 2026-04-04 | ![#F00000](images/F00000.png) 40, 0 | ![#F00000](images/F00000.png) 27, 40 | [125](ce4dd0b4af.izumi.intel.26-04-04.120105.0) | 
 | izumi | gnu | CICE_6.6.3 | 2026-04-04 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 27, 4 | [125](ce4dd0b4af.izumi.gnu.26-04-04.120105.0) | 
