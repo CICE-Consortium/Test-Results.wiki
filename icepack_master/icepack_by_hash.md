@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | ICEPACK_1.5.3 | 2026-04-11 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](68097c59ac.izumi.nag.26-04-11.100015.0) | 
+| izumi | intel | ICEPACK_1.5.3 | 2026-04-11 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](68097c59ac.izumi.intel.26-04-11.100015.0) | 
+| izumi | gnu | ICEPACK_1.5.3 | 2026-04-11 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](68097c59ac.izumi.gnu.26-04-11.100015.0) | 
 | casper | inteloneapi | ICEPACK_1.5.3 | 2026-04-11 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](68097c59ac.casper.inteloneapi.26-04-11.070017.0) | 
 | casper | intel | ICEPACK_1.5.3 | 2026-04-11 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](68097c59ac.casper.intel.26-04-11.070017.0) | 
 | casper | gnu | ICEPACK_1.5.3 | 2026-04-11 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](68097c59ac.casper.gnu.26-04-11.070017.0) |
