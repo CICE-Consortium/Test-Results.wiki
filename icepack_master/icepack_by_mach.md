@@ -219,6 +219,12 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.3 | 68097c59ac | nvhpc | 2026-04-11 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](68097c59ac.derecho.nvhpc.26-04-11.153055.0) | 
+| ICEPACK_1.5.3 | 68097c59ac | inteloneapi | 2026-04-11 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](68097c59ac.derecho.inteloneapi.26-04-11.153055.0) | 
+| ICEPACK_1.5.3 | 68097c59ac | intelclassic | 2026-04-11 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](68097c59ac.derecho.intelclassic.26-04-11.153055.0) | 
+| ICEPACK_1.5.3 | 68097c59ac | intel | 2026-04-11 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](68097c59ac.derecho.intel.26-04-11.153055.0) | 
+| ICEPACK_1.5.3 | 68097c59ac | gnu | 2026-04-11 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](68097c59ac.derecho.gnu.26-04-11.153055.0) | 
+| ICEPACK_1.5.3 | 68097c59ac | cray | 2026-04-11 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](68097c59ac.derecho.cray.26-04-11.153055.0) | 
 | ICEPACK_1.5.3 | 222ab41572 | nvhpc | 2026-04-04 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](222ab41572.derecho.nvhpc.26-04-04.060051.0) | 
 | ICEPACK_1.5.3 | 222ab41572 | inteloneapi | 2026-04-04 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](222ab41572.derecho.inteloneapi.26-04-04.060051.0) | 
 | ICEPACK_1.5.3 | 222ab41572 | intelclassic | 2026-04-04 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](222ab41572.derecho.intelclassic.26-04-04.060051.0) | 
