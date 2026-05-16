@@ -641,6 +641,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | 3c2064659c | intel | 2026-05-16 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [549](3c2064659c.derecho.intel.26-05-16.085724.0) | 
+| CICE_6.6.3 | 3c2064659c | gnu | 2026-05-16 | ![#FFE600](images/FFE600.png) 8, 0 | ![#FFE600](images/FFE600.png) 0, 8 | [549](3c2064659c.derecho.gnu.26-05-16.085724.0) | 
 | CICE_6.6.3 | 673af7d0b5 | intel | 2026-05-09 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [549](673af7d0b5.derecho.intel.26-05-09.183355.0) | 
 | CICE_6.6.3 | 673af7d0b5 | gnu | 2026-05-09 | ![#FFE600](images/FFE600.png) 7, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [549](673af7d0b5.derecho.gnu.26-05-09.183355.0) | 
 | CICE_6.6.3 | 673af7d0b5 | nvhpc | 2026-05-09 | ![#FFE600](images/FFE600.png) 14, 0 | ![#FFE600](images/FFE600.png) 0, 15 | [217](673af7d0b5.derecho.nvhpc.26-05-09.184354.0) | 
