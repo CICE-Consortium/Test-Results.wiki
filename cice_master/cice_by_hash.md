@@ -2,8 +2,6 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
-| carpenter | intelimpi | CICE_6.6.3 | 2026-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [249](3c2064659c.carpenter.intelimpi.26-05-17.061950.1) | 
-| carpenter | gnuimpi | CICE_6.6.3 | 2026-05-17 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [249](3c2064659c.carpenter.gnuimpi.26-05-17.061950.1) | 
 | carpenter | intelimpi | CICE_6.6.3 | 2026-05-17 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [249](3c2064659c.carpenter.intelimpi.26-05-17.061950.0) | 
 | carpenter | gnuimpi | CICE_6.6.3 | 2026-05-17 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [249](3c2064659c.carpenter.gnuimpi.26-05-17.061950.0) | 
 | carpenter | inteloneapi | CICE_6.6.3 | 2026-05-16 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [481](3c2064659c.carpenter.inteloneapi.26-05-16.060049.0) | 
