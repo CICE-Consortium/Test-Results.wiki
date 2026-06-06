@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | CICE_6.6.3 | 2026-06-06 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 3, 6 | [549](3c2064659c.derecho.intel.26-06-06.070045.0) | 
+| derecho | gnu | CICE_6.6.3 | 2026-06-06 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFA500](images/FFA500.png) 55, 193 | [549](3c2064659c.derecho.gnu.26-06-06.070045.0) | 
 | izumi | nag | CICE_6.6.3 | 2026-06-06 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 31, 2 | [126](3c2064659c.izumi.nag.26-06-06.120104.0) | 
 | izumi | intel | CICE_6.6.3 | 2026-06-06 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 1, 39 | [126](3c2064659c.izumi.intel.26-06-06.120104.0) | 
 | izumi | gnu | CICE_6.6.3 | 2026-06-06 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 4, 4 | [126](3c2064659c.izumi.gnu.26-06-06.120104.0) | 
