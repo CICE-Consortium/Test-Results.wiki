@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | intelimpi | CICE_6.6.3 | 2026-06-06 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [249](3c2064659c.carpenter.intelimpi.26-06-06.110937.0) | 
+| carpenter | gnuimpi | CICE_6.6.3 | 2026-06-06 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [249](3c2064659c.carpenter.gnuimpi.26-06-06.110937.0) | 
 | blueback | nvhpc | CICE_6.6.3 | 2026-06-06 | ![#F00000](images/F00000.png) 58, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 58 | [58](3c2064659c.blueback.nvhpc.26-06-06.110323.0) | 
 | blueback | aocc | CICE_6.6.3 | 2026-06-06 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [58](3c2064659c.blueback.aocc.26-06-06.110323.0) | 
 | blueback | intel | CICE_6.6.3 | 2026-06-06 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [481](3c2064659c.blueback.intel.26-06-06.030104.0) | 
