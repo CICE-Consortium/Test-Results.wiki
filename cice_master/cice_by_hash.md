@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | CICE_6.6.3 | 2026-06-13 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 35, 2 | [126](52cb686ad3.izumi.nag.26-06-13.120058.0) | 
+| izumi | intel | CICE_6.6.3 | 2026-06-13 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 6, 40 | [126](52cb686ad3.izumi.intel.26-06-13.120058.0) | 
+| izumi | gnu | CICE_6.6.3 | 2026-06-13 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 5, 4 | [126](52cb686ad3.izumi.gnu.26-06-13.120058.0) | 
 | carpenter | intelimpi | CICE_6.6.3 | 2026-06-13 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 2, 1 | [249](52cb686ad3.carpenter.intelimpi.26-06-13.111153.0) | 
 | carpenter | gnuimpi | CICE_6.6.3 | 2026-06-13 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 2, 4 | [249](52cb686ad3.carpenter.gnuimpi.26-06-13.111153.0) | 
 | carpenter | inteloneapi | CICE_6.6.3 | 2026-06-13 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 8, 1 | [481](52cb686ad3.carpenter.inteloneapi.26-06-13.060047.0) | 
