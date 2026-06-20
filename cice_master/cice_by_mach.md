@@ -1170,6 +1170,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | 52cb686ad3 | nag | 2026-06-20 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 31, 2 | [126](52cb686ad3.izumi.nag.26-06-20.120059.0) | 
+| CICE_6.6.3 | 52cb686ad3 | intel | 2026-06-20 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 3, 39 | [126](52cb686ad3.izumi.intel.26-06-20.120059.0) | 
+| CICE_6.6.3 | 52cb686ad3 | gnu | 2026-06-20 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 2, 3 | [126](52cb686ad3.izumi.gnu.26-06-20.120059.0) | 
 | CICE_6.6.3 | 52cb686ad3 | nag | 2026-06-13 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 35, 2 | [126](52cb686ad3.izumi.nag.26-06-13.120058.0) | 
 | CICE_6.6.3 | 52cb686ad3 | intel | 2026-06-13 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 6, 40 | [126](52cb686ad3.izumi.intel.26-06-13.120058.0) | 
 | CICE_6.6.3 | 52cb686ad3 | gnu | 2026-06-13 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 5, 4 | [126](52cb686ad3.izumi.gnu.26-06-13.120058.0) | 
