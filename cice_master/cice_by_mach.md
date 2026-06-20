@@ -30,6 +30,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | 52cb686ad3 | nvhpc | 2026-06-20 | ![#F00000](images/F00000.png) 58, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 58 | [58](52cb686ad3.blueback.nvhpc.26-06-20.055307.0) | 
+| CICE_6.6.3 | 52cb686ad3 | aocc | 2026-06-20 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [58](52cb686ad3.blueback.aocc.26-06-20.055307.0) | 
 | CICE_6.6.3 | 52cb686ad3 | intel | 2026-06-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [481](52cb686ad3.blueback.intel.26-06-20.030514.0) | 
 | CICE_6.6.3 | 52cb686ad3 | gnu | 2026-06-20 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [481](52cb686ad3.blueback.gnu.26-06-20.030514.0) | 
 | CICE_6.6.3 | 52cb686ad3 | cray | 2026-06-20 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [481](52cb686ad3.blueback.cray.26-06-20.030514.0) | 
