@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| blueback | intel | CICE_6.6.3 | 2026-06-27 | ![#F00000](images/F00000.png) 437, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 437 | [437](52cb686ad3.blueback.intel.26-06-27.030108.0) | 
+| blueback | gnu | CICE_6.6.3 | 2026-06-27 | ![#F00000](images/F00000.png) 437, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 437 | [437](52cb686ad3.blueback.gnu.26-06-27.030108.0) | 
+| blueback | cray | CICE_6.6.3 | 2026-06-27 | ![#F00000](images/F00000.png) 437, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 437 | [437](52cb686ad3.blueback.cray.26-06-27.030108.0) | 
 | izumi | nag | CICE_6.6.3 | 2026-06-20 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 31, 2 | [126](52cb686ad3.izumi.nag.26-06-20.120059.0) | 
 | izumi | intel | CICE_6.6.3 | 2026-06-20 | ![#F00000](images/F00000.png) 39, 0 | ![#FFE600](images/FFE600.png) 3, 39 | [126](52cb686ad3.izumi.intel.26-06-20.120059.0) | 
 | izumi | gnu | CICE_6.6.3 | 2026-06-20 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 2, 3 | [126](52cb686ad3.izumi.gnu.26-06-20.120059.0) | 
