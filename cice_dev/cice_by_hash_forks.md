@@ -1,3 +1,9 @@
+#### 52cb686ad3e0801f24ddabdc8ba2413efe24fa04
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| blueback | aocc | CICE_6.6.3 | 2026-07-01 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [58](52cb686ad3.blueback.aocc.26-07-01.192457.0) |
+
 #### 5e4aed141c8b3b55bfd694727be06f0f8f2445b5
 
 | machine | envname | version | date | test fail | comp fail | total |
