@@ -717,6 +717,10 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | efbbbe2e0c | nvhpc | 2026-07-04 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 0, 9 | [217](efbbbe2e0c.derecho.nvhpc.26-07-04.093435.0) | 
+| CICE_6.6.3 | efbbbe2e0c | inteloneapi | 2026-07-04 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [217](efbbbe2e0c.derecho.inteloneapi.26-07-04.093435.0) | 
+| CICE_6.6.3 | efbbbe2e0c | intelclassic | 2026-07-04 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [217](efbbbe2e0c.derecho.intelclassic.26-07-04.093435.0) | 
+| CICE_6.6.3 | efbbbe2e0c | cray | 2026-07-04 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [217](efbbbe2e0c.derecho.cray.26-07-04.093435.0) | 
 | CICE_6.6.3 | 52cb686ad3 | nvhpc | 2026-06-27 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 0, 9 | [217](52cb686ad3.derecho.nvhpc.26-06-27.090031.0) | 
 | CICE_6.6.3 | 52cb686ad3 | inteloneapi | 2026-06-27 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [217](52cb686ad3.derecho.inteloneapi.26-06-27.090031.0) | 
 | CICE_6.6.3 | 52cb686ad3 | intelclassic | 2026-06-27 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [217](52cb686ad3.derecho.intelclassic.26-06-27.090031.0) | 
