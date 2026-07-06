@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| blueback | intel | CICE_6.6.3 | 2026-07-06 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFA500](images/FFA500.png) 52, 429 | [481](efbbbe2e0c.blueback.intel.26-07-06.063905.0) | 
+| blueback | gnu | CICE_6.6.3 | 2026-07-06 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFA500](images/FFA500.png) 51, 430 | [481](efbbbe2e0c.blueback.gnu.26-07-06.063905.0) | 
+| blueback | cray | CICE_6.6.3 | 2026-07-06 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFA500](images/FFA500.png) 52, 429 | [481](efbbbe2e0c.blueback.cray.26-07-06.063905.0) | 
 | derecho | nvhpc | CICE_6.6.3 | 2026-07-04 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 0, 9 | [217](efbbbe2e0c.derecho.nvhpc.26-07-04.093435.0) | 
 | derecho | inteloneapi | CICE_6.6.3 | 2026-07-04 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [217](efbbbe2e0c.derecho.inteloneapi.26-07-04.093435.0) | 
 | derecho | intelclassic | CICE_6.6.3 | 2026-07-04 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [217](efbbbe2e0c.derecho.intelclassic.26-07-04.093435.0) | 

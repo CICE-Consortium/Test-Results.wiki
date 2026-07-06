@@ -30,6 +30,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | efbbbe2e0c | intel | 2026-07-06 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFA500](images/FFA500.png) 52, 429 | [481](efbbbe2e0c.blueback.intel.26-07-06.063905.0) | 
+| CICE_6.6.3 | efbbbe2e0c | gnu | 2026-07-06 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFA500](images/FFA500.png) 51, 430 | [481](efbbbe2e0c.blueback.gnu.26-07-06.063905.0) | 
+| CICE_6.6.3 | efbbbe2e0c | cray | 2026-07-06 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFA500](images/FFA500.png) 52, 429 | [481](efbbbe2e0c.blueback.cray.26-07-06.063905.0) | 
 | CICE_6.6.3 | 52cb686ad3 | nvhpc | 2026-06-27 | ![#F00000](images/F00000.png) 58, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 58 | [58](52cb686ad3.blueback.nvhpc.26-06-27.033754.0) | 
 | CICE_6.6.3 | 52cb686ad3 | aocc | 2026-06-27 | ![#F00000](images/F00000.png) 58, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 58 | [58](52cb686ad3.blueback.aocc.26-06-27.033754.0) | 
 | CICE_6.6.3 | 52cb686ad3 | intel | 2026-06-27 | ![#F00000](images/F00000.png) 437, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 437 | [437](52cb686ad3.blueback.intel.26-06-27.030108.0) | 
