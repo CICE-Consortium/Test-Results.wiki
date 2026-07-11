@@ -2,6 +2,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.3 | ad89637657 | inteloneapi | 2026-07-11 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](ad89637657.casper.inteloneapi.26-07-11.070029.0) | 
+| ICEPACK_1.5.3 | ad89637657 | intel | 2026-07-11 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](ad89637657.casper.intel.26-07-11.070029.0) | 
+| ICEPACK_1.5.3 | ad89637657 | gnu | 2026-07-11 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](ad89637657.casper.gnu.26-07-11.070029.0) | 
 | ICEPACK_1.5.3 | 9c6aaa9cc0 | inteloneapi | 2026-07-04 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](9c6aaa9cc0.casper.inteloneapi.26-07-04.070018.0) | 
 | ICEPACK_1.5.3 | 9c6aaa9cc0 | intel | 2026-07-04 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](9c6aaa9cc0.casper.intel.26-07-04.070018.0) | 
 | ICEPACK_1.5.3 | 9c6aaa9cc0 | gnu | 2026-07-04 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](9c6aaa9cc0.casper.gnu.26-07-04.070018.0) | 
