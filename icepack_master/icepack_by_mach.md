@@ -1,3 +1,9 @@
+#### gadi
+
+| version | hash | envname | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.3 | ad89637657 | oneapi | 2026-07-21 | ![#00C000](images/00C000.png) 0, 27 | ![#AAAAAA](images/AAAAAA.png) 0, 49 | [49](ad89637657.gadi.oneapi.26-07-21.012950.0) |
+
 #### casper
 
 | version | hash | envname | date | test fail | comp fail | total |
