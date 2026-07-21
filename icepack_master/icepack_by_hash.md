@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gadi | oneapi | ICEPACK_1.5.3 | 2026-07-21 | ![#00C000](images/00C000.png) 0, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](49b04c6143.gadi.oneapi.26-07-21.030428.1) | 
 | gadi | oneapi | ICEPACK_1.5.3 | 2026-07-21 | ![#00C000](images/00C000.png) 0, 27 | ![#FFA500](images/FFA500.png) 5, 1 | [50](49b04c6143.gadi.oneapi.26-07-21.030428.0) |
 
 #### ad89637657f3b2fc10eedfa282cb229712a611d4
