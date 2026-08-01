@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | inteloneapi | CICE_6.6.3 | 2026-08-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [481](5b972c241a.carpenter.inteloneapi.26-08-01.060116.0) | 
+| carpenter | intel | CICE_6.6.3 | 2026-08-01 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [481](5b972c241a.carpenter.intel.26-08-01.060116.0) | 
+| carpenter | gnu | CICE_6.6.3 | 2026-08-01 | ![#F00000](images/F00000.png) 437, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 437 | [437](5b972c241a.carpenter.gnu.26-08-01.060116.0) | 
+| carpenter | cray | CICE_6.6.3 | 2026-08-01 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [481](5b972c241a.carpenter.cray.26-08-01.060116.0) | 
 | blueback | aocc | CICE_6.6.3 | 2026-08-01 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [58](5b972c241a.blueback.aocc.26-08-01.063907.0) | 
 | blueback | intel | CICE_6.6.3 | 2026-08-01 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [481](5b972c241a.blueback.intel.26-08-01.030042.0) | 
 | blueback | gnu | CICE_6.6.3 | 2026-08-01 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [481](5b972c241a.blueback.gnu.26-08-01.030042.0) | 
