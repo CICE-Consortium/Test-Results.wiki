@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | CICE_6.6.3 | 2026-08-08 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [549](5b972c241a.derecho.intel.26-08-08.073654.0) | 
+| derecho | gnu | CICE_6.6.3 | 2026-08-08 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [549](5b972c241a.derecho.gnu.26-08-08.073654.0) | 
 | blueback | aocc | CICE_6.6.3 | 2026-08-08 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [58](5b972c241a.blueback.aocc.26-08-08.101528.0) | 
 | carpenter | inteloneapi | CICE_6.6.3 | 2026-08-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [481](5b972c241a.carpenter.inteloneapi.26-08-08.060047.0) | 
 | carpenter | intel | CICE_6.6.3 | 2026-08-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [481](5b972c241a.carpenter.intel.26-08-08.060047.0) | 
