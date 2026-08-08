@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| blueback | intel | CICE_6.6.3 | 2026-08-08 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [481](5b972c241a.blueback.intel.26-08-08.030039.0) | 
+| blueback | gnu | CICE_6.6.3 | 2026-08-08 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [481](5b972c241a.blueback.gnu.26-08-08.030039.0) | 
+| blueback | cray | CICE_6.6.3 | 2026-08-08 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [481](5b972c241a.blueback.cray.26-08-08.030039.0) | 
 | derecho | intel | CICE_6.6.3 | 2026-08-01 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [549](5b972c241a.derecho.intel.26-08-01.144417.0) | 
 | derecho | gnu | CICE_6.6.3 | 2026-08-01 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [549](5b972c241a.derecho.gnu.26-08-01.144417.0) | 
 | derecho | nvhpc | CICE_6.6.3 | 2026-08-01 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 0, 9 | [217](5b972c241a.derecho.nvhpc.26-08-01.153135.0) | 
