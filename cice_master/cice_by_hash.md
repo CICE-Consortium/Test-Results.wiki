@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | intelimpi | CICE_6.6.3 | 2026-08-08 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [249](5b972c241a.carpenter.intelimpi.26-08-08.110124.0) | 
+| carpenter | gnuimpi | CICE_6.6.3 | 2026-08-08 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [249](5b972c241a.carpenter.gnuimpi.26-08-08.110124.0) | 
 | derecho | intel | CICE_6.6.3 | 2026-08-08 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [549](5b972c241a.derecho.intel.26-08-08.073654.0) | 
 | derecho | gnu | CICE_6.6.3 | 2026-08-08 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [549](5b972c241a.derecho.gnu.26-08-08.073654.0) | 
 | blueback | aocc | CICE_6.6.3 | 2026-08-08 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [58](5b972c241a.blueback.aocc.26-08-08.101528.0) | 
