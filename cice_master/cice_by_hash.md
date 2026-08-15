@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | CICE_6.6.3 | 2026-08-15 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 57, 6 | [592](c08108f9c4.derecho.intel.26-08-15.095308.0) | 
+| derecho | gnu | CICE_6.6.3 | 2026-08-15 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 57, 4 | [592](c08108f9c4.derecho.gnu.26-08-15.095308.0) | 
 | carpenter | intelimpi | CICE_6.6.3 | 2026-08-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFA500](images/FFA500.png) 51, 0 | [292](c08108f9c4.carpenter.intelimpi.26-08-15.122801.0) | 
 | carpenter | gnuimpi | CICE_6.6.3 | 2026-08-15 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 51, 2 | [292](c08108f9c4.carpenter.gnuimpi.26-08-15.122801.0) | 
 | carpenter | inteloneapi | CICE_6.6.3 | 2026-08-15 | ![#FFA500](images/FFA500.png) 84, 0 | ![#FFE600](images/FFE600.png) 39, 84 | [524](c08108f9c4.carpenter.inteloneapi.26-08-15.060047.0) | 
