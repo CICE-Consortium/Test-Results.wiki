@@ -1,3 +1,9 @@
+#### 7cb49c6f1fe5fd42aee5d7a47b24d09f92a17053
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gadi | intel | CICE_6.6.3 | 2026-08-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [5](7cb49c6f1f.gadi.intel.26-08-18.003025.0) |
+
 #### c08108f9c4ce0f4d54ad13ed47523af1c8a86337
 
 | machine | envname | version | date | test fail | comp fail | total |
