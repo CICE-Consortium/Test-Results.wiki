@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gadi | intel | CICE_6.6.3 | 2026-08-17 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 5 | [5](c08108f9c4.gadi.intel.26-08-17.231005.0) | 
 | izumi | nag | CICE_6.6.3 | 2026-08-15 | ![#F00000](images/F00000.png) 37, 0 | ![#F00000](images/F00000.png) 61, 37 | [169](c08108f9c4.izumi.nag.26-08-15.120103.0) | 
 | izumi | intel | CICE_6.6.3 | 2026-08-15 | ![#F00000](images/F00000.png) 74, 0 | ![#F00000](images/F00000.png) 34, 74 | [169](c08108f9c4.izumi.intel.26-08-15.120103.0) | 
 | izumi | gnu | CICE_6.6.3 | 2026-08-15 | ![#F00000](images/F00000.png) 38, 0 | ![#F00000](images/F00000.png) 41, 38 | [169](c08108f9c4.izumi.gnu.26-08-15.120103.0) | 

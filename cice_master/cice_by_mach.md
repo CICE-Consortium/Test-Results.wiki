@@ -1,3 +1,9 @@
+#### gadi
+
+| version | hash | envname | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | c08108f9c4 | intel | 2026-08-17 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 5 | [5](c08108f9c4.gadi.intel.26-08-17.231005.0) |
+
 #### ursa
 
 | version | hash | envname | date | test fail | comp fail | total |
