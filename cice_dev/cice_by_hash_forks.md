@@ -1,5 +1,4 @@
-#### c08108f9c4ce0f4d54ad13ed47523af1c8a86337
-
+#### 811daa9d666c6bcdae40f4917778574b042f70b4
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
 | carpenter | inteloneapi | CICE_6.6.3 | 2026-08-17 | ![#FFE600](images/FFE600.png) 14, 0 | ![#F00000](images/F00000.png) 50, 15 | [197](c08108f9c4.carpenter.inteloneapi.26-08-17.223243.0) | 
@@ -8,6 +7,10 @@
 | carpenter | gnuimpi | CICE_6.6.3 | 2026-08-17 | ![#FFE600](images/FFE600.png) 16, 0 | ![#F00000](images/F00000.png) 50, 17 | [197](c08108f9c4.carpenter.gnuimpi.26-08-17.223243.0) | 
 | carpenter | gnu | CICE_6.6.3 | 2026-08-17 | ![#FFE600](images/FFE600.png) 15, 0 | ![#F00000](images/F00000.png) 94, 103 | [197](c08108f9c4.carpenter.gnu.26-08-17.223243.0) | 
 | carpenter | cray | CICE_6.6.3 | 2026-08-17 | ![#FFE600](images/FFE600.png) 14, 0 | ![#F00000](images/F00000.png) 104, 15 | [197](c08108f9c4.carpenter.cray.26-08-17.223243.0) | 
+
+#### c08108f9c4ce0f4d54ad13ed47523af1c8a86337
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
 | derecho | nvhpc | CICE_6.6.3 | 2026-08-17 | ![#FFE600](images/FFE600.png) 11, 0 | ![#FFE600](images/FFE600.png) 6, 11 | [260](c08108f9c4.derecho.nvhpc.26-08-17.170544.0) | 
 | derecho | inteloneapi | CICE_6.6.3 | 2026-08-17 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 7, 5 | [260](c08108f9c4.derecho.inteloneapi.26-08-17.170544.0) | 
 | derecho | intelclassic | CICE_6.6.3 | 2026-08-17 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 8, 4 | [260](c08108f9c4.derecho.intelclassic.26-08-17.170544.0) | 
