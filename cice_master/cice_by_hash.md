@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | inteloneapi | CICE_6.6.3 | 2026-08-22 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 36, 56 | [524](12181ec52a.carpenter.inteloneapi.26-08-22.060048.0) | 
+| carpenter | intel | CICE_6.6.3 | 2026-08-22 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 6, 3 | [524](12181ec52a.carpenter.intel.26-08-22.060048.0) | 
+| carpenter | gnu | CICE_6.6.3 | 2026-08-22 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFA500](images/FFA500.png) 94, 430 | [524](12181ec52a.carpenter.gnu.26-08-22.060048.0) | 
+| carpenter | cray | CICE_6.6.3 | 2026-08-22 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 331, 3 | [524](12181ec52a.carpenter.cray.26-08-22.060048.0) | 
 | derecho | nvhpc | CICE_6.6.3 | 2026-08-22 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 6, 10 | [260](12181ec52a.derecho.nvhpc.26-08-22.101601.0) | 
 | derecho | inteloneapi | CICE_6.6.3 | 2026-08-22 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 7, 5 | [260](12181ec52a.derecho.inteloneapi.26-08-22.101601.0) | 
 | derecho | intelclassic | CICE_6.6.3 | 2026-08-22 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 8, 4 | [260](12181ec52a.derecho.intelclassic.26-08-22.101601.0) | 
