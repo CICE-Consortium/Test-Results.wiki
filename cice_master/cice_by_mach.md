@@ -385,6 +385,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | 12181ec52a | intelimpi | 2026-08-29 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [292](12181ec52a.carpenter.intelimpi.26-08-29.120418.0) | 
+| CICE_6.6.3 | 12181ec52a | gnuimpi | 2026-08-29 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [292](12181ec52a.carpenter.gnuimpi.26-08-29.120418.0) | 
 | CICE_6.6.3 | 12181ec52a | inteloneapi | 2026-08-29 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [524](12181ec52a.carpenter.inteloneapi.26-08-29.060046.0) | 
 | CICE_6.6.3 | 12181ec52a | intel | 2026-08-29 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [524](12181ec52a.carpenter.intel.26-08-29.060046.0) | 
 | CICE_6.6.3 | 12181ec52a | gnu | 2026-08-29 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [524](12181ec52a.carpenter.gnu.26-08-29.060046.0) | 
