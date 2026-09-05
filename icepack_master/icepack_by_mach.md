@@ -825,6 +825,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.3 | a348e4c1e1 | nag | 2026-09-05 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](a348e4c1e1.izumi.nag.26-09-05.100018.0) | 
+| ICEPACK_1.5.3 | a348e4c1e1 | intel | 2026-09-05 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](a348e4c1e1.izumi.intel.26-09-05.100018.0) | 
+| ICEPACK_1.5.3 | a348e4c1e1 | gnu | 2026-09-05 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](a348e4c1e1.izumi.gnu.26-09-05.100018.0) | 
 | ICEPACK_1.5.3 | a348e4c1e1 | nag | 2026-08-29 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](a348e4c1e1.izumi.nag.26-08-29.100017.0) | 
 | ICEPACK_1.5.3 | a348e4c1e1 | intel | 2026-08-29 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](a348e4c1e1.izumi.intel.26-08-29.100017.0) | 
 | ICEPACK_1.5.3 | a348e4c1e1 | gnu | 2026-08-29 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFE600](images/FFE600.png) 0, 1 | [50](a348e4c1e1.izumi.gnu.26-08-29.100017.0) | 
