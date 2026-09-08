@@ -2,21 +2,21 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
-| blueback | aocc | CICE_6.6.3 | 2026-09-06 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [101](12181ec52a.blueback.aocc.26-09-06.030321.0) | 
 | carpenter | inteloneapi | CICE_6.6.3 | 2026-09-05 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [524](12181ec52a.carpenter.inteloneapi.26-09-05.060053.0) | 
 | carpenter | intel | CICE_6.6.3 | 2026-09-05 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [524](12181ec52a.carpenter.intel.26-09-05.060053.0) | 
 | carpenter | gnu | CICE_6.6.3 | 2026-09-05 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [524](12181ec52a.carpenter.gnu.26-09-05.060053.0) | 
 | carpenter | cray | CICE_6.6.3 | 2026-09-05 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [524](12181ec52a.carpenter.cray.26-09-05.060053.0) | 
+| blueback | aocc | CICE_6.6.3 | 2026-09-06 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [101](12181ec52a.blueback.aocc.26-09-06.030321.0) | 
 | blueback | intel | CICE_6.6.3 | 2026-09-05 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [524](12181ec52a.blueback.intel.26-09-05.030040.0) | 
 | blueback | gnu | CICE_6.6.3 | 2026-09-05 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [524](12181ec52a.blueback.gnu.26-09-05.030040.0) | 
 | blueback | cray | CICE_6.6.3 | 2026-09-05 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [524](12181ec52a.blueback.cray.26-09-05.030040.0) | 
+| izumi | nag | CICE_6.6.3 | 2026-09-05 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 93, 6 | [169](12181ec52a.izumi.nag.26-09-05.120124.0) | 
+| izumi | intel | CICE_6.6.3 | 2026-09-05 | ![#F00000](images/F00000.png) 39, 0 | ![#F00000](images/F00000.png) 66, 43 | [169](12181ec52a.izumi.intel.26-09-05.120124.0) | 
+| izumi | gnu | CICE_6.6.3 | 2026-09-05 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 68, 7 | [169](12181ec52a.izumi.gnu.26-09-05.120124.0) | 
 | derecho | nvhpc | CICE_6.6.3 | 2026-09-05 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 0, 10 | [260](12181ec52a.derecho.nvhpc.26-09-05.111708.0) | 
 | derecho | inteloneapi | CICE_6.6.3 | 2026-09-05 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 8 | [260](12181ec52a.derecho.inteloneapi.26-09-05.111708.0) | 
 | derecho | intelclassic | CICE_6.6.3 | 2026-09-05 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [260](12181ec52a.derecho.intelclassic.26-09-05.111708.0) | 
 | derecho | cray | CICE_6.6.3 | 2026-09-05 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [260](12181ec52a.derecho.cray.26-09-05.111708.0) | 
-| izumi | nag | CICE_6.6.3 | 2026-09-05 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 93, 6 | [169](12181ec52a.izumi.nag.26-09-05.120124.0) | 
-| izumi | intel | CICE_6.6.3 | 2026-09-05 | ![#F00000](images/F00000.png) 39, 0 | ![#F00000](images/F00000.png) 66, 43 | [169](12181ec52a.izumi.intel.26-09-05.120124.0) | 
-| izumi | gnu | CICE_6.6.3 | 2026-09-05 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 68, 7 | [169](12181ec52a.izumi.gnu.26-09-05.120124.0) | 
 | derecho | intel | CICE_6.6.3 | 2026-09-05 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [592](12181ec52a.derecho.intel.26-09-05.070205.0) | 
 | derecho | gnu | CICE_6.6.3 | 2026-09-05 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [592](12181ec52a.derecho.gnu.26-09-05.070205.0) | 
 | izumi | nag | CICE_6.6.3 | 2026-08-29 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 59, 3 | [169](12181ec52a.izumi.nag.26-08-29.120105.0) | 
