@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | nag | CICE_6.6.3 | 2026-09-12 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 91, 6 | [169](12181ec52a.izumi.nag.26-09-12.120102.0) | 
+| izumi | intel | CICE_6.6.3 | 2026-09-12 | ![#F00000](images/F00000.png) 39, 0 | ![#F00000](images/F00000.png) 45, 43 | [169](12181ec52a.izumi.intel.26-09-12.120102.0) | 
+| izumi | gnu | CICE_6.6.3 | 2026-09-12 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 48, 7 | [169](12181ec52a.izumi.gnu.26-09-12.120102.0) | 
 | derecho | nvhpc | CICE_6.6.3 | 2026-09-12 | ![#FFE600](images/FFE600.png) 9, 0 | ![#FFE600](images/FFE600.png) 0, 10 | [260](12181ec52a.derecho.nvhpc.26-09-12.090231.0) | 
 | derecho | inteloneapi | CICE_6.6.3 | 2026-09-12 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [260](12181ec52a.derecho.inteloneapi.26-09-12.090231.0) | 
 | derecho | intelclassic | CICE_6.6.3 | 2026-09-12 | ![#FFE600](images/FFE600.png) 6, 0 | ![#FFE600](images/FFE600.png) 0, 6 | [260](12181ec52a.derecho.intelclassic.26-09-12.090231.0) | 
