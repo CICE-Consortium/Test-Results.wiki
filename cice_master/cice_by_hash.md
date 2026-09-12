@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| blueback | aocc | CICE_6.6.3 | 2026-09-12 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [101](12181ec52a.blueback.aocc.26-09-12.133558.0) | 
 | blueback | intel | CICE_6.6.3 | 2026-09-12 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [524](12181ec52a.blueback.intel.26-09-12.030044.0) | 
 | blueback | gnu | CICE_6.6.3 | 2026-09-12 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [524](12181ec52a.blueback.gnu.26-09-12.030044.0) | 
 | blueback | cray | CICE_6.6.3 | 2026-09-12 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [524](12181ec52a.blueback.cray.26-09-12.030044.0) | 
