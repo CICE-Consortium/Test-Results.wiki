@@ -1,3 +1,10 @@
+#### 06f7e7abec801a764de025285d26e75de35393a2
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | CICE_6.6.3 | 2026-09-29 | ![#FFE600](images/FFE600.png) 36, 0 | ![#FFE600](images/FFE600.png) 16, 36 | [601](06f7e7abec.derecho.intel.26-09-29.014032.0) | 
+| derecho | gnu | CICE_6.6.3 | 2026-09-29 | ![#FFE600](images/FFE600.png) 35, 0 | ![#FFE600](images/FFE600.png) 16, 35 | [601](06f7e7abec.derecho.gnu.26-09-29.014032.0) |
+
 #### 2c1f9dbd9d96ca95066ee6a75016e7c918d2e958
 
 | machine | envname | version | date | test fail | comp fail | total |
