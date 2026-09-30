@@ -1,3 +1,9 @@
+#### f5c8c1a44bf3196e8ab3482a875908e89018c09c
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| izumi | gnu | CICE_6.6.3 | 2026-09-30 | ![#F00000](images/F00000.png) 155, 0 | ![#FFE600](images/FFE600.png) 1, 155 | [158](f5c8c1a44b.izumi.gnu.26-09-30.230135.0) |
+
 #### 20270ba022b4afedd8db6f063ba29df220d77691
 
 | machine | envname | version | date | test fail | comp fail | total |
