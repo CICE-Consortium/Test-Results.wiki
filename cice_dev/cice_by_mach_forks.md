@@ -33,6 +33,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | 6b1278dcef | intel | 2026-09-30 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 4, 0 | [5](6b1278dcef.derecho.intel.26-09-30.220859.0) | 
 | CICE_6.6.3 | 06f7e7abec | intel | 2026-09-29 | ![#FFE600](images/FFE600.png) 36, 0 | ![#FFE600](images/FFE600.png) 16, 36 | [601](06f7e7abec.derecho.intel.26-09-29.014032.0) | 
 | CICE_6.6.3 | 06f7e7abec | gnu | 2026-09-29 | ![#FFE600](images/FFE600.png) 35, 0 | ![#FFE600](images/FFE600.png) 16, 35 | [601](06f7e7abec.derecho.gnu.26-09-29.014032.0) | 
 | CICE_6.6.3 | 2c1f9dbd9d | intel | 2026-09-17 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [176](2c1f9dbd9d.derecho.intel.26-09-17.190953.0) | 
