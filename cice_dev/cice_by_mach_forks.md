@@ -40,6 +40,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | e57349b9f9 | intel | 2026-10-01 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 8, 17 | [603](e57349b9f9.derecho.intel.26-10-01.190845.0) | 
+| CICE_6.6.3 | e57349b9f9 | gnu | 2026-10-01 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 8, 16 | [603](e57349b9f9.derecho.gnu.26-10-01.190845.0) | 
 | CICE_6.6.3 | af2a4f83c8 | intel | 2026-09-30 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 35, 16 | [602](af2a4f83c8.derecho.intel.26-09-30.214259.0) | 
 | CICE_6.6.3 | af2a4f83c8 | gnu | 2026-09-30 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 35, 15 | [602](af2a4f83c8.derecho.gnu.26-09-30.214259.0) | 
 | CICE_6.6.3 | 20270ba022 | intel | 2026-09-30 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [5](20270ba022.derecho.intel.26-09-30.224134.0) | 
