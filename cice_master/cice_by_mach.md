@@ -401,6 +401,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | 476852feac | intelimpi | 2026-10-03 | ![#00C000](images/00C000.png) 0, 0 | ![#F00000](images/F00000.png) 149, 2 | [298](476852feac.carpenter.intelimpi.26-10-03.122125.0) | 
+| CICE_6.6.3 | 476852feac | gnuimpi | 2026-10-03 | ![#FFE600](images/FFE600.png) 2, 0 | ![#F00000](images/F00000.png) 149, 4 | [298](476852feac.carpenter.gnuimpi.26-10-03.122125.0) | 
 | CICE_6.6.3 | 476852feac | inteloneapi | 2026-10-03 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 220, 15 | [540](476852feac.carpenter.inteloneapi.26-10-03.060052.0) | 
 | CICE_6.6.3 | 476852feac | intel | 2026-10-03 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 220, 15 | [540](476852feac.carpenter.intel.26-10-03.060052.0) | 
 | CICE_6.6.3 | 476852feac | gnu | 2026-10-03 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 220, 16 | [540](476852feac.carpenter.gnu.26-10-03.060052.0) | 
