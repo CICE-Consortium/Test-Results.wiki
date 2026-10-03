@@ -1,3 +1,12 @@
+#### 476852feacb0e3e3a86d536b10151f90f475512e
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | inteloneapi | CICE_6.6.3 | 2026-10-03 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 220, 15 | [540](476852feac.carpenter.inteloneapi.26-10-03.060052.0) | 
+| carpenter | intel | CICE_6.6.3 | 2026-10-03 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 220, 15 | [540](476852feac.carpenter.intel.26-10-03.060052.0) | 
+| carpenter | gnu | CICE_6.6.3 | 2026-10-03 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 220, 16 | [540](476852feac.carpenter.gnu.26-10-03.060052.0) | 
+| carpenter | cray | CICE_6.6.3 | 2026-10-03 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 220, 15 | [540](476852feac.carpenter.cray.26-10-03.060052.0) |
+
 #### 12181ec52aff930bd41e797866b37b2e979bea73
 
 | machine | envname | version | date | test fail | comp fail | total |
