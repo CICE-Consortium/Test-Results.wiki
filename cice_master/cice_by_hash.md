@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | CICE_6.6.3 | 2026-10-03 | ![#FFE600](images/FFE600.png) 5, 0 | ![#F00000](images/F00000.png) 276, 17 | [608](476852feac.derecho.intel.26-10-03.072134.0) | 
+| derecho | gnu | CICE_6.6.3 | 2026-10-03 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 276, 16 | [608](476852feac.derecho.gnu.26-10-03.072134.0) | 
 | carpenter | inteloneapi | CICE_6.6.3 | 2026-10-03 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 220, 15 | [540](476852feac.carpenter.inteloneapi.26-10-03.060052.0) | 
 | carpenter | intel | CICE_6.6.3 | 2026-10-03 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 220, 15 | [540](476852feac.carpenter.intel.26-10-03.060052.0) | 
 | carpenter | gnu | CICE_6.6.3 | 2026-10-03 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 220, 16 | [540](476852feac.carpenter.gnu.26-10-03.060052.0) | 
