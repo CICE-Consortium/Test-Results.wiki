@@ -2,6 +2,12 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | ICEPACK_1.5.3 | 2026-10-10 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](f3eddbd8ac.derecho.nvhpc.26-10-10.132215.0) | 
+| derecho | inteloneapi | ICEPACK_1.5.3 | 2026-10-10 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](f3eddbd8ac.derecho.inteloneapi.26-10-10.132215.0) | 
+| derecho | intelclassic | ICEPACK_1.5.3 | 2026-10-10 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](f3eddbd8ac.derecho.intelclassic.26-10-10.132215.0) | 
+| derecho | intel | ICEPACK_1.5.3 | 2026-10-10 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](f3eddbd8ac.derecho.intel.26-10-10.132215.0) | 
+| derecho | gnu | ICEPACK_1.5.3 | 2026-10-10 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](f3eddbd8ac.derecho.gnu.26-10-10.132215.0) | 
+| derecho | cray | ICEPACK_1.5.3 | 2026-10-10 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](f3eddbd8ac.derecho.cray.26-10-10.132215.0) | 
 | izumi | nag | ICEPACK_1.5.3 | 2026-10-10 | ![#FFE600](images/FFE600.png) 2, 27 | ![#FFA500](images/FFA500.png) 6, 3 | [50](f3eddbd8ac.izumi.nag.26-10-10.100015.0) | 
 | izumi | intel | ICEPACK_1.5.3 | 2026-10-10 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFA500](images/FFA500.png) 5, 1 | [50](f3eddbd8ac.izumi.intel.26-10-10.100015.0) | 
 | izumi | gnu | ICEPACK_1.5.3 | 2026-10-10 | ![#FFE600](images/FFE600.png) 1, 27 | ![#FFA500](images/FFA500.png) 5, 1 | [50](f3eddbd8ac.izumi.gnu.26-10-10.100015.0) | 
