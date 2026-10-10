@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| carpenter | intelimpi | CICE_6.6.3 | 2026-10-10 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFA500](images/FFA500.png) 35, 12 | [313](8c673f0410.carpenter.intelimpi.26-10-10.121639.0) | 
+| carpenter | gnuimpi | CICE_6.6.3 | 2026-10-10 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFA500](images/FFA500.png) 35, 13 | [313](8c673f0410.carpenter.gnuimpi.26-10-10.121639.0) | 
 | carpenter | inteloneapi | CICE_6.6.3 | 2026-10-10 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 35, 14 | [555](8c673f0410.carpenter.inteloneapi.26-10-10.060047.0) | 
 | carpenter | intel | CICE_6.6.3 | 2026-10-10 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 35, 14 | [555](8c673f0410.carpenter.intel.26-10-10.060047.0) | 
 | carpenter | gnu | CICE_6.6.3 | 2026-10-10 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 35, 15 | [555](8c673f0410.carpenter.gnu.26-10-10.060047.0) | 
