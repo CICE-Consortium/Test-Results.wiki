@@ -10,6 +10,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.3 | f3eddbd8ac | inteloneapi | 2026-10-10 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](f3eddbd8ac.casper.inteloneapi.26-10-10.070014.0) | 
+| ICEPACK_1.5.3 | f3eddbd8ac | intel | 2026-10-10 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](f3eddbd8ac.casper.intel.26-10-10.070014.0) | 
+| ICEPACK_1.5.3 | f3eddbd8ac | gnu | 2026-10-10 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](f3eddbd8ac.casper.gnu.26-10-10.070014.0) | 
 | ICEPACK_1.5.3 | f3eddbd8ac | inteloneapi | 2026-10-03 | ![#00C000](images/00C000.png) 0, 34 | ![#FFE600](images/FFE600.png) 5, 0 | [58](f3eddbd8ac.casper.inteloneapi.26-10-03.070016.0) | 
 | ICEPACK_1.5.3 | f3eddbd8ac | intel | 2026-10-03 | ![#00C000](images/00C000.png) 0, 34 | ![#FFE600](images/FFE600.png) 5, 0 | [58](f3eddbd8ac.casper.intel.26-10-03.070016.0) | 
 | ICEPACK_1.5.3 | f3eddbd8ac | gnu | 2026-10-03 | ![#00C000](images/00C000.png) 0, 34 | ![#FFE600](images/FFE600.png) 5, 0 | [58](f3eddbd8ac.casper.gnu.26-10-03.070016.0) | 
