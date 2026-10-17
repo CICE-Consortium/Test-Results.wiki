@@ -2,6 +2,9 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| blueback | intel | CICE_6.6.3 | 2026-10-17 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [555](8c673f0410.blueback.intel.26-10-17.030105.0) | 
+| blueback | gnu | CICE_6.6.3 | 2026-10-17 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [555](8c673f0410.blueback.gnu.26-10-17.030105.0) | 
+| blueback | cray | CICE_6.6.3 | 2026-10-17 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [555](8c673f0410.blueback.cray.26-10-17.030105.0) | 
 | carpenter | intelimpi | CICE_6.6.3 | 2026-10-17 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [313](8c673f0410.carpenter.intelimpi.26-10-17.122040.0) | 
 | carpenter | gnuimpi | CICE_6.6.3 | 2026-10-17 | ![#FFE600](images/FFE600.png) 2, 0 | ![#FFE600](images/FFE600.png) 0, 2 | [313](8c673f0410.carpenter.gnuimpi.26-10-17.122040.0) | 
 | derecho | intel | CICE_6.6.3 | 2026-10-17 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [623](8c673f0410.derecho.intel.26-10-17.071206.0) | 
