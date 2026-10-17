@@ -2,6 +2,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.6.3 | 2026-10-17 | ![#FFE600](images/FFE600.png) 11, 0 | ![#FFE600](images/FFE600.png) 0, 11 | [281](8c673f0410.derecho.nvhpc.26-10-17.092300.0) | 
+| derecho | inteloneapi | CICE_6.6.3 | 2026-10-17 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [281](8c673f0410.derecho.inteloneapi.26-10-17.092300.0) | 
+| derecho | intelclassic | CICE_6.6.3 | 2026-10-17 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [281](8c673f0410.derecho.intelclassic.26-10-17.092300.0) | 
+| derecho | cray | CICE_6.6.3 | 2026-10-17 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [281](8c673f0410.derecho.cray.26-10-17.092300.0) | 
 | blueback | aocc | CICE_6.6.3 | 2026-10-17 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [120](8c673f0410.blueback.aocc.26-10-17.164753.0) | 
 | blueback | intel | CICE_6.6.3 | 2026-10-17 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 0, 3 | [555](8c673f0410.blueback.intel.26-10-17.030105.0) | 
 | blueback | gnu | CICE_6.6.3 | 2026-10-17 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [555](8c673f0410.blueback.gnu.26-10-17.030105.0) | 
