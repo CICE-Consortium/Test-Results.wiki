@@ -1,3 +1,11 @@
+#### 2dcd0a58a45cd31af267e8d48aa36e86015c4e3e
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| casper | inteloneapi | ICEPACK_1.5.3 | 2026-10-24 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](2dcd0a58a4.casper.inteloneapi.26-10-24.070017.0) | 
+| casper | intel | ICEPACK_1.5.3 | 2026-10-24 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](2dcd0a58a4.casper.intel.26-10-24.070017.0) | 
+| casper | gnu | ICEPACK_1.5.3 | 2026-10-24 | ![#00C000](images/00C000.png) 0, 34 | ![#00C000](images/00C000.png) 0, 0 | [58](2dcd0a58a4.casper.gnu.26-10-24.070017.0) |
+
 #### f3eddbd8acac1008275b367c07299c6e46b7ee39
 
 | machine | envname | version | date | test fail | comp fail | total |
