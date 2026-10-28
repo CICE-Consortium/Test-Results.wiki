@@ -1,3 +1,9 @@
+#### e4d5547ecf080a3e1b81614d0656699629cfcab0
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | ICEPACK_1.5.3 | 2026-10-28 | ![#00C000](images/00C000.png) 0, 27 | ![#F00000](images/F00000.png) 40, 0 | [50](e4d5547ecf.derecho.intel.26-10-28.173218.0) |
+
 #### 856974a8d484e22743d5ec11f9e660696e0e0189
 
 | machine | envname | version | date | test fail | comp fail | total |
