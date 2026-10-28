@@ -8,6 +8,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| ICEPACK_1.5.3 | e4d5547ecf | intel | 2026-10-28 | ![#FFE600](images/FFE600.png) 1, 27 | ![#F00000](images/F00000.png) 39, 1 | [50](e4d5547ecf.derecho.intel.26-10-28.173218.1) | 
 | ICEPACK_1.5.3 | e4d5547ecf | intel | 2026-10-28 | ![#00C000](images/00C000.png) 0, 27 | ![#F00000](images/F00000.png) 40, 0 | [50](e4d5547ecf.derecho.intel.26-10-28.173218.0) | 
 | ICEPACK_1.5.3 | 856974a8d4 | nvhpc | 2026-09-30 | ![#00C000](images/00C000.png) 0, 34 | ![#FFE600](images/FFE600.png) 5, 0 | [58](856974a8d4.derecho.nvhpc.26-09-30.215741.0) | 
 | ICEPACK_1.5.3 | 856974a8d4 | inteloneapi | 2026-09-30 | ![#00C000](images/00C000.png) 0, 34 | ![#FFE600](images/FFE600.png) 5, 0 | [58](856974a8d4.derecho.inteloneapi.26-09-30.215741.0) | 

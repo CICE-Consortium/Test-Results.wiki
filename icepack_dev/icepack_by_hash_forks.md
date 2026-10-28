@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | ICEPACK_1.5.3 | 2026-10-28 | ![#FFE600](images/FFE600.png) 1, 27 | ![#F00000](images/F00000.png) 39, 1 | [50](e4d5547ecf.derecho.intel.26-10-28.173218.1) | 
 | derecho | intel | ICEPACK_1.5.3 | 2026-10-28 | ![#00C000](images/00C000.png) 0, 27 | ![#F00000](images/F00000.png) 40, 0 | [50](e4d5547ecf.derecho.intel.26-10-28.173218.0) |
 
 #### 856974a8d484e22743d5ec11f9e660696e0e0189
