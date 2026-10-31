@@ -1470,6 +1470,9 @@
 
 | version | hash | compiler | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | 928e38880f | nag | 2026-10-31 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 155, 3 | [188](928e38880f.izumi.nag.26-10-31.120103.0) | 
+| CICE_6.6.3 | 928e38880f | intel | 2026-10-31 | ![#F00000](images/F00000.png) 44, 0 | ![#F00000](images/F00000.png) 77, 44 | [188](928e38880f.izumi.intel.26-10-31.120103.0) | 
+| CICE_6.6.3 | 928e38880f | gnu | 2026-10-31 | ![#FFE600](images/FFE600.png) 8, 0 | ![#F00000](images/F00000.png) 111, 8 | [188](928e38880f.izumi.gnu.26-10-31.120103.0) | 
 | CICE_6.6.3 | e93e1cab20 | nag | 2026-10-24 | ![#FFE600](images/FFE600.png) 4, 0 | ![#F00000](images/F00000.png) 155, 4 | [188](e93e1cab20.izumi.nag.26-10-24.120103.0) | 
 | CICE_6.6.3 | e93e1cab20 | intel | 2026-10-24 | ![#F00000](images/F00000.png) 44, 0 | ![#F00000](images/F00000.png) 79, 44 | [188](e93e1cab20.izumi.intel.26-10-24.120103.0) | 
 | CICE_6.6.3 | e93e1cab20 | gnu | 2026-10-24 | ![#FFE600](images/FFE600.png) 8, 0 | ![#F00000](images/F00000.png) 115, 8 | [188](e93e1cab20.izumi.gnu.26-10-24.120103.0) | 
