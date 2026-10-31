@@ -37,6 +37,9 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | 928e38880f | intel | 2026-10-31 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 4, 65 | [564](928e38880f.blueback.intel.26-10-31.030040.0) | 
+| CICE_6.6.3 | 928e38880f | gnu | 2026-10-31 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 4, 66 | [564](928e38880f.blueback.gnu.26-10-31.030040.0) | 
+| CICE_6.6.3 | 928e38880f | cray | 2026-10-31 | ![#FFE600](images/FFE600.png) 3, 0 | ![#FFE600](images/FFE600.png) 4, 65 | [564](928e38880f.blueback.cray.26-10-31.030040.0) | 
 | CICE_6.6.3 | e93e1cab20 | aocc | 2026-10-24 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 10, 1 | [120](e93e1cab20.blueback.aocc.26-10-24.063843.0) | 
 | CICE_6.6.3 | e93e1cab20 | intel | 2026-10-24 | ![#FFE600](images/FFE600.png) 54, 0 | ![#F00000](images/F00000.png) 267, 54 | [555](e93e1cab20.blueback.intel.26-10-24.030050.0) | 
 | CICE_6.6.3 | e93e1cab20 | gnu | 2026-10-24 | ![#FFE600](images/FFE600.png) 55, 0 | ![#F00000](images/F00000.png) 267, 55 | [555](e93e1cab20.blueback.gnu.26-10-24.030050.0) | 
