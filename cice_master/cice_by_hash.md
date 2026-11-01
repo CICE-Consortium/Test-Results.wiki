@@ -2,6 +2,8 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | CICE_6.6.3 | 2026-10-31 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 7, 70 | [634](928e38880f.derecho.intel.26-10-31.192213.0) | 
+| derecho | gnu | CICE_6.6.3 | 2026-10-31 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 8, 68 | [634](928e38880f.derecho.gnu.26-10-31.192213.0) | 
 | izumi | nag | CICE_6.6.3 | 2026-10-31 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 155, 3 | [188](928e38880f.izumi.nag.26-10-31.120103.0) | 
 | izumi | intel | CICE_6.6.3 | 2026-10-31 | ![#F00000](images/F00000.png) 44, 0 | ![#F00000](images/F00000.png) 77, 44 | [188](928e38880f.izumi.intel.26-10-31.120103.0) | 
 | izumi | gnu | CICE_6.6.3 | 2026-10-31 | ![#FFE600](images/FFE600.png) 8, 0 | ![#F00000](images/F00000.png) 111, 8 | [188](928e38880f.izumi.gnu.26-10-31.120103.0) | 
