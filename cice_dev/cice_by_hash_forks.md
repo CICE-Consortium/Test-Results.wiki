@@ -1,3 +1,9 @@
+#### 928e38880fc47fbe550367228fd075f2ca05dc03
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | intel | CICE_6.6.3 | 2026-11-02 | ![#FFE600](images/FFE600.png) 5, 0 | ![#F00000](images/F00000.png) 389, 5 | [634](928e38880f.derecho.intel.26-11-02.082632.0) |
+
 #### 2e96aae2cca08c2c3ba5843c33c1773ec99a47cf
 
 | machine | envname | version | date | test fail | comp fail | total |
