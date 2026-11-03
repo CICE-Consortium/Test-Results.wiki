@@ -2,6 +2,7 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gadi | gnu | CICE_6.6.3 | 2026-11-02 | ![#FFE600](images/FFE600.png) 2, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 100 | [100](da68b70f80.gadi.gnu.26-11-02.041017.0) | 
 | gadi | oneapi | CICE_6.6.3 | 2026-11-02 | ![#FFE600](images/FFE600.png) 46, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 618 | [618](da68b70f80.gadi.oneapi.26-11-02.042413.0) |
 
 #### 928e38880fc47fbe550367228fd075f2ca05dc03

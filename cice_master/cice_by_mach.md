@@ -2,6 +2,7 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | da68b70f80 | gnu | 2026-11-02 | ![#FFE600](images/FFE600.png) 2, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 100 | [100](da68b70f80.gadi.gnu.26-11-02.041017.0) | 
 | CICE_6.6.3 | da68b70f80 | oneapi | 2026-11-02 | ![#FFE600](images/FFE600.png) 46, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 618 | [618](da68b70f80.gadi.oneapi.26-11-02.042413.0) | 
 | CICE_6.6.3 | 7cb49c6f1f | intel | 2026-08-18 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [5](7cb49c6f1f.gadi.intel.26-08-18.003025.0) | 
 | CICE_6.6.3 | c08108f9c4 | intel | 2026-08-17 | ![#00C000](images/00C000.png) 0, 0 | ![#AAAAAA](images/AAAAAA.png) 0, 5 | [5](c08108f9c4.gadi.intel.26-08-17.231005.0) |
