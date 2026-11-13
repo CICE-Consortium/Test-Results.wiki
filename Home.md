@@ -1,11 +1,9 @@
 
-# Welcome to the Test-Results Wiki
+## CICE-Consortium Test-Results Wiki
 
 Test results are organized by model (**CICE** and **Icepack**) and split by repository track (**Releases**, **Main**, and **Development**). Before reading the tables, review the **[Legend and Notes](legend)** for status definitions and test suite details.
 
----
-
-## Latest Test Results
+### Latest Test Results
 
 | Track | CICE | Icepack |
 | :--- | :--- | :--- |
@@ -16,10 +14,6 @@ Test results are organized by model (**CICE** and **Icepack**) and split by repo
 | Main Branch by machine | [CICE main by mach](cice_by_mach) | [Icepack main by mach](icepack_by_mach) |
 | Development (Forks) by hash | [CICE dev by hash](cice_by_hash_forks) | [Icepack dev by hash](icepack_by_hash_forks) |
 | Development (Forks) by machine | [CICE dev by mach](cice_by_mach_forks) | [Icepack dev by mach](icepack_by_mach_forks) |
-
----
-
-## All Release Versions
 
 ### CICE Releases
 
@@ -43,6 +37,4 @@ Test results are organized by model (**CICE** and **Icepack**) and split by repo
 | Icepack1.2.x | [1.2.5](icepack1.2.5) | [1.2.4](icepack1.2.4) | [1.2.3](icepack1.2.3) | [1.2.2](icepack1.2.2) | [1.2.1](icepack1.2.1) | [1.2.0](icepack1.2.0) |
 | Icepack1.1.x | [1.1.2](icepack1.1.2) | [1.1.1](icepack1.1.1) | [1.1.0](icepack1.1.0) | | | |
 | Icepack1.0.x | [1.0.0](icepack1.0.0) | | | | | |
-
-------
 
