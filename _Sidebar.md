@@ -11,18 +11,22 @@ Weekly Testing
 
 
 CICE:
-<details><summary><a href="CICE6.6.3">CICE6.6.3</a></summary>
+<details open>
+  <summary>CICE6.6.x</summary>
 
+  * [CICE6.6.3](CICE6.6.3)
   * [CICE6.6.2](CICE6.6.2)
   * [CICE6.6.1](CICE6.6.1)
   * [CICE6.6.0](CICE6.6.0)
 </details>
+
 <details><summary><a href="CICE6.5.1">CICE6.5.1</a></summary>
 
   * [CICE6.5.0](CICE6.5.0)
 
 </details>
-<summary><a href="CICE6.4.2">CICE6.4.2</a></summary>
+
+<details><summary><a href="CICE6.4.2">CICE6.4.2</a></summary>
 
 * [CICE6.4.1](CICE6.4.1)
 * [CICE6.4.0](CICE6.4.0)
