@@ -9,7 +9,7 @@ Test results are organized by model (**CICE** and **Icepack**) and split by repo
 
 | Track | CICE | Icepack |
 | :--- | :--- | :--- |
-| **Latest Release** | [CICE6.6.3](CICE6.6.3) | [Icepack1.5.3](icepack1.5.3) |
+| **Latest Releases** | [CICE6.6.3](CICE6.6.3) | [Icepack1.5.3](icepack1.5.3) |
 | **Weekly Testing** | [CICE Weekly](cice_by_hash) | [Icepack Weekly](icepack_by_hash) |
 | | | |
 | **Main Branch by hash** | [CICE main by hash](cice_by_hash) | [Icepack main by hash](icepack_by_hash) |
