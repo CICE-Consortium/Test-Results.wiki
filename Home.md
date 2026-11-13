@@ -20,8 +20,6 @@ Test results are organized by model (**CICE** and **Icepack**) and split by repo
 
 ### CICE Releases
 
-| Series | Versions | | | | |
-| :--- | :--- | :--- | :--- | :--- | :--- |
 | **CICE6.6.x** | [6.6.3](CICE6.6.3) | [6.6.2](CICE6.6.2) | [6.6.1](CICE6.6.1) | [6.6.0](CICE6.6.0) | |
 | **CICE6.5.x** | [6.5.1](CICE6.5.1) | [6.5.0](CICE6.5.0) | | | |
 | **CICE6.4.x** | [6.4.2](CICE6.4.2) | [6.4.1](CICE6.4.1) | [6.4.0](CICE6.4.0) | | |
@@ -32,8 +30,6 @@ Test results are organized by model (**CICE** and **Icepack**) and split by repo
 
 ### Icepack Releases
 
-| Series | Versions | | | | | |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Icepack1.5.x** | [1.5.3](icepack1.5.3) | [1.5.2](icepack1.5.2) | [1.5.1](icepack1.5.1) | [1.5.0](icepack1.5.0) | | |
 | **Icepack1.4.x** | [1.4.1](icepack1.4.1) | [1.4.0](icepack1.4.0) | | | | |
 | **Icepack1.3.x** | [1.3.4](icepack1.3.4) | [1.3.3](icepack1.3.3) | [1.3.2](icepack1.3.2) | [1.3.1](icepack1.3.1) | [1.3.0](icepack1.3.0) | |
