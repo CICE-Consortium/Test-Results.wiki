@@ -5,7 +5,7 @@ Test results are organized by model (**CICE** and **Icepack**) and split by repo
 
 ### Latest Test Results
 
-| Track | CICE | Icepack |
+| | CICE | Icepack |
 | :--- | :--- | :--- |
 | Latest Releases | [CICE6.6.3](CICE6.6.3) | [Icepack1.5.3](icepack1.5.3) |
 | Weekly Testing | [CICE Weekly](cice_by_hash) | [Icepack Weekly](icepack_by_hash) |
