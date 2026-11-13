@@ -19,6 +19,14 @@ CICE:
   * [CICE6.6.1](CICE6.6.1)
   * [CICE6.6.0](CICE6.6.0)
 
+
+* [CICE6.6.3](CICE6.6.3)<details><summary>Older 6.6.x</summary>
+
+  * [CICE6.6.2](CICE6.6.2)
+  * [CICE6.6.1](CICE6.6.1)
+  * [CICE6.6.0](CICE6.6.0)
+
+
 * [CICE6.5.1](CICE6.5.1)
 * [CICE6.5.0](CICE6.5.0)
 
@@ -27,7 +35,7 @@ CICE:
 
 * [CICE6.4.1](CICE6.4.1)
 * [CICE6.4.0](CICE6.4.0)
-/<details>
+</details>
 
 * [CICE6.3.1](CICE6.3.1)
 * [CICE6.3.0](CICE6.3.0)
