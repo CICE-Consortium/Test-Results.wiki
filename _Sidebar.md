@@ -12,14 +12,23 @@ Weekly Testing
 
 CICE:
 * [CICE6.6.3](CICE6.6.3)
-* [CICE6.6.2](CICE6.6.2)
-* [CICE6.6.1](CICE6.6.1)
-* [CICE6.6.0](CICE6.6.0)
+  <details>
+  <summary>Older 6.6.x</summary>
+
+  * [CICE6.6.2](CICE6.6.2)
+  * [CICE6.6.1](CICE6.6.1)
+  * [CICE6.6.0](CICE6.6.0)
+
 * [CICE6.5.1](CICE6.5.1)
 * [CICE6.5.0](CICE6.5.0)
-* [CICE6.4.2](CICE6.4.2)
+
+<details>
+<summary><a href="CICE6.4.2">CICE6.4.2</a> (6.4.x)</summary>
+
 * [CICE6.4.1](CICE6.4.1)
 * [CICE6.4.0](CICE6.4.0)
+/<details>
+
 * [CICE6.3.1](CICE6.3.1)
 * [CICE6.3.0](CICE6.3.0)
 * [CICE6.2.0](CICE6.2.0)
