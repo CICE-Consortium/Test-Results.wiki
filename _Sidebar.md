@@ -48,9 +48,11 @@ CICE:
 </details>
 
 <details><summary><a href="CICE6.0.2">CICE6.0.2</a></summary>
+
 * [CICE6.0.2](CICE6.0.2)
 * [CICE6.0.1](CICE6.0.1)
 * [CICE6.0.0](CICE6.0.0)
+</details>
 
 * [CICE main by hash](cice_by_hash)
 * [CICE main by machine](cice_by_mach)
