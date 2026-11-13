@@ -21,7 +21,7 @@ Main and Dev Testing
 
 CICE Release Test Results:
 
-<ul><details><summary><a href="CICE6.6.3">CICE6.6</a></summary>
+<ul><details open><summary><a href="CICE6.6.3">CICE6.6</a></summary>
 
 * [CICE6.6.3](CICE6.6.3)
 * [CICE6.6.2](CICE6.6.2)
@@ -73,7 +73,7 @@ CICE Release Test Results:
 
 Icepack Release Test Results:
 
-<ul><details><summary><a href="Icepack1.5.3">Icepack1.5</a></summary>
+<ul><details open><summary><a href="Icepack1.5.3">Icepack1.5</a></summary>
 
 * [Icepack1.5.3](Icepack1.5.3)
 * [Icepack1.5.2](Icepack1.5.2)
