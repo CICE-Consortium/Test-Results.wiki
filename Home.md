@@ -11,8 +11,10 @@ Test results are organized by model (**CICE** and **Icepack**) and split by repo
 | :--- | :--- | :--- |
 | **Latest Release** | [CICE6.6.3](CICE6.6.3) | [Icepack1.5.3](icepack1.5.3) |
 | **Weekly Testing** | [CICE Weekly](cice_by_hash) | [Icepack Weekly](icepack_by_hash) |
-| **Main Branch** | [By Hash](cice_by_hash) · [By Machine](cice_by_mach) | [By Hash](icepack_by_hash) · [By Machine](icepack_by_mach) |
-| **Development (Forks)** | [By Hash](cice_by_hash_forks) · [By Machine](cice_by_mach_forks) | [By Hash](icepack_by_hash_forks) · [By Machine](icepack_by_mach_forks) |
+| **Main Branch by hash** | [CICE by hash](cice_by_hash) | [Icepack by hash](icepack_by_hash) |
+| **Main Branch by machine** | [CICE by mach](cice_by_mach) | [Icepack by mach](icepack_by_mach) |
+| **Development (Forks) by hash** | [CICE by hash](cice_by_hash_forks) | [Icepack by hash](icepack_by_hash_forks) |
+| **Development (Forks) by machine** | [CICE by mach](cice_by_mach_forks) | [Icepack by mach](icepack_by_mach_forks) |
 
 ---
 
