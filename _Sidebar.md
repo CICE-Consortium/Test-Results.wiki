@@ -9,6 +9,39 @@ Weekly Testing
 * [CICE](cice_by_hash)
 * [Icepack](icepack_by_hash)
 
+### CICE:
+<ul>
+  <li>
+    <details open>
+      <summary><strong>CICE 6.6</strong></summary>
+      <ul>
+        <li><a href="CICE6.6.3">CICE6.6.3</a></li>
+        <li><a href="CICE6.6.2">CICE6.6.2</a></li>
+        <li><a href="CICE6.6.1">CICE6.6.1</a></li>
+        <li><a href="CICE6.6.0">CICE6.6.0</a></li>
+      </ul>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary><strong>CICE 6.5</strong></summary>
+      <ul>
+        <li><a href="CICE6.5.1">CICE6.5.1</a></li>
+        <li><a href="CICE6.5.0">CICE6.5.0</a></li>
+      </ul>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary><strong>CICE 6.4</strong></summary>
+      <ul>
+        <li><a href="CICE6.4.2">CICE6.4.2</a></li>
+        <li><a href="CICE6.4.1">CICE6.4.1</a></li>
+        <li><a href="CICE6.4.0">CICE6.4.0</a></li>
+      </ul>
+    </details>
+  </li>
+</ul>
 
 CICE:
 <ul>
