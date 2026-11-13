@@ -30,17 +30,28 @@ CICE:
 * [CICE6.4.0](CICE6.4.0)
 </details>
 
-* [CICE6.3.1](CICE6.3.1)
+<details><summary><a href="CICE6.3.1">CICE6.3.1</a></summary>
+
 * [CICE6.3.0](CICE6.3.0)
-* [CICE6.2.0](CICE6.2.0)
-* [CICE6.1.4](CICE6.1.4)
+</details>
+
+<details><summary><a href="CICE6.2.0">CICE6.2.0</a></summary>
+
+</details>
+
+<details><summary><a href="CICE6.1.4">CICE6.1.4</a></summary>
+
 * [CICE6.1.3](CICE6.1.3)
 * [CICE6.1.2](CICE6.1.2)
 * [CICE6.1.1](CICE6.1.1)
 * [CICE6.1.0](CICE6.1.0)
+</details>
+
+<details><summary><a href="CICE6.0.2">CICE6.0.2</a></summary>
 * [CICE6.0.2](CICE6.0.2)
 * [CICE6.0.1](CICE6.0.1)
 * [CICE6.0.0](CICE6.0.0)
+
 * [CICE main by hash](cice_by_hash)
 * [CICE main by machine](cice_by_mach)
 * [CICE dev by hash](cice_by_hash_forks)
