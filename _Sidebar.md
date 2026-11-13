@@ -22,11 +22,12 @@ CICE:
   * [CICE6.5.0](CICE6.5.0)
 
 </details>
-<summary><a href="CICE6.4.2">CICE6.4.2</a> (6.4.x)</summary>
+<summary><a href="CICE6.4.2">CICE6.4.2</a></summary>
 
 * [CICE6.4.1](CICE6.4.1)
 * [CICE6.4.0](CICE6.4.0)
 </details>
+
 * [CICE6.3.1](CICE6.3.1)
 * [CICE6.3.0](CICE6.3.0)
 * [CICE6.2.0](CICE6.2.0)
