@@ -20,7 +20,7 @@ CICE:
   * [CICE6.6.0](CICE6.6.0)
 
 
-<details><summary><a href="CICE6.6.3">CICE6.6.3,/a> &nbsp;<em>Older 6.6.x</em></summary>
+<details><summary><a href="CICE6.6.3">CICE6.6.3</a> &nbsp;<em>Older 6.6.x</em></summary>
 
   * [CICE6.6.2](CICE6.6.2)
   * [CICE6.6.1](CICE6.6.1)
