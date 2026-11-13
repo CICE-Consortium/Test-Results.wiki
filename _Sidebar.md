@@ -21,7 +21,7 @@ CICE:
 
   * [CICE6.5.0](CICE6.5.0)
 
-<details>
+</details>
 <summary><a href="CICE6.4.2">CICE6.4.2</a> (6.4.x)</summary>
 
 * [CICE6.4.1](CICE6.4.1)
