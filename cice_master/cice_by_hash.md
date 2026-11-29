@@ -8,6 +8,10 @@
 
 | machine | envname | version | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.6.3 | 2026-11-28 | ![#FFE600](images/FFE600.png) 11, 0 | ![#FFE600](images/FFE600.png) 0, 11 | [288](b790d3c99c.derecho.nvhpc.26-11-28.141517.0) | 
+| derecho | inteloneapi | CICE_6.6.3 | 2026-11-28 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [288](b790d3c99c.derecho.inteloneapi.26-11-28.141517.0) | 
+| derecho | intelclassic | CICE_6.6.3 | 2026-11-28 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [288](b790d3c99c.derecho.intelclassic.26-11-28.141517.0) | 
+| derecho | cray | CICE_6.6.3 | 2026-11-28 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [288](b790d3c99c.derecho.cray.26-11-28.141517.0) | 
 | derecho | intel | CICE_6.6.3 | 2026-11-28 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 9, 4 | [638](b790d3c99c.derecho.intel.26-11-28.140711.0) | 
 | derecho | gnu | CICE_6.6.3 | 2026-11-28 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 9, 4 | [638](b790d3c99c.derecho.gnu.26-11-28.140711.0) | 
 | izumi | nag | CICE_6.6.3 | 2026-11-28 | ![#FFE600](images/FFE600.png) 3, 0 | ![#F00000](images/F00000.png) 139, 3 | [192](b790d3c99c.izumi.nag.26-11-28.130100.0) | 
