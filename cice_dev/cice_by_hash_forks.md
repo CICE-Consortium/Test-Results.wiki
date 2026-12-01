@@ -1,3 +1,10 @@
+#### 69898194c6d180f532ac34a10bc322917b1fe02f
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gadi | oneapi | CICE_6.6.3 | 2026-11-24 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [101](69898194c6.gadi.oneapi.26-11-24.035201.0) |
+
+
 #### 165c2426ce910618de51a2b65ee31d6b77e661fa
 
 | machine | envname | version | date | test fail | comp fail | total |
