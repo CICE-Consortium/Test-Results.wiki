@@ -1,3 +1,12 @@
+#### 43b5f15cade622810f42da6fa226d1da6690b123
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.6.3 | 2026-12-09 | ![#FFE600](images/FFE600.png) 12, 0 | ![#FFE600](images/FFE600.png) 0, 13 | [289](43b5f15cad.derecho.nvhpc.26-12-09.171200.0) | 
+| derecho | intel | CICE_6.6.3 | 2026-12-09 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [289](43b5f15cad.derecho.intel.26-12-09.171200.0) | 
+| derecho | gnu | CICE_6.6.3 | 2026-12-09 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [289](43b5f15cad.derecho.gnu.26-12-09.171200.0) | 
+| derecho | cray | CICE_6.6.3 | 2026-12-09 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 5 | [289](43b5f15cad.derecho.cray.26-12-09.171200.0) |
+
 
 #### d4bd60460f2f77f5530ea90a5fa62ccf6ee36fe2
 
