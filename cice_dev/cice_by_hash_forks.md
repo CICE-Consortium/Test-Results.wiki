@@ -1,3 +1,10 @@
+#### d4bd60460f2f77f5530ea90a5fa62ccf6ee36fe2
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.6.3 | 2026-12-09 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 21, 13 | [291](d4bd60460f.derecho.nvhpc.26-12-09.174310.0) | 
+| derecho | cray | CICE_6.6.3 | 2026-12-09 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 21, 7 | [291](d4bd60460f.derecho.cray.26-12-09.174310.0) |
+
 #### 69898194c6d180f532ac34a10bc322917b1fe02f
 
 | machine | envname | version | date | test fail | comp fail | total |
