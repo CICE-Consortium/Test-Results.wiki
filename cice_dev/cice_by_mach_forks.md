@@ -40,6 +40,8 @@
 
 | version | hash | envname | date | test fail | comp fail | total |
 | ------ | ------ | ------ | ------ | ------  | ------ | ------ |
+| CICE_6.6.3 | 3859ce521a | intel | 2026-12-15 | ![#00C000](images/00C000.png) 0, 0 | ![#00C000](images/00C000.png) 0, 0 | [360](3859ce521a.derecho.intel.26-12-15.042808.0) | 
+| CICE_6.6.3 | 3859ce521a | gnu | 2026-12-15 | ![#00C000](images/00C000.png) 0, 0 | ![#FFE600](images/FFE600.png) 0, 1 | [360](3859ce521a.derecho.gnu.26-12-15.042808.0) | 
 | CICE_6.6.3 | 3859ce521a | nvhpc | 2026-12-14 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 0, 15 | [293](3859ce521a.derecho.nvhpc.26-12-14.193811.0) | 
 | CICE_6.6.3 | 3859ce521a | intel | 2026-12-14 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [293](3859ce521a.derecho.intel.26-12-14.193811.0) | 
 | CICE_6.6.3 | 3859ce521a | gnu | 2026-12-14 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [293](3859ce521a.derecho.gnu.26-12-14.193811.0) | 
