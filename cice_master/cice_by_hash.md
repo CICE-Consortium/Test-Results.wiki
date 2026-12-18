@@ -1,3 +1,9 @@
+#### 09b432c3e9bf084c674dd8c8750f065922b21c2d
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| gadi | oneapi | CICE_6.6.3 | 2026-12-17 | ![#FFE600](images/FFE600.png) 1, 0 | ![#FFE600](images/FFE600.png) 0, 4 | [106](09b432c3e9.gadi.oneapi.26-12-17.102043.0) |
+
 #### 8dc5f8601ebfd1d929b979505e02d4d1cbdfa3a3
 
 | machine | envname | version | date | test fail | comp fail | total |
