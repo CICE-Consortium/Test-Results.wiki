@@ -1,3 +1,12 @@
+#### bf70833d67ec1f7767004cb162684907940e5588
+
+| machine | envname | version | date | test fail | comp fail | total |
+| ------ | ------ | ------ | ------  | ------ | ------ | ------ |
+| derecho | nvhpc | CICE_6.6.3 | 2026-12-19 | ![#FFE600](images/FFE600.png) 10, 0 | ![#FFE600](images/FFE600.png) 0, 15 | [293](bf70833d67.derecho.nvhpc.26-12-19.100021.0) | 
+| derecho | inteloneapi | CICE_6.6.3 | 2026-12-19 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [293](bf70833d67.derecho.inteloneapi.26-12-19.100021.0) | 
+| derecho | intelclassic | CICE_6.6.3 | 2026-12-19 | ![#FFE600](images/FFE600.png) 4, 0 | ![#FFE600](images/FFE600.png) 0, 7 | [293](bf70833d67.derecho.intelclassic.26-12-19.100021.0) | 
+| derecho | cray | CICE_6.6.3 | 2026-12-19 | ![#FFE600](images/FFE600.png) 5, 0 | ![#FFE600](images/FFE600.png) 0, 8 | [293](bf70833d67.derecho.cray.26-12-19.100021.0) |
+
 #### 09b432c3e9bf084c674dd8c8750f065922b21c2d
 
 | machine | envname | version | date | test fail | comp fail | total |
